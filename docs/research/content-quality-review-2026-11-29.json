@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "custom-advent-calendar-packaging-drawer-grid-guide",
+    "primaryQuery": "custom advent calendar packaging",
+    "searchEvidence": "Direct B2B holiday beauty/fragrance packaging brief demand; zero prior site coverage.",
+    "customerDecision": "How to engineer 12-day or 24-day multi-drawer rigid advent calendar grids without drawer jamming, forward tipping, or packout mix-ups.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "reviewEvidence": [
+      "1.2–1.5 mm per-cell clearance rule preventing cumulative wrap-paper tolerance jamming across 4–6 columns",
+      "Bottom-row heavy glass jar placement over continuous 1,500 gsm horizontal load shelves",
+      "Rear-drawer verification codes + 1:1 front-elevation co-packer map"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://mttpackaging.com/products/custom-advent-calendar-drawer-rigid-box",
+      "https://mttpackaging.com/insights/christmas-drawer-gift-box-packout-review",
+      "https://mttpackaging.com/insights/holiday-packaging-production-planning"
+    ]
+  },
+  {
+    "slug": "wet-press-vs-dry-press-molded-pulp-inserts-guide",
+    "primaryQuery": "wet press vs dry press molded pulp packaging",
+    "searchEvidence": "High-intent EU PPWR & plastic-free luxury skincare/fragrance insert specification query.",
+    "customerDecision": "When to pay for CNC aluminum wet-press molded fiber tooling (0.8–1.5 mm wall, 2°–5° draft) versus dry-press pulp or folded SBS cradles at 1,000+ units.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "reviewEvidence": [
+      "IMFA Type 3 wet-press (0.8–1.5 mm, 2°–5° draft) vs. Type 2 dry-press (2.0–4.0 mm, 8°–12° draft) comparison table",
+      "0.4 mm opposing flex ribs vs. rigid 0° sidewall ejection tearing",
+      "3D-printed resin fit validation before cutting CNC aluminum dies"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.imfa.org/",
+      "https://mttpackaging.com/products/custom-molded-pulp-insert-rigid-box",
+      "https://mttpackaging.com/insights/molded-pulp-inserts-cosmetic-packaging"
+    ]
+  },
+  {
+    "slug": "soft-touch-lamination-vs-matte-uncoated-paper-guide",
+    "primaryQuery": "soft touch lamination vs matte lamination packaging",
+    "searchEvidence": "Frequent luxury cosmetics & gift box finishing tradeoff question (oil marks, scuffing, foil bridging, EU recyclability).",
+    "customerDecision": "Choose between soft-touch BOPP film, anti-scuff matte BOPP, water-based soft-touch aqueous varnish, and pulp-dyed uncoated tactile paper.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 91,
+    "reviewEvidence": [
+      "4-way matrix comparing Soft-Touch BOPP, Anti-Scuff Matte BOPP, Soft-Touch Aqueous, and Uncoated Dyed Paper",
+      "Post-lamination film-grade metallic foil stamping vs. low-dyne bridging",
+      "Pulp-dyed long-fiber uncoated paper preventing white 90-degree V-groove edge cracks without plastic film"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.finat.com/",
+      "https://mttpackaging.com/insights/matte-vs-gloss-packaging-scuffing",
+      "https://mttpackaging.com/insights/plastic-lamination-free-packaging-boxes"
+    ]
+  },
+  {
+    "slug": "prevent-rigid-box-warping-grain-direction-humidity",
+    "primaryQuery": "prevent rigid box warping humidity grain direction",
+    "searchEvidence": "Critical export QA failure mode on wide magnetic book boxes and lift-off lids shipped by sea.",
+    "customerDecision": "Specify parallel wrap/greyboard grain direction, balanced inside liners, 24–48h dehumidified curing, and PE master-carton moisture barriers.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "reviewEvidence": [
+      "TAPPI cross-machine (CD) vs. machine-direction (MD) hygroscopic expansion mechanics",
+      "4-row failure diagnostic table covering diagonal flap twist, smiling lids, premature polybagging, and container sweat",
+      "<=1.0 mm flat-table corner check and pinless moisture meter verification before carton sealing"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.tappi.org/",
+      "https://mttpackaging.com/products/custom-v-groove-magnetic-rigid-box",
+      "https://mttpackaging.com/insights/magnetic-gift-box-lid-not-closing-sample-checks"
+    ]
+  },
+  {
+    "slug": "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide",
+    "primaryQuery": "anti tarnish jewelry packaging inserts sulfur free",
+    "searchEvidence": "High-value B2B pain point for 925 sterling silver and gold vermeil brands ordering custom rigid boxes in China.",
+    "customerDecision": "Select microfiber suede over odorless EVA, neutral-pH synthetic dispersion glue, and accelerated silver-coupon jar screening.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "reviewEvidence": [
+      "Micro-chamber off-gassing explanation (reducible sulfur in animal jelly glue & recycled greyboard vs. neutral-pH acrylic dispersion)",
+      "4-option jewelry insert comparison (Microfiber Suede/EVA, Flocked Velvet, Archival Low-Sulfur Card, Open-Cell PU Sponge)",
+      "7–14 day sealed warm-jar 925 silver coupon pre-production screening inspired by museum Oddy testing"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.loc.gov/preservation/care/paper.html",
+      "https://mttpackaging.com/industries/jewelry-watch-packaging",
+      "https://mttpackaging.com/products/engagement-ring-keepsake-lift-off"
+    ]
+  }
+]

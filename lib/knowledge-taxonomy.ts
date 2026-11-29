@@ -72,6 +72,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "prevent-rigid-box-warping-grain-direction-humidity",
       "rigid-drawer-box-ribbon-pull-thumb-notch-guide",
       "shoulder-neck-rigid-box-tolerance-reveal-guide",
       "two-tea-tins-scoop-gift-box-insert",
@@ -124,6 +125,8 @@ export const knowledgeTopics = [
     "title": "Industry applications",
     "description": "Plan complete sets for fragrance, skincare, jewelry, drinks and seasonal gifts.",
     "slugs": [
+      "custom-advent-calendar-packaging-drawer-grid-guide",
+      "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide",
       "luxury-paper-bag-handles-cotton-ribbon-twisted-guide",
       "custom-printed-tissue-paper-gift-box-guide",
       "apparel-gift-box-paper-bag-set",
@@ -175,6 +178,8 @@ export const knowledgeTopics = [
     "title": "Materials and finishes",
     "description": "Compare board, inserts and decoration, then define the evidence behind environmental claims.",
     "slugs": [
+      "wet-press-vs-dry-press-molded-pulp-inserts-guide",
+      "soft-touch-lamination-vs-matte-uncoated-paper-guide",
       "pms-pantone-color-matching-packaging-print-guide",
       "sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board",
       "round-packaging-barcode-curvature-review",

@@ -22,6 +22,11 @@ Website: https://mttpackaging.com
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Custom Advent Calendar Boxes: 12 vs. 24 Drawer Grid & Packout](https://mttpackaging.com/insights/custom-advent-calendar-packaging-drawer-grid-guide)
+- [Wet-Press vs. Dry-Press Molded Pulp Inserts: Tooling & Draft](https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide)
+- [Soft-Touch Film vs. Matte Lamination & Tactile Paper on Boxes](https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide)
+- [Preventing Rigid Box Warping: Grain Direction & Sea Humidity](https://mttpackaging.com/insights/prevent-rigid-box-warping-grain-direction-humidity)
+- [Anti-Tarnish Jewelry Box Inserts: Suede, Velvet & Sulfur-Free Glue](https://mttpackaging.com/insights/anti-tarnish-jewelry-packaging-velvet-suede-glue-guide)
 - [Pantone (PMS) Color Matching for Packaging: C vs. U & Drawdowns](https://mttpackaging.com/insights/pms-pantone-color-matching-packaging-print-guide)
 - [Rigid Drawer Boxes: Ribbon Pull vs. Thumb Notch & Slide Fit](https://mttpackaging.com/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide)
 - [Collapsible Fold-Flat Rigid Boxes: CBM Freight & Corner Tape](https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide)

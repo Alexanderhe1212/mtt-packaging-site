@@ -10,7 +10,7 @@ export function ProductEnquiryProvider({code,name,family,zh=false,children}:{cod
  return <EnquiryContext.Provider value={{chosen,setChosen,href:(zh?'/zh':'')+'/request-a-quote?'+query}}>{children}</EnquiryContext.Provider>;
 }
 function useEnquiry(){const value=useContext(EnquiryContext);if(!value)throw new Error('Product enquiry provider required');return value;}
-export function ProductEnquiryLink({children}:{children:ReactNode}){const {href}=useEnquiry();return <a className="button" href={href}>{children}</a>;}
+export function ProductEnquiryLink({children}:{children:ReactNode}){const {href}=useEnquiry();return <a className="button" href={href} rel="nofollow">{children}</a>;}
 export default function ProductAccessories({zh=false,code,productImage}:{zh?:boolean;code:string;productImage:string}){
  const {chosen,setChosen}=useEnquiry();
  const common=['card','bag','ribbon','tissue','tag','sleeve'];

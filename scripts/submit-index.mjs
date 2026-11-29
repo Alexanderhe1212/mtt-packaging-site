@@ -79,6 +79,17 @@ function discoverChangedUrlsFromManifest() {
         }
         inferred.add(`${ORIGIN}/insights`);
       }
+      if (file.startsWith('lib/products-') && fs.existsSync(path.join(ROOT, file))) {
+        const items = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
+        for (const item of Array.isArray(items) ? items : [items]) {
+          if (item.slug) {
+            inferred.add(`${ORIGIN}/products/${item.slug}`);
+            inferred.add(`${ORIGIN}/zh/products/${item.slug}`);
+          }
+        }
+        inferred.add(`${ORIGIN}/products`);
+        inferred.add(`${ORIGIN}/zh/products`);
+      }
     }
     return [...inferred];
   } catch {
@@ -101,15 +112,32 @@ async function submitIndexNow(urls, keyInfo, dryRun) {
     console.log('IndexNow dry-run payload:', JSON.stringify(payload, null, 2));
     return;
   }
-  const response = await fetch('https://api.indexnow.org/indexnow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify(payload),
-  });
-  if (![200, 202].includes(response.status)) {
-    throw new Error(`IndexNow failed with HTTP ${response.status}: ${await response.text()}`);
+  const endpoints = [
+    'https://api.indexnow.org/indexnow',
+    'https://www.bing.com/indexnow',
+    'https://yandex.com/indexnow',
+    'https://search.seznam.cz/indexnow',
+    'https://searchadvisor.naver.com/indexnow',
+  ];
+  for (const endpoint of endpoints) {
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify(payload),
+      });
+      if ([200, 202].includes(response.status)) {
+        console.log(`IndexNow (${new URL(endpoint).hostname}): HTTP ${response.status} for ${urls.length} URL(s).`);
+      } else if (endpoint === 'https://api.indexnow.org/indexnow') {
+        throw new Error(`IndexNow primary failed with HTTP ${response.status}: ${await response.text()}`);
+      } else {
+        console.log(`IndexNow (${new URL(endpoint).hostname}): HTTP ${response.status} (secondary endpoint skipped).`);
+      }
+    } catch (err) {
+      if (endpoint === 'https://api.indexnow.org/indexnow') throw err;
+      console.log(`IndexNow (${new URL(endpoint).hostname}): ${err.message}`);
+    }
   }
-  console.log(`IndexNow: HTTP ${response.status} for ${urls.length} URL(s).`);
 }
 
 async function submitGsc(urls, dryRun) {
