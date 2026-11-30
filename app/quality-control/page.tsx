@@ -4,14 +4,14 @@ import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Quality Control | MTT Packaging",
+  title: "Packaging Quality Control & AQL Inspection | MTT Packaging",
   description:
-    "MTT Packaging quality control process: material inspection, color control, printing inspection, finishing, assembly, insert fit, final inspection and packing.",
+    "How MTT Packaging inspects custom boxes from board caliper and Pantone color to golden-sample fit, AQL defect checks (Critical/Major/Minor), and export packing.",
   alternates: { canonical: "/quality-control" },
   openGraph: { type: 'website' as const,
-    title: "Quality Control | MTT Packaging",
+    title: "Packaging Quality Control & AQL Inspection | MTT Packaging",
     description:
-      "How MTT Packaging inspects materials, printing, finishing, assembly and packing for custom packaging projects.",
+      "How MTT Packaging inspects custom boxes from board caliper and Pantone color to golden-sample fit, AQL defect checks, and export packing.",
     url: "/quality-control",
     images: ["/design/development-worktable.webp"],
   },
@@ -146,6 +146,11 @@ export default function QualityControlPage() {
             <p>
               Finished units are inspected for visual defects, dimensional
               accuracy, functional performance and specification compliance.
+              Review our{" "}
+              <a href="/insights/packaging-aql-sampling-plan-defect-classification-guide">
+                AQL sampling &amp; defect classification guide
+              </a>{" "}
+              before locking lot acceptance criteria.
             </p>
           </article>
           <article>

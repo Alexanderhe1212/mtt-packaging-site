@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization } from "../../lib/seo";
 export const metadata: Metadata = {
-  title: "Custom Packaging Process | MTT Packaging",
+  title: "Custom Packaging Process: Sampling, MOQ & Delivery | MTT",
   description:
-    "See how MTT Packaging moves from product brief and physical sample to production, inspection, export packing and delivery.",
+    "Step-by-step custom box manufacturing from product brief and physical golden sample to AQL inspection and FOB/DDP export delivery. MOQ 1,000 pieces per design.",
   alternates: { canonical: "/how-we-work" },
   openGraph: { type: 'website' as const,
-    title: "Custom Packaging Process | MTT Packaging",
-    description: "A clear path from product brief to approved packaging production.",
+    title: "Custom Packaging Process: Sampling, MOQ & Delivery | MTT",
+    description: "From product brief and physical sample to AQL inspection and FOB/DDP export delivery. MOQ 1,000 pieces per design.",
     url: "/how-we-work",
     images: ["/design/development-worktable.webp"],
   },
@@ -146,8 +146,8 @@ export default function ProcessPage() {
           <table><caption>Information and decisions from brief to shipment</caption><thead><tr><th scope="col">Stage</th><th scope="col">What to provide</th><th scope="col">What to confirm</th></tr></thead><tbody>
             <tr><th scope="row">Define the brief</th><td>Product samples or drawings, filled weight, quantity per design, destination and target launch date.</td><td>Opening style, items in each set, material direction and what is included in the quotation.</td></tr>
             <tr><th scope="row">Engineer and sample</th><td>Final product components, artwork files and references for colour and finishes.</td><td>Fit, removal access, closure, artwork placement and sample limitations. A plain structural sample does not approve colour.</td></tr>
-            <tr><th scope="row">Produce and inspect</th><td>Written approval of the agreed sample and specification revision.</td><td>Inspection criteria, acceptable variation and any open changes before production is released.</td></tr>
-            <tr><th scope="row">Pack and deliver</th><td>Delivery address, consignee details and agreed shipping terms.</td><td>Carton labels, packing arrangement, final carton count, dimensions and weight for freight confirmation.</td></tr>
+            <tr><th scope="row">Produce and inspect</th><td>Written approval of the agreed sample and specification revision.</td><td>Inspection criteria (<a href="/insights/packaging-aql-sampling-plan-defect-classification-guide">AQL defect levels</a>), acceptable variation and any open changes before production is released.</td></tr>
+            <tr><th scope="row">Pack and deliver</th><td>Delivery address, consignee details and agreed shipping terms (<a href="/insights/packaging-incoterms-exw-fob-ddp-buyer-guide">EXW, FOB or DDP</a>).</td><td>Carton labels, packing arrangement, final carton count, dimensions and weight for freight confirmation.</td></tr>
           </tbody></table>
         </div>
         <div className="home-brief-checklist"><h3>What can trigger another sample?</h3><ul>
