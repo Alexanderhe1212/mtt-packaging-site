@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "influencer-pr-gift-box-structure-mailing-guide",
+    "primaryQuery": "custom influencer pr gift box",
+    "searchEvidence": "Direct B2B beauty, fragrance and DTC creator-seeding brief demand; zero prior site guide on influencer PR box engineering.",
+    "customerDecision": "How to structure custom influencer PR gift boxes for overhead camera reveal, courier drop protection, and multi-drop MOQ reuse.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "reviewEvidence": [
+      "Three-architecture comparison (magnetic book + outer E-flute shipper, double-door cabinet, litho-laminated self-mailer)",
+      "Anti-glare matte inner lid specification and 2–3 mm under-lid compression foam / folded retainer against parcel bounce",
+      "Modular neutral rigid shell + printed belly band strategy for 1,000-pc MOQ across quarterly creator waves"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ista.org/test_procedures.php",
+      "https://mttpackaging.com/products/custom-influencer-pr-mailer-rigid-box",
+      "https://mttpackaging.com/insights/rigid-gift-box-shipping-outer-carton"
+    ]
+  },
+  {
+    "slug": "tamper-evident-folding-carton-seal-tear-strip-guide",
+    "primaryQuery": "tamper evident folding carton design",
+    "searchEvidence": "High-intent cosmetics, supplements and OTC retail compliance query; zero prior site guide on tamper-evident cartons.",
+    "customerDecision": "How to specify plastic-free glued zipper tear-strip cartons vs. perforated security seals without glue pop-open or mid-strip tearing.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "reviewEvidence": [
+      "Four-mechanism comparison table (glued zipper tear strip, perforated paper seal, destructible void label, shrink wrap)",
+      "3–5 mm ink/varnish glue-flap knockout rule and embedded rip-tape guidance when using BOPP lamination",
+      "4°C chilled fiber-tear adhesion check and lotion-hand pull check on physical samples"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/cosmetics-labeling-guide",
+      "https://mttpackaging.com/products/custom-tamper-evident-cosmetic-folding-carton",
+      "https://mttpackaging.com/insights/sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board"
+    ]
+  },
+  {
+    "slug": "packaging-incoterms-exw-fob-ddp-buyer-guide",
+    "primaryQuery": "custom packaging incoterms exw fob ddp",
+    "searchEvidence": "Core international B2B procurement question when importing rigid boxes from China; zero prior Incoterms guide on site.",
+    "customerDecision": "When to specify EXW, FOB Shanghai/Ningbo, CIF, or DDP under Incoterms 2020 and how to audit volumetric CBM and destination fees on quotes.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "reviewEvidence": [
+      "ICC Incoterms 2020 risk-handoff and cost responsibility table tailored to Changzhou / Shanghai / Ningbo export",
+      "Cube-out volumetric CBM math for assembled rigid boxes vs. collapsible fold-flat structures",
+      "Five-item proforma invoice audit checklist (named port/address, HS 4819 verification, ISPM-15 pallets, insurance, transit buffers)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide",
+      "https://mttpackaging.com/insights/compare-custom-packaging-supplier-quotes"
+    ]
+  },
+  {
+    "slug": "belly-band-paper-sleeve-packaging-sizing-guide",
+    "primaryQuery": "custom belly band paper sleeve sizing",
+    "searchEvidence": "High-conversion multi-SKU MOQ management query; zero prior belly-band sizing guide on site.",
+    "customerDecision": "How to size decorative paper belly bands (200–250 gsm) and structural sleeves (300–350 gsm) with proper slide clearance and glue-lap placement.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "reviewEvidence": [
+      "Three-format comparison (narrow belly band, full structural sleeve, direct-printed rigid shell)",
+      "0.5–1.5 mm slide clearance measured over laminated finished box rather than raw greyboard CAD",
+      "Grain-parallel creasing, underside 15–20 mm glue lap, 2 mm unvarnished glue knockout, and flat vs. pre-sleeved shipping choice"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://mttpackaging.com/packaging/paperboard-sleeve-tray-boxes",
+      "https://mttpackaging.com/insights/paperboard-sleeve-tray-fit",
+      "https://mttpackaging.com/insights/folding-carton-crease-cracking-sample-review"
+    ]
+  },
+  {
+    "slug": "packaging-aql-sampling-plan-defect-classification-guide",
+    "primaryQuery": "packaging aql inspection defect classification",
+    "searchEvidence": "Essential B2B pre-shipment QC specification for 1,000–50,000 custom box orders; zero prior AQL guide on site.",
+    "customerDecision": "How to write an unambiguous ISO 2859-1 / ANSI Z1.4 AQL sampling plan (Critical 0, Major 2.5, Minor 4.0) with golden samples and functional tests.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "reviewEvidence": [
+      "Critical / Major / Minor defect classification table with concrete custom-box pass/fail examples",
+      "ISO 2859-1 General Inspection Level II sample-size and Ac/Re lookup table for 501–35,000 pc lots",
+      "Signed dual golden sample workflow plus Special Level S-2 functional checks (10-cycle magnet, warp <=1.0 mm, 3M foil tape test)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Acceptable_quality_limit",
+      "https://mttpackaging.com/quality-control",
+      "https://mttpackaging.com/insights/custom-packaging-inspection-checklist"
+    ]
+  }
+]

@@ -22,6 +22,11 @@ Website: https://mttpackaging.com
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Custom Influencer PR Boxes: Unboxing, Inserts & Parcel Protection](https://mttpackaging.com/insights/influencer-pr-gift-box-structure-mailing-guide)
+- [Tamper-Evident Folding Cartons: Glue Flaps, Perforations & Seals](https://mttpackaging.com/insights/tamper-evident-folding-carton-seal-tear-strip-guide)
+- [Custom Packaging Incoterms: EXW vs. FOB vs. DDP Cost & Risk](https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide)
+- [Custom Belly Bands & Paper Sleeves: GSM, Glue & Slide Fit](https://mttpackaging.com/insights/belly-band-paper-sleeve-packaging-sizing-guide)
+- [Packaging AQL Inspection: Critical, Major & Minor Defects](https://mttpackaging.com/insights/packaging-aql-sampling-plan-defect-classification-guide)
 - [Custom Advent Calendar Boxes: 12 vs. 24 Drawer Grid & Packout](https://mttpackaging.com/insights/custom-advent-calendar-packaging-drawer-grid-guide)
 - [Wet-Press vs. Dry-Press Molded Pulp Inserts: Tooling & Draft](https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide)
 - [Soft-Touch Film vs. Matte Lamination & Tactile Paper on Boxes](https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide)

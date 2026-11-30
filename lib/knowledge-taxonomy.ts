@@ -4,6 +4,7 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "belly-band-paper-sleeve-packaging-sizing-guide",
       "sleeved-print-stack-portfolio-box-depth",
       "photo-print-box-sleeve-or-folder",
       "flat-art-print-mailer-corner-protection",
@@ -72,6 +73,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "tamper-evident-folding-carton-seal-tear-strip-guide",
       "prevent-rigid-box-warping-grain-direction-humidity",
       "rigid-drawer-box-ribbon-pull-thumb-notch-guide",
       "shoulder-neck-rigid-box-tolerance-reveal-guide",
@@ -125,6 +127,7 @@ export const knowledgeTopics = [
     "title": "Industry applications",
     "description": "Plan complete sets for fragrance, skincare, jewelry, drinks and seasonal gifts.",
     "slugs": [
+      "influencer-pr-gift-box-structure-mailing-guide",
       "custom-advent-calendar-packaging-drawer-grid-guide",
       "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide",
       "luxury-paper-bag-handles-cotton-ribbon-twisted-guide",
@@ -213,6 +216,8 @@ export const knowledgeTopics = [
     "title": "Procurement and delivery",
     "description": "Prepare the brief, compare costs, approve samples and keep repeat orders consistent.",
     "slugs": [
+      "packaging-incoterms-exw-fob-ddp-buyer-guide",
+      "packaging-aql-sampling-plan-defect-classification-guide",
       "collapsible-fold-flat-rigid-box-cbm-freight-guide",
       "die-cut-packaging-steel-rule-tolerances-guide",
       "shaped-rigid-box-supplier-quote-comparison",
