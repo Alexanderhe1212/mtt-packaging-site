@@ -24,6 +24,7 @@ Website: https://mttpackaging.com
 ## Packaging guides
 - [Packaging Color Tolerance: Delta-E Limits, Proofs & Press Checks](https://mttpackaging.com/insights/packaging-color-tolerance-delta-e-pantone-proof-guide)
 - [Round Cylinder Rigid Boxes: Rolled Edge vs. Flush-Cut Neck](https://mttpackaging.com/insights/custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide)
+- [Hot Foil Stamping vs. Cold Foil & Metallic Ink on Custom Boxes](https://mttpackaging.com/insights/hot-foil-stamping-vs-cold-foil-packaging-guide)
 - [Custom Influencer PR Boxes: Unboxing, Inserts & Parcel Protection](https://mttpackaging.com/insights/influencer-pr-gift-box-structure-mailing-guide)
 - [Tamper-Evident Folding Cartons: Glue Flaps, Perforations & Seals](https://mttpackaging.com/insights/tamper-evident-folding-carton-seal-tear-strip-guide)
 - [Custom Packaging Incoterms: EXW vs. FOB vs. DDP Cost & Risk](https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide)

@@ -3,6 +3,7 @@ import {products} from './products';
 
 // Editorial groupings: shared buying decisions, not catalogue position or keyword stuffing.
 const topics = [
+  {"articles": ["hot-foil-stamping-vs-cold-foil-packaging-guide", "foil-stamping-spot-uv-lamination-packaging-finishes", "emboss-vs-deboss-rigid-box-tooling-paper-guide", "soft-touch-lamination-vs-matte-uncoated-paper-guide"], "products": ["custom-foil-stamped-folding-carton", "custom-v-groove-magnetic-rigid-box", "signature-perfume-lift-off"]},
   {"articles": ["packaging-color-tolerance-delta-e-pantone-proof-guide", "pms-pantone-color-matching-packaging-print-guide", "packaging-aql-sampling-plan-defect-classification-guide", "packaging-reorder-specification-change-control"], "products": ["custom-foil-stamped-folding-carton", "custom-tamper-evident-cosmetic-folding-carton", "custom-v-groove-magnetic-rigid-box"]},
   {"articles": ["custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide", "round-rigid-tube-box-fit", "round-packaging-barcode-curvature-review", "corrugated-shipping-carton-sizes-pallet-stacking-guide"], "products": ["custom-round-cylinder-hat-rigid-box", "solid-perfume-keepsake-round", "signature-perfume-lift-off"]},
   {"articles": ["influencer-pr-gift-box-structure-mailing-guide", "shared-box-multiple-cosmetic-skus", "rigid-gift-box-shipping-outer-carton", "belly-band-paper-sleeve-packaging-sizing-guide"], "products": ["custom-influencer-pr-mailer-rigid-box", "custom-advent-calendar-drawer-rigid-box", "skincare-ritual-book"]},

@@ -54,5 +54,33 @@
       "https://mttpackaging.com/insights/round-packaging-barcode-curvature-review",
       "https://mttpackaging.com/insights/round-rigid-tube-box-fit"
     ]
+  },
+  {
+    "slug": "hot-foil-stamping-vs-cold-foil-packaging-guide",
+    "primaryQuery": "hot foil stamping vs cold foil custom packaging",
+    "searchEvidence": "High-intent commercial metallic finishing comparison for luxury rigid boxes & cosmetic cartons; zero prior dedicated hot-vs-cold-foil guide on site.",
+    "customerDecision": "When to specify hot foil brass/magnesium dies vs. inline cold foil vs. metallic Pantone ink, minimum hairline clearances, lamination compatibility, and sample tape-pull checks.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "reviewEvidence": [
+      "Inline engineering SVG cross-section comparing heated metal die hot foil vs. UV-adhesive inline cold foil transfer",
+      "4-finish comparison table (hot foil, cold foil, metallic Pantone ink, digital raised foil) across luster, geometry, and substrate limits",
+      "Concrete artwork stroke clearances (>=0.25-0.30 mm coated, >=0.35-0.45 mm uncoated) and 4-point physical sample QC checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://mttpackaging.com/insights/foil-stamping-spot-uv-lamination-packaging-finishes",
+      "https://mttpackaging.com/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide",
+      "https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide"
+    ]
   }
 ]

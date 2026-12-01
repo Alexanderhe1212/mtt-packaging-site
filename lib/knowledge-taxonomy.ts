@@ -182,6 +182,7 @@ export const knowledgeTopics = [
     "title": "Materials and finishes",
     "description": "Compare board, inserts and decoration, then define the evidence behind environmental claims.",
     "slugs": [
+      "hot-foil-stamping-vs-cold-foil-packaging-guide",
       "packaging-color-tolerance-delta-e-pantone-proof-guide",
       "wet-press-vs-dry-press-molded-pulp-inserts-guide",
       "soft-touch-lamination-vs-matte-uncoated-paper-guide",
