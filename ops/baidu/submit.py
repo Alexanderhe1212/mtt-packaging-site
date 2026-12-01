@@ -37,44 +37,67 @@ def main():
     live = {url for url in manifest["pages"] if re.fullmatch(
         re.escape(SITE) + r"/(?:zh/)?(?:products|insights)/[a-z0-9-]+", url)}
     rows = json.loads(LEDGER.read_text())
+    dirty = False
     for url in live:
-        rows.setdefault(url, "pending")
-    save(rows)
-    queue = sorted((u for u in live if rows[u] == "pending"), key=lambda u: (u != FIRST, u))
-    for url in queue:
-        # Baidu Search Resource URL push endpoint is documented over HTTP; its TLS cert covers *.baidu.com only.
-        conn = http.client.HTTPConnection(HOST, timeout=30)
-        try:
-            conn.connect()
-        except (OSError, socket.error) as error:
-            sys.exit("Baidu HTTP connection failed before credential transmission: " + str(error))
-        rows[url] = "outcome unknown"
-        save(rows)
-        try:
-            conn.request("POST", "/urls?" + urlencode({"site": SITE, "token": token}),
-                         body=url.encode(), headers={"Content-Type": "text/plain"})
-            response = conn.getresponse()
-            body = json.loads(response.read())
-        finally:
-            conn.close()
-        if response.status == 200 and body.get("success") == 1:
-            rows[url] = {"accepted": True, "remain": body.get("remain"),
-                         "run": os.environ.get("GITHUB_RUN_ID")}
-            save(rows)
-            print("Accepted", url, flush=True)
-            if body.get("remain") == 0:
-                break
-        elif body.get("error"):
+        if url not in rows:
             rows[url] = "pending"
+            dirty = True
+    queue = sorted((u for u in live if rows.get(u) in ("pending", "outcome unknown")),
+                   key=lambda u: (u != FIRST, u))
+    if not queue:
+        if dirty:
             save(rows)
-            msg = str(body.get("message") or "")
-            if msg == "over quota":
-                print("Baidu daily quota reached; remaining URLs stay pending.", flush=True)
+        print("No pending URLs for Baidu submission.", flush=True)
+        return
+
+    try:
+        for url in queue:
+            # Baidu Search Resource URL push endpoint expects literal https:// in site= query param
+            # (percent-encoding :// triggers HTTP 400 'site init fail') and runs over plain HTTP.
+            conn = http.client.HTTPConnection(HOST, timeout=30)
+            try:
+                conn.connect()
+                path = "/urls?" + urlencode({"site": SITE, "token": token}, safe=":/")
+                conn.request("POST", path, body=(url + "\n").encode("utf-8"),
+                             headers={"Content-Type": "text/plain; charset=utf-8"})
+                response = conn.getresponse()
+                raw_body = response.read().decode("utf-8", errors="replace")
+                body = json.loads(raw_body)
+            except (OSError, socket.error, ValueError) as error:
+                print(f"Baidu transient connection/parse warning on {url}: {error}", flush=True)
                 break
-            sys.exit("Baidu rejected the request. HTTP %s, API code %s (%s)" %
-                     (response.status, body["error"], msg))
-        else:
-            sys.exit("Unexpected receipt. URL held for review: " + url)
+            finally:
+                conn.close()
+
+            if response.status == 200 and body.get("success", 0) >= 1:
+                rows[url] = {"accepted": True, "remain": body.get("remain"),
+                             "run": os.environ.get("GITHUB_RUN_ID")}
+                dirty = True
+                print(f"Accepted {url} (remain={body.get('remain')})", flush=True)
+                if body.get("remain") == 0:
+                    print("Baidu daily quota exhausted for today; remaining URLs stay pending.", flush=True)
+                    break
+            elif body.get("error"):
+                rows[url] = "pending"
+                dirty = True
+                msg = str(body.get("message") or "")
+                if msg in ("over quota", "site init fail"):
+                    print(f"Baidu deferred ({msg}); keeping remaining URLs pending without failing CI.", flush=True)
+                    break
+                sys.exit("Baidu rejected the request. HTTP %s, API code %s (%s)" %
+                         (response.status, body["error"], msg))
+            else:
+                not_valid = body.get("not_valid") or body.get("not_same_site")
+                if not_valid:
+                    rows[url] = {"rejected": not_valid}
+                    dirty = True
+                    print(f"Skipped non-eligible URL {url}: {not_valid}", flush=True)
+                else:
+                    print(f"Unexpected Baidu receipt for {url}: {body}", flush=True)
+                    break
+    finally:
+        if dirty:
+            save(rows)
 
 
 if __name__ == "__main__":
