@@ -1,13 +1,29 @@
 {
  "https://mttpackaging.com/insights/5-things-before-ordering-custom-packaging": "baseline",
- "https://mttpackaging.com/insights/anti-tarnish-jewelry-packaging-velvet-suede-glue-guide": "pending",
- "https://mttpackaging.com/insights/apparel-gift-box-paper-bag-set": "pending",
+ "https://mttpackaging.com/insights/anti-tarnish-jewelry-packaging-velvet-suede-glue-guide": {
+  "accepted": true,
+  "remain": 7,
+  "run": "46570604558"
+ },
+ "https://mttpackaging.com/insights/apparel-gift-box-paper-bag-set": {
+  "accepted": true,
+  "remain": 6,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/audiometer-headset-mailer-partition-sizing": "baseline",
  "https://mttpackaging.com/insights/bayonet-lens-hood-packaging-insert-clearance": "baseline",
- "https://mttpackaging.com/insights/belly-band-paper-sleeve-packaging-sizing-guide": "pending",
+ "https://mttpackaging.com/insights/belly-band-paper-sleeve-packaging-sizing-guide": {
+  "accepted": true,
+  "remain": 5,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/blind-debossed-logo-packaging-boxes": "baseline",
  "https://mttpackaging.com/insights/book-style-magnetic-box-design": "baseline",
- "https://mttpackaging.com/insights/box-dimensions-lxwxh-measurement-guide": "pending",
+ "https://mttpackaging.com/insights/box-dimensions-lxwxh-measurement-guide": {
+  "accepted": true,
+  "remain": 4,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/camera-filter-kit-drawer-box-slot-sizing": "baseline",
  "https://mttpackaging.com/insights/camera-l-bracket-packaging-screw-retention": "baseline",
  "https://mttpackaging.com/insights/camera-strap-packaging-tube-buckle-separation": "baseline",
@@ -16,14 +32,30 @@
  "https://mttpackaging.com/insights/ce-marking-custom-packaging-artwork-guide": "baseline",
  "https://mttpackaging.com/insights/chocolate-gift-box-secondary-packaging": "baseline",
  "https://mttpackaging.com/insights/christmas-drawer-gift-box-packout-review": "baseline",
- "https://mttpackaging.com/insights/clip-on-tuner-packaging-display-hinge-clearance": "pending",
+ "https://mttpackaging.com/insights/clip-on-tuner-packaging-display-hinge-clearance": {
+  "accepted": true,
+  "remain": 3,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/cmyk-vs-spot-colour-packaging": "baseline",
  "https://mttpackaging.com/insights/coffee-capsule-drawer-box-fit-sampling": "baseline",
- "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide": "pending",
+ "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide": {
+  "accepted": true,
+  "remain": 2,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/collapsible-rigid-box-assembly-checklist": "baseline",
  "https://mttpackaging.com/insights/collectors-packaging-story-material-analysis": "baseline",
- "https://mttpackaging.com/insights/compare-custom-packaging-supplier-quotes": "pending",
- "https://mttpackaging.com/insights/corrugated-fiberboard-flute-ect-shipping-box-guide": "pending",
+ "https://mttpackaging.com/insights/compare-custom-packaging-supplier-quotes": {
+  "accepted": true,
+  "remain": 1,
+  "run": "46570604558"
+ },
+ "https://mttpackaging.com/insights/corrugated-fiberboard-flute-ect-shipping-box-guide": {
+  "accepted": true,
+  "remain": 0,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/insights/corrugated-mailer-shipping-box-specification": "baseline",
  "https://mttpackaging.com/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide": "pending",
  "https://mttpackaging.com/insights/cosmetic-gift-box-paperboard-dividers": "baseline",
@@ -518,7 +550,11 @@
  "https://mttpackaging.com/zh/products/camera-neck-strap-presentation-tube": "baseline",
  "https://mttpackaging.com/zh/products/candle-duo-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/zh/products/capped-microscope-objective-trio-drum-box": "baseline",
- "https://mttpackaging.com/zh/products/cased-harmonica-hinged-presentation-box": "pending",
+ "https://mttpackaging.com/zh/products/cased-harmonica-hinged-presentation-box": {
+  "accepted": true,
+  "remain": 8,
+  "run": "46570604558"
+ },
  "https://mttpackaging.com/zh/products/celebration-candle-gift-round": "baseline",
  "https://mttpackaging.com/zh/products/celebration-chocolate-round-round": "baseline",
  "https://mttpackaging.com/zh/products/celebration-cookie-cabinet-stacked-drawers": "baseline",
