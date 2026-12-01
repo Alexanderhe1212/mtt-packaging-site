@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "packaging-color-tolerance-delta-e-pantone-proof-guide",
+    "number": "200",
+    "angle": "Pressroom color control & tolerance specs",
+    "image": "/products/mtt-c0101-0.webp",
+    "imageAlt": "Custom printed cosmetic folding carton demonstrating controlled brand color consistency and crisp ink coverage",
+    "title": "Packaging Color Tolerance: Delta-E Limits, Proofs & Press Checks",
+    "seoTitle": "Packaging Color Tolerance: Delta-E & Press Checks | MTT",
+    "summary": "Set realistic Delta-E (ΔE2000) color tolerances for custom boxes across coated, uncoated, and laminated stocks, plus wet proofs and golden samples.",
+    "intro": "Prevent repeat-order shade drift on custom boxes and folding cartons by specifying a measurable spectrophotometer color tolerance—typically ΔE2000 ≤ 2.0 for hero Pantone spot brand colors on coated C1S/C2S stock and ≤ 3.0 on uncoated or textured specialty papers—alongside a signed wet press proof laminated with your exact production film or varnish. Remember that matte BOPP or soft-touch lamination shifts perceived lightness and saturation after printing, so always judge final brand color on the laminated physical sample under D50/D65 lighting rather than on a backlit screen.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "faq": [
+      [
+        "What Delta-E (ΔE) color tolerance is realistic for custom packaging printing?",
+        "For offset-printed Pantone spot colors on smooth coated SBS or C2S art paper, ΔE2000 ≤ 2.0 is a standard commercial target; on porous uncoated specialty papers, recycled kraft, or across different substrates (such as rigid box wrap vs. paper bag stock), ΔE2000 ≤ 3.0–3.5 is realistic."
+      ],
+      [
+        "Why does a box look darker or duller after matte lamination than on the raw printed sheet?",
+        "Matte and soft-touch BOPP films scatter surface light and lower ink gloss, which compresses dark shadows and mutes pastel saturation; always approve a laminated press proof rather than an unlaminated sheet."
+      ],
+      [
+        "How do you keep repeat orders matching the first 1,000-piece production run?",
+        "Sign two identical laminated golden samples (one held by your team, one archived at the factory QC bench) and record the exact Pantone formula, paper mill grade, and lamination film batch on your specification sheet."
+      ]
+    ],
+    "cta": "Share your Pantone C/U references, target paper stock (coated vs. uncoated), lamination preference, and order quantity to plan wet-proof and golden-sample color control. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Compare practical Delta-E (ΔE2000) targets by substrate",
+        "<p>Aligned with international offset printing norms (<a href=\"https://www.tappi.org/\" target=\"_blank\" rel=\"noopener noreferrer\">TAPPI</a> &amp; ISO 12647 color-control principles), achievable color precision depends heavily on paper absorption and surface finish. Review these realistic targets alongside our <a href=\"/insights/pms-pantone-color-matching-packaging-print-guide\">Pantone C vs. U drawdown guide</a> before writing tolerances into your PO.</p><table class=\"comparison-table\"><thead><tr><th>Substrate &amp; print method</th><th>Typical ΔE2000 target</th><th>Primary color-shift risk</th><th>Recommended approval step</th></tr></thead><tbody><tr><td>Spot Pantone on Coated C1S / C2S Art Paper</td><td>&le; 2.0</td><td>Matte/soft-touch film darkening</td><td>Signed laminated wet proof / sample</td></tr><tr><td>CMYK Process Build on Coated Board</td><td>&le; 2.5 – 3.0</td><td>Dot gain &amp; neutral-grey cast</td><td>Convert hero brand tone to Pantone spot</td></tr><tr><td>Uncoated Dyed or Textured Specialty Paper</td><td>&le; 3.0 – 3.5</td><td>Ink absorption &amp; base fiber tone</td><td>Ink drawdown directly on actual paper</td></tr><tr><td>Cross-Component Match (Box Wrap vs. Paper Bag)</td><td>Visual match under D50/D65</td><td>Different board brightness &amp; finish</td><td>Approve box + bag side by side together</td></tr></tbody></table>"
+      ],
+      [
+        "Why digital mockups and desktop proofs mislead packaging buyers",
+        "<p>RGB monitors emit light, whereas printed packaging reflects ambient light through pigment and film layers. Even a calibrated Epson inkjet proof cannot replicate how metallic foil reflects beside matte BOPP or how porous uncoated paper drinks dark navy ink. For brand-critical colors across <a href=\"/packaging/folding-cartons\">folding cartons</a> and <a href=\"/packaging/custom-rigid-boxes\">custom rigid boxes</a>, specify ink drawdowns on production paper and review color checks in our <a href=\"/insights/packaging-aql-sampling-plan-defect-classification-guide\">packaging AQL inspection guide</a> and <a href=\"/quality-control\">quality control workflow</a>.</p>"
+      ],
+      [
+        "Managing multi-SKU and repeat-order color consistency",
+        "<p>When printing a five-SKU skincare range or reordering six months later, batch-to-batch paper shade variation causes as much drift as press ink density. Lock the exact paper mill grade and brightness, archive signed light/standard/dark limit sheets if needed, and review specification change rules in our <a href=\"/insights/packaging-reorder-specification-change-control\">packaging reorder change-control guide</a>.</p>"
+      ]
+    ]
+  },
+  {
+    "slug": "custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide",
+    "number": "201",
+    "angle": "Round rigid tube & hat-box engineering",
+    "image": "/products/mtt-r0109-0.webp",
+    "imageAlt": "Custom round cylinder rigid gift box showing clean circular lid alignment and smooth wrapped sidewall",
+    "title": "Round Cylinder Rigid Boxes: Rolled Edge vs. Flush-Cut Neck",
+    "seoTitle": "Round Cylinder Rigid Box: Rolled vs. Flush Edge | MTT",
+    "summary": "Compare rolled-edge vs. flush-cut (shoulder-neck) round cylinder rigid gift boxes: tooling diameters, lid friction fit, barcode curvature, and packing CBM.",
+    "intro": "Specify a flush-cut shoulder-neck (flat-edge) round cylinder rigid box when luxury perfume, skincare, or candle lines need crisp razor-clean seams and a recessed inner neck that delivers controlled telescopic lid resistance; choose a rolled-edge paper tube when lower tooling cost and softer curled rims suit tea tins, dry foods, or casual gifting. Because every round diameter requires dedicated cylindrical winding mandrels, confirm whether an existing factory mandrel diameter fits your bottle plus insert before budgeting custom diameter tooling at 1,000 pieces.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "faq": [
+      [
+        "What is the visual difference between a rolled-edge tube and a flat-edge cylinder rigid box?",
+        "A rolled-edge tube curls the paperboard lip inward into a rounded bead at the top and bottom rims, whereas a flat-edge (flush-cut) shoulder-neck cylinder cuts the outer walls clean at 90 degrees over an inner protruding neck so the lid meets the base flush."
+      ],
+      [
+        "Do round cylinder boxes require custom diameter molds at 1,000 pieces?",
+        "Cylindrical cores are spiral-wound on metal mandrels. Choosing from standard mandrel diameters avoids custom steel mandrel fees, while exact non-standard diameters can be custom-tooled and amortized across your order."
+      ],
+      [
+        "Why do round gift boxes sometimes cost more to ship than square boxes of the same height?",
+        "Circles leave ~21.5% unused corner void space inside rectangular master shipping cartons compared with square boxes, increasing total shipped CBM per 1,000 units."
+      ]
+    ],
+    "cta": "Share your bottle or jar outside diameter, total height, preferred rim style (rolled edge vs. flush-cut neck), and order quantity to check standard mandrel diameters and master-carton CBM. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Compare rolled-edge paper tubes vs. flush-cut shoulder-neck cylinders",
+        "<p>Not every circular box is built the same way. Compare both cylinder architectures alongside our <a href=\"/products/custom-round-cylinder-hat-rigid-box\">custom round cylinder rigid gift box</a> before confirming your diameter and rim finish.</p><table class=\"comparison-table\"><thead><tr><th>Cylinder construction</th><th>Rim &amp; seam profile</th><th>Lid opening feel</th><th>Best commercial fit</th></tr></thead><tbody><tr><td>Flush-Cut Shoulder-Neck Cylinder</td><td>Crisp 90° flat rim; seamless outer silhouette</td><td>Slow, damped telescopic friction slide</td><td>Luxury perfume, skincare bottles, premium candles</td></tr><tr><td>Rolled-Edge Paperboard Tube</td><td>Softly curled inward rim bead</td><td>Snug telescoping cap over inner tube</td><td>Tea tins, apparel accessories, gourmet dry foods</td></tr><tr><td>Two-Piece Hat Box (Wide Diameter)</td><td>Wide shallow lid over flat-wrapped drum base</td><td>Easy lift-off + optional cord carry handle</td><td>Floral gifts, multi-SKU gift hampers, knitwear</td></tr></tbody></table>"
+      ],
+      [
+        "Controlling lid friction fit, wrap seam alignment, and curved barcodes",
+        "<p>Two workshop details separate a luxury cylinder from a sloppy tube: neck friction tolerance and vertical seam alignment. If the inner neck is 0.4 mm too tight after humid ocean transit, customers struggle to pull the lid off; if 0.5 mm too loose, the base drops out when lifted by the lid. In addition, orient GS1 retail barcodes vertically along the cylinder axis (picket-fence orientation) on small diameters under 65 mm so handheld retail scanners read cleanly without curvature distortion—see our <a href=\"/insights/round-packaging-barcode-curvature-review\">round packaging barcode curvature review</a> and <a href=\"/insights/round-rigid-tube-box-fit\">round rigid tube box fit guide</a>.</p>"
+      ],
+      [
+        "Master-carton void math and insert retention inside round shells",
+        "<p>Inside a circular cavity, round bottles rotate freely unless anchored by a die-cut EVA foam collar or corrugated/paperboard cradle with a flat anti-rotation tab or neck lock. Always confirm loaded drop protection and rectangular export-carton packout counts during physical sampling, reviewing export packing rules in our <a href=\"/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide\">master shipping carton stacking guide</a>.</p>"
+      ]
+    ]
+  }
+]

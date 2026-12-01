@@ -73,6 +73,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide",
       "tamper-evident-folding-carton-seal-tear-strip-guide",
       "prevent-rigid-box-warping-grain-direction-humidity",
       "rigid-drawer-box-ribbon-pull-thumb-notch-guide",
@@ -181,6 +182,7 @@ export const knowledgeTopics = [
     "title": "Materials and finishes",
     "description": "Compare board, inserts and decoration, then define the evidence behind environmental claims.",
     "slugs": [
+      "packaging-color-tolerance-delta-e-pantone-proof-guide",
       "wet-press-vs-dry-press-molded-pulp-inserts-guide",
       "soft-touch-lamination-vs-matte-uncoated-paper-guide",
       "pms-pantone-color-matching-packaging-print-guide",
