@@ -10,8 +10,17 @@
     "summary": "Separate presentation, packed-product protection and carrier requirements when briefing a perfume gift box.",
     "intro": "Before approving a perfume gift box for shipping, identify the filled bottle, the presentation pack, the protective outer pack and the route each shipment will take. Ask the product owner and carrier to determine whether the filled fragrance has transport restrictions. A decorative box or insert alone does not establish transport compliance or protection.",
     "datePublished": "2026-11-15",
-    "dateModified": "2026-11-15",
-    "faq": [],
+    "dateModified": "2026-12-01",
+    "faq": [
+      [
+        "Does an empty perfume gift box quotation include filled-bottle hazardous transport approval?",
+        "No. Presentation boxes and inserts are empty paperboard/foam packaging; the product owner and carrier must confirm dangerous-goods classification and route rules for alcohol-based fragrance."
+      ],
+      [
+        "What three layers should be separated in a perfume shipping brief?",
+        "Separate (1) the capped filled glass bottle, (2) the decorative presentation box and insert, and (3) the protective outer corrugated mailer or master carton."
+      ]
+    ],
     "cta": "Send the capped bottle dimensions and filled weight, set contents, preferred box, quantity per design, destination and planned shipping route. For projects from 1,000 pieces per design, MTT can review the presentation packaging and sampling brief; the shipper and carrier must confirm transport requirements.",
     "sections": [
       [
@@ -20,7 +29,7 @@
       ],
       [
         "Separate the presentation box from its transit pack",
-        "<p>The insert locates the bottle and supports the intended opening. The outer transit package must be assessed with the filled product and complete presentation box inside it. Decide who supplies each layer, who packs the product and whether packing is performed before or after the gift boxes reach the filling site. Use the <a href=\"/insights/perfume-box-inserts\">perfume insert guide</a> for bottle support and the <a href=\"/insights/rigid-gift-box-shipping-outer-carton\">outer carton guide</a> for protecting the presentation pack.</p><p>ISTA describes pre-shipment testing as evaluation of a packaged product in its expected distribution environment. The selected procedure, acceptance criteria and any compliance obligations depend on the actual shipment; an image or individual material is not evidence that a complete package passed a test.<sup><a href=\"#source-2\">[2]</a></sup></p>"
+        "<figure class=\"guide-diagram\" style=\"margin:18px 0;padding:14px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px\"><svg viewBox=\"0 0 640 150\" width=\"100%\" role=\"img\" aria-label=\"Three-layer perfume shipping protection architecture\"><rect x=\"16\" y=\"20\" width=\"185\" height=\"110\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/><text x=\"28\" y=\"46\" fill=\"#0f766e\" font-size=\"12\" font-weight=\"700\">Layer 1 · Filled Bottle</text><text x=\"28\" y=\"70\" fill=\"#334155\" font-size=\"11\">Capped H, shoulder &amp; mass</text><text x=\"28\" y=\"92\" fill=\"#64748b\" font-size=\"10\">Check SDS / flammable class</text><rect x=\"227\" y=\"20\" width=\"185\" height=\"110\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0f766e\" stroke-width=\"1.5\"/><text x=\"239\" y=\"46\" fill=\"#0f766e\" font-size=\"12\" font-weight=\"700\">Layer 2 · Presentation Box</text><text x=\"239\" y=\"70\" fill=\"#334155\" font-size=\"11\">Rigid shell + fitted insert</text><text x=\"239\" y=\"92\" fill=\"#64748b\" font-size=\"10\">Supports body, clears atomizer</text><rect x=\"438\" y=\"20\" width=\"185\" height=\"110\" rx=\"8\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"450\" y=\"46\" fill=\"#334155\" font-size=\"12\" font-weight=\"700\">Layer 3 · Transit Carton</text><text x=\"450\" y=\"70\" fill=\"#334155\" font-size=\"11\">Corrugated outer + cushioning</text><text x=\"450\" y=\"92\" fill=\"#64748b\" font-size=\"10\">Verified via route test plan</text></svg><figcaption style=\"font-size:12px;color:#475569;margin-top:6px\">Three-layer perfume shipping architecture separating product compliance, presentation, and outer transit protection.</figcaption></figure><table class=\"comparison-table\"><thead><tr><th>Packaging layer</th><th>Primary job</th><th>Who confirms acceptance</th></tr></thead><tbody><tr><td>Filled bottle &amp; atomizer</td><td>Containment &amp; SDS classification</td><td>Brand owner &amp; qualified DG adviser</td></tr><tr><td>Gift box &amp; fitted insert</td><td>Presentation, cap clearance &amp; rattle control</td><td>Brand &amp; packaging supplier on sample</td></tr><tr><td>Outer corrugated shipper</td><td>Drop, vibration &amp; pallet compression</td><td>Packer, carrier &amp; agreed test lab</td></tr></tbody></table><p>The insert locates the bottle and supports the intended opening. The outer transit package must be assessed with the filled product and complete presentation box inside it. Decide who supplies each layer, who packs the product and whether packing is performed before or after the gift boxes reach the filling site. Use the <a href=\"/insights/perfume-box-inserts\">perfume insert guide</a> for bottle support and the <a href=\"/insights/rigid-gift-box-shipping-outer-carton\">outer carton guide</a> for protecting the presentation pack.</p><p>ISTA describes pre-shipment testing as evaluation of a packaged product in its expected distribution environment. The selected procedure, acceptance criteria and any compliance obligations depend on the actual shipment; an image or individual material is not evidence that a complete package passed a test.<sup><a href=\"#source-2\">[2]</a></sup></p>"
       ],
       [
         "Specify the vulnerable details",
@@ -51,8 +60,17 @@
     "summary": "Plan a scannable retail barcode on a finished gift box, with clear space, suitable contrast and verification of the printed pack.",
     "intro": "Reserve the retail barcode on the assembled package early, before decorative artwork and finishing are locked. Confirm the symbol and data with the brand and retailer, leave the required clear space, and assess a printed sample in its final position. A phone scan is useful for a quick check but does not replace the verification required by a retailer.",
     "datePublished": "2026-11-15",
-    "dateModified": "2026-11-15",
-    "faq": [],
+    "dateModified": "2026-12-01",
+    "faq": [
+      [
+        "Why is a smartphone scan not enough to approve a retail gift-box barcode?",
+        "A phone camera decodes one sample under favorable light; retailers require ISO/GS1 verifier grades checking quiet zones, bar-width gain, and contrast across dark inks and laminates."
+      ],
+      [
+        "What ink and background give the cleanest barcode scan on dark luxury boxes?",
+        "Use 100% black (K-only) bars printed over a clean white or unvarnished light panel, keeping quiet zones clear of foil borders and crease lines."
+      ]
+    ],
     "cta": "Share the barcode specification and artwork, final box structure, substrate, finish, target retail channels and quantity per design. MTT can review production and sampling questions for projects from 1,000 pieces per design; the brand and retailer confirm symbol requirements and acceptance.",
     "sections": [
       [
@@ -61,7 +79,7 @@
       ],
       [
         "Reserve an accessible flat area",
-        "<p>Choose the barcode position on the assembled box, not just the flat dieline. Check whether a flap, seam, fold, retail sticker or wrapping will cover it, and whether the cashier can reach the symbol without opening the pack. The folding-carton image is a design reference; the actual barcode position must be approved on the project’s artwork and finished sample.</p><p>GS1 identifies clear quiet zones, sufficient contrast, symbol size, placement and print defects as factors in barcode quality.<sup><a href=\"#source-1\">[1]</a></sup> Reserve the clear area for the chosen symbol and application using the applicable specification. Avoid putting a foil border, pattern or dieline fold into that area.</p>"
+        "<table class=\"comparison-table\"><thead><tr><th>Barcode risk factor</th><th>Common artwork mistake</th><th>Production fix</th></tr></thead><tbody><tr><td>Quiet-zone encroachment</td><td>Foil border or pattern touches bars</td><td>Reserve blank margin per GS1 spec</td></tr><tr><td>Low bar-to-paper contrast</td><td>Gold foil or 4-color rich black on dark wrap</td><td>Print K-only black on a clean white window</td></tr><tr><td>Fold/seam distortion</td><td>Barcode crosses crease or lid overlap</td><td>Place on flat bottom or rear base panel</td></tr></tbody></table><p>Choose the barcode position on the assembled box, not just the flat dieline. Check whether a flap, seam, fold, retail sticker or wrapping will cover it, and whether the cashier can reach the symbol without opening the pack. The folding-carton image is a design reference; the actual barcode position must be approved on the project’s artwork and finished sample.</p><p>GS1 identifies clear quiet zones, sufficient contrast, symbol size, placement and print defects as factors in barcode quality.<sup><a href=\"#source-1\">[1]</a></sup> Reserve the clear area for the chosen symbol and application using the applicable specification. Avoid putting a foil border, pattern or dieline fold into that area.</p>"
       ],
       [
         "Proof the actual material and finish",

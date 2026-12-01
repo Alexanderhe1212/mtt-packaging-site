@@ -67,8 +67,17 @@
     "summary": "Compare carton volume, assembly work and sample checks before choosing how 1,000 skincare gift boxes arrive.",
     "intro": "For 1,000 custom skincare gift boxes, compare the complete cost and work of receiving assembled boxes against receiving fold-flat boxes. Request the packed carton count, outside dimensions and gross weight for each option, then include assembly, inserts and distribution. A smaller empty-box shipment is not automatically the lowest total project cost.",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
-    "faq": [],
+    "dateModified": "2026-12-01",
+    "faq": [
+      [
+        "Does a fold-flat box always save money on a 1,000-piece skincare order?",
+        "Not automatically. While empty carton CBM drops significantly, fold-flat shells add extra die-cuts, corner tape, and 25–40 seconds of manual erection labor per set at destination."
+      ],
+      [
+        "How should buyers compare fold-flat vs. assembled quotes fairly?",
+        "Compare total landed cost per completed set at the same filling location, including shell, insert, tooling, assembly labor, storage, and chargeable freight weight."
+      ]
+    ],
     "cta": "Share the set contents, completed product measurements, quantity per design, assembly location and destination. MTT can review the specification and packing assumptions for projects from 1,000 pieces per design.",
     "sections": [
       [
@@ -77,7 +86,7 @@
       ],
       [
         "Illustrative volume calculation",
-        "<p><strong>Example only:</strong> suppose 1,000 assembled boxes are packed 40 per carton, producing 25 cartons measuring 50 × 40 × 30 cm. One carton occupies 0.5 × 0.4 × 0.3 = 0.06 m³; 25 occupy 1.50 m³. Suppose the fold-flat option packs 100 per carton, giving 10 cartons measuring 50 × 40 × 20 cm. Those occupy 10 × 0.5 × 0.4 × 0.2 = 0.40 m³.</p><p>The difference in this invented illustration is 1.10 m³ before pallets, overhang or other handling. It is not an MTT quotation, a measured saving or a freight rate. Actual carton counts and dimensions must come from an approved packing arrangement. The <a href=\"/insights/reduce-shipping-costs-rigid-boxes\">rigid-box shipping guide</a> explains broader carton and freight checks.</p>"
+        "<table class=\"comparison-table\"><thead><tr><th>Comparison item (1,000 sets)</th><th>Pre-Assembled Set-Up Box</th><th>Fold-Flat Collapsible Box</th></tr></thead><tbody><tr><td>Empty box freight CBM</td><td>Higher (ships assembled air space)</td><td>Lower (ships flat in compact stacks)</td></tr><tr><td>Destination kitting time</td><td>Fast (drop insert and load)</td><td>Slower (erect walls + peel corner liners)</td></tr><tr><td>Heavy glass jar wall support</td><td>Rigid factory-taped corners</td><td>Requires stiff insert bracing &amp; high-tack tape</td></tr></tbody></table><p><strong>Example only:</strong> suppose 1,000 assembled boxes are packed 40 per carton, producing 25 cartons measuring 50 × 40 × 30 cm. One carton occupies 0.5 × 0.4 × 0.3 = 0.06 m³; 25 occupy 1.50 m³. Suppose the fold-flat option packs 100 per carton, giving 10 cartons measuring 50 × 40 × 20 cm. Those occupy 10 × 0.5 × 0.4 × 0.2 = 0.40 m³.</p><p>The difference in this invented illustration is 1.10 m³ before pallets, overhang or other handling. It is not an MTT quotation, a measured saving or a freight rate. Actual carton counts and dimensions must come from an approved packing arrangement. The <a href=\"/insights/reduce-shipping-costs-rigid-boxes\">rigid-box shipping guide</a> explains broader carton and freight checks.</p>"
       ],
       [
         "Count the work after delivery",
