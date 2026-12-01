@@ -57,37 +57,77 @@
   "run": "46570604558"
  },
  "https://mttpackaging.com/insights/corrugated-mailer-shipping-box-specification": "baseline",
- "https://mttpackaging.com/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide": "pending",
+ "https://mttpackaging.com/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/cosmetic-gift-box-paperboard-dividers": "baseline",
  "https://mttpackaging.com/insights/cosmetic-pump-bottle-gift-box-clearance": "baseline",
  "https://mttpackaging.com/insights/cosmetic-spatula-pocket-packaging-brief": "baseline",
- "https://mttpackaging.com/insights/custom-advent-calendar-packaging-drawer-grid-guide": "pending",
+ "https://mttpackaging.com/insights/custom-advent-calendar-packaging-drawer-grid-guide": {
+  "accepted": true,
+  "remain": 8,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/custom-box-structure-guide": "baseline",
- "https://mttpackaging.com/insights/custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide": "pending",
+ "https://mttpackaging.com/insights/custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide": {
+  "accepted": true,
+  "remain": 7,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/custom-inserts-product-protection": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-cost-guide": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-inspection-checklist": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-sampling-process": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-storage-scheduled-delivery": "baseline",
- "https://mttpackaging.com/insights/custom-printed-tissue-paper-gift-box-guide": "pending",
- "https://mttpackaging.com/insights/custom-rigid-box-greyboard-v-groove-guide": "pending",
+ "https://mttpackaging.com/insights/custom-printed-tissue-paper-gift-box-guide": {
+  "accepted": true,
+  "remain": 6,
+  "run": "46727800836"
+ },
+ "https://mttpackaging.com/insights/custom-rigid-box-greyboard-v-groove-guide": {
+  "accepted": true,
+  "remain": 5,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/custom-tea-tins-buying-guide": "baseline",
  "https://mttpackaging.com/insights/dermatoscope-kit-removable-tray-load-support": "baseline",
  "https://mttpackaging.com/insights/dial-indicator-box-insert-rear-lug-clearance": "baseline",
- "https://mttpackaging.com/insights/die-cut-packaging-steel-rule-tolerances-guide": "pending",
- "https://mttpackaging.com/insights/dieline-artwork-setup-folding-carton-rigid-box": "pending",
+ "https://mttpackaging.com/insights/die-cut-packaging-steel-rule-tolerances-guide": {
+  "accepted": true,
+  "remain": 4,
+  "run": "46727800836"
+ },
+ "https://mttpackaging.com/insights/dieline-artwork-setup-folding-carton-rigid-box": {
+  "accepted": true,
+  "remain": 3,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/digital-caliper-packaging-insert-jaw-clearance": "baseline",
  "https://mttpackaging.com/insights/double-door-gift-box-sample-approval-checklist": "baseline",
  "https://mttpackaging.com/insights/double-door-wine-gift-box-design-review": "baseline",
  "https://mttpackaging.com/insights/drawer-box-clearance-ribbon-pull": "baseline",
  "https://mttpackaging.com/insights/drawer-box-sleeve-fit-loaded-sample": "baseline",
  "https://mttpackaging.com/insights/drip-coffee-sachet-drawer-divider-fit": "baseline",
- "https://mttpackaging.com/insights/dropper-serum-shoulder-neck-box-fit": "pending",
+ "https://mttpackaging.com/insights/dropper-serum-shoulder-neck-box-fit": {
+  "accepted": true,
+  "remain": 2,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/e-flute-vs-b-flute-corrugated-boxes": "baseline",
  "https://mttpackaging.com/insights/earring-card-post-clearance-gift-box": "baseline",
- "https://mttpackaging.com/insights/edition-certificate-pocket-number-matching": "pending",
+ "https://mttpackaging.com/insights/edition-certificate-pocket-number-matching": {
+  "accepted": true,
+  "remain": 1,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/electronics-paperboard-insert-analysis": "baseline",
- "https://mttpackaging.com/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide": "pending",
+ "https://mttpackaging.com/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide": {
+  "accepted": true,
+  "remain": 0,
+  "run": "46727800836"
+ },
  "https://mttpackaging.com/insights/euro-tote-bags-wholesale-gsm-handle-load-guide": "pending",
  "https://mttpackaging.com/insights/eva-vs-paperboard-inserts": "baseline",
  "https://mttpackaging.com/insights/fabric-swatch-book-binding-replenishment": "pending",
