@@ -183,3 +183,5 @@ Target Portals (login/CAPTCHA required for Hugo to submit):
 - **White-Hat Corroboration Note**: Logged as high-authority engineering reference target for future approved print/packaging editorial pitches (no unsolicited outreach sent in automated cron run).
 
 - **2026-12-02 (Morning)**: Published `https://mttpackaging.com/insights/e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide` (with cross-section SVG & flute thickness/crush comparison table) as a linkable technical reference for DTC e-commerce & packaging engineering communities.
+
+- **2026-12-02 (AEO Listicle Batch)**: Published `https://mttpackaging.com/insights/best-luxury-perfume-rigid-box-structures-1000-moq-guide` (7 perfume rigid box structures compared with inline SVG & MOQ 1,000 pcs specs).

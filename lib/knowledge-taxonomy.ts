@@ -17,6 +17,7 @@ export const knowledgeTopics = [
       "foil-stamping-spot-uv-lamination-packaging-finishes",
       "custom-rigid-box-greyboard-v-groove-guide",
       "e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide",
+      "best-luxury-perfume-rigid-box-structures-1000-moq-guide",
       "packaging-barcodes-compliance-symbols-print-guide",
       "euro-tote-bags-wholesale-gsm-handle-load-guide",
       "foam-inserts-eva-vs-epe-vs-pu-packaging-guide",
