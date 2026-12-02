@@ -29,7 +29,7 @@ def save(rows):
 def main():
     token = (os.environ.get("BAIDU_PUSH_TOKEN") or "").strip()
     if not token:
-        sys.exit("Missing repository secret BAIDU_PUSH_TOKEN")
+        raise RuntimeError("Missing repository secret BAIDU_PUSH_TOKEN")
     print("Baidu credential available", flush=True)
     with urlopen(SITE + "/indexnow-content-manifest.json", timeout=30) as response:
         manifest = json.load(response)
@@ -82,10 +82,10 @@ def main():
                 dirty = True
                 msg = str(body.get("message") or "")
                 if msg in ("over quota", "site init fail"):
-                    print(f"Baidu deferred ({msg}); keeping remaining URLs pending without failing CI.", flush=True)
+                    warn(f"Baidu deferred ({msg}); remaining URLs stay pending for the next run.")
                     break
-                sys.exit("Baidu rejected the request. HTTP %s, API code %s (%s)" %
-                         (response.status, body["error"], msg))
+                raise RuntimeError("Baidu rejected the request. HTTP %s, API code %s (%s)" %
+                                   (response.status, body["error"], msg))
             else:
                 not_valid = body.get("not_valid") or body.get("not_same_site")
                 if not_valid:
@@ -100,5 +100,18 @@ def main():
             save(rows)
 
 
+def warn(message):
+    """Baidu is an external, best-effort channel: report problems without failing CI."""
+    print(f"::warning title=Baidu URL submission::{message}", flush=True)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as handle:
+            handle.write(f"- ⚠️ Baidu URL submission skipped/deferred: {message}\n")
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as error:  # quota, site init, network, ledger push, missing secret
+        warn(f"{type(error).__name__}: {error}")
+    sys.exit(0)

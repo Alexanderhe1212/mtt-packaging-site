@@ -1,22 +1,49 @@
 #!/usr/bin/env bash
-# Blocks `git push` when the checks that GitHub "Deploy MTT Packaging" runs would fail.
+# Blocks a push to main unless the pushed commit passes every check that the
+# "Deploy MTT Packaging" workflow runs (scripts/ci-local.sh is shared with CI).
 # Install once per clone:  git config core.hooksPath .githooks
+# A tree that already passed `npm run ci:local` is not re-checked (cached by content hash).
 set -euo pipefail
-cd "$(git rev-parse --show-toplevel)"
-echo "pre-push: lockfile sync check…"
-cp package-lock.json /tmp/mtt-lock-before.json
-npm install --package-lock-only --ignore-scripts --no-audit --no-fund >/dev/null 2>&1
-if ! cmp -s package-lock.json /tmp/mtt-lock-before.json; then
-  cp /tmp/mtt-lock-before.json package-lock.json
-  echo "❌ Push blocked: package.json and package-lock.json are out of sync (npm ci would fail on GitHub)."
-  echo "   Run: npm install   then commit package-lock.json and push again."
-  exit 1
-fi
-echo "pre-push: build + types + lint + release checks (same as CI)…"
-if ! (npm run audit:dependencies && MTT_STATIC_EXPORT=1 npm run build && npm run check:types && npm run lint && npm run check:release); then
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+ZERO=0000000000000000000000000000000000000000
+
+working_tree_hash() {
+  local idx
+  idx=$(mktemp)
+  cp "$(git rev-parse --git-path index)" "$idx"
+  GIT_INDEX_FILE="$idx" git add -A >/dev/null 2>&1
+  GIT_INDEX_FILE="$idx" git write-tree
+  rm -f "$idx"
+}
+
+blocked() {
   echo ""
-  echo "❌ Push blocked: fix the failures above locally, commit, then push again."
+  echo "❌ Push blocked: the commit you are pushing fails the CI checks above."
+  echo "   Fix locally, commit, run 'npm run ci:local' until green, then push once."
   echo "   Do NOT push repeatedly to see if CI passes; every failed run emails the owner."
   exit 1
-fi
-echo "✅ All pre-push checks passed."
+}
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$ZERO" ] && continue
+  [ "$remote_ref" = "refs/heads/main" ] || { echo "pre-push: $remote_ref does not deploy; skipping CI checks."; continue; }
+
+  if [ "$(git rev-parse "$local_sha^{tree}")" = "$(working_tree_hash)" ]; then
+    echo "pre-push: verifying $local_sha (working tree matches the pushed commit)…"
+    scripts/ci-local.sh || blocked
+  else
+    # Uncommitted or untracked files would make a local pass meaningless, so check
+    # a clean checkout of exactly the pushed commit instead.
+    wt=$(mktemp -d /tmp/mtt-prepush-XXXXXX)
+    echo "pre-push: working tree differs from $local_sha; verifying a clean checkout in $wt…"
+    git worktree add --detach --quiet "$wt" "$local_sha"
+    cleanup() { git -C "$ROOT" worktree remove --force "$wt" >/dev/null 2>&1 || true; }
+    trap cleanup EXIT
+    ln -s "$ROOT/node_modules" "$wt/node_modules"
+    (cd "$wt" && scripts/ci-local.sh) || blocked
+    cleanup
+    trap - EXIT
+  fi
+done
+echo "✅ pre-push: all CI checks passed."

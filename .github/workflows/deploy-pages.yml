@@ -27,38 +27,14 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      # Every check lives in scripts/ci-local.sh so `npm run ci:local` and the
+      # pre-push hook run exactly the same steps as this workflow.
       - name: Build and validate source
-        env:
-          MTT_STATIC_EXPORT: '1'
-        run: |
-          npm ci --no-audit --no-fund
-          npm run audit:dependencies
-          npm run build
-          npm run check:types
-          npm run lint
-          npm run check:release
+        run: bash scripts/ci-local.sh --ci build
       - name: Verify interactive buyer flows
-        env:
-          MTT_TEST_ORIGIN: http://127.0.0.1:4217
-        run: |
-          python3 -m http.server 4217 --bind 127.0.0.1 --directory dist/client > /tmp/mtt-qa-server.log 2>&1 &
-          qa_server_pid=$!
-          trap 'kill "$qa_server_pid"' EXIT
-          for attempt in {1..30}; do
-            if curl --fail --silent http://127.0.0.1:4217/ > /dev/null; then break; fi
-            sleep 1
-          done
-          npm run audit:enquiry
-          node scripts/check-accessory-selection.mjs
-          node scripts/check-calculator-navigation.mjs
-          npm run audit:guides
-          npm run audit:optional-chunks
-          node scripts/check-layout-chunk-resilience.mjs
-          node scripts/check-product-chunk-resilience.mjs
-          npm run audit:catalogue
-          npm run audit:studio
+        run: bash scripts/ci-local.sh --ci browser
       - name: Audit performance and accessibility
-        run: npm run audit:site
+        run: bash scripts/ci-local.sh --ci lighthouse
       - name: Save website audit reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -70,11 +46,13 @@ jobs:
           if-no-files-found: ignore
       - name: Prepare static website
         run: |
-          previous_status=$(curl --silent --show-error --connect-timeout 10 --max-time 30 --retry 3 --output /tmp/mtt-previous-manifest.json --write-out '%{http_code}' "https://mttpackaging.com/indexnow-content-manifest.json?before=$GITHUB_SHA")
+          previous_status=$(curl --silent --show-error --connect-timeout 10 --max-time 30 --retry 3 --output /tmp/mtt-previous-manifest.json --write-out '%{http_code}' "https://mttpackaging.com/indexnow-content-manifest.json?before=$GITHUB_SHA") || previous_status=000
           case "$previous_status" in
             200) python3 -c "import runpy; runpy.run_path('scripts/indexnow-submit.py')['read_manifest']('/tmp/mtt-previous-manifest.json')" ;;
             404) rm /tmp/mtt-previous-manifest.json ;;
-            *) echo "Cannot verify prior content baseline: HTTP $previous_status"; exit 1 ;;
+            *) rm -f /tmp/mtt-previous-manifest.json
+               echo "::warning title=IndexNow baseline::Could not fetch the live content manifest (HTTP $previous_status); deploying without an IndexNow baseline, so this release sends no IndexNow batch."
+               echo "- ⚠️ IndexNow baseline unavailable (HTTP $previous_status); no IndexNow batch for this release." >> "$GITHUB_STEP_SUMMARY" ;;
           esac
           mkdir -p _site
           cp -a dist/client/. _site/
@@ -99,11 +77,11 @@ jobs:
         run: |
           baseline=()
           if [ -f /tmp/mtt-previous-manifest.json ]; then baseline=(--previous-manifest /tmp/mtt-previous-manifest.json); fi
-          python3 scripts/indexnow-submit.py --root _site "${baseline[@]}" --require-baseline --revision "$GITHUB_SHA" --submit --output /tmp/indexnow-result.json
+          scripts/ci-soft-fail.sh "IndexNow notification" python3 scripts/indexnow-submit.py --root _site "${baseline[@]}" --require-baseline --revision "$GITHUB_SHA" --submit --output /tmp/indexnow-result.json
       - name: Notify Bing Webmaster API (if secret configured)
         env:
           BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
-        run: python3 scripts/bing-webmaster-submit.py --indexnow-result /tmp/indexnow-result.json --output /tmp/bing-webmaster-result.json
+        run: scripts/ci-soft-fail.sh "Bing Webmaster API" python3 scripts/bing-webmaster-submit.py --indexnow-result /tmp/indexnow-result.json --output /tmp/bing-webmaster-result.json
       - name: Save IndexNow receipt
         if: always()
         uses: actions/upload-artifact@v4

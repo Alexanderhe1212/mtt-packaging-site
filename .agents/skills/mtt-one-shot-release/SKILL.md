@@ -45,7 +45,7 @@ Activate alongside:
    - Add navigation entry (3 curated products + 3 related guides) in `lib/article-navigation.ts`.
    - Update `insights` `lastModified` to today (`Asia/Shanghai`) in `app/sitemap.ts`.
    - Add link under `## Packaging guides` in `public/llms.txt`.
-   - Register guide JSON in `scripts/check-content-quality.py` and add an evidence-backed editorial review (`total >= 85`, `unresolvedFactualIssues: []`) in `docs/research/content-quality-review-YYYY-MM-DD.json`.
+   - **Review ledger (required in the same commit as the guide)**: append one evidence-backed editorial review object per new or revised guide slug (`slug`, `score` breakdown, `total` = sum of scores and `>= 85`, `reviewEvidence`, `unresolvedFactualIssues: []`) to a list-style `docs/research/content-quality-review-YYYY-MM-DD.json`. New ledger files and guide JSON imported by `lib/articles.ts` are discovered automatically by `scripts/check-content-quality.py`; no manual registration is needed. A missing entry fails `npm run ci:local` with the exact slug.
 
 ---
 
@@ -77,16 +77,18 @@ Activate alongside:
 
 Run these steps continuously without stopping mid-way:
 
-1. **Pre-flight validation**:
+1. **Pre-flight validation and full local CI** (mandatory before any push; every failed GitHub run emails the owner):
    ```bash
    python3 scripts/preflight-mtt.py
+   npm run ci:local
    ```
-   (Runs all Python structural, content, product, taxonomy, image, and keyword-map checks, plus full `npm run build && npm run check:types && npm run lint && npm run check:release` whenever `node`/`npm` is available locally.)
+   `npm run ci:local` (`scripts/ci-local.sh`) runs exactly the deploy workflow's checks: lockfile sync, dependency audit, build, types, lint, `check:release`, browser buyer-flow checks and Lighthouse CI (about 8 minutes). Fix every failure and re-run until it ends with `✅ ci-local: all requested CI stages passed`. Do not push red work, and never use `git push --no-verify`.
 
-2. **Commit & push to `main`**:
+2. **Commit & push to `main` once**:
    ```bash
    git add <scoped-files> && git commit -m "<type>: <concise summary>" && git push origin main
    ```
+   The pre-push hook (`git config core.hooksPath .githooks`) re-verifies the pushed commit; if the tree already passed `ci:local` it returns immediately. If GitHub CI still fails, reproduce locally, fix, and push one corrected commit. Baidu, IndexNow, Bing and GSC problems only produce warnings in the job summary and never need a retry push.
 
 3. **Wait for GitHub Pages deploy, IndexNow/Bing & verify live URLs**:
    ```bash

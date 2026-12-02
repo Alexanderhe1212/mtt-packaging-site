@@ -7,6 +7,8 @@
   },
   "scripts": {
     "dev": "vinext dev",
+    "ci:local": "bash scripts/ci-local.sh",
+    "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true",
     "build": "npm run build:studio && npm run check:locales && node scripts/prepare-product-thumbnails.mjs && vinext build && node scripts/prepare-static.mjs",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
@@ -15,7 +17,7 @@
     "index": "node scripts/submit-index.mjs",
     "check:locales": "node scripts/check-locales.mjs",
     "audit:site": "lhci autorun",
-    "check:release": "npm run check:studio && python3 scripts/validate-static.py && python3 scripts/check-phase-four.py && python3 scripts/check-phase-five.py && node scripts/check-quote-retry.mjs && node scripts/check-product-thumbnails.mjs && node scripts/check-editorial-images.mjs && node scripts/check-analytics-consent.mjs && python3 scripts/check-indexnow.py && python3 scripts/check-guide-navigation.py && python3 scripts/check-search-quality.py && python3 scripts/check-content-quality.py && python3 scripts/check-crawl-paths.py",
+    "check:release": "npm run check:studio && python3 scripts/validate-static.py && python3 scripts/check-phase-four.py && python3 scripts/check-phase-five.py && node scripts/check-quote-retry.mjs && node scripts/check-product-thumbnails.mjs && node scripts/check-editorial-images.mjs && node scripts/check-analytics-consent.mjs && python3 scripts/check-indexnow.py && python3 scripts/check-guide-navigation.py && python3 scripts/check-search-quality.py && python3 scripts/check-content-quality.py && python3 scripts/check-crawl-paths.py && node --test scripts/gsc-oauth.test.mjs",
     "audit:enquiry": "node scripts/check-quote-browser.mjs",
     "audit:guides": "node scripts/check-guide-browser.mjs",
     "audit:links": "sh scripts/audit-links.sh",

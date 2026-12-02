@@ -18,7 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Baidu is best effort: ledger or API problems become warnings, never red runs.
       - name: Load persistent submission ledger
+        continue-on-error: true
         run: |
           git config user.name github-actions
           git config user.email github-actions[bot]@users.noreply.github.com
@@ -34,4 +36,4 @@ jobs:
       - name: Submit published URLs to Baidu
         env:
           BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
-        run: python3 ops/baidu/submit.py
+        run: scripts/ci-soft-fail.sh "Baidu URL submission" python3 ops/baidu/submit.py

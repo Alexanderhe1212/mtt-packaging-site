@@ -188,6 +188,22 @@ magneticBook=json.loads(Path('lib/book-style-magnetic-box-guide-november-08.json
 updates[magneticBook['slug']]=magneticBook
 reviews+=json.loads(Path('docs/research/content-quality-review-2026-11-08-book-style-magnetic.json').read_text())
 
+# Auto-discovery: every guide JSON imported by lib/articles.ts and every list-style
+# review ledger in docs/research/ is included even if nobody registered it above, so a
+# new guide or a new dated ledger file can never be silently skipped.
+_this_source=Path(__file__).read_text()
+for _name in re.findall(r"from\s+['\"]\./([^'\"]+\.json)['\"]",Path('lib/articles.ts').read_text()):
+ if f'lib/{_name}' in _this_source:continue
+ _data=json.loads(Path('lib',_name).read_text())
+ for _guide in (_data.values() if isinstance(_data,dict) and 'slug' not in _data else _data if isinstance(_data,list) else [_data]):
+  updates[_guide['slug']]=_guide
+for _ledger in sorted(Path('docs/research').glob('content-quality-review-*.json')):
+ if str(_ledger) in _this_source:continue
+ _rows=json.loads(_ledger.read_text())
+ if not isinstance(_rows,list):continue  # dict-style files review non-guide pages
+ _new={r['slug'] for r in _rows}
+ reviews=[r for r in reviews if r['slug'] not in _new]+_rows
+
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.text=[];self.links=[];self.h1=0;self.hidden=0;self.meta={};self.feed(text)
@@ -210,9 +226,18 @@ assert set(updates) == published_slugs, ('Published guides missing content revie
 assert len(updates)>=32
 assert len({a['title'] for a in updates.values()})==len(updates)
 assert len({a['summary'] for a in updates.values()})==len(updates)
-assert {r['slug'] for r in reviews}==set(updates)
+_reviewed={r['slug'] for r in reviews}
+if _reviewed!=set(updates):
+ raise SystemExit(
+  'Content-quality review ledger does not match the published guides.\n'
+  f'  Guides with NO editorial review entry: {sorted(set(updates)-_reviewed) or "none"}\n'
+  f'  Review entries for slugs that are not published guides: {sorted(_reviewed-set(updates)) or "none"}\n'
+  'Fix: add one object per missing slug ({"slug", "score": {...}, "total" >= 85, "unresolvedFactualIssues": []})\n'
+  'to a list-style docs/research/content-quality-review-YYYY-MM-DD.json (picked up automatically),\n'
+  'or remove/rename stale entries. See docs/content-quality-pipeline.md section 7.')
 for r in reviews:
- assert r['total']==sum(r['score'].values()) and r['total']>=85,r['slug']
+ assert r['total']==sum(r['score'].values()) and r['total']>=85,(r['slug'],'editorial total must equal the score sum and be >= 85')
+ assert not r.get('unresolvedFactualIssues'),(r['slug'],'unresolved factual issues block publication',r.get('unresolvedFactualIssues'))
 for slug,a in updates.items():
  assert 40<=len(a['intro'].split())<=100,slug
  html=(root/'insights'/slug/'index.html').read_text();p=Page(html)

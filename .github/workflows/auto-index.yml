@@ -46,7 +46,7 @@ jobs:
           fi
           if [ -z "$GSC_SERVICE_ACCOUNT_JSON" ]; then
             echo "GSC_SERVICE_ACCOUNT_JSON secret not configured yet; running IndexNow check only."
-            node scripts/submit-index.mjs --dry-run
+            scripts/ci-soft-fail.sh "IndexNow dry-run" node scripts/submit-index.mjs --dry-run
           else
-            node scripts/submit-index.mjs
+            scripts/ci-soft-fail.sh "IndexNow + GSC submission" node scripts/submit-index.mjs
           fi

@@ -1,0 +1,156 @@
+#!/usr/bin/env bash
+# Single source of truth for the checks in the "Deploy MTT Packaging" workflow.
+# GitHub Actions calls this script with --ci; developers, agents and .githooks/pre-push
+# call it without flags (`npm run ci:local`). Change checks here, never only in the workflow.
+#
+# Usage: scripts/ci-local.sh [--ci] [--force] [stage ...]
+#   stages: build (install/lockfile, dependency audit, build, types, lint, release checks)
+#           browser (interactive buyer-flow checks against dist/client)
+#           lighthouse (Lighthouse CI SEO/accessibility assertions)
+#   No stage = all three. --force ignores the local "already verified" cache.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+CI_MODE=0
+FORCE=0
+STAGES=()
+for arg in "$@"; do
+  case "$arg" in
+    --ci) CI_MODE=1 ;;
+    --force) FORCE=1 ;;
+    build|browser|lighthouse) STAGES+=("$arg") ;;
+    *) echo "Unknown argument: $arg" >&2; exit 2 ;;
+  esac
+done
+[ ${#STAGES[@]} -eq 0 ] && STAGES=(build browser lighthouse)
+ALL_STAGES=0
+[ "${STAGES[*]}" = "build browser lighthouse" ] && ALL_STAGES=1
+
+export MTT_STATIC_EXPORT=1
+QA_PORT="${MTT_QA_PORT:-4217}"
+export MTT_TEST_ORIGIN="http://127.0.0.1:${QA_PORT}"
+
+step() {
+  local started=$SECONDS
+  echo ""
+  echo "▶ $*"
+  if ! "$@"; then
+    echo ""
+    echo "❌ ci-local: step failed: $*"
+    exit 1
+  fi
+  echo "✔ $* ($((SECONDS - started))s)"
+}
+
+# Content hash of the working tree (tracked + untracked, honouring .gitignore).
+working_tree_hash() {
+  local idx
+  idx=$(mktemp)
+  cp "$(git rev-parse --git-path index)" "$idx"
+  GIT_INDEX_FILE="$idx" git add -A >/dev/null 2>&1
+  GIT_INDEX_FILE="$idx" git write-tree
+  rm -f "$idx"
+}
+
+STAMP="$(git rev-parse --git-common-dir)/mtt-ci-local-verified"
+CACHE_KEY=""
+if [ "$CI_MODE" = 0 ] && [ "$ALL_STAGES" = 1 ]; then
+  CACHE_KEY="$(working_tree_hash) node-$(node -p 'process.versions.node.split(".")[0]')"
+  if [ "$FORCE" = 0 ] && [ -f "$STAMP" ] && [ "$(cat "$STAMP")" = "$CACHE_KEY" ]; then
+    echo "✅ ci-local: this exact working tree already passed every CI step (cache ${CACHE_KEY%% *}). Use --force to re-run."
+    exit 0
+  fi
+fi
+
+# Same validation `npm ci` performs on GitHub, run as a dry run in a scratch
+# directory so local node_modules and package-lock.json are never touched.
+lockfile_in_sync() {
+  local scratch status
+  scratch=$(mktemp -d)
+  cp package.json package-lock.json "$scratch/"
+  (cd "$scratch" && npm ci --dry-run --ignore-scripts --no-audit --no-fund >"$scratch/npm-ci.log" 2>&1)
+  status=$?
+  if [ "$status" -ne 0 ]; then
+    grep -E "npm error" "$scratch/npm-ci.log" | head -8
+    echo "package.json and package-lock.json are out of sync; npm ci on GitHub would fail."
+    echo "Run: npm install, then commit package-lock.json together with package.json."
+  fi
+  rm -rf "$scratch"
+  return "$status"
+}
+
+stage_build() {
+  if [ "$CI_MODE" = 1 ]; then
+    step npm ci --no-audit --no-fund
+  else
+    step lockfile_in_sync
+    node_major=$(node -p 'process.versions.node.split(".")[0]')
+    [ "$node_major" = 22 ] || echo "note: local Node $node_major; GitHub uses Node 22."
+  fi
+  step npm run audit:dependencies
+  step npm run build
+  step npm run check:types
+  step npm run lint
+  step npm run check:release
+}
+
+QA_SERVER_PID=""
+stop_qa_server() {
+  if [ -n "$QA_SERVER_PID" ]; then
+    kill "$QA_SERVER_PID" 2>/dev/null || true
+    wait "$QA_SERVER_PID" 2>/dev/null || true
+  fi
+}
+trap stop_qa_server EXIT
+
+start_qa_server() {
+  if curl --silent --max-time 2 "$MTT_TEST_ORIGIN/" >/dev/null 2>&1; then
+    echo "Port $QA_PORT is already in use. Stop that server or set MTT_QA_PORT." >&2
+    return 1
+  fi
+  python3 -m http.server "$QA_PORT" --bind 127.0.0.1 --directory dist/client >/tmp/mtt-qa-server.log 2>&1 &
+  QA_SERVER_PID=$!
+  for _ in $(seq 1 30); do
+    curl --fail --silent "$MTT_TEST_ORIGIN/" >/dev/null && return 0
+    sleep 1
+  done
+  echo "Static QA server did not start; see /tmp/mtt-qa-server.log" >&2
+  return 1
+}
+
+stage_browser() {
+  [ -f dist/client/index.html ] || { echo "dist/client is missing; run the build stage first." >&2; exit 1; }
+  step start_qa_server
+  step npm run audit:enquiry
+  step node scripts/check-accessory-selection.mjs
+  step node scripts/check-calculator-navigation.mjs
+  step npm run audit:guides
+  step npm run audit:optional-chunks
+  step node scripts/check-layout-chunk-resilience.mjs
+  step node scripts/check-product-chunk-resilience.mjs
+  step npm run audit:catalogue
+  step npm run audit:studio
+  stop_qa_server
+  QA_SERVER_PID=""
+}
+
+stage_lighthouse() {
+  [ -f dist/client/index.html ] || { echo "dist/client is missing; run the build stage first." >&2; exit 1; }
+  step npm run audit:site
+}
+
+for stage in "${STAGES[@]}"; do
+  echo ""
+  echo "════ ci-local stage: $stage ════"
+  "stage_$stage"
+done
+
+if [ -n "$CACHE_KEY" ]; then
+  if [ "$(working_tree_hash) node-$(node -p 'process.versions.node.split(".")[0]')" = "$CACHE_KEY" ]; then
+    echo "$CACHE_KEY" > "$STAMP"
+  else
+    echo "note: files changed while checks ran; result not cached."
+  fi
+fi
+echo ""
+echo "✅ ci-local: all requested CI stages passed (${STAGES[*]})."
