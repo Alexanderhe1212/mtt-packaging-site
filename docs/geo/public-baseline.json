@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-09-13T13:49:12.874818+00:00",
+  "checkedAt": "2026-11-26T01:34:40.170686+00:00",
   "method": "Ordinary public HTTP requests; not a verified search crawler",
-  "robotsTxt": "User-agent: *\nAllow: /\n\nSitemap: https://mttpackaging.com/sitemap.xml\nHost: https://mttpackaging.com\n\nSitemap: https://mttpackaging.com/sitemap-products.xml\n",
+  "robotsTxt": "User-agent: *\nAllow: /\n\nSitemap: https://mttpackaging.com/sitemap.xml\n\nSitemap: https://mttpackaging.com/sitemap-products.xml\n",
   "pages": [
     {
       "url": "https://mttpackaging.com/",
