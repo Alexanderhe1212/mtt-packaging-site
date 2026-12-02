@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Blocks `git push` when the checks that GitHub "Deploy MTT Packaging" runs would fail.
+# Install once per clone:  git config core.hooksPath .githooks
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+echo "pre-push: lockfile sync check…"
+cp package-lock.json /tmp/mtt-lock-before.json
+npm install --package-lock-only --ignore-scripts --no-audit --no-fund >/dev/null 2>&1
+if ! cmp -s package-lock.json /tmp/mtt-lock-before.json; then
+  cp /tmp/mtt-lock-before.json package-lock.json
+  echo "❌ Push blocked: package.json and package-lock.json are out of sync (npm ci would fail on GitHub)."
+  echo "   Run: npm install   then commit package-lock.json and push again."
+  exit 1
+fi
+echo "pre-push: build + types + lint + release checks (same as CI)…"
+if ! (npm run audit:dependencies && MTT_STATIC_EXPORT=1 npm run build && npm run check:types && npm run lint && npm run check:release); then
+  echo ""
+  echo "❌ Push blocked: fix the failures above locally, commit, then push again."
+  echo "   Do NOT push repeatedly to see if CI passes; every failed run emails the owner."
+  exit 1
+fi
+echo "✅ All pre-push checks passed."

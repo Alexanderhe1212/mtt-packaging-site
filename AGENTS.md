@@ -1,5 +1,12 @@
 # MTT Packaging project instructions
 
+## Push rules (mandatory — every failed GitHub run emails the owner)
+
+- Once per clone run `git config core.hooksPath .githooks`. The pre-push hook runs the same checks as the deploy workflow and blocks the push if any fail.
+- Never push to `main` to "see if CI passes". Run step 2 of the publishing SOP below locally until it is fully green, then push **once**.
+- If CI still fails after a push, stop, reproduce the failure locally, fix it, and push one corrected commit. Do not chain quick retry commits.
+- Lockfile changes: run `npm install` locally and commit `package-lock.json` together with `package.json`.
+
 ## Brand positioning & commercial facts
 
 - **Brand & Domain**: `MTT Packaging` (`https://mttpackaging.com`) — China Packaging Development & Manufacturing Partner with a factory in Changzhou, Jiangsu, China (`江苏常州`).
