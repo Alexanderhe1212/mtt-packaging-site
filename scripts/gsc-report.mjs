@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { google } from 'googleapis';
+import { createInteractiveClient } from './gsc-oauth.mjs';
 
 const ROOT = process.cwd();
 const DEFAULT_KEY_PATH = path.join(ROOT, 'gsc-key.json');
@@ -60,10 +61,10 @@ async function main() {
 
   const client = await createSearchConsoleClient([
     'https://www.googleapis.com/auth/webmasters.readonly',
-  ]);
+  ]) || await createInteractiveClient();
   if (!client) {
     console.error(
-      'Missing GSC credentials: put gsc-key.json in project root (gitignored) or set GSC_SERVICE_ACCOUNT_JSON.',
+      'Missing GSC credentials: configure the local OAuth client or set GSC_SERVICE_ACCOUNT_JSON.',
     );
     process.exitCode = 1;
     return;

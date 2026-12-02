@@ -32,6 +32,13 @@ yarn-error.log*
 gsc-key.json
 *service-account*.json
 *.key
+# Google OAuth desktop client (scripts/gsc-oauth.mjs reads work/gsc-oauth/client.json;
+# access tokens stay in memory) and any OAuth token/credential dumps.
+/work/gsc-oauth/
+client_secret*.json
+*oauth*token*.json
+token.json
+credentials.json
 
 # deployment and generated files
 .vercel
