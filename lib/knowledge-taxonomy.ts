@@ -75,6 +75,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "magnetic-closure-rigid-box-vs-two-piece-lift-off-lid-box-guide",
       "custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide",
       "tamper-evident-folding-carton-seal-tear-strip-guide",
       "prevent-rigid-box-warping-grain-direction-humidity",

@@ -624,28 +624,40 @@ body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
 .b2b-spec-bar {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  gap: 0;
   margin: 14px 0 18px;
-  padding: 14px 16px;
-  background: #f4f1ec;
-  border: 1px solid #e2ddd4;
-  border-radius: 10px;
+  padding: 0;
+  background: #f4f1ea;
+  border: 1px solid #d6d0c4;
+  border-radius: 8px;
+  overflow: hidden;
 }
 .b2b-spec-bar > div {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  padding: 11px 14px;
+  border-right: 1px solid #dfd9cd;
+  border-bottom: 1px solid #dfd9cd;
+}
+.b2b-spec-bar > div:nth-child(2n) {
+  border-right: 0;
+}
+.b2b-spec-bar > div:nth-last-child(-n+2) {
+  border-bottom: 0;
 }
 .b2b-spec-bar span {
-  font-size: 11.5px;
+  font-size: 11px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.055em;
   color: #334155;
 }
 .b2b-spec-bar strong {
   font-size: 13.5px;
   color: #0f172a;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 .product-cta-row {
   display: flex;
@@ -658,19 +670,20 @@ body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-height: 44px;
   padding: 11px 18px;
   border-radius: 999px;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   background: #ffffff;
-  color: #0f766e;
-  border: 1.5px solid #0f766e;
+  color: #115e59;
+  border: 1.5px solid #115e59;
   transition: background 0.16s ease, color 0.16s ease;
 }
 .button-wa:hover {
   background: #f0fdfa;
-  color: #115e59;
+  color: #0f172a;
 }
 .b2b-moq-fine {
   font-size: 12.5px;
@@ -680,12 +693,148 @@ body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
 .product-note-subtle {
   font-size: 12.5px;
   color: #334155;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background: #f4f1ea;
+  border: 1px solid #dfd9cd;
   border-radius: 8px;
   padding: 10px 14px;
   margin-top: 12px;
 }
-@media (max-width: 640px) {
+@media (max-width: 420px) {
   .b2b-spec-bar { grid-template-columns: 1fr; }
+  .b2b-spec-bar > div { border-right: 0; border-bottom: 1px solid #dfd9cd; }
+  .b2b-spec-bar > div:last-child { border-bottom: 0; }
+}
+
+/* === Day 1 V2 Quiet-Luxury Gallery/Card Framing, Swiss Hairline Spec Table & Lightbox (2026-12-02) === */
+body.mtt-editorial .product-gallery > .product-view,
+body.mtt-editorial .product-gallery > img {
+  background: #f4f1ea;
+  border: 1px solid #d8d2c5;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 12px 28px -22px rgba(15, 23, 42, 0.22);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+body.mtt-editorial .product-gallery > .product-view.product-view-zoomable {
+  cursor: zoom-in;
+}
+body.mtt-editorial .product-gallery > .product-view.product-view-zoomable:hover {
+  border-color: #b5ab98;
+  box-shadow: 0 16px 34px -22px rgba(15, 23, 42, 0.3);
+}
+body.mtt-editorial .product-gallery > p[aria-live] {
+  color: #334155;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  margin: 10px 0 12px;
+}
+body.mtt-editorial .product-thumbs button {
+  border: 1px solid #d8d2c5;
+  border-radius: 6px;
+  background: #fcfbf8;
+  overflow: hidden;
+  transition: border-color 0.16s ease;
+}
+body.mtt-editorial .product-thumbs button:hover {
+  border-color: #94a3b8;
+}
+body.mtt-editorial .product-thumbs button .product-view {
+  background: #f4f1ea;
+}
+body.mtt-editorial .product-thumbs span:not(.product-view) {
+  color: #1e293b;
+  font-weight: 500;
+}
+body.mtt-editorial .portfolio-catalogue .product-card > .product-view {
+  background: #f4f1ea;
+  border: 1px solid #dfd9cd;
+  border-radius: 8px;
+  padding: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+body.mtt-editorial .portfolio-catalogue .product-card:hover > .product-view {
+  border-color: #b8ae9b;
+  box-shadow: 0 12px 26px -20px rgba(15, 23, 42, 0.24);
+}
+body.mtt-editorial .portfolio-catalogue .pf-card-alternate {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #b8ae9b;
+  background: #f4f1ea;
+  padding: 8px;
+}
+body.mtt-editorial .portfolio-catalogue .product-card small {
+  color: #334155;
+}
+body.mtt-editorial :not(.portfolio-catalogue) > .catalogue-shell .product-card,
+body.mtt-editorial .industry-catalogue .product-card {
+  background: #fcfbf8;
+  border: 1px solid #d8d2c5;
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+body.mtt-editorial :not(.portfolio-catalogue) > .catalogue-shell .product-card:hover,
+body.mtt-editorial .industry-catalogue .product-card:hover {
+  border-color: #b5ab98;
+  box-shadow: 0 12px 26px -20px rgba(15, 23, 42, 0.22);
+}
+body.mtt-editorial .industry-catalogue .product-card > .product-view {
+  background: #f4f1ea;
+  border-bottom: 1px solid #dfd9cd;
+}
+body.mtt-editorial .industry-catalogue .product-card p {
+  color: #334155;
+}
+
+/* Crisp Swiss hairline B2B specification table */
+body.mtt-editorial .product-detail .product-specifications dl {
+  margin: 22px 0 28px;
+  border: 1px solid #d6d0c4;
+  border-radius: 8px;
+  background: #fcfbf8;
+  overflow: hidden;
+}
+body.mtt-editorial .product-detail .product-specifications dl > div {
+  display: grid;
+  grid-template-columns: minmax(132px, 172px) minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  border-bottom: 1px solid #dfd9cd;
+}
+body.mtt-editorial .product-detail .product-specifications dl > div:last-child {
+  border-bottom: 0;
+}
+body.mtt-editorial .product-detail .product-specifications dt {
+  padding: 12px 15px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: #334155;
+  background: #f4f1ea;
+  border-right: 1px solid #dfd9cd;
+  line-height: 1.45;
+}
+body.mtt-editorial .product-detail .product-specifications dd {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #0f172a;
+  background: #fcfbf8;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+@media (max-width: 520px) {
+  body.mtt-editorial .product-detail .product-specifications dl > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.mtt-editorial .product-detail .product-specifications dt {
+    border-right: 0;
+    border-bottom: 1px solid #e6e0d4;
+    padding: 10px 14px 6px;
+  }
+  body.mtt-editorial .product-detail .product-specifications dd {
+    padding: 8px 14px 12px;
+  }
 }

@@ -138,5 +138,33 @@
       "https://mttpackaging.com/insights/pms-pantone-color-matching-packaging-print-guide",
       "https://mttpackaging.com/quality-control"
     ]
+  },
+  {
+    "slug": "magnetic-closure-rigid-box-vs-two-piece-lift-off-lid-box-guide",
+    "primaryQuery": "magnetic closure rigid box vs two piece lift off lid box",
+    "searchEvidence": "High-intent B2B structural & freight comparison query; bridges existing single-structure lid-fit, magnet-sizing, and fold-flat CBM guides without overlap.",
+    "customerDecision": "How to choose between a two-piece lift-off lid rigid box, fixed book-style magnetic box, and collapsible flat-pack magnetic box across unit labor, packed CBM, insert depth, and durability at a 1,000-piece MOQ.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "reviewEvidence": [
+      "Three-structure inline SVG diagram and 5-row comparison table covering unit cost, packed CBM, stacking strength, packing speed, and insert limits",
+      "Practical flat-pack insert caveat (deep 40 mm EVA/pulp trays cannot fold flat inside collapsible shells)",
+      "Clear failure-mode contrast: two-piece air-release lid friction vs. magnetic spine wrap lamination and neodymium magnet air-gap sizing"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide",
+      "https://mttpackaging.com/insights/two-piece-rigid-box-lid-fit",
+      "https://mttpackaging.com/insights/magnetic-rigid-box-magnet-strength-sizing"
+    ]
   }
 ]
