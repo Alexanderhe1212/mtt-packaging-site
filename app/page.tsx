@@ -86,10 +86,10 @@ export default function Home() {
     <SiteNav />
     <section className="ed-hero" id="top">
       <div className="ed-hero-copy">
-        <p className="ed-eyebrow">Custom packaging · Factory in Changzhou, China</p>
-        <h1>Custom luxury boxes, made around your product.</h1>
-        <p className="ed-lead">Rigid gift boxes, folding cartons, mailers, paper bags and fitted inserts for perfume, cosmetics, jewelry and gift brands. Developed, sampled and produced in China, shipped worldwide.</p>
-        <div className="ed-actions"><a className="button" href="/request-a-quote">Get a Quote <span aria-hidden="true">→</span></a><a className="ed-text-link" href="/products">Browse packaging designs</a></div>
+        <p className="ed-eyebrow">B2B OEM/ODM Manufacturer · Direct Factory in Changzhou, China</p>
+        <h1>Custom Luxury Rigid Box Manufacturer in China.</h1>
+        <p className="ed-lead">Direct B2B factory for custom rigid gift boxes, folding cartons, corrugated mailers, paper bags and fitted inserts for perfume, cosmetics, jewelry and gift brands. Sampled and produced in Changzhou, shipped worldwide.</p>
+        <div className="ed-actions"><a className="button" href="/request-a-quote">Request 24h Factory Quote <span aria-hidden="true">→</span></a><a className="ed-text-link" href="/products">Browse 298+ B2B Designs</a></div>
         <ul className="hp-hero-points"><li>MOQ 1,000 pieces per design</li><li>Physical sample before production</li><li>Reply within 24 hours</li></ul>
       </div>
       <div className="home-hero-scene"><div className="home-hero-plane"><img data-home-image="hero" className="ed-hero-image" src="/design/home-v4/hero-v5.webp" srcSet="/design/home-v4/hero-v5-480.webp 480w, /design/home-v4/hero-v5-800.webp 800w, /design/home-v4/hero-v5.webp 1448w" sizes="(max-width: 850px) calc(100vw - 48px), 53vw" alt="Cobalt blue rigid gift box with a separate lift-off lid, fitted perfume bottles, an apricot paper bag and matching gift card" width="1448" height="1086" fetchPriority="high" /></div></div>
@@ -117,7 +117,7 @@ export default function Home() {
     <section className="hp-industries">
       <header className="hp-section-header hp-reveal">
         <p className="hp-kicker">Featured Industries</p>
-        <h2 className="hp-section-h2">Packaging for your<br/>industry.</h2>
+        <h2 className="hp-section-h2">Packaging for your <br/>industry.</h2>
       </header>
       <div className="hp-industry-rows">
         {industries.map((item, i) => {
@@ -182,7 +182,7 @@ export default function Home() {
       </header>
       <div className="hp-process-grid">
         <div className="hp-process-left">
-          <h2 className="hp-process-h2 hp-reveal">From brief<br/>to delivery</h2><p className="hp-process-note">Most projects move from first brief to approved sample before any production commitment. <a href="/how-we-work">See how we work →</a></p>
+          <h2 className="hp-process-h2 hp-reveal">From brief <br/>to delivery</h2><p className="hp-process-note">Most projects move from first brief to approved sample before any production commitment. <a href="/how-we-work">See how we work →</a></p>
         </div>
         <div className="hp-process-right">
           {processSteps.map(([num, title, desc], i) => (
@@ -202,7 +202,7 @@ export default function Home() {
     <section className="hp-selected" id="projects">
       <header className="hp-section-header hp-reveal">
         <p className="hp-kicker">Packaging Details</p>
-        <h2 className="hp-section-h2">A closer look at<br/>packaging possibilities.</h2>
+        <h2 className="hp-section-h2">A closer look at <br/>packaging possibilities.</h2>
       </header>
       <div className="hp-selected-grid">
         {[['Magnetic presentation box', '/design/home-v4/magnetic.webp', 'Yellow hinged rigid perfume box with a full-width magnetic closure flap and navy fitted insert'], ['Drawer presentation box', '/design/home-v4/drawer.webp', 'Teal rigid sleeve with a terracotta drawer pulled straight out to reveal three tea tins and dividers'], ['Custom fitted interior', '/design/home-v4/insert.webp', 'Peach rigid skincare box with a fibrous fitted insert holding a serum bottle, cream jar and tube']].map(([title, img, alt], i) => (

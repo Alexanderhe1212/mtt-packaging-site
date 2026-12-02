@@ -618,3 +618,65 @@ body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
 .product-accessories label:focus-within {outline:2px solid #344b3e;outline-offset:2px;}
 
 .selected-set-preview{margin-top:20px;padding:16px;background:#f7f4ef;border:1px solid #ded8ce;border-radius:8px}.selected-set-preview h3{margin:0 0 8px}.selected-set-preview p{margin:8px 0}.selected-set-items{display:flex;gap:12px;flex-wrap:wrap}.selected-set-items figure{margin:0;width:96px}.selected-set-items figcaption{font-size:12px;line-height:1.3;margin-top:4px}
+
+
+/* === Step 1 B2B Factory Product Spec Strip & Dual CTA (2026-12-02) === */
+.b2b-spec-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 14px 0 18px;
+  padding: 14px 16px;
+  background: #f4f1ec;
+  border: 1px solid #e2ddd4;
+  border-radius: 10px;
+}
+.b2b-spec-bar > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.b2b-spec-bar span {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+.b2b-spec-bar strong {
+  font-size: 13.5px;
+  color: #0f172a;
+  font-weight: 600;
+}
+.product-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0 10px;
+}
+.button.button-wa {
+  background: #ffffff;
+  color: #0f766e;
+  border: 1.5px solid #0f766e;
+}
+.button.button-wa:hover {
+  background: #f0fdfa;
+  color: #115e59;
+}
+.b2b-moq-fine {
+  font-size: 12.5px;
+  color: #64748b;
+  margin-top: 6px;
+}
+.product-note-subtle {
+  font-size: 12.5px;
+  color: #64748b;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 12px;
+}
+@media (max-width: 640px) {
+  .b2b-spec-bar { grid-template-columns: 1fr; }
+}
