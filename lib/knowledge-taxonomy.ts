@@ -16,6 +16,7 @@ export const knowledgeTopics = [
       "offset-vs-digital-vs-flexo-gravure-packaging-printing",
       "foil-stamping-spot-uv-lamination-packaging-finishes",
       "custom-rigid-box-greyboard-v-groove-guide",
+      "e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide",
       "packaging-barcodes-compliance-symbols-print-guide",
       "euro-tote-bags-wholesale-gsm-handle-load-guide",
       "foam-inserts-eva-vs-epe-vs-pu-packaging-guide",

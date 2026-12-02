@@ -124,5 +124,47 @@
         "<p>Always verify metallic foil on the exact production paper and lamination rather than on a digital PDF mockup. During pre-production review, run four practical checks: (1) inspect tight small text under angled light for bridging or incomplete edge release, (2) run a light adhesive tape-pull test on laminated stock to confirm foil bonding, (3) check foil registration against adjacent Spot UV or blind deboss, and (4) confirm scuff resistance inside the outer transit packout—see our <a href=\"/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide\">soft-touch vs. matte uncoated paper guide</a> and <a href=\"/insights/packaging-aql-sampling-plan-defect-classification-guide\">packaging AQL inspection guide</a>.</p>"
       ]
     ]
+  },
+  {
+    "slug": "e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide",
+    "number": "203",
+    "angle": "Corrugated flute selection, crush strength & print flatness",
+    "image": "/products/mtt-c0101-0.webp",
+    "imageAlt": "Custom printed corrugated mailer box showing crisp E-flute edges and smooth litho-laminated exterior",
+    "title": "E-Flute vs. B-Flute vs. F-Flute Corrugated Mailer Boxes: Buyer Guide",
+    "seoTitle": "E-Flute vs B-Flute vs F-Flute Mailer Boxes | MTT",
+    "summary": "Compare E-flute (~1.5 mm), B-flute (~3.0 mm), and F-flute (~0.8 mm) corrugated mailer boxes by wall thickness, crush protection, litho print smoothness, and parcel freight volume. MOQ 1,000 pcs/design.",
+    "intro": "Choose E-flute (~1.5 mm) for most DTC cosmetic, candle, and subscription mailers balancing sharp litho print with parcel protection; choose B-flute (~3.0 mm) for heavy glass jars, multi-bottle sets, or high-stacking courier transit; choose F-flute (~0.8 mm) only for lightweight retail kits that need crisp folding-carton edges inside an outer shipper.",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "faq": [
+      [
+        "Is E-flute strong enough to ship glass perfume or candle jars without an outer carton?",
+        "For single lightweight bottles under roughly 800 g with a properly engineered corrugated or EVA insert, E-flute is usually sufficient. For heavy candle jars or multi-bottle glass sets over 2 kg, upgrade to B-flute (or double-wall EB-flute) and verify with a loaded drop test on a physical sample."
+      ],
+      [
+        "Can you apply hot foil stamping or Spot UV on corrugated mailer boxes?",
+        "Yes, when using litho-laminated E-flute or F-flute. The hot foil or Spot UV is applied to the flat 250–300 gsm printed top sheet before mounting onto the corrugated medium, preventing crush distortion across the flute ridges."
+      ],
+      [
+        "What is MTT Packaging's MOQ for custom E-flute or B-flute mailers?",
+        "Our minimum order is 1,000 pieces per design and US$2,000 total product value per order, manufactured in Changzhou, Jiangsu, China with physical white samples available before mass production."
+      ]
+    ],
+    "cta": "Share your product weight, inner dimensions, print artwork, and order quantity (MOQ 1,000 pcs/design, US$2,000/order). Our Changzhou engineering team will recommend the right flute profile and prepare a physical white sample before mass production.",
+    "sections": [
+      [
+        "Compare E-flute, B-flute, and F-flute thickness, crush protection, and print flatness",
+        "<p>Corrugated flute selection decides whether a custom mailer arrives looking like a luxury retail unboxing or a crushed shipping carton. Thicker flutes cushion heavier impacts and resist parcel-belt puncture, but they create more visible flute ribbing (washboarding) under thin outer liners; micro-flutes print flatter and fold sharper, but offer less impact buffer for heavy glass.</p><svg viewBox=\"0 0 720 190\" width=\"100%\" style=\"max-width:720px;margin:18px auto;display:block;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0\" role=\"img\" aria-label=\"Cross-section comparison of B-flute, E-flute, and F-flute corrugated boards\"><text x=\"120\" y=\"30\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">B-Flute (~3.0 mm)</text><rect x=\"35\" y=\"46\" width=\"170\" height=\"8\" fill=\"#cbd5e1\"/><path d=\"M35 84 Q55 54 75 84 T115 84 T155 84 T195 84\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/><rect x=\"35\" y=\"84\" width=\"170\" height=\"8\" fill=\"#cbd5e1\"/><text x=\"120\" y=\"118\" fill=\"#475569\" font-size=\"11\" text-anchor=\"middle\">Heavy glass / 2-6 kg sets</text><text x=\"120\" y=\"136\" fill=\"#64748b\" font-size=\"10.5\" text-anchor=\"middle\">Highest puncture cushion</text><text x=\"360\" y=\"30\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">E-Flute (~1.5 mm)</text><rect x=\"275\" y=\"56\" width=\"170\" height=\"7\" fill=\"#cbd5e1\"/><path d=\"M275 78 Q287 62 299 78 T323 78 T347 78 T371 78 T395 78 T419 78 T443 78\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.5\"/><rect x=\"275\" y=\"78\" width=\"170\" height=\"7\" fill=\"#cbd5e1\"/><text x=\"360\" y=\"118\" fill=\"#0f766e\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">DTC Mailer Default</text><text x=\"360\" y=\"136\" fill=\"#64748b\" font-size=\"10.5\" text-anchor=\"middle\">Balanced print + crush</text><text x=\"600\" y=\"30\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">F-Flute (~0.8 mm)</text><rect x=\"515\" y=\"62\" width=\"170\" height=\"6\" fill=\"#cbd5e1\"/><path d=\"M515 74 Q523 66 531 74 T547 74 T563 74 T579 74 T595 74 T611 74 T627 74 T643 74 T659 74 T675 74\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><rect x=\"515\" y=\"74\" width=\"170\" height=\"6\" fill=\"#cbd5e1\"/><text x=\"600\" y=\"118\" fill=\"#475569\" font-size=\"11\" text-anchor=\"middle\">Lightweight retail kits</text><text x=\"600\" y=\"136\" fill=\"#64748b\" font-size=\"10.5\" text-anchor=\"middle\">Crispest edges &amp; low CBM</text><text x=\"360\" y=\"172\" fill=\"#64748b\" font-size=\"10.5\" text-anchor=\"middle\">MTT Packaging (Changzhou) · Test loaded white dummy sample before mass production (MOQ 1,000 pcs/design)</text></svg><table class=\"comparison-table\"><thead><tr><th>Flute profile</th><th>Approx. thickness</th><th>Target product weight</th><th>Litho print flatness</th><th>Best use case</th></tr></thead><tbody><tr><td><strong>B-Flute</strong></td><td>~2.8–3.2 mm</td><td>2.0–6.0 kg</td><td>Moderate (needs 250–300 gsm litho top sheet to mask ribbing)</td><td>Heavy candle jars, multi-bottle skincare or beverage sets, courier-direct shippers</td></tr><tr><td><strong>E-Flute</strong></td><td>~1.4–1.8 mm</td><td>0.4–2.5 kg</td><td>High (clean offset lamination, foil &amp; spot UV)</td><td>Standard DTC subscription boxes, cosmetic kits, branded e-commerce mailers</td></tr><tr><td><strong>F-Flute</strong></td><td>~0.7–1.0 mm</td><td>&lt;0.6 kg</td><td>Very high (near folding-carton edge crispness)</td><td>Lightweight serum sets, boutique retail tuck boxes, compact gift kits</td></tr></tbody></table>"
+      ],
+      [
+        "Prevent washboarding and dark-ink scuffing on branded mailers",
+        "<p>Direct flexo printing on thin kraft liners highlights corrugated ridges, especially under dark solid flood coats or metallic inks. For retail-grade graphics on <a href=\"/products/custom-corrugated-mailer-box\">custom corrugated mailer boxes</a>, specify litho lamination—a 250–300 gsm CCNB or coated art board top sheet mounted onto E-flute—paired with matte or soft-touch lamination so dark ink resists conveyor-belt rub and flute lines disappear.</p><p>If your brand also uses hot foil stamping or embossing on the outer lid, review our <a href=\"/insights/hot-foil-stamping-vs-cold-foil-packaging-guide\">hot foil vs. cold foil packaging guide</a>: foil is stamped onto the flat top sheet before mounting so the flute medium never crushes under heat and pressure.</p>"
+      ],
+      [
+        "Optimize flat-pack freight volume, MOQ, and loaded sample testing",
+        "<p>Because corrugated mailers ship flat-packed, wall thickness directly controls ocean and air carton CBM. Switching a lightweight 500 g cosmetic kit from B-flute to E-flute or F-flute can reduce flat-packed pallet volume by 30%–45% while improving dust-flap closure crispness. Always verify that flute direction runs vertically along the main stacking walls and test a loaded physical white sample with your real inner divider or tray before cutting mass-production dies.</p><p>At our Changzhou, Jiangsu factory, custom corrugated mailers start at <strong>1,000 pieces per design</strong> and <strong>US$2,000 product value per order</strong>. Compare structural alternatives in our <a href=\"/insights/custom-rigid-box-greyboard-v-groove-guide\">rigid box greyboard and V-groove guide</a> when deciding between flat-pack mailers and pre-assembled gift boxes.</p>"
+      ]
+    ]
   }
 ]

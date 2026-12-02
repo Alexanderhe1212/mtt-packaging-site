@@ -181,3 +181,5 @@ Target Portals (login/CAPTCHA required for Hugo to submit):
 ### 2026-12-01 (20:30 Evening Linkable Engineering Asset)
 - **New Editorial Reference Guide Published**: `https://mttpackaging.com/insights/hot-foil-stamping-vs-cold-foil-packaging-guide` (*Hot Foil Stamping vs. Cold Foil & Metallic Ink on Custom Boxes*, featuring inline SVG brass-die vs. UV-adhesive transfer cross-section diagram, 4-finish comparison table, hairline clearance specs ≥0.25–0.30 mm, and 4-point physical sample QC checklist).
 - **White-Hat Corroboration Note**: Logged as high-authority engineering reference target for future approved print/packaging editorial pitches (no unsolicited outreach sent in automated cron run).
+
+- **2026-12-02 (Morning)**: Published `https://mttpackaging.com/insights/e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide` (with cross-section SVG & flute thickness/crush comparison table) as a linkable technical reference for DTC e-commerce & packaging engineering communities.
