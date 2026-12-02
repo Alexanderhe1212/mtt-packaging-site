@@ -654,12 +654,21 @@ body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
   align-items: center;
   margin: 12px 0 10px;
 }
-.button.button-wa {
+.button-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
   background: #ffffff;
   color: #0f766e;
   border: 1.5px solid #0f766e;
+  transition: background 0.16s ease, color 0.16s ease;
 }
-.button.button-wa:hover {
+.button-wa:hover {
   background: #f0fdfa;
   color: #115e59;
 }
