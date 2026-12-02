@@ -23,3 +23,15 @@ export function relatedProducts(product: PackagingProduct) {
     .sort((a,b)=>Number(b.structure!==product.structure)-Number(a.structure!==product.structure)
       || Number(b.wrap===product.wrap)-Number(a.wrap===product.wrap)).slice(0,3);
 }
+
+// Search-result title for a product page. Stored seoTitle values stay unchanged;
+// over-long titles are shortened by fixed rules (no URL or slug changes):
+// drop the leading "Custom ", then shorten the brand suffix to "| MTT".
+export const PRODUCT_TITLE_LIMIT=60;
+export function productSeoTitle(product: Pick<PackagingProduct,'seoTitle'>) {
+  let title=product.seoTitle.trim();
+  if(title.length>PRODUCT_TITLE_LIMIT)title=title.replace(/^Custom /,'');
+  if(title.length>PRODUCT_TITLE_LIMIT)title=title.replace(/ \| Custom Packaging \| MTT$/,' | MTT');
+  if(title.length>PRODUCT_TITLE_LIMIT)title=title.replace(/ \| MTT Packaging$/,' | MTT');
+  return title;
+}
