@@ -82,5 +82,33 @@
       "https://mttpackaging.com/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide",
       "https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide"
     ]
+  },
+  {
+    "slug": "e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide",
+    "primaryQuery": "packaging color tolerance delta e",
+    "searchEvidence": "Core B2B print QC & repeat-order color-consistency query; zero prior Delta-E guide on site.",
+    "customerDecision": "How to specify realistic ΔE2000 color tolerances across coated, uncoated, and laminated packaging stocks and lock repeat-order color via laminated golden samples.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "reviewEvidence": [
+      "Substrate-specific ΔE2000 target table (coated spot <=2.0, CMYK <=2.5-3.0, uncoated <=3.0-3.5, cross-component D50/D65 visual match)",
+      "Matte/soft-touch BOPP film optical darkening explanation requiring laminated wet-proof approval",
+      "Dual signed golden sample + paper mill grade lock for 1,000+ repeat orders"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.tappi.org/",
+      "https://mttpackaging.com/insights/pms-pantone-color-matching-packaging-print-guide",
+      "https://mttpackaging.com/quality-control"
+    ]
   }
 ]
