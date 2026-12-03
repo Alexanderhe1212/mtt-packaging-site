@@ -20,6 +20,7 @@ export const knowledgeTopics = [
       "best-luxury-perfume-rigid-box-structures-1000-moq-guide",
       "packaging-barcodes-compliance-symbols-print-guide",
       "euro-tote-bags-wholesale-gsm-handle-load-guide",
+      "best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes",
       "foam-inserts-eva-vs-epe-vs-pu-packaging-guide",
       "emboss-vs-deboss-rigid-box-tooling-paper-guide",
       "dieline-artwork-setup-folding-carton-rigid-box",

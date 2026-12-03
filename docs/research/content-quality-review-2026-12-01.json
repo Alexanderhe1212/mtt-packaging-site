@@ -195,5 +195,34 @@
       "https://mttpackaging.com/insights/paper-gsm-vs-board-thickness",
       "https://mttpackaging.com/insights/custom-rigid-box-greyboard-v-groove-guide"
     ]
+  },
+  {
+    "slug": "best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes",
+    "primaryQuery": "eco friendly alternatives to eva foam inserts rigid boxes",
+    "searchEvidence": "High-intent commercial alternatives query for luxury rigid box brands replacing plastic EVA foam with curbside-recyclable paper or plant-fiber inserts; distinct from 1-on-1 EVA vs. paperboard comparison and plastic foam comparison.",
+    "customerDecision": "How to choose among 5 plastic-free insert alternatives (wet-press molded pulp, folded paperboard, corrugated E/F-flute, honeycomb paperboard, paper-wrapped greyboard) by tooling cost, product weight, scuff risk, and recyclability at 1,000 pieces.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "reviewEvidence": [
+      "4-panel inline SVG cross-section comparing wet-press molded pulp, folded paperboard tray, E/F-flute corrugated cradle, and layered honeycomb paperboard pad",
+      "5-alternative comparison table covering curbside recyclability, 1,000-piece tooling cost, luxury surface feel, and product weight fit plus explicit EPE plastic clarification",
+      "3 real-world paper-insert failure modes (label scuffing, heavy glass deck buckling, missing finger notches) and 4-step physical sample verification checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.tappi.org/",
+      "https://ista.org/test_procedures.php",
+      "https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide",
+      "https://mttpackaging.com/insights/eva-vs-paperboard-inserts"
+    ]
   }
 ]
