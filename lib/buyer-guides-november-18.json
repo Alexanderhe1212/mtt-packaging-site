@@ -532,13 +532,13 @@
     "slug": "nail-wrap-carton-window-registration",
     "number": "117",
     "title": "How to Keep the Right Nail Wrap Visible Through a Carton Window",
-    "seoTitle": "Nail Wrap Carton Window Registration | MTT",
+    "seoTitle": "Nail Wrap Carton Window: Registration and Pocket Fit | MTT",
     "angle": "Cosmetic packaging procurement",
-    "intro": "Before you approve the window die, move the smallest artwork motif to both limits of the carrier pocket. The window has to show the intended design even when the sheet shifts. Record the aperture, sheet position and pocket stops separately so a later artwork change does not quietly undo the fit.",
-    "summary": "Before you approve the window die, move the smallest artwork motif to both limits of the carrier pocket.",
+    "intro": "A nail wrap carton window has to show the intended motif even when the sheet shifts inside its pocket. Before you approve the window die, move the smallest motif to both limits of the carrier pocket and trace what stays visible. Record the aperture, sheet position and pocket stops separately, so a later artwork change does not quietly undo the fit. Decide on an open or film-covered window after that check.",
+    "summary": "Keep the right nail wrap motif in the carton window: trace the movement envelope, size the window and pocket stops, and decide on film.",
     "image": "/products/mtt-c0132-2.webp",
     "imageAlt": "Illustrative nail wrap envelope carton window",
-    "dateModified": "2026-11-27",
+    "dateModified": "2026-12-03",
     "datePublished": "2026-11-20",
     "sections": [
       [
@@ -550,29 +550,37 @@
         "<p>With the sample closed, push the carrier gently left, right, up and down. Trace the visible area at each extreme on a spare sheet. The overlap is the dependable display area for that sample. If the desired motif falls outside it, try a folded stop before enlarging the cutout. A larger window also leaves less board at its corners.</p>"
       ],
       [
+        "Worked example: dependable window area",
+        "<p>All dimensions are illustrative.</p><ul><li>The pocket is 4 mm wider than the sheet, so the sheet can shift 2 mm either way.</li><li>Window width 40 mm: the area that stays visible at both extremes is 40 − 2 × 2 = 36 mm.</li><li>A 30 mm motif fits inside 36 mm with 3 mm to spare on each side, if it is printed centred on the sheet.</li><li>Add a folded stop that cuts the shift to 1 mm and the dependable width becomes 38 mm, without changing the window die.</li></ul>"
+      ],
+      [
+        "Choose the window and pocket build",
+        "<table class=\"comparison-table\"><thead><tr><th>Option</th><th>What it controls</th><th>Trade-off</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Open window, loose pocket</td><td>Nothing beyond the pocket walls</td><td>Lowest cost; motif drifts</td><td>Small motifs near the window edge</td></tr><tr><td>Open window, folded stop</td><td>Sheet position along one axis</td><td>Extra fold in the blank</td><td>When the stop would cover artwork</td></tr><tr><td>Film-patched window</td><td>Dust and handling at the aperture</td><td>Glare, adhesive edge, a separate plastic part</td><td>Paper-only briefs</td></tr></tbody></table><p class=\"table-source\">Sources: MTT checks for window tuck cartons (window border strength, film attachment, product clearance, tuck retention). MTT folding cartons typically use 300–400 gsm SBS ivory card or kraft board.</p>"
+      ],
+      [
         "Separate visibility from product protection",
-        "<p>An open aperture exposes the primary pack to handling. Review whether the actual wrap already arrives sealed. If the brand requests a window patch, ask for a patched sample and check glare, adhesive visibility and sheet insertion. Keep the primary seal intact throughout the review.</p>"
+        "<p>An open aperture exposes the primary pack to handling. Review whether the actual wrap already arrives sealed. If the brand requests a window patch, ask for a patched sample and check glare, adhesive visibility and sheet insertion. Keep the primary seal intact throughout the review. In the EU, a film patch is a separate plastic component that belongs in the packaging record under the <a href=\"https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en\" target=\"_blank\" rel=\"noopener noreferrer\">PPWR</a>, alongside the board. Printed faces around the window can also rub in transit; <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> is a lab practice for comparing abrasion resistance of printed folding cartons, and <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general parcel simulation for the packed unit.</p>"
       ],
       [
         "Give the converter two controlled files",
-        "<p>Send the carrier print file and carton dieline at the same scale, identify the front face and loading direction, and photograph both travel limits. Ask for separate prices for one common die and any shade-specific changes. Approve the loaded unit under the lighting used for shelf review.</p><p>Review the <a href=\"/products/window-envelope-carton-nail-wrap-sheets\">windowed nail wrap envelope</a> alongside your actual components. See the <a href=\"/industries/cosmetics-skincare-packaging\">cosmetic packaging specification guide</a> for the dimensions and artwork needed for a quotation.</p>"
-      ],
-      [
-        "Control pocket movement and film curl together",
-        "<p>Windowed cartons fail in two ways: the inner nail-wrap sheet slides past the aperture, or the glued PET patch pulls the carton face into a slight bow. Specify a 350 gsm SBS or FBB board with grain running parallel to the longest window edge, and add an internal thumb-stop or folded side-tab inside the sleeve so the sheet cannot drift more than 1.5 mm.</p><p>For related structural checks, review our <a href=\"/packaging/folding-cartons\">window cutout and film sizing guide</a> and <a href=\"/packaging/folding-cartons\">custom folding cartons</a>.</p>"
+        "<p>Send the carrier print file and carton dieline at the same scale, identify the front face and loading direction, and photograph both travel limits. Ask for separate prices for one common die and any shade-specific changes. Approve the loaded unit under the lighting used for shelf review.</p><p>Review the <a href=\"/products/window-envelope-carton-nail-wrap-sheets\">windowed nail wrap envelope</a> alongside your actual components, the <a href=\"/insights/die-cut-packaging-steel-rule-tolerances-guide\">die-cut tolerance guide</a> and <a href=\"/packaging/folding-cartons\">custom folding cartons</a>.</p>"
       ]
     ],
     "faq": [
       [
-        "What registration tolerance should we allow for a folding carton die-cut window?",
-        "Standard die-cutting and window patching typically hold ±1.0 mm to ±1.5 mm registration relative to printed graphics. Keep critical nail-wrap motifs or brand logos at least 3 mm inside the window aperture edge so normal press and die-cut drift never clips the design."
+        "How do I stop the wrong nail wrap showing in the window?",
+        "Trace how far the sheet can move in its pocket, then keep the motif inside the area that stays visible at both extremes. A folded stop is usually cheaper than a bigger window."
       ],
       [
-        "What PET window film thickness works best for flat beauty cartons?",
-        "For small-to-medium beauty cartons, 0.15 mm to 0.20 mm clear PET film glued 8–10 mm beyond the aperture perimeter provides crisp transparency without bowing the 300–350 gsm folding carton face."
+        "Should a nail wrap carton window have film?",
+        "Only if the sheet needs protection at the aperture or the brand wants a closed face. Film adds glare, an adhesive edge and a separate plastic component, so check a patched sample before deciding."
+      ],
+      [
+        "Can one window die serve several nail wrap designs?",
+        "Yes, if every design places its key motif inside the dependable window area. Check the busiest and sparsest designs in the same carton before approving one common die."
       ]
     ],
-    "cta": "Send the sheet, pouch and smallest motif artwork for a window and pocket review. Minimum order: 1,000 pieces per design."
+    "cta": "Send the sheet, pouch and smallest motif artwork for a window and pocket review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees."
   },
   {
     "slug": "paired-airless-pumps-carton-variant-fit",
@@ -627,19 +635,27 @@
   {
     "slug": "skincare-gift-kit-filled-weight-quote",
     "number": "119",
-    "title": "Quoting a Skincare Kit When Only Empty Containers Are Available",
-    "seoTitle": "Skincare Gift Kit Quote: Filled Weight | MTT",
+    "title": "Skincare Gift Kit Quote: Pricing When Only Empty Containers Exist",
+    "seoTitle": "Skincare Gift Kit Quote: Before Filled Samples Exist | MTT",
     "angle": "Cosmetic packaging procurement",
-    "intro": "An empty jar can establish an outline, but it cannot show how far a loaded insert will deflect. Ask for a provisional quotation using documented dimensions and an explicit mass assumption. Reserve structural approval until the supplier can review the filled retail units in the proposed presentation and shipping packs.",
-    "summary": "An empty jar can establish an outline, but it cannot show how far a loaded insert will deflect.",
+    "intro": "A skincare gift kit quote can start before filled units exist, as long as the quote separates geometry from loading. An empty jar fixes the outline, but it cannot show how far a loaded insert will deflect. Ask for a provisional quotation using documented dimensions and an explicit mass assumption for each SKU. Reserve structural approval until the supplier can review the filled retail units in the presentation and shipping packs.",
+    "summary": "Get a skincare gift kit quote before filled units exist: separate geometry from mass, state weight assumptions and reserve structural approval.",
     "image": "/products/mtt-c0133-1.webp",
     "imageAlt": "Concept gift carton loaded with two capped bottles",
-    "dateModified": "2026-11-27",
+    "dateModified": "2026-12-03",
     "datePublished": "2026-11-20",
     "sections": [
       [
         "Keep geometry and loading on separate lines",
         "<p>Use the empty container to locate the body, cap and decoration. List the expected gross mass of each filled, closed SKU separately. A nominal volume is insufficient to calculate gross mass without the fill density and the container mass. A buyer with finished stock can weigh one complete unit and identify exactly which revision was weighed.</p>"
+      ],
+      [
+        "What an empty container can and cannot settle",
+        "<table class=\"comparison-table\"><thead><tr><th>Quote item</th><th>Settled by empty containers?</th><th>Needs filled units?</th><th>How to write it on the quote</th></tr></thead><tbody><tr><td>Outer box size</td><td>Yes, if container drawings are final</td><td>No</td><td>Firm, subject to sample</td></tr><tr><td>Cavity outline and finger access</td><td>Yes</td><td>Check on sample</td><td>Firm geometry, fit to be approved</td></tr><tr><td>Insert deflection and base support</td><td>No</td><td>Yes</td><td>Provisional; reinforcement marked as an option</td></tr><tr><td>Closure pressure on pumps and caps</td><td>Partly</td><td>Yes</td><td>Provisional until loaded sample</td></tr><tr><td>Carton gross weight and freight</td><td>No</td><td>Yes, or a stated mass assumption</td><td>Estimate with the assumption written next to it</td></tr></tbody></table><p class=\"table-source\">Sources: MTT practice (internal, external and product envelope confirmed separately; physical sample before production). Retesting triggers follow <a href=\"https://ista.org/docs/2020_ISTA_Guidelines.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA’s guidelines</a>, which treat product, package or process changes as reasons to consider a new test.</p>"
+      ],
+      [
+        "Worked example: write the mass assumption down",
+        "<p>All values are illustrative, including the fill density of 1.0 g/ml.</p><ul><li>Cream jar: 120 g glass + 50 ml × 1.0 g/ml = 170 g.</li><li>Serum bottle: 80 g glass + 30 ml × 1.0 g/ml = 110 g.</li><li>Eye gel: 45 g + 15 ml × 1.0 g/ml = 60 g.</li><li>Contents = 170 + 110 + 60 = 340 g. With an assumed 180 g box and insert, one kit is about 520 g.</li><li>If plastic dummies weigh 90 g in total, they understate the contents by 250 g, so an insert approved on dummies has not seen the real load.</li></ul><p>Courier and air rates bill the greater of actual and volumetric weight (<a href=\"https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions\" target=\"_blank\" rel=\"noopener noreferrer\">DHL explains the 5,000 divisor</a>), so the weight assumption also decides which side of that comparison the order lands on.</p>"
       ],
       [
         "Use a surrogate for a limited question",
@@ -651,24 +667,24 @@
       ],
       [
         "Define the release point",
-        "<p>Before ordering, record the actual loaded weight, photos of the closed kit and the approved insert revision. If the loaded jar visibly depresses its platform, change the load path and repeat the check with the adjacent bottles installed. Record shipping-pack approval separately from presentation approval.</p><p>Review the <a href=\"/products/twin-airless-pump-carton-paperboard-cradle\">two-pump folding carton</a> alongside your actual components. See the <a href=\"/industries/cosmetics-skincare-packaging\">cosmetic packaging specification guide</a> for the dimensions and artwork needed for a quotation.</p>"
-      ],
-      [
-        "Specify mass assumptions in your RFQ",
-        "<p>When only empty jars or 3D-printed mockups are ready, list the target net fill volume (for example, 50 ml cream + 30 ml serum + 15 ml eye gel) alongside the container material (heavy-wall flint glass vs. acrylic vs. aluminum). A heavy-wall glass set can weigh 3× as much as empty plastic dummies, changing both the required <a href=\"/insights/packaging-material-selection\">greyboard thickness</a> and the outer master carton flute grade.</p><p>Use our <a href=\"/tools/box-size-calculator\">box size calculator</a> to estimate preliminary outer dimensions and palletization, then schedule a physical sample review once filled units are available.</p>"
+        "<p>Before ordering, record the actual loaded weight, photos of the closed kit and the approved insert revision. If the loaded jar visibly depresses its platform, change the load path and repeat the check with the adjacent bottles installed. Record shipping-pack approval separately from presentation approval. For parcel routes, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is one general simulation a lab can run on the finished pack.</p><p>Review the <a href=\"/products/twin-airless-pump-carton-paperboard-cradle\">two-pump folding carton</a> alongside your actual components, compare <a href=\"/insights/skincare-jar-serum-gift-box-insert-fit\">jar and serum insert fit</a>, and see the <a href=\"/industries/cosmetics-skincare-packaging\">cosmetic packaging specification guide</a> for the dimensions and artwork needed for a quotation.</p>"
       ]
     ],
     "faq": [
       [
-        "How much does filled product weight change a rigid box quote?",
-        "A kit jumping from 300 g to over 1.2 kg filled weight often requires upgrading greyboard from 1,000 gsm (1.5 mm) to 1,200–1,400 gsm (2.0–2.2 mm), reinforcing drawer pulls, or switching a paperboard insert to E-flute or high-density EVA. That board and insert upgrade directly affects unit cost and carton gross weight."
+        "Can we get a skincare gift kit quote with only empty jars?",
+        "Yes, as a provisional quote. Send the container drawings, the target fill volumes and an assumed filled weight per SKU. Items that depend on load, such as base reinforcement, should be marked provisional until filled units are checked."
       ],
       [
-        "Can we lock the outer box dimensions before the final filled bottles arrive?",
-        "You can lock preliminary outer dimensions for freight estimates if the bottle CAD or empty shell is final, but never release mass-production tooling until a filled set is drop-tested in the structural sample to verify insert deflection."
+        "Can we lock the outer box size before filled bottles arrive?",
+        "You can fix preliminary outer dimensions for freight estimates once container drawings are final. Hold production approval until a loaded sample confirms insert support, closure clearance and removal."
+      ],
+      [
+        "Why does filled weight change the packaging quote?",
+        "Weight decides how much the insert base deflects, whether a second support level is needed and what the master cartons weigh. It can also move freight billing from volumetric to actual weight."
       ]
     ],
-    "cta": "Share the provisional weights and component drawings so we can identify what remains open in your quotation. Minimum order: 1,000 pieces per design."
+    "cta": "Share the provisional weights and container drawings so we can identify what remains open in your quotation. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees."
   },
   {
     "slug": "shade-assortment-envelope-carton-packing",
@@ -724,18 +740,22 @@
     "slug": "skincare-insert-label-scuff-sample",
     "number": "121",
     "title": "How to Locate Label Scuffing in a Skincare Gift Kit Sample",
-    "seoTitle": "How to Locate Label Scuffing in a Skincare Gift Kit Sample | MTT",
+    "seoTitle": "Label Scuffing in Skincare Gift Kits: Find the Cause | MTT",
     "angle": "Cosmetic packaging procurement",
-    "intro": "When a decorated bottle picks up a mark, identify the first operation that produces it. Loading, closing, carrying and removal can each create contact at a different point. Compare photographs after each operation before changing the finish or widening every cavity in the insert.",
-    "summary": "When a decorated bottle picks up a mark, identify the first operation that produces it.",
+    "intro": "When a decorated bottle picks up a mark, find the first operation that produces it before changing anything. Label scuffing can start at loading, lid closing, carrying or removal, and each points to a different part of the insert. Photograph the bottle after each step on a fresh sample. Then compare a geometry fix with a material or coating fix, because widening every cavity can loosen retention and create a new rub.",
+    "summary": "Find where label scuffing starts in a skincare gift kit: test one operation at a time, compare insert fixes and agree what counts as a defect.",
     "image": "/products/mtt-c0133-0.webp",
     "imageAlt": "Closed teal cosmetic carton concept",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-03",
     "datePublished": "2026-11-20",
     "sections": [
       [
         "Mark the contact map",
-        "<p>Use a sacrificial decorated sample and photograph the clean bottle under fixed light. Note label edges, raised foil and seams relative to the cradle. Load it once and remove it along the intended grip path. Check both the bottle and the corresponding paper edge for residue.</p>"
+        "<p>Use a sacrificial decorated sample and photograph the clean bottle under fixed light. Note label edges, raised foil and seams relative to the cradle. Load it once and remove it along the intended grip path. Check both the bottle and the corresponding paper edge for residue. <a href=\"/insights/luxury-gift-box-sample-approval-witness-marks\">Witness marks</a> help locate where contact actually happens.</p>"
+      ],
+      [
+        "Read the mark by when it appears",
+        "<table class=\"comparison-table\"><thead><tr><th>Mark appears after</th><th>Likely contact point</th><th>First thing to change</th><th>What it costs</th></tr></thead><tbody><tr><td>Loading</td><td>Lead-in edge of the cavity</td><td>Chamfer or soften the entry edge</td><td>Insert die revision</td></tr><tr><td>Lid closing</td><td>Lid or card pressing on the shoulder</td><td>Headroom or card position</td><td>Box depth or card change</td></tr><tr><td>Carrying the closed kit</td><td>Side walls, from movement</td><td>Retention at base and shoulder</td><td>Insert geometry revision</td></tr><tr><td>Removal</td><td>Grip path past a neighbour</td><td>Finger access and removal direction</td><td>Layout change</td></tr></tbody></table><p class=\"table-source\">Sources: MTT inspection practice (witness marks locate rubbing or binding; insert fit approved separately from decoration).</p>"
       ],
       [
         "Change one movement at a time",
@@ -743,27 +763,31 @@
       ],
       [
         "Compare two fixes with different costs",
-        "<p>Changing the loading angle or moving a support below a decorated band may preserve the existing surface material. A softer contact layer may protect a sensitive label but adds thickness that can tighten the pocket. Check the narrowest opening and repeat removal before approving the revised lining.</p>"
+        "<p>Changing the loading angle or moving a support below a decorated band may preserve the existing surface material. A softer contact layer may protect a sensitive label but adds thickness that can tighten the pocket. Inserts in MTT’s range include folded paperboard cradles, die-cut EVA (38–45 kg/m³) and molded pulp, and each touches the bottle differently. A cradle that contacts the bottle only at the shoulder and base can keep the label band clear. Check the narrowest opening and repeat removal before approving the revised lining.</p><p>If the label itself is the weak point, ask the label printer about a scuff-resistant varnish. <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> covers abrasion resistance of printed labels, folding cartons and inserts on a Sutherland rub tester, so two label finishes can be compared on numbers rather than by eye.</p>"
       ],
       [
         "Agree what counts as a defect",
-        "<p>Record lighting, viewing angle, reference photographs and the specific visible face that matters. Give the packer a photo of the approved loading orientation. If parcel transport is part of the brief, send the complete shipper for an agreed assessment; a clean hand-loaded presentation sample answers only the handling question.</p><p>Review the <a href=\"/products/twin-airless-pump-carton-paperboard-cradle\">two-pump folding carton</a> alongside your actual components. See the <a href=\"/industries/cosmetics-skincare-packaging\">cosmetic packaging specification guide</a> for the dimensions and artwork needed for a quotation.</p>"
+        "<p>Record lighting, viewing angle, reference photographs and the specific visible face that matters. Give the packer a photo of the approved loading orientation. If parcel transport is part of the brief, send the complete shipper for an agreed assessment; <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is one general parcel simulation and <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> another test sequence. A clean hand-loaded presentation sample answers only the handling question.</p>"
       ],
       [
-        "Compare insert materials by surface friction and cost",
-        "<p>Raw 38–45 kg/m³ EVA foam has a relatively grippy cut edge that can rub soft-touch labels when bottles shift 1–2 mm under vibration. Velvet-flocked EVA adds a soft pile barrier at moderate tooling cost, while molded pulp or 350 gsm SBS paperboard cradles contact the bottle only at designated shoulder and base ribs—keeping the decorated label band completely suspended.</p><p>If you must keep a flat paperboard tray, specify an aqueous matte or scuff-resistant varnish on the bottle label itself, or orient the bottle so the seam faces away from the tightest die-cut wall. Compare insert trade-offs in our <a href=\"/insights/eva-vs-paperboard-inserts\">EVA vs. paperboard inserts guide</a> or explore <a href=\"/industries/cosmetics-skincare-packaging\">custom skincare packaging</a>.</p>"
+        "Scuff investigation checklist",
+        "<ul><li>☐ Fresh decorated sample for each operation tested.</li><li>☐ Photos under the same light before and after each step.</li><li>☐ Filled retail units used, not empty containers.</li><li>☐ Only one change made between rounds.</li><li>☐ Defect definition agreed: face, lighting, viewing distance.</li></ul><p>Review the <a href=\"/products/twin-airless-pump-carton-paperboard-cradle\">two-pump folding carton</a> alongside your components, the <a href=\"/insights/perfume-travel-spray-label-scuff-insert-review\">travel spray label scuff review</a> and <a href=\"/packaging/custom-skincare-gift-set-boxes\">custom skincare gift set boxes</a>.</p>"
       ]
     ],
     "faq": [
       [
-        "Why does a skincare bottle label scuff even when the foam cavity feels snug?",
-        "A snug cavity prevents rattling, but high-friction contact against raw die-cut EVA or uncoated paperboard edges during transit vibration can burnish matte varnish or metallic ink. Adding a 0.5 mm clearance around the label zone or switching to velvet-flocked EVA or soft-touch laminated paperboard reduces abrasion."
+        "Why does a skincare bottle label scuff when the cavity feels snug?",
+        "A snug cavity stops rattling, but the label can still rub against a cut edge or a neighbouring item during loading, closing or transit vibration. Find the operation that creates the mark before changing the fit."
       ],
       [
-        "Should we test label scuffing with empty or filled skincare bottles?",
-        "Always test with filled retail units. Empty bottles lack the inertial mass (often 120 g to 350 g per glass dropper or serum jar) that drives micro-movement against the insert wall during courier drops and pallet vibration."
+        "Should label scuffing be tested with empty or filled bottles?",
+        "Filled retail units. Empty containers are lighter and move differently, so they can hide the rub that appears with real weight."
+      ],
+      [
+        "Is a softer insert always the fix for label scuffing?",
+        "No. A soft layer protects the label but adds thickness and can tighten the pocket. Moving the contact away from the label band, or a more rub-resistant label finish, can be cheaper."
       ]
     ],
-    "cta": "Share reference photos, a decorated sample and the proposed loading sequence for a contact review. Minimum order: 1,000 pieces per design."
+    "cta": "Share reference photos, a decorated sample and the proposed loading sequence for a contact review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees."
   }
 ]

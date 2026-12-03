@@ -2,35 +2,52 @@
   "custom-packaging-cost-guide": {
     "angle": "Budget",
     "title": "Custom Packaging Costs: How to Compare a Box Quotation",
-    "summary": "Compare box quotations by materials, inserts, tooling, quantity and delivery scope. Identify missing charges before choosing a packaging supplier.",
-    "intro": "Compare packaging quotations on the same specification and delivery scope before comparing unit prices. Separate recurring box and insert costs from tooling, samples and freight. Quantity can spread setup charges, but extra stock still costs money. The useful decision is which specification changes reduce the total approved order cost while retaining fit and the presentation features your buyers notice.",
-    "dateModified": "2026-09-15",
-    "faq": [],
+    "summary": "Compare custom packaging costs line by line: box, insert, tooling, samples and freight, with a worked setup-cost and chargeable-weight example.",
+    "intro": "Custom packaging costs only compare fairly when two quotations price the same specification, quantity and delivery term. Split each quote into recurring unit cost, one-off tooling, samples and freight before you look at the unit price. Setup charges fall per box as quantity rises, but extra stock still has to be paid for and stored. Freight can move the total more than a paper change, because light rigid boxes are often billed on volume.",
+    "dateModified": "2026-12-03",
+    "faq": [
+      [
+        "Why is a custom packaging quote higher than a price I found online?",
+        "Online prices usually cover a stock size, one finish and no insert, tooling or freight. A custom quote prices your size, your paper and finish, the cutting die and the delivery term, so compare it line by line rather than by the headline unit price."
+      ],
+      [
+        "Does the MTT minimum order value include freight or samples?",
+        "No. MTT asks for at least 1,000 pieces per design and US$2,000 product value per order. Freight, sample charges and other fees are excluded from that value, and both conditions apply together."
+      ],
+      [
+        "How do I compare two quotes with different delivery terms?",
+        "Ask both suppliers to quote the same Incoterm at the same named place, for example FOB Shanghai, and to show the carton plan. Then add the freight you will pay beyond that point before comparing totals."
+      ]
+    ],
     "sections": [
       [
         "First check what the price includes",
-        "A box-only price cannot be compared with a gift set that includes an insert, bag and printed card. Create one line for each component, then record material, size, quantity and finishing. Keep tooling, sampling, packing and delivery charges separate. If a supplier quotes an alternative paper, identify it explicitly; “equivalent quality” is not enough to compare appearance or performance."
+        "<p>A box-only price cannot be compared with a gift set that includes an insert, bag and printed card. Create one line for each component, then record material, size, quantity and finishing. Keep tooling, sampling, packing and delivery charges separate. If a supplier quotes an alternative paper, identify it explicitly; “equivalent quality” is not enough to compare appearance or performance.</p><p>MTT itemises pricing, tooling and freight separately after the specification review, and lists one-off charges such as the cutting die, deboss plate or UV plate apart from the unit price. Ask every supplier for the same split, otherwise a low unit price can simply mean the tooling moved to another line.</p>"
       ],
       [
-        "Use a cost model that exposes assumptions",
-        "<p><strong>Order cost = quantity × recurring unit cost + setup/tooling + sampling + packing + delivery costs within the agreed scope.</strong></p><p>For illustration only, a setup charge of 300 currency units contributes 0.30 per box at 1,000 boxes and 0.15 at 2,000. This calculation says nothing about the actual box price, freight or whether the additional stock is useful. Ask for comparable quotations at quantities you can use.</p>"
+        "Compare two quotations line by line",
+        "<table class=\"comparison-table\"><thead><tr><th>Cost line</th><th>What it scales with</th><th>What to ask for</th><th>Typical gap between two quotes</th></tr></thead><tbody><tr><td>Box shell (board and wrap)</td><td>Quantity, sheet area, structure</td><td>Board and wrapping paper named separately</td><td>“Equivalent paper” with no grade or supplier reference</td></tr><tr><td>Insert</td><td>Quantity, material, cavity count</td><td>Material, construction and how it is fixed</td><td>One quote includes the insert, the other prices it later</td></tr><tr><td>Tooling (die, deboss plate, UV plate)</td><td>Once per design</td><td>Each tool listed with its own price</td><td>Tooling folded into the unit price at one quantity</td></tr><tr><td>Samples</td><td>Number of sampling rounds</td><td>What each sample is meant to prove</td><td>A white dummy priced against a printed sample</td></tr><tr><td>Freight</td><td>Carton volume or gross weight</td><td>Named Incoterm and place, for example FOB Shanghai</td><td>“FOB” with no port, or air against sea</td></tr></tbody></table><p class=\"table-source\">Sources: MTT quotation practice (unit price, tooling and freight itemised separately). Delivery terms follow the <a href=\"https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/\" target=\"_blank\" rel=\"noopener noreferrer\">ICC Incoterms® 2020 rules</a>, so a quote should name both the rule and the place.</p>"
+      ],
+      [
+        "Worked example: setup cost and chargeable weight",
+        "<p>All inputs in this example are illustrative except the carton plan, which comes from an MTT freight estimate for 1,000 rigid boxes of 240 × 170 × 35 mm.</p><ul><li>Setup: a one-off charge of 300 currency units adds 300 ÷ 1,000 = 0.30 per box at 1,000 pieces and 300 ÷ 2,000 = 0.15 per box at 2,000 pieces. The second 1,000 boxes still cost their full recurring price.</li><li>Gross weight: 40 boxes per carton gives 25 cartons of 500 × 360 × 380 mm at 12.5 kg each, so 25 × 12.5 = 312.5 kg.</li><li>Volumetric weight: <a href=\"https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions\" target=\"_blank\" rel=\"noopener noreferrer\">DHL divides length × width × height in centimetres by 5,000</a>, so one carton is 50 × 36 × 38 ÷ 5,000 = 13.68 kg and 25 cartons are 342 kg.</li><li>Result: the courier bills on volume (342 kg, not 312.5 kg). Per box, that is 0.342 kg chargeable against 0.3125 kg actual.</li></ul><p>Carriers in the US use the same idea in inches: <a href=\"https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight.page\" target=\"_blank\" rel=\"noopener noreferrer\">UPS divides cubic inches by 139 for daily rates and 166 for retail rates</a>, and <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\" target=\"_blank\" rel=\"noopener noreferrer\">FedEx uses 139</a>. Run the calculation on both quotes with their own carton plans before comparing delivered prices.</p>"
       ],
       [
         "What changes the recurring cost?",
-        "Board and wrap area, insert construction, finishing coverage and assembly steps all matter. A multi-part cabinet may require more handling than a simple lid-and-base box. Digital, offset and other printing routes have different setup economics; it is inaccurate to assume every additional colour requires a separate production pass. Ask the supplier to identify the proposed route before trading colours against price."
+        "<p>Board and wrap area, insert construction, finishing coverage and assembly steps all matter. Foil is priced by area because the stamping die has to cover the whole foiled region. In one 1,000-piece rigid box quote, moving from a foiled logo to all-over foil raised the unit price roughly six times. A collapsible box adds production steps, so it costs more at the factory even when it saves freight volume.</p><p>Digital, offset and other printing routes have different setup economics. Ask the supplier to name the proposed route before trading colours against price.</p>"
       ],
       [
         "Compare alternatives without losing control",
-        "Change one major variable at a time: the same box with a different wrap, or the same wrap with a simpler finish. Retain the product fit and shipping requirements. If the option changes structure, include pack-out labour and export carton dimensions. Use the <a href=\"/insights/reduce-custom-packaging-costs\">cost-reduction decision guide</a> once the baseline quotation is complete."
+        "<p>Change one major variable at a time: the same box with a different wrap, or the same wrap with a simpler finish. Retain the product fit and shipping requirements. If the option changes structure, include pack-out labour and export carton dimensions. The <a href=\"/insights/skincare-gift-box-1000-units-flat-vs-assembled\">flat-packed vs assembled 1,000-unit comparison</a> shows how carton volume changes with structure. Use the <a href=\"/insights/reduce-custom-packaging-costs\">cost-reduction decision guide</a> once the baseline quotation is complete.</p>"
       ],
       [
-        "Questions to resolve before accepting",
-        "<ul><li>Are inserts, bags and accessories included?</li><li>Which tools are new, reusable or separately charged?</li><li>Which paper and finish references will be sampled?</li><li>What are the delivery term, destination and packing assumptions?</li><li>What changes would trigger a revised price?</li></ul>Do not use an indicative web price as an approved project budget."
+        "Quotation checklist before you accept",
+        "<ul><li>☐ Inserts, bags and accessories are either included or priced on their own lines.</li><li>☐ Each tool is listed as new, reusable or separately charged.</li><li>☐ Paper, board and finish references are named for the sample.</li><li>☐ The Incoterm names a place, and the carton plan (pieces per carton, carton size, gross weight) is stated.</li><li>☐ The quote says which changes would trigger a revised price.</li></ul><p>Do not use an indicative web price as an approved project budget. For the structure decision itself, compare the <a href=\"/insights/rigid-box-vs-folding-carton\">rigid box, folding carton and corrugated options</a> or review <a href=\"/packaging/custom-rigid-boxes\">custom rigid box structures</a>.</p>"
       ]
     ],
-    "cta": "Send both quotations, the box and insert specification, quantities and delivery terms. MTT can identify scope differences and the items that need a comparable price.",
+    "cta": "Send both quotations, the box and insert specification, quantities and the delivery port or address. MTT can mark the scope differences and the lines that still need a comparable price. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
     "append": false,
-    "seoTitle": "Custom Packaging Costs: How to Compare a Box Quotation | MTT"
+    "seoTitle": "Custom Packaging Costs: Compare Box Quotes | MTT"
   },
   "packaging-material-selection": {
     "angle": "Materials",
@@ -230,68 +247,110 @@
   },
   "packaging-inserts-for-handmade-glass-products": {
     "angle": "Design Analysis",
-    "seoTitle": "Handmade Glass Packaging Inserts: Managing Size Variation | MTT",
+    "seoTitle": "Handmade Glass Packaging Inserts: Size Variation | MTT",
     "title": "Handmade Glass Packaging Inserts: Managing Size Variation",
-    "summary": "Design inserts for variable handmade glass using measured ranges, safe contact zones, removal access and representative sample checks.",
-    "intro": "For handmade glass, design the insert around measured variation rather than one nominal size. Identify safe support areas, leave fragile features clear and evaluate several representative pieces. A tighter cavity can create pressure instead of protection. Choose the material and support geometry together, then assess the complete presentation box and shipping pack with the actual products.",
-    "dateModified": "2026-09-15",
+    "summary": "Size handmade glass packaging inserts from a measured range of pieces, choose a support type that tolerates variation and test the packed unit.",
+    "intro": "Handmade glass packaging inserts should be sized from a measured range of pieces, not one nominal sample. Identify safe support areas, keep thin rims and handles out of the load path and test the smallest and largest pieces in the same cavity. A tighter cavity can create pressure instead of protection. Choose the insert material and support geometry together, then assess the complete presentation box and shipping pack with real products.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "One measurement is not a fit envelope",
-        "Measure more than one piece of each model, including the widest body, base, rim and any handle. Record which features vary together. A maximum width paired with an unrelated maximum height is useful as an envelope, but actual samples are still needed to understand the shape. Do not infer this range from product photographs."
+        "<p>Measure more than one piece of each model, including the widest body, base, rim and any handle. Record which features vary together. A maximum width paired with an unrelated maximum height is useful as an envelope, but actual samples are still needed to understand the shape. Do not infer this range from product photographs. A precisely fitted insert needs the physical product, or exact dimensions taken from it.</p>"
+      ],
+      [
+        "Worked example: five pieces, one cavity",
+        "<p>The measurements below are illustrative. Suppose five pieces of one vase model measure 91.2, 92.0, 93.5, 94.8 and 95.6 mm across the widest body.</p><ul><li>Spread: 95.6 − 91.2 = 4.4 mm between the smallest and largest piece.</li><li>A rigid cavity sized for the largest piece plus 1.0 mm per side is 95.6 + 2.0 = 97.6 mm wide.</li><li>The smallest piece then has 97.6 − 91.2 = 6.4 mm of side play, or 3.2 mm per side if centred.</li><li>Choice: either accept that play and add a flexible side tab, or sort pieces into two size bands with two insert revisions.</li></ul><p>The arithmetic shows why a cavity that feels perfect on one sample can rattle on the next. Sorting into bands adds a packing step and a second insert version, so price both routes.</p>"
+      ],
+      [
+        "Compare insert types for variable glass",
+        "<table class=\"comparison-table\"><thead><tr><th>Insert type</th><th>How it handles size variation</th><th>Tooling and cost driver</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Folded paperboard cradle</td><td>Flexible tabs can take up some variation</td><td>Cutting die; low per-piece cost</td><td>Heavy pieces that need cushioning under impact</td></tr><tr><td>Die-cut EVA foam (38–45 kg/m³)</td><td>Fixed cavity; variation becomes play or pressure</td><td>Cutting die plus foam layers</td><td>When the brand wants a foam-free or paper-only pack</td></tr><tr><td>EPE or PU foam</td><td>Softer contact; tolerates small variation</td><td>Cutting die; more volume</td><td>Retail presentation where a cut foam edge shows</td></tr><tr><td>Molded pulp tray</td><td>Shaped contact, fixed geometry</td><td>Custom mould, often around US$3,000 or more</td><td>Low volumes, or ranges where piece size keeps changing</td></tr></tbody></table><p class=\"table-source\">Sources: MTT insert range (paperboard cradles, EVA at 38–45 kg/m³, EPE/PU foam, molded pulp). The mould figure comes from export quoting work and depends on complexity. Compare constructions in the <a href=\"/insights/custom-inserts-product-protection\">insert material comparison</a>.</p>"
       ],
       [
         "Choose where load may be carried",
-        "We would start with stable base and broad body contact, while keeping a thin rim or decorative protrusion out of the load path. A support that avoids one fragile point may create another at a narrow edge. Mark permitted and restricted contact areas on photographs before asking for an insert design."
-      ],
-      [
-        "Compare fixed and accommodating supports",
-        "A tight rigid opening may reject a larger piece. A folded support with controlled flexibility may accept variation, but still needs enough restraint for the smallest piece. A shaped fibre or foam support offers a different contact surface and production route. Compare these using the same measured range rather than ranking materials by touch. See the <a href=\"/insights/custom-inserts-product-protection\">insert material comparison</a>."
+        "<p>We would start with stable base and broad body contact, while keeping a thin rim or decorative protrusion out of the load path. A support that avoids one fragile point may create another at a narrow edge. Mark permitted and restricted contact areas on photographs before asking for an insert design. The <a href=\"/insights/glass-guitar-slide-set-packaging-divider-fit\">glass slide pocket sizing guide</a> applies the same logic to tubes with varying diameters.</p>"
       ],
       [
         "Check removal as well as retention",
-        "Leave access for fingers without requiring a user to lever against a handle or rim. If a liner covers the support, test the final covered form because it changes friction and cavity size. Inspect contact marks after repacking. A sample that can be loaded only by one experienced person may be unsuitable for the intended packing team."
+        "<p>Leave access for fingers without requiring a user to lever against a handle or rim. If a liner covers the support, test the final covered form because it changes friction and cavity size. Inspect contact marks after repacking. A sample that can be loaded only by one experienced person may be unsuitable for the intended packing team.</p>"
       ],
       [
-        "Use a repeatable sample record",
-        "<ul><li>Identify each test piece and its dimensions.</li><li>Record the insert material and revision.</li><li>Check rocking, rotation, removal and lid clearance.</li><li>Record visible marks and unsupported features.</li><li>Agree transport checks for the complete packed unit.</li></ul>This is a development approach, not a report of a completed customer order. The <a href=\"/insights/custom-packaging-sampling-process\">sample approval guide</a> explains how to record the result."
+        "Test the packed unit, not the insert",
+        "<p>A snug desk fit does not show how glass behaves in transit. <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA</a> separates 1-series screening tests from 3-series general simulations; Procedure 3A covers individual packaged products shipped by parcel up to 70 kg. <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> describes a sequence of hazard elements run on the same shipping unit, and <a href=\"https://store.astm.org/d5276-19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5276</a> covers free-fall drop tests of loaded boxes. Agree the route, procedure and pass criteria with the brand and a qualified lab; MTT does not claim completed transit tests.</p>"
+      ],
+      [
+        "Sample record checklist",
+        "<ul><li>☐ Identify each test piece and its measured dimensions.</li><li>☐ Record the insert material and revision.</li><li>☐ Check rocking, rotation, removal and lid clearance with the smallest and largest piece.</li><li>☐ Record visible marks and unsupported features.</li><li>☐ Agree transport checks for the complete packed unit.</li></ul><p>This is a development approach, not a report of a completed customer order. The <a href=\"/insights/custom-packaging-sampling-process\">sample approval guide</a> explains how to record the result, and <a href=\"/packaging/custom-inserts\">custom packaging inserts</a> lists the insert constructions MTT can sample.</p>"
       ]
     ],
-    "cta": "Send each glass model’s photos, measured size range, weight and current wrapping. MTT can review product-specific support options before sampling.",
-    "faq": [],
+    "cta": "Send each glass model’s photos, the measured size range, weights and current wrapping. MTT can review product-specific support options before sampling. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Do I need to send the glass pieces for the insert?",
+        "Yes, if you want a fitted cavity. Send several pieces per model, ideally the smallest and largest you produce. Photos and one nominal size are enough for a first layout, not for an approved fit."
+      ],
+      [
+        "Which insert material suits handmade glass?",
+        "It depends on weight, size spread and route. Folded paperboard tolerates some variation at low cost, EVA gives a fixed cushioned cavity, and molded pulp needs a mould that only pays back at larger volumes. Compare them with the same measured range."
+      ],
+      [
+        "Does a tight insert prove the glass will survive shipping?",
+        "No. Tightness can add pressure at a rim or handle. Transit performance has to be assessed on the complete packed unit, using a procedure agreed with the brand and a qualified laboratory."
+      ]
+    ],
     "append": false
   },
   "fold-flat-triangular-gift-box-shipping-volume": {
     "angle": "Design Analysis",
-    "seoTitle": "Triangular Fold-Flat Cartons: Structure and Shipping Tradeoffs | MTT",
+    "seoTitle": "Triangular Fold-Flat Cartons: Structure and Shipping | MTT",
     "title": "Triangular Fold-Flat Cartons: Structure and Shipping Tradeoffs",
-    "summary": "Assess a triangular carton’s panel layout, end closure, assembly and export packing before claiming shipping savings.",
-    "intro": "A triangular carton can be considered for flat supply when its panels, end closures and assembly sequence work as one structure. Compare its final export packing with the erected alternative, including destination labour and protection. A folded photograph alone cannot prove that the blank assembles correctly or that the finished order will cost less to ship.",
-    "dateModified": "2026-09-15",
+    "summary": "Check a triangular fold-flat carton before claiming freight savings: panel and closure logic, assembly labour and a worked flat-vs-erected CBM comparison.",
+    "intro": "Triangular fold-flat cartons can ship flat when the panels, end closures and assembly sequence work as one structure. Compare the flat export packing with the erected alternative, including assembly labour at destination and protection in transit. Work out the carton volume for both before claiming a saving. A folded photograph alone cannot prove that the blank assembles correctly or that the finished order will cost less to ship.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Specify the shape before drawing the blank",
-        "A triangular prism has two triangular ends and three lengthwise faces. It is different from a pyramid. Define the intended product orientation and usable cross-section first. The closed image is an appearance reference; it does not establish an approved flat drawing or end-lock design."
+        "<p>A triangular prism has two triangular ends and three lengthwise faces. It is different from a pyramid. Define the intended product orientation and usable cross-section first. The closed image is an appearance reference; it does not establish an approved flat drawing or end-lock design.</p>"
       ],
       [
         "Every closure must connect to a real panel",
-        "Trace the fold sequence from the flat drawing. Identify the joining seam, end panels, closure tongues and any dust flaps. Check that parts meet without overlapping the product space or leaving a gap. We would reject a drawing that merely resembles the exterior but cannot close in the intended sequence."
+        "<p>Trace the fold sequence from the flat drawing. Identify the joining seam, end panels, closure tongues and any dust flaps. Check that parts meet without overlapping the product space or leaving a gap. We would reject a drawing that merely resembles the exterior but cannot close in the intended sequence.</p>"
       ],
       [
         "Flat carton and collapsible rigid box are different routes",
-        "A creased folding carton and a wrapped collapsible rigid box need different allowances and assembly methods. Do not transfer a carton end flap to a rigid shell because both ship flat. Compare the <a href=\"/packaging/folding-cartons\">folding carton options</a> with <a href=\"/products/?family=rigid&amp;structure=fold-flat\">collapsible rigid designs</a> only after defining the required presentation and contents."
+        "<table class=\"comparison-table\"><thead><tr><th>Route</th><th>Ships as</th><th>Assembly at destination</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Folding carton blank</td><td>Flat glued or unglued blanks</td><td>Folding and closing by packers</td><td>When packers cannot form the angles reliably</td></tr><tr><td>Collapsible (fold-flat) rigid box</td><td>Flat wrapped box</td><td>Unfold and lock; check flap alignment</td><td>Repeated flattening if corners are glued permanently</td></tr><tr><td>Set-up (erected) rigid box</td><td>Finished boxes, nested or packed</td><td>None</td><td>Long routes where volume dominates freight cost</td></tr></tbody></table><p class=\"table-source\">Sources: MTT checks for fold-flat boxes (cover, spine and flap alignment in formed and flat states; permanent corner adhesive does not allow repeated flattening) and export-team experience that foldable rigid boxes take more production steps. Compare <a href=\"/packaging/folding-cartons\">folding carton options</a> with <a href=\"/products/custom-fold-flat-collapsible-rigid-gift-box\">collapsible rigid designs</a>.</p>"
+      ],
+      [
+        "Worked example: flat vs erected volume",
+        "<p>The carton figures below come from an illustrative MTT CBM example, not a measured triangular packout.</p><ul><li>Erected: 25 cartons of 0.5 × 0.4 × 0.3 m = 25 × 0.06 = 1.50 m³.</li><li>Flat: 10 cartons of 0.5 × 0.4 × 0.2 m = 10 × 0.04 = 0.40 m³.</li><li>Difference: 1.10 m³ before pallets.</li><li>Courier billing: <a href=\"https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions\" target=\"_blank\" rel=\"noopener noreferrer\">DHL bills the greater of actual and volumetric weight, using cm³ ÷ 5,000</a>. One erected carton of 50 × 40 × 30 cm is 12 kg volumetric; one flat carton of 50 × 40 × 20 cm is 8 kg.</li></ul><p>Then subtract the assembly labour, any extra insert packing and the higher factory price of the fold-flat version before calling it a saving. In the US, <a href=\"https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight.page\" target=\"_blank\" rel=\"noopener noreferrer\">UPS</a> and <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\" target=\"_blank\" rel=\"noopener noreferrer\">FedEx</a> apply the same idea in inches with a divisor of 139.</p>"
       ],
       [
         "Prove packing efficiency with a carton plan",
-        "Alternating orientations may use space differently from stacking every triangle the same way. Include protective spacing, quantities per layer and gross weight. Compare flat blanks plus inserts with the complete erected alternative for the same order. The <a href=\"/insights/reduce-shipping-costs-rigid-boxes\">CBM calculation guide</a> provides the volume formula, not a saving forecast."
+        "<p>Triangles can alternate orientation in a carton, which uses space differently from stacking every triangle the same way. Include protective spacing, quantities per layer and gross weight. Compare flat blanks plus inserts with the complete erected alternative for the same order. The <a href=\"/insights/reduce-shipping-costs-rigid-boxes\">CBM calculation guide</a> provides the volume formula, not a saving forecast.</p>"
       ],
       [
         "What would make us retain an erected format?",
-        "Consider an erected option when packers cannot reliably form the angles, closures spring open or the finish marks during assembly. A repeatable packing trial matters more than a nominally thin shipping bundle. Record assembly steps, closure fit and loading access before approving decoration. This analysis makes no claim of a completed shipment or measured cost reduction."
+        "<p>Consider an erected option when packers cannot reliably form the angles, closures spring open or the finish marks during assembly. A repeatable packing trial matters more than a nominally thin shipping bundle. Record assembly steps, closure fit and loading access before approving decoration. This analysis makes no claim of a completed shipment or measured cost reduction.</p>"
+      ],
+      [
+        "Assembly trial checklist",
+        "<ul><li>☐ Blank folds in the intended sequence without forcing a panel.</li><li>☐ End closures stay shut with the product loaded.</li><li>☐ A new packer can assemble a box from the written steps.</li><li>☐ Finish shows no cracking or marks at the folds after assembly.</li><li>☐ Flat and erected carton plans are both written down with gross weights.</li></ul><p>See the <a href=\"/insights/custom-box-structure-guide\">box structure guide</a> for other opening styles.</p>"
       ]
     ],
-    "cta": "Send the triangular box dimensions, proposed drawing, quantity and current carton plan. MTT can review assembly and packing assumptions together.",
-    "faq": [],
+    "cta": "Send the triangular box dimensions, proposed drawing, quantity and current carton plan. MTT can review assembly and packing assumptions together. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Do triangular fold-flat cartons save shipping costs?",
+        "They can reduce carton volume, but the saving has to cover assembly labour at destination and any extra factory cost. Compare flat and erected carton plans for the same order before deciding."
+      ],
+      [
+        "What is the difference between a triangular carton and a pyramid box?",
+        "A triangular prism has two triangular ends and three long faces. A pyramid tapers to a point. They need different blanks, closures and inserts."
+      ],
+      [
+        "Can a triangular rigid box fold flat?",
+        "A collapsible rigid design can, if its corners and flaps are made to fold. Boxes with permanent corner adhesive cannot be flattened repeatedly, so decide this before the structure is drawn."
+      ]
+    ],
     "append": false
   },
   "perfume-box-inserts": {
@@ -539,11 +598,11 @@
   },
   "perfume-box-insert-design": {
     "angle": "Problem Guide",
-    "seoTitle": "Perfume Box Insert Fit: Preventing Bottle Movement | MTT Packaging",
-    "title": "Perfume Bottle Rattling in Its Box? Check Insert Fit and Support",
-    "summary": "Diagnose bottle movement, cap pressure and difficult removal by reviewing support zones, cavity depth and representative samples.",
-    "intro": "If a perfume bottle rattles or tilts, review the support geometry before simply tightening the cavity. Use the filled bottle, identify safe contact zones and keep closure pressure off the sprayer. Check removal and representative dimensional variation. Then validate the insert with the final box and transport pack, rather than treating a tight desk fit as proof of protection.",
-    "dateModified": "2026-09-15",
+    "seoTitle": "Perfume Box Insert Fit: Stop Bottle Movement | MTT",
+    "title": "Perfume Box Insert Fit: Why Bottles Rattle and How to Stop It",
+    "summary": "Fix a perfume box insert that lets the bottle rattle: support zones, tolerance stack, cap clearance, insert materials and the shake and transit checks.",
+    "intro": "If a perfume bottle rattles or tilts, review the perfume box insert geometry before simply tightening the cavity. Use the filled bottle, identify safe contact zones and keep closure pressure off the sprayer. Work out the tolerance stack between bottle and opening, then check removal with the largest and smallest bottles. Validate the insert in the final box and transport pack, rather than treating a tight desk fit as proof of protection.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Why Perfume Bottles Are Difficult to Hold",
@@ -562,6 +621,10 @@
         "Exact clearance depends on bottle geometry, glass variation, insert material, manufacturing tolerance and transport requirements. Paperboard folds, molded pulp and CNC-cut EVA behave differently. There is no universal gap that is correct for every bottle. Define clearance through measured products and sample testing, including minimum and maximum dimensions where the bottle varies. Confirm that surface decoration is not rubbed during insertion, removal or vibration."
       ],
       [
+        "Worked example: the tolerance stack",
+        "<p>These numbers are illustrative, borrowed from a jar fit example in MTT guides.</p><ul><li>Glass is specified at 70.0–70.8 mm across the widest point.</li><li>The insert opening is drawn at 71.0 mm with a tolerance of ± 0.5 mm, so it can be 70.5–71.5 mm.</li><li>Worst case: a 70.5 mm opening meets a 70.8 mm bottle, which is 0.3 mm of interference.</li><li>Best case: a 71.5 mm opening holds a 70.0 mm bottle with 1.5 mm of play, enough to rattle.</li><li>Fix: tighten the insert tolerance, add a flexible contact tab, or sort bottles. Sample with both extremes.</li></ul>"
+      ],
+      [
         "Insert Depth",
         "The cavity must be deep enough to resist tipping without hiding too much of the bottle or making removal awkward. A shallow platform may need shoulder or neck control; a deep cavity may require finger notches or a ribbon lift. Check whether the bottle can climb out of its supports when the package is inverted or shaken. Depth should be evaluated with the complete lid clearance, not designed independently from the outer box."
       ],
@@ -574,8 +637,8 @@
         "Neck or shoulder support can limit tilt when the contact geometry is broad and structurally safe. Avoid narrow rings that press on collars, pumps or decorative components. Some bottles are better controlled at the body and base, with the neck left clear. The right strategy depends on glass strength, bottle proportions and the intended reveal. Review relevant <a href=\"/industries/perfume-fragrance-packaging\">perfume packaging structures</a> before selecting the insert in isolation."
       ],
       [
-        "Insert Materials",
-        "<strong>Paperboard</strong> supports folded platforms and printed surfaces; protective performance depends on its geometry and the complete pack. <strong>Molded pulp</strong> can create three-dimensional paper-based support, with surface and tolerance determined by the selected process. <strong>EVA or foam</strong> can provide shaped support and cushioning when appropriately specified for heavy or complex bottles when appropriate, and may be wrapped for presentation. Compare these options through <a href=\"/packaging/custom-inserts\">custom insert development</a>; material selection should follow the product and distribution requirements."
+        "Compare perfume insert materials",
+        "<table class=\"comparison-table\"><thead><tr><th>Insert material</th><th>How it holds the bottle</th><th>Tooling and cost driver</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Folded paperboard cradle</td><td>Platforms and tabs at base and shoulder</td><td>Cutting die; low unit cost</td><td>Heavy bottles that need cushioning</td></tr><tr><td>Molded pulp tray</td><td>Shaped three-dimensional cavity</td><td>Custom mould, often around US$3,000 or more</td><td>Short runs and frequent bottle changes</td></tr><tr><td>Die-cut EVA foam (38–45 kg/m³)</td><td>Fixed cushioned cavity, can be flocked or wrapped</td><td>Cutting die plus foam layers</td><td>Foam-free or paper-only brand briefs</td></tr></tbody></table><p class=\"table-source\">Sources: MTT insert range (paperboard cradles, EVA at 38–45 kg/m³, EPE/PU foam, molded pulp) and export quoting experience for pulp moulds. More detail in <a href=\"/insights/perfume-box-inserts\">perfume insert materials</a>.</p>"
       ],
       [
         "Presentation vs Protection",
@@ -586,8 +649,8 @@
         "A CAD drawing cannot show friction, surface marking, opening feel or the effect of manufacturing variation. Produce a physical sample using the intended material and a representative bottle. Check pack-out, removal, label orientation, closure and visible gaps. If several bottle batches or suppliers are involved, include representative variation. Record every approved change so later samples and production share one clear reference."
       ],
       [
-        "Shake / Fit Evaluation",
-        "Evaluate controlled hand shaking, tilting and inversion before moving to any required formal transit test. Listen for rattle, watch for bottle climb and inspect contact surfaces for marks. Repeat after opening and repacking because inserts may settle or deform. The acceptance standard should describe allowable movement and appearance rather than relying on “feels tight.” More demanding distribution routes may require a documented test plan for the full packed unit."
+        "Shake, drop and transit checks",
+        "<p>Evaluate controlled hand shaking, tilting and inversion before moving to any formal transit test. Listen for rattle, watch for bottle climb and inspect contact surfaces for marks. Repeat after opening and repacking because inserts may settle or deform.</p><p>For a documented test, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for packages shipped by parcel up to 70 kg, <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> runs a sequence of distribution hazards and <a href=\"https://store.astm.org/d5276-19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5276</a> covers free-fall drops of loaded boxes. The acceptance standard should describe allowable movement and appearance rather than relying on “feels tight.” MTT does not claim completed transit tests; a lab and the brand agree the procedure.</p>"
       ],
       [
         "Outer Shipping Protection",
@@ -598,8 +661,21 @@
         "<ul><li>Bottle dimensions and total height with cap</li><li>Filled weight and center-of-gravity concerns</li><li>Photos from front, side, top and base</li><li>CAD or drawings if available</li><li>Fragile and decorated surfaces</li><li>Number of bottles or accessories</li><li>Preferred box and insert direction</li><li>Quantity, destination and distribution method</li></ul>Use real measurements rather than nominal fragrance volume."
       ]
     ],
-    "cta": "Send photos of the bottle in its current insert, measurements, filled weight and movement or marking concerns. MTT can review support zones and sample changes.",
-    "faq": [],
+    "cta": "Send photos of the bottle in its current insert, measurements, filled weight and movement or marking concerns. MTT can review support zones and sample changes. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "How tight should a perfume box insert be?",
+        "Tight enough that the bottle cannot rock or climb out when the box is tilted, but loose enough that the largest bottle in the glass tolerance still goes in and comes out without pulling the cap. Work it out from the measured bottle range, then confirm on a sample."
+      ],
+      [
+        "Which insert material is best for perfume bottles?",
+        "Paperboard suits lighter bottles and paper-only packs, molded pulp gives shaped paper-based support at higher tooling cost, and EVA gives cushioned fixed cavities for heavy or irregular bottles. Choose by bottle weight, route and brand material goals."
+      ],
+      [
+        "Why does my perfume bottle still move in a tight cavity?",
+        "The contact may be in the wrong place. A tight ring around the neck can let a heavy base swing. Support the base and body, keep the cap clear, and check where the bottle actually touches with witness marks."
+      ]
+    ],
     "append": false
   },
   "packaging-design-to-production-china": {
@@ -776,51 +852,64 @@
   },
   "hexagonal-rigid-gift-box-structure-analysis": {
     "angle": "Design Analysis",
-    "title": "Hexagonal Rigid Gift Boxes: Lid Fit, Inserts and Wrapped Corners",
-    "summary": "Make a distinctive six-sided gift box practical to open and pack. Compare the separate lid, fitted insert and wrapped corners before approving decoration.",
-    "intro": "A hexagonal rigid gift box needs a matching six-sided lid and base with a practical removal fit. Check every wrapped corner, the seated insert and product access before approving the decoration. A circular gift can suit a shaped cavity, but its measured size and weight determine the support. The separate lid must stay structurally distinct from a hinged cover.",
-    "dateModified": "2026-09-15",
+    "title": "Hexagonal Gift Box Design: Lid Fit, Inserts and Wrapped Corners",
+    "summary": "Plan a hexagonal gift box around lid clearance, the across-flats insert size and six wrapped corners, with a worked cavity calculation and checks.",
+    "intro": "A hexagonal gift box needs a matching six-sided lid and base with a practical removal fit. Size any round insert from the distance across flats, not across corners, and check every wrapped corner on the sample. A circular gift can suit a shaped cavity, but its measured size and weight decide the support. Approve lid fit, insert and corner wraps before decoration, because six joins give six places for a lid to catch.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Choose the opening first",
-        "Use a separate six-sided lid over a matching rigid base. Keep the lid and base clearly separated in opening images so buyers can understand the mechanism. A regular hexagon needs six matching sides; decoration must follow the same corners in every view."
+        "<p>Use a separate six-sided lid over a matching rigid base, or a hinged lid if the box must stay together on a counter. Keep the lid and base clearly separated in opening images so buyers can understand the mechanism. A regular hexagon needs six matching sides; decoration must follow the same corners in every view.</p>"
+      ],
+      [
+        "Compare hexagonal structures",
+        "<table class=\"comparison-table\"><thead><tr><th>Structure</th><th>What to check</th><th>Cost driver</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Lift-off lid and base (rigid)</td><td>Matching polygons, corner joints, wrap turn-ins, all six corners during removal</td><td>Six wrapped corners on lid and base</td><td>When the lid must not be lost or set aside</td></tr><tr><td>Hinged hexagonal lid (rigid)</td><td>Hinge allowance, lid alignment over six corners, radial insert fit</td><td>Extra hinge and alignment step</td><td>Very tall boxes where the lid swing hits the product</td></tr><tr><td>Hexagonal tuck carton (paperboard)</td><td>Tuck retention, dust-flap clearance, crease cracking</td><td>Cutting die; low unit cost</td><td>Heavy items or a premium lift-off reveal</td></tr></tbody></table><p class=\"table-source\">Sources: MTT product engineering checks for hexagonal, lift-off and tuck-end structures. Examples: <a href=\"/products/hinged-hexagonal-radial-insert-gift-box\">hinged hexagonal radial insert box</a> and <a href=\"/products/custom-miniature-fragrance-hex-carton\">miniature fragrance hexagonal carton</a>.</p>"
+      ],
+      [
+        "Worked example: across flats vs across corners",
+        "<p>All values are illustrative. A regular hexagon with 60 mm inside sides measures 2 × 60 = 120 mm across corners but only 60 × 1.732 = 103.9 mm across flats.</p><ul><li>A round cavity sized from the 120 mm corner distance will not fit; the flats limit it.</li><li>Allow a 5 mm insert wall at the narrowest point and 3 mm clearance per side around the product.</li><li>Largest round product = 103.9 − 2 × 5 − 2 × 3 = 87.9 mm diameter.</li><li>Check finger access: if the product needs a finger notch, the wall at the notch gets thinner still.</li></ul><p>We would compare the cavity wall remaining at the narrowest point and the finger access before reducing the outer box. A distinctive outline should not force a weak insert or awkward removal.</p>"
       ],
       [
         "Make the insert fit the gift",
-        "The ivory insert shown has one circular recess for a round item such as a candle vessel. Confirm the actual product diameter, height and filled weight before sizing that recess. Leave practical finger access and check that the lid clears the product. Different contents require a different insert."
+        "<p>The ivory insert shown has one circular recess for a round item such as a candle vessel. Confirm the actual product diameter, height and filled weight before sizing that recess. Leave practical finger access and check that the lid clears the product. Different contents require a different insert. The <a href=\"/insights/hinged-hexagonal-box-radial-insert-fit\">radial insert fit guide</a> covers multi-cavity layouts.</p>"
       ],
       [
         "Balance bold colour and material detail",
-        "Coral wrapping paper and a restrained metallic border give the box a strong identity. Keep foil away from areas where wrapping or tight folds could distort it. Review paper, foil registration, corner overlaps and the insert lining together on a physical sample."
+        "<p>Coral wrapping paper and a restrained metallic border give the box a strong identity. Keep foil away from areas where wrapping or tight folds could distort it. Review paper, foil registration, corner overlaps and the insert lining together on a physical sample. Printed wraps can also scuff at the six corners; <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> is one lab method for comparing abrasion resistance of printed materials if a measured value is needed.</p>"
       ],
       [
-        "What should buyers check on a sample?",
-        "Open and close the lid several times, inspect all six corners and check whether the insert stays seated during product removal. Confirm that the box sits flat and the lid does not catch on the base. Evaluate shipping protection with the complete packed set and its outer shipping carton."
-      ],
-      [
-        "Specify the product envelope inside the hexagon",
-        "Measure the usable internal distance across flats as well as the product envelope. Do not size a round insert from the distance across opposite corners. We would compare the cavity wall remaining at the narrowest point and the finger access before reducing the outer box. A distinctive outline should not force a weak insert or awkward removal."
-      ],
-      [
-        "Prepare the quotation brief",
-        "Send product measurements, packed weight, quantities, preferred paper and finish, destination and any accessory requirements. <a href=\"/packaging/custom-rigid-boxes\">Compare rigid box structures</a> or request a packaging quotation."
+        "Sample checklist for a hexagonal box",
+        "<ul><li>☐ Open and close the lid several times; note any corner that catches.</li><li>☐ Inspect all six corners on lid and base for wrap turn-ins and exposed board.</li><li>☐ Check that the insert stays seated while the product is removed.</li><li>☐ Confirm the box sits flat and the lid does not rock.</li><li>☐ Assess shipping protection with the complete packed set in its outer carton.</li></ul><p>For parcel shipping, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for individual packages, and <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> runs a sequence of distribution hazards; a lab and the brand agree the procedure and pass criteria. Compare <a href=\"/packaging/custom-rigid-boxes\">rigid box structures</a> or the <a href=\"/insights/two-piece-rigid-box-lid-fit\">two-piece lid fit guide</a> for lid clearance.</p>"
       ],
       [
         "About the images",
-        "These generated packaging views illustrate the structure discussed here. They are not photographs of a completed customer order; final fit and production details require a physical sample."
+        "<p>These generated packaging views illustrate the structure discussed here. They are not photographs of a completed customer order; final fit and production details require a physical sample.</p>"
       ]
     ],
-    "cta": "Send the gift dimensions, weight, quantity and desired finish. MTT can review a six-sided lid, base and insert for a physical sample.",
-    "faq": [],
+    "cta": "Send the gift dimensions, weight, quantity and desired finish. MTT can review a six-sided lid, base and insert for a physical sample. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "How do I measure a hexagonal box for a round product?",
+        "Measure the inside distance across flats, which is the narrowest width, and subtract the insert wall and clearance on both sides. The distance across corners is larger and will overstate the space available."
+      ],
+      [
+        "Is a hexagonal gift box more expensive than a square one?",
+        "Usually yes at the same size, because the lid and base each have six wrapped corners and the lid fit must work at all of them. A hexagonal tuck carton is the lower-cost route when a rigid reveal is not needed."
+      ],
+      [
+        "What should I send for a hexagonal box quote?",
+        "Send the product dimensions and weight, the preferred opening, quantity, paper and finish, destination and any accessories. MTT checks lid fit, corners and insert on a physical sample before production."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Hexagonal Gift Boxes: Lid Fit, Inserts & Corners | MTT Packaging"
+    "seoTitle": "Hexagonal Gift Box: Lid Fit, Insert and Corners | MTT"
   },
   "fragrance-packaging-brand-pattern-analysis": {
     "angle": "Design Analysis",
-    "title": "Fragrance Packaging: Give the Brand Pattern a Clear Role",
-    "summary": "Plan fragrance box patterns around brand hierarchy, wrapped joins and bottle access, with a credited design reference and sample checks.",
-    "intro": "For patterned fragrance packaging, assign one surface the main recognition role and let the remaining surfaces support it. Review where the pattern crosses wrapped edges and where the brand mark needs uninterrupted space. Compare the box and label on their actual substrates. A visually coordinated pattern still needs a separate bottle-fit and opening check.",
-    "dateModified": "2026-10-26",
+    "title": "Patterned Fragrance Packaging: Give the Brand Pattern a Clear Role",
+    "summary": "Plan patterned fragrance packaging: give one surface the lead, calculate where the repeat meets the wrap join and check rub, colour and bottle fit.",
+    "intro": "Patterned fragrance packaging works when one surface carries the recognition role and the others support it. Decide whether the lid, the side wrap, the interior or the bottle label owns the pattern. Then check where the repeat meets each wrapped edge and join, because a pattern that breaks at a corner looks like a print fault. Compare box and label on their actual substrates, and check bottle fit and opening separately.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "LBTY: bringing an archive onto a fragrance pack",
@@ -831,37 +920,58 @@
         "A fragrance pack can lose its hierarchy when every surface carries a pattern, foil, texture and large lettering. Define the recognition point first: the lid, the bottle label or the opening reveal. The outer packaging should support that decision rather than compete with it."
       ],
       [
-        "Choose the opening before placing the pattern",
-        "Compare a lift-off rigid box with a book-style presentation box using the actual capped bottle. Reserve uninterrupted space for the brand mark. If a pattern continues around wrapped edges, decide where joins can sit before approving the artwork. A printed wrap and a bottle label are different substrates; review their colour together."
-      ],
-      [
-        "Check where the pattern meets the wrapped edge",
-        "Prepare separate print and foil artwork. Check small type, pattern joins, rub resistance and bottle removal on the sample. An attractive render does not establish cap clearance or transport protection. State the required insert and shipping carton separately."
-      ],
-      [
         "Decide which surface owns the pattern",
-        "<ul><li>Lid: recognition at first sight; review the border around the seam.</li><li>Side wrap: continuity; choose a deliberate joining location.</li><li>Interior: reveal after opening; keep removal instructions legible.</li><li>Label: identify the fragrance; avoid competing with the box pattern.</li></ul>Choose one leading role before asking for matching decoration on every component."
+        "<table class=\"comparison-table\"><thead><tr><th>Surface</th><th>Role</th><th>Main risk</th><th>What to check on the sample</th></tr></thead><tbody><tr><td>Lid top</td><td>Recognition at first sight</td><td>Pattern cut by the lid edge</td><td>Border width around the seam</td></tr><tr><td>Side wrap</td><td>Continuity around the box</td><td>Repeat breaks at the wrap join</td><td>Where the join lands in the repeat</td></tr><tr><td>Interior</td><td>Reveal after opening</td><td>Competes with removal instructions</td><td>Legibility of any printed instruction</td></tr><tr><td>Bottle label</td><td>Identifies the fragrance</td><td>Different substrate, different colour</td><td>Box and label viewed side by side</td></tr></tbody></table><p class=\"table-source\">Sources: MTT rigid-box review points (board and wrap specified separately; corner joins, turn-ins and exposed edges inspected). Colour difference between substrates is usually stated as ΔE00, the CIEDE2000 formula standardised as ISO/CIE 11664-6.</p>"
+      ],
+      [
+        "Worked example: where the repeat meets the join",
+        "<p>All dimensions are illustrative.</p><ul><li>A lid 120 × 120 mm with a pattern repeat of 60 mm: the wrap around four walls is 4 × 120 = 480 mm, and 480 ÷ 60 = 8 whole repeats, so the join can land on a repeat boundary.</li><li>Change the lid to 125 × 125 mm: 4 × 125 = 500 mm, and 500 ÷ 60 = 8.33 repeats, so the pattern breaks at the join.</li><li>Options: scale the repeat to 62.5 mm (500 ÷ 8), hide the join at a corner, or end the pattern with a plain band.</li></ul><p>Run this check before artwork is final. It is cheaper to adjust the repeat than to accept a visible break on every box.</p>"
+      ],
+      [
+        "Choose the opening before placing the pattern",
+        "Compare a lift-off rigid box with a book-style presentation box using the actual capped bottle. Reserve uninterrupted space for the brand mark. A printed wrap and a bottle label are different substrates; review their colour together under the same light. The <a href=\"/insights/perfume-box-and-bag-packaging\">perfume box and bag guide</a> covers matching across a box and a bag."
+      ],
+      [
+        "Check rub, small type and required text",
+        "<p>Prepare separate print and foil artwork. Check small type, pattern joins and bottle removal on the sample. Dark or dense patterns show rub marks first; <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> is a lab practice for comparing abrasion resistance of printed materials, including folding cartons, if you need a measured comparison between two finishes.</p><p>In the EU, fragrance is a cosmetic product under <a href=\"https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1223/2009</a>, which sets labelling duties and names a responsible person. Reserve clear space for the required text before the pattern fills every panel.</p>"
+      ],
+      [
+        "Pattern approval checklist",
+        "<ul><li>☐ One surface is named as the pattern lead.</li><li>☐ The repeat has been checked against each wrapped dimension.</li><li>☐ Brand mark and required text sit on plain or quiet areas.</li><li>☐ Box wrap and bottle label were compared side by side.</li><li>☐ Bottle fit and opening were approved on their own, not inferred from the artwork sample.</li></ul>"
       ],
       [
         "Quote the box, insert and finishing tools separately",
-        "Provide the capped bottle dimensions, filled weight, artwork files, preferred opening, quantity by fragrance and destination. Ask for separate costs for the box, insert, finishing tools and samples. <a href=\"/insights/printing-finishing-guide\">Compare finishing and substrate checks</a>."
+        "Provide the capped bottle dimensions, filled weight, artwork files, preferred opening, quantity by fragrance and destination. Ask for separate costs for the box, insert, finishing tools and samples. <a href=\"/insights/printing-finishing-guide\">Compare finishing and substrate checks</a> or browse <a href=\"/industries/perfume-fragrance-packaging\">perfume packaging</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the pattern artwork, capped bottle measurements, preferred opening and quantity by fragrance. MTT can review pattern joins and a comparable box specification.",
-    "faq": [],
+    "cta": "Send the pattern artwork, capped bottle measurements, preferred opening and quantity by fragrance. MTT can review pattern joins and a comparable box specification. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Should the pattern cover the whole fragrance box?",
+        "Usually not. Give one surface, often the lid, the lead role and keep the brand mark and required text on quieter areas. An all-over pattern also has to meet itself at every join."
+      ],
+      [
+        "Why does my pattern break at the box corner?",
+        "The wrapped length around the walls is not a whole number of repeats. Adjust the repeat size, move the join to a corner or end the pattern with a plain band."
+      ],
+      [
+        "Will the box pattern match the bottle label colour?",
+        "Not automatically. The wrap paper and the label are different substrates and finishes. Approve both side by side under the same light, and state any colour tolerance in writing."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Fragrance Packaging: Give the Brand Pattern a Clear Role | MTT"
+    "seoTitle": "Patterned Fragrance Packaging: Placing the Pattern | MTT"
   },
   "skincare-packaging-series-analysis": {
     "angle": "Design Analysis",
-    "title": "Skincare Packaging: Build One System Across Different Products",
-    "summary": "Coordinate skincare cartons and gift sets across different containers with clear SKU hierarchy, shared material references and sample checks.",
-    "intro": "Build a skincare packaging range around a clear product-name hierarchy and shared production references, while allowing different structures for different containers. Group SKUs by size and use before assuming they can share tooling. Test the smallest format for readability and the full gift set for removal. Colour should help identify products without being the only distinction.",
-    "dateModified": "2026-10-26",
+    "title": "Skincare Packaging Range: Build One System Across Different Products",
+    "summary": "Build a skincare packaging range across jars, tubes and bottles: decide what to share, count tools per SKU and check the smallest carton first.",
+    "intro": "A skincare packaging range should share a product-name hierarchy and production references while allowing different structures for different containers. Group SKUs by container size and use before assuming they can share tooling. Count the dies, artworks and finishing plates the range really needs. Test the smallest carton for readability and the full gift set for removal. Colour should help identify products, but it should never be the only distinction.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Belle Girl: one identity across bottles, tubes and jars",
@@ -872,45 +982,70 @@
         "A skincare range needs family resemblance without making customers confuse a cleanser with a serum. Establish a fixed brand position and product-name hierarchy, then use a limited variable element to distinguish each item. Do not depend on colour alone."
       ],
       [
+        "Decide what the range can share",
+        "<table class=\"comparison-table\"><thead><tr><th>Element</th><th>Can it be shared?</th><th>What changes it</th><th>Cost effect</th></tr></thead><tbody><tr><td>Paper and board grade</td><td>Yes, across most SKUs</td><td>A heavy jar may need a stronger board</td><td>Simpler purchasing and colour control</td></tr><tr><td>Colour target</td><td>Yes</td><td>Different substrates still need side-by-side approval</td><td>One reference, fewer proofs</td></tr><tr><td>Cutting die</td><td>Only for identical carton sizes</td><td>Any change in container size</td><td>One die per size</td></tr><tr><td>Artwork</td><td>No, per product name and language</td><td>Product name, ingredients, barcode</td><td>One print setup per artwork</td></tr><tr><td>Foil or deboss plate</td><td>Yes, if size and position match</td><td>Logo moved or rescaled</td><td>Fewer one-off plates</td></tr></tbody></table><p class=\"table-source\">Sources: MTT order terms (minimum per design) and export-team practice: unify structure and size, then vary appearance by version; a changed logo or name still needs separate printing.</p>"
+      ],
+      [
+        "Worked example: count the tools",
+        "<p>The range is illustrative.</p><ul><li>Five SKUs: cleanser and toner in the same bottle, serum in a dropper, cream and mask in the same jar.</li><li>Container sizes: bottle, dropper, jar = 3 carton sizes, so 3 cutting dies.</li><li>Product names: 5 artworks, so 5 print setups, even where cartons share a die.</li><li>Logo foil in the same position on all 3 sizes: 1 foil plate if the logo is the same size, otherwise 3.</li><li>Result: 3 dies, 5 artworks, 1 to 3 foil plates. Each design still needs its own minimum quantity.</li></ul>"
+      ],
+      [
         "Group containers before choosing carton formats",
-        "Group products by container size before choosing carton formats. Shared paper and print specifications may be practical even when the cutting dies differ. For a gift set, arrange the products in their intended use order and leave access around pumps and lids. Do not use a decorative insert as evidence of leak containment."
+        "Group products by container size before choosing carton formats. Shared paper and print specifications may be practical even when the cutting dies differ. For a gift set, arrange the products in their intended use order and leave access around pumps and lids. Do not use a decorative insert as evidence of leak containment. See <a href=\"/insights/skincare-jar-serum-gift-box-insert-fit\">jar and serum insert fit</a>."
       ],
       [
         "Read the smallest carton first",
-        "Review the smallest carton as well as the largest: text that fits one may fail on another. Compare printed samples across the range, check barcode placement with the buyer and confirm all required product information before artwork approval."
+        "<p>Review the smallest carton as well as the largest: text that fits one may fail on another. In the EU, <a href=\"https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1223/2009</a> sets the labelling framework for cosmetics, and the Commission publishes a glossary of common ingredient names for labels. Barcodes follow the <a href=\"https://ref.gs1.org/standards/genspecs/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 General Specifications</a>; check symbol size and placement on the smallest panel with the buyer before artwork approval.</p>"
       ],
       [
-        "Separate shared references from shared tools",
-        "Two SKUs can share a paper and colour target without sharing a cutting die. A larger carton may need a different panel layout, while a different product name may require separate artwork. Record common references and unique components in a SKU table so a lower total tooling estimate is not assumed from visual similarity."
+        "Range approval checklist",
+        "<ul><li>☐ SKU table lists container, carton size, die, artwork and plates.</li><li>☐ Smallest carton checked for required text and barcode.</li><li>☐ Colour compared across cartons printed on the same and different substrates.</li><li>☐ Gift set packed in use order with pumps and lids clear.</li><li>☐ Quantities confirmed per design against the minimum.</li></ul>"
       ],
       [
         "Build the quote from a SKU table",
-        "Send a SKU table with container measurements, quantities, languages and artwork versions. Request costs by SKU and identify which print, foil and cutting tools can actually be shared. <a href=\"/insights/how-to-write-a-packaging-brief\">Prepare the SKU and quotation brief</a>."
+        "Send a SKU table with container measurements, quantities, languages and artwork versions. Request costs by SKU and identify which print, foil and cutting tools can actually be shared. <a href=\"/insights/how-to-write-a-packaging-brief\">Prepare the SKU and quotation brief</a> or browse <a href=\"/industries/cosmetics-skincare-packaging\">cosmetics and skincare packaging</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send a SKU table with container sizes, quantities, languages and artwork. MTT can review shared material references and the components that need separate tooling.",
-    "faq": [],
+    "cta": "Send a SKU table with container sizes, quantities, languages and artwork. MTT can review shared material references and the components that need separate tooling. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Can different skincare products share one carton design?",
+        "They can share paper, colour target and finishing plates. They share a cutting die only when the carton sizes are identical, and each product name or language needs its own artwork."
+      ],
+      [
+        "How do I keep a skincare range consistent across suppliers?",
+        "Fix one paper grade, one colour target and a signed reference sample, and write them into each purchase order. Approve new substrates side by side with the reference."
+      ],
+      [
+        "Does each SKU in a skincare range need to meet the MOQ?",
+        "Yes. MTT’s minimum is 1,000 pieces per design. Sharing the structure keeps tooling down, but each distinct artwork is counted as its own design."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Skincare Packaging Across Different Products | MTT Packaging"
+    "seoTitle": "Skincare Packaging Range: One System, Many Containers | MTT"
   },
   "jewelry-packaging-repeat-use-analysis": {
     "angle": "Design Analysis",
-    "title": "Jewelry Boxes: Design the Interior for Repeated Handling",
-    "summary": "Review ring slots, necklace routing, lining and repeated handling before approving jewelry presentation packaging.",
-    "intro": "Choose jewelry-box interiors around the way each piece is held and removed. Ring slots, pendant supports and necklace routing are different tasks. Evaluate the final lining with representative sizes and repeated handling, checking edges and polished surfaces. A luxurious fabric does not by itself establish retention, durability or tarnish protection for the jewelry inside.",
-    "dateModified": "2026-10-26",
+    "title": "Jewelry Box Inserts: Design the Interior for Repeated Handling",
+    "summary": "Choose jewelry box inserts for each piece type, size the tray, test the smallest and largest piece and check lining wear after repeated opening.",
+    "intro": "Jewelry box inserts should be chosen around the way each piece is held and removed. Ring slots, pendant pads, necklace routing and earring cards are different tasks. Size the tray for the pieces you will actually pack, then test the smallest and largest item with the final lining fitted. Check edges and polished surfaces after repeated handling, because a luxurious fabric does not by itself prove retention, durability or tarnish protection.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Chippenhook: packaging designed for repeated handling",
         "Alejandra Frakes documents jewelry and watch presentation packaging for Chippenhook, including wrapped board and lined interiors. The portfolio highlights repeat handling and product-specific interior geometry. These are third-party examples, not MTT delivery claims. Read the <a href=\"https://casale.studio/work/jewelry-packaging\" target=\"_blank\" rel=\"noopener noreferrer\">Alejandra Frakes: Jewelry & Presentation Packaging</a>."
       ],
       [
-        "A ring slot will not hold every piece",
-        "A ring, pendant and necklace need different retention. A universal foam opening may display one item well while allowing another to shift. Decide how the piece is presented, how staff remove it and whether the package is also intended for travel."
+        "Match the insert to the piece",
+        "<table class=\"comparison-table\"><thead><tr><th>Piece</th><th>Retention method</th><th>Size problem to test</th><th>When not to use it</th></tr></thead><tbody><tr><td>Ring</td><td>Slot in a foam or lined pad</td><td>A slot that grips a wide shank releases a narrow one</td><td>Rings with stones that catch on slot edges</td></tr><tr><td>Pendant</td><td>Pad with a hidden chain channel</td><td>Long chains bunch behind the pad</td><td>Very heavy pendants that drag the pad</td></tr><tr><td>Necklace</td><td>Hook board or routed card</td><td>Clasp position changes by length</td><td>Travel cases that are turned upside down</td></tr><tr><td>Earrings</td><td>Card with post holes</td><td>Post length and back size vary</td><td>Hoops that do not have posts</td></tr></tbody></table><p class=\"table-source\">Sources: MTT jewelry checks (lining abrasion, retention and removal checked with the actual item). See <a href=\"/insights/necklace-packaging-chain-management\">necklace chain management</a> and <a href=\"/insights/earring-card-post-clearance-gift-box\">earring card post clearance</a>.</p>"
+      ],
+      [
+        "Worked example: one tray, three pieces",
+        "<p>All widths are illustrative.</p><ul><li>Earring card 50 mm + ring pad 30 mm + pendant pad 60 mm = 140 mm.</li><li>Two 4 mm dividers: 140 + 2 × 4 = 148 mm across the tray.</li><li>Add 3 mm clearance per side for a rigid box: 148 + 6 = 154 mm internal width.</li><li>A fabric wrap on each pad can add thickness at every edge, so measure the covered pads, not the bare foam, before fixing the box size.</li></ul>"
       ],
       [
         "Check the grip with the final lining fitted",
@@ -918,32 +1053,45 @@
       ],
       [
         "Look for wear where staff handle the box",
-        "Agree a repeated-opening check with the supplier and inspect lining edges, loose fibres, hinge behaviour and contact with polished surfaces. Do not infer durability or tarnish protection from a luxurious fabric appearance. Material compatibility needs review with the actual jewelry finish."
+        "<p>Agree a repeated-opening check with the supplier and inspect lining edges, loose fibres, hinge behaviour and contact with polished surfaces. Printed box surfaces also wear where hands grip them; <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> is a lab practice for comparing abrasion resistance of printed materials if the brand wants a number. Material compatibility and tarnish questions belong in the <a href=\"/insights/anti-tarnish-jewelry-packaging-velvet-suede-glue-guide\">anti-tarnish packaging guide</a>.</p><p>If the boxes ship by parcel, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for the packed unit; the retail box alone answers the handling question.</p>"
       ],
       [
-        "Test the smallest piece as well as the largest",
-        "A slot that holds the widest ring shank may release a narrower one. A chain route that suits a short pendant can leave a longer chain loose behind the pad. Identify the approved size range, then inspect removal, snagging and return to position with the final lined insert."
+        "Repeated-handling checklist",
+        "<ul><li>☐ Smallest and largest piece of each type tested in the final lined insert.</li><li>☐ Box opened and closed repeatedly; lining edges, fibres and hinge inspected.</li><li>☐ Each piece removed and returned without snagging.</li><li>☐ Polished surfaces checked for marks after handling.</li><li>☐ Approved size range written on the sample record.</li></ul>"
       ],
       [
         "Specify the jewelry range before requesting a sample",
-        "Provide the jewelry range, size variation, intended retail handling, preferred lining and quantity by format. Request a sample with the final lining and attachment method, not just a colour swatch. <a href=\"/insights/custom-inserts-product-protection\">Compare insert constructions</a>."
+        "Provide the jewelry range, size variation, intended retail handling, preferred lining and quantity by format. Request a sample with the final lining and attachment method, not just a colour swatch. Compare <a href=\"/insights/custom-inserts-product-protection\">insert constructions</a> or see the <a href=\"/products/jewelry-set-collapsible-magnetic-rigid-box\">jewelry set collapsible magnetic box</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the jewelry sizes, finish, handling requirements and quantity by format. MTT can review the lining, retention and sample checks for each piece.",
-    "faq": [],
+    "cta": "Send the jewelry sizes, finish, handling requirements and quantity by format. MTT can review the lining, retention and sample checks for each piece. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Can one jewelry box insert hold rings, pendants and necklaces?",
+        "Only with separate zones for each. A ring slot, a pendant pad and a necklace route hold pieces in different ways, so a single universal opening usually lets one of them shift."
+      ],
+      [
+        "Why does a ring slot hold one ring and not another?",
+        "Shank width varies. A slot that grips a wide shank releases a narrow one. Test the approved size range in the final lined insert and write that range on the sample record."
+      ],
+      [
+        "Does velvet lining protect jewelry from scratches or tarnish?",
+        "Not by itself. Lining appearance does not prove scratch or tarnish protection. Check abrasion with the actual finish and review material compatibility separately."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Jewelry Boxes: Design the Interior for Repeated Handling | MTT"
+    "seoTitle": "Jewelry Box Inserts: Design for Repeated Handling | MTT"
   },
   "tea-gift-box-drawer-analysis": {
     "angle": "Design Analysis",
     "title": "Tea Gift Boxes: Use the Opening Sequence to Organize Choice",
-    "summary": "Plan tea gift drawers around sealed packs, removal access, ribbon pulls and assortment information before approving decoration.",
-    "intro": "A tea drawer gift box should make the assortment easy to identify and remove without disturbing neighbouring packs. Plan the tin or sachet layout, ribbon pull and information card together. Check loaded drawer travel after wrapping. The gift box organizes presentation; the tea’s primary packaging must separately meet its freshness and contact requirements.",
-    "dateModified": "2026-10-26",
+    "summary": "Plan a tea gift box drawer around sealed packs, divider widths, ribbon pulls and card space, with a worked layout calculation and food-contact checks.",
+    "intro": "A tea gift box should let the recipient find and remove one tea without disturbing the others. Plan the tin or sachet layout, divider widths, ribbon pull and information card together, then check loaded drawer travel after wrapping. The gift box organises presentation. The tea’s sealed primary packaging has to meet its own freshness and food-contact requirements, and the outer box should not be described as food-safe without documents.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Teabox: organising an assortment in a sliding pack",
@@ -954,12 +1102,20 @@
         "A tea assortment should help the recipient understand what is inside before removing every packet. Organize the range with clear names and an intentional sequence. The presentation box and the tea’s sealed primary pack have separate jobs."
       ],
       [
-        "Plan the pull, compartments and card together",
-        "Compare a drawer format with a divided lift-off box. Check that packets or tins can be removed without pulling neighbouring items out. Keep drawer friction practical after wrapping, and specify whether the ribbon is a functional pull or a decorative bow. Leave room for the brewing information card if one is required. For a documented quotation-stage example, see the <a href=\"/insights/drawer-box-clearance-ribbon-pull\">MTT 24-truffle drawer fit case</a>."
+        "Compare tea gift box formats",
+        "<table class=\"comparison-table\"><thead><tr><th>Format</th><th>Best for</th><th>What to check</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Single drawer with dividers</td><td>Sachets or small tins in one layer</td><td>Loaded travel, pull attachment, sleeve clearance</td><td>Tall tins that need lid clearance</td></tr><tr><td>Stacked drawers</td><td>Two or more assortments</td><td>Each drawer separately, plus clearance between drawers</td><td>Low budgets, since each drawer is a full tray</td></tr><tr><td>Lift-off box with divided insert</td><td>Tins and a scoop</td><td>Lid fit over the tallest tin</td><td>When the reveal should be a slide-out</td></tr><tr><td>Book box with tin cradles</td><td>Two or three premium tins</td><td>Cover alignment, magnet position</td><td>Large assortments of loose sachets</td></tr></tbody></table><p class=\"table-source\">Sources: MTT product engineering checks for drawer, stacked-drawer, lift-off and book-style boxes. Examples: <a href=\"/products/tea-and-honey-pairing-stacked-drawers\">tea and honey stacked drawers</a> and <a href=\"/products/two-tea-tins-scoop-book-gift-box\">two tea tins and scoop book box</a>.</p>"
       ],
       [
-        "Check the loaded drawer and the sealed tea packs",
-        "Review odour, storage and barrier requirements with the primary-pack supplier; a decorative rigid box alone is not a freshness system. Check packet fit, drawer travel and label legibility on the assembled sample. Avoid adding finishes that obscure variant information."
+        "Worked example: divider widths decide the drawer",
+        "<p>The cell size is illustrative; the clearance and board values are MTT calculator defaults for rigid boxes.</p><ul><li>Three cells 40 mm wide with two 1 mm dividers span 3 × 40 + 2 × 1 = 122 mm, before walls or fit clearance.</li><li>Add 3 mm clearance per side: 122 + 6 = 128 mm internal drawer width.</li><li>Add 2 mm board per side for the drawer tray: 128 + 4 = 132 mm outside the tray, and the sleeve must clear that.</li><li>A fourth cell adds 41 mm, so the drawer grows to 173 mm outside, which may change the outer carton count.</li></ul>"
+      ],
+      [
+        "Plan the pull, compartments and card together",
+        "Compare a drawer format with a divided lift-off box. Check that packets or tins can be removed without pulling neighbouring items out. Keep drawer friction practical after wrapping, and specify whether the ribbon is a functional pull or a decorative bow. For a documented quotation-stage example, see the <a href=\"/insights/drawer-box-clearance-ribbon-pull\">MTT 24-truffle drawer fit case</a>."
+      ],
+      [
+        "Keep the tea’s primary pack and the gift box separate",
+        "<p>In the EU, <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1935/2004</a> sets the general safety and inertness principles for materials that contact food. MTT asks whether tea, coffee and chocolate contents have their own sealed primary packaging, because an outer box image does not establish food-contact suitability. If loose tea will touch the board, the board, inks and adhesives need documentation for that use. Review odour and barrier needs with the primary-pack supplier.</p><p>For parcel delivery, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is one general simulation a lab can run on the packed gift set.</p>"
       ],
       [
         "Reserve space for the card without changing the fit",
@@ -967,24 +1123,37 @@
       ],
       [
         "List every pack size and information insert",
-        "List every tea pack size, assortment quantity, primary-pack format and information insert. Ask for the gift box and inner components as separate quotation items. <a href=\"/insights/custom-box-structure-guide\">Compare opening structures</a>."
+        "List every tea pack size, assortment quantity, primary-pack format and information insert. Ask for the gift box and inner components as separate quotation items. <a href=\"/insights/custom-box-structure-guide\">Compare opening structures</a> or read the <a href=\"/insights/custom-tea-tins-buying-guide\">tea tin buying guide</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the sealed tea-pack dimensions, assortment, quantities and card requirements. MTT can review drawer access and inner partitions.",
-    "faq": [],
+    "cta": "Send the sealed tea-pack dimensions, assortment, quantities and card requirements. MTT can review drawer access and inner partitions. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Is a tea gift box food safe?",
+        "The outer gift box is usually not in direct contact with tea, because the tea sits in sealed sachets or tins. If loose tea will touch the board, ask for documentation covering the board, inks and adhesives for that use."
+      ],
+      [
+        "Drawer or lift-off lid for a tea gift box?",
+        "A drawer suits one layer of sachets and a slide-out reveal. A lift-off lid with a divided insert suits tins and a scoop. Check lid or sleeve clearance against the tallest item either way."
+      ],
+      [
+        "How wide should the compartments in a tea drawer be?",
+        "Size each cell from the measured sachet or tin plus a small clearance, then add the divider thickness. The total sets the drawer width, so add a cell only after checking the outer box and carton count."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Tea Gift Boxes: Use the Opening Sequence to Organize Choice | MTT"
+    "seoTitle": "Tea Gift Box Drawers: Layout, Pulls and Packs | MTT"
   },
   "electronics-paperboard-insert-analysis": {
     "angle": "Design Analysis",
-    "title": "Small Electronics: Separate Product Support from Accessory Storage",
-    "summary": "Separate devices, cables and booklets in a paperboard insert while reviewing sensitive surfaces, removal and complete-pack testing.",
-    "intro": "For a small electronics kit, allocate product support and accessory storage separately before setting box depth. Keep pressure away from connectors, buttons and sensitive surfaces, and restrain cables so they cannot move onto the device. Compare the complete loaded layout. A decorative paperboard insert should not be assumed to meet device-specific electrostatic or transport requirements.",
-    "dateModified": "2026-10-26",
+    "title": "Electronics Packaging Inserts: Separate Device Support from Accessory Storage",
+    "summary": "Lay out electronics packaging inserts so the device, cable and booklet each have a place, with a depth calculation and battery shipping checks.",
+    "intro": "Electronics packaging inserts work best when product support and accessory storage are planned as separate jobs before the box depth is set. Keep pressure away from connectors, buttons and screens, and restrain the cable so it cannot move onto the device. Compare a side pocket with under-tray storage using the real cable and booklet. A decorative paperboard insert does not by itself meet electrostatic or battery shipping requirements.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Paperboard in electronics: the Metsä Board reference",
@@ -995,37 +1164,58 @@
         "A compact device, cable and booklet can make a box unnecessarily deep if they are stacked without a plan. Start with the product’s vulnerable areas and removal path, then allocate the accessories to a deliberate compartment."
       ],
       [
+        "Compare insert layouts",
+        "<table class=\"comparison-table\"><thead><tr><th>Layout</th><th>Effect on box size</th><th>What it protects well</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Folded paperboard platform with side pocket</td><td>Wider footprint, shallow depth</td><td>Visible accessories, simple die-cut</td><td>Heavy devices that need cushioning</td></tr><tr><td>Platform over an under-tray compartment</td><td>Compact footprint, more depth</td><td>Keeps cables out of sight</td><td>When the user must see every accessory at opening</td></tr><tr><td>Molded pulp tray</td><td>Shaped cavities in one part</td><td>Complex device shapes, paper-based</td><td>Short runs, because the mould has to be paid for first</td></tr><tr><td>Die-cut EVA foam</td><td>Fixed cavities, thicker layers</td><td>Cushioning for dense devices</td><td>Paper-only or foam-free brand requirements</td></tr></tbody></table><p class=\"table-source\">Sources: MTT insert range (paperboard cradles, EVA, EPE/PU foam, molded pulp) and product checks. Example structure: <a href=\"/products/custom-molded-pulp-insert-rigid-box\">molded pulp insert rigid box</a>.</p>"
+      ],
+      [
+        "Worked example: stacked vs side-by-side depth",
+        "<p>All dimensions are illustrative.</p><ul><li>Stacked: device 22 mm + platform board 3 mm + coiled cable 18 mm + booklet 4 mm + headroom 2 mm = 49 mm internal depth.</li><li>Side by side: the device and its platform set the depth (22 + 3 + 2 = 27 mm), but a 40 mm cable pocket widens the box by 40 mm plus a 3 mm divider.</li><li>Rigid box external size = internal + 2 × board. With 2 mm board, the stacked box is 53 mm deep and the side-by-side box is 31 mm deep.</li><li>Decision: compare the two external sizes against your outer carton and courier billing before choosing.</li></ul>"
+      ],
+      [
         "Support the device without loading its connectors",
-        "A folded platform can locate the device while a separate pocket stores the cable. Compare this with a molded insert when the shape is complex. Keep connectors, buttons and delicate surfaces away from concentrated pressure. Decorative papers should not be assumed to provide electrostatic protection."
+        "A folded platform can locate the device while a separate pocket stores the cable. Compare this with a molded insert when the shape is complex. Keep connectors, buttons and delicate surfaces away from concentrated pressure. Decorative papers should not be assumed to provide electrostatic protection; if the device needs ESD packaging, that requirement and its test belong in the brief."
       ],
       [
-        "Pack the device, cable and booklet together",
-        "Build a complete pack-out sample using the actual device, accessories and instructions. Check movement, cable restraint, removal access and repeated packing. Confirm any device-specific handling and transport requirements with the buyer before selecting a test plan."
+        "Check battery and transit rules before the outer carton",
+        "<p>If the device contains a lithium battery and may travel by air, the shipper has to follow the IATA Dangerous Goods Regulations. <a href=\"https://www.iata.org/en/programs/cargo/dgr/lithium-batteries/\" target=\"_blank\" rel=\"noopener noreferrer\">IATA notes</a> that from January 2025 the packing instructions for batteries packed with or contained in equipment added a requirement for non-UN specification packaging, a 3 m stack test. Confirm the classification with the device maker and forwarder; the presentation box is only one part of that pack.</p><p>For parcel routes, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for individual packages up to 70 kg, and <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> runs a sequence of distribution hazards on the shipping unit. Agree the procedure with the buyer and a lab; MTT does not claim completed tests.</p>"
       ],
       [
-        "Compare side storage with under-tray storage",
-        "A side pocket increases footprint but can make accessories visible immediately. Under-tray storage can keep the footprint compact, but adds depth and another removal step. Compare both with the actual cable bend and booklet thickness before choosing the external size."
+        "Pack-out checklist for a device kit",
+        "<ul><li>☐ Build the sample with the actual device, cable, adapter and booklet.</li><li>☐ Check cable restraint after shaking and tilting the closed box.</li><li>☐ Confirm no part presses on buttons, screens or connectors.</li><li>☐ Repack the kit three times and note any insert deformation.</li><li>☐ List battery type and any marking requirements before artwork.</li></ul><p>Artwork marks such as CE are covered in the <a href=\"/insights/ce-marking-custom-packaging-artwork-guide\">CE marking artwork guide</a>.</p>"
       ],
       [
         "Price the accessory compartment separately",
-        "Send product dimensions and weight, accessory list, sensitive surfaces, shipping channel and quantity. Ask the quotation to identify the outer package, insert, accessory compartment and shipping protection separately. <a href=\"/insights/custom-inserts-product-protection\">Review insert selection</a>."
+        "Send product dimensions and weight, accessory list, sensitive surfaces, shipping channel and quantity. Ask the quotation to identify the outer package, insert, accessory compartment and shipping protection separately. <a href=\"/insights/custom-inserts-product-protection\">Review insert selection</a> or see <a href=\"/packaging/custom-inserts\">custom packaging inserts</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send device measurements, accessory sizes, sensitive surfaces and shipping requirements. MTT can review a separated product-and-accessory layout.",
-    "faq": [],
+    "cta": "Send device measurements, accessory sizes, sensitive surfaces, battery type and shipping requirements. MTT can review a separated product-and-accessory layout. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Can a paperboard insert protect electronics?",
+        "It can locate and separate the device and accessories, and some paperboard layouts cushion light devices. It does not provide electrostatic protection by itself, and transit performance has to be checked on the complete packed unit."
+      ],
+      [
+        "Should the cable go under the tray or beside the device?",
+        "Under-tray storage keeps the footprint small but adds depth and a second removal step. A side pocket shows the accessories at once but widens the box. Compare the two external sizes with your real cable coil."
+      ],
+      [
+        "Does a battery-powered device change the packaging?",
+        "It can. Air shipments of lithium batteries follow the IATA Dangerous Goods Regulations, which include packing, marking and documentation rules. Confirm the requirements with the device maker and forwarder before finalising the outer pack."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Electronics Packaging: Support & Accessory Storage | MTT Packaging"
+    "seoTitle": "Electronics Packaging Inserts: Device and Cable Layout | MTT"
   },
   "window-carton-presentation-analysis": {
     "angle": "Design Analysis",
     "title": "Window Cartons: Balance Product Visibility and Box Support",
-    "summary": "Review window size, film attachment, remaining carton frame and product restraint before approving a retail carton.",
-    "intro": "A carton window should reveal the detail a customer needs to see while leaving enough structure around it. Decide whether the opening is covered, then review folds, film attachment and product restraint together. A large cut-out may look attractive but weaken handling. Validate the assembled carton with its contents before approving the window artwork.",
-    "dateModified": "2026-10-26",
+    "summary": "Size window cartons so the product shows and the panel still holds: compare cut-out and film windows, check the frame and plan food-contact and PPWR records.",
+    "intro": "Window cartons should reveal the detail a customer needs to see while leaving enough board around the opening to carry handling loads. Decide whether the opening is open or film-covered, then review folds, film attachment and product restraint together. A large cut-out can look attractive but weaken the panel and let the product turn. Validate the filled carton before approving window artwork, and record the film as a separate component.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "A bakery window carton from Metsä Board",
@@ -1036,37 +1226,58 @@
         "A larger window reveals more product but removes material from the panel. Choose what the customer needs to see, then review the remaining frame, folds and closure. A window should have a functional reason rather than simply filling the largest possible area."
       ],
       [
+        "Compare window options",
+        "<table class=\"comparison-table\"><thead><tr><th>Option</th><th>What the shopper sees</th><th>Structural or material risk</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Open die-cut window</td><td>The product itself</td><td>Exposed product; weaker panel corners</td><td>Loose, greasy or dusty contents</td></tr><tr><td>Film-patched window</td><td>The product behind film</td><td>Film adhesion, glare, a separate plastic part</td><td>Brands aiming for a paper-only pack</td></tr><tr><td>Printed image, no window</td><td>A picture of the product</td><td>None structurally</td><td>When the shopper must see the actual colour or texture</td></tr><tr><td>Rigid box with window</td><td>Premium reveal</td><td>Higher unit cost; window frame on wrapped board</td><td>Low-price retail cartons</td></tr></tbody></table><p class=\"table-source\">Sources: MTT checks for window tuck cartons (window border strength, film attachment, product clearance, tuck retention). Related: <a href=\"/insights/rigid-box-with-window-design\">rigid box window design</a> and <a href=\"/products/window-bakery-folding-carton\">window bakery folding carton</a>.</p>"
+      ],
+      [
+        "Worked example: how much panel does the window remove?",
+        "<p>All dimensions are illustrative.</p><ul><li>Front panel 80 × 120 mm = 9,600 mm².</li><li>Window 56 × 80 mm = 4,480 mm², so 4,480 ÷ 9,600 = 47% of the panel is removed.</li><li>Side borders: (80 − 56) ÷ 2 = 12 mm each. If a tuck flap crease sits 10 mm from the top edge, keep the window well below it.</li><li>Reducing the window to 50 × 70 mm removes 36% and leaves 15 mm side borders, often enough to stop the panel bowing.</li></ul><p>Check the result on a filled sample: a panel that holds empty can bow once the product pushes against it.</p>"
+      ],
+      [
         "Leave enough board around the opening",
         "Compare an open cut-out with a covered window according to the product and handling route. Define the intended window position and any film attachment before artwork approval. Keep graphics and essential information away from the cut edge. A presentation carton does not automatically provide a moisture or grease barrier."
       ],
       [
-        "Inspect the window on the filled carton",
-        "Inspect the assembled sample for distortion, window adhesion where applicable and product movement. For food use, obtain suitability documentation for the actual board, inks, adhesives and direct-contact components; visual similarity to another pack is not evidence of suitability."
+        "Food contact and packaging records",
+        "<p>For food, <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1935/2004</a> sets the EU general principles for food-contact materials, and plastic films fall under the specific plastics rules. Obtain suitability documentation for the actual board, inks, adhesives and film that touch the food; visual similarity to another pack is not evidence. Under the EU <a href=\"https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en\" target=\"_blank\" rel=\"noopener noreferrer\">Packaging and Packaging Waste Regulation</a>, list the film and the board as separate components in your packaging record, because recyclability is assessed for the whole pack.</p>"
       ],
       [
         "Check the pack from the shelf distance",
-        "Choose the visible product feature first, then check whether it remains in the opening when the pack is handled. If the product rotates, a larger window may not solve the problem; the internal support needs attention. Keep the remaining frame clear of a fold that already carries handling load."
+        "Choose the visible product feature first, then check whether it remains in the opening when the pack is handled. If the product rotates, a larger window may not solve the problem; the internal support needs attention. Keep the remaining frame clear of a fold that already carries handling load. The <a href=\"/insights/nail-wrap-carton-window-registration\">nail wrap window registration guide</a> shows how to test movement behind a window."
       ],
       [
         "Define the viewing area and product-contact conditions",
-        "Provide product dimensions, contact conditions, shelf or delivery use, quantity and preferred viewing area. Ask the supplier to identify window material and assembly charges separately. <a href=\"/insights/rigid-box-vs-folding-carton\">Compare packaging families</a>."
+        "Provide product dimensions, contact conditions, shelf or delivery use, quantity and preferred viewing area. Ask the supplier to identify window material and assembly charges separately. <a href=\"/insights/rigid-box-vs-folding-carton\">Compare packaging families</a> or browse <a href=\"/packaging/folding-cartons\">custom folding cartons</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the product size, required viewing area, primary-pack details and quantity. MTT can review the window frame and sample requirements.",
-    "faq": [],
+    "cta": "Send the product size, required viewing area, primary-pack details and quantity. MTT can review the window frame and sample requirements. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "How big can a carton window be?",
+        "There is no fixed maximum. Keep enough board on every side to hold the panel flat and clear of creases, then confirm on a filled sample. A window that removes about half of a small panel often needs testing for bowing."
+      ],
+      [
+        "Does a window carton need film?",
+        "Not always. An open window suits sealed or sturdy products. Film protects the product and keeps dust out, but it adds a plastic component, glare and an attachment step, so decide based on the contents and the brand’s material goals."
+      ],
+      [
+        "Can a window carton be used for food?",
+        "Yes, when the materials that touch the food are documented for that use. Ask for documentation covering the board, inks, adhesives and any film, and keep the primary food pack separate where possible."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Window Cartons: Balance Product Visibility and Box Support | MTT"
+    "seoTitle": "Window Cartons: Product Visibility and Box Support | MTT"
   },
   "collectors-packaging-story-material-analysis": {
     "angle": "Design Analysis",
     "title": "Collector Packaging: Let Material Support the Story",
-    "summary": "Choose collector packaging materials around an authorised story, documented sourcing and repeatable finishing.",
-    "intro": "For collector packaging, choose materials that support an authorised product story and remain practical to source and finish. Confirm evidence before describing a special provenance. Test the finest decoration on the actual paper, then check retention separately. An expensive finish adds little if it obscures the message or cannot be repeated consistently for the order.",
-    "dateModified": "2026-10-26",
+    "summary": "Choose collector packaging materials and finishes that support a documented story, repeat across the run and carry only claims you can prove.",
+    "intro": "For collector packaging, choose materials that support an authorised product story and remain practical to source and finish for the whole run. Confirm the evidence before describing a special provenance, recycled content or FSC claim. Test the finest decoration on the actual paper, then check retention and handling wear separately. An expensive finish adds little if it hides the message or cannot be repeated consistently across the order.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "Lost Barrels: a material tied to the product story",
@@ -1077,37 +1288,58 @@
         "A collector pack needs a reason for its materials beyond expense. Identify the detail the buyer should notice first and explain how it relates to the product. Do not invent a provenance story or use material claims that cannot be documented."
       ],
       [
+        "Match each material choice to the evidence it needs",
+        "<table class=\"comparison-table\"><thead><tr><th>Material or finish</th><th>What it signals</th><th>Evidence or check needed</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Textured specialty wrap</td><td>Craft, tactility</td><td>Named paper, approved swatch, fallback stock</td><td>When the stock has no reliable reorder supply</td></tr><tr><td>FSC-labelled paper</td><td>Responsible sourcing</td><td>Certified supply chain and claim documents</td><td>When the printer’s chain of custody cannot be confirmed</td></tr><tr><td>Foil detail</td><td>Value, a highlight</td><td>Proof on the actual wrap; area kept small</td><td>All-over patterns, because foil is priced by area</td></tr><tr><td>Reclaimed or story material</td><td>A direct link to the product</td><td>Source record and consistency check</td><td>Runs larger than the material supply</td></tr></tbody></table><p class=\"table-source\">Sources: <a href=\"https://fsc.org/en/fsc-labels\" target=\"_blank\" rel=\"noopener noreferrer\">FSC label definitions</a> (FSC 100%, FSC Mix, FSC Recycled); MTT export quoting experience that foil cost follows the stamped area. MTT makes no certification claim for its own operations.</p>"
+      ],
+      [
         "Keep the paper and foil from competing",
-        "For a paper-based presentation direction, compare a textured wrap with a restrained foil detail rather than adding multiple competing finishes. If a customer requests reclaimed or specially sourced material, review consistency, availability and evidence before committing. A substitute paper cannot be described as the original material."
+        "For a paper-based presentation direction, compare a textured wrap with a restrained foil detail rather than adding multiple competing finishes. If a customer requests reclaimed or specially sourced material, review consistency, availability and evidence before committing. A substitute paper cannot be described as the original material. The <a href=\"/insights/printing-finishing-guide\">finishing comparison</a> covers foil, spot UV and lamination."
       ],
       [
         "Proof the finest detail on the intended stock",
-        "Approve the paper, foil and colour together. Check the finest artwork details, edge wrapping and resistance to ordinary handling. A decorative sample should be accompanied by a separate assessment of how the product is retained and shipped."
+        "<p>Approve the paper, foil and colour together. Check the finest artwork details, edge wrapping and resistance to ordinary handling. Collectors handle and store boxes for years, so scuffing on corners matters. <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264</a> describes a rub test for printed materials if the brand wants a measured comparison between two wraps. A decorative sample should be accompanied by a separate assessment of how the product is retained and shipped.</p>"
       ],
       [
         "Plan for a material replacement before it is needed",
         "If a special stock becomes unavailable, decide which features can change and which claims must be removed. A similar colour can preserve a visual reference without preserving provenance. Retain an approved fallback sample and separate its description from the original material story."
       ],
       [
+        "Claim checklist before artwork approval",
+        "<ul><li>☐ Every material claim on the box has a document behind it.</li><li>☐ FSC wording matches the label type the certified supplier can issue.</li><li>☐ Recycled content is stated only with a supplier declaration.</li><li>☐ The fallback stock is approved and its description is ready.</li><li>☐ The finest foil or deboss detail was checked on the production paper.</li></ul><p>See the <a href=\"/insights/fsc-certified-custom-packaging-buyers-guide\">FSC packaging buyer guide</a> and the <a href=\"/insights/packaging-materials-guide\">packaging materials guide</a> before writing the claim.</p>"
+      ],
+      [
         "Make special-stock costs visible",
-        "Supply the brand story, authorised assets, required material claims, product dimensions and quantity. Separate decorative setup costs from the structural package and transport packing in the quote. <a href=\"/insights/printing-finishing-guide\">Review finishing proofs</a>."
+        "Supply the brand story, authorised assets, required material claims, product dimensions and quantity. Separate decorative setup costs from the structural package and transport packing in the quote. <a href=\"/insights/custom-inserts-product-protection\">Compare insert constructions</a> for the retention side."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the authorised story, material references, product size and quantity. MTT can review finish feasibility and the supporting material information.",
-    "faq": [],
+    "cta": "Send the authorised story, material references, product size and quantity. MTT can review finish feasibility and the supporting material information. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "What materials work for collector packaging?",
+        "Rigid board wrapped in a textured or specialty paper is a common base, with one restrained finish such as foil or deboss. The right choice is the one you can source for the full run and describe truthfully."
+      ],
+      [
+        "Can collector packaging carry an FSC label?",
+        "Only when the paper comes through an FSC-certified supply chain and the printer can issue the claim. Check the certificate and the label type (FSC 100%, Mix or Recycled) before putting it on artwork."
+      ],
+      [
+        "How do I keep a special paper consistent on a reorder?",
+        "Record the exact paper name and supplier, keep an approved sample, and agree a fallback stock in advance. If the fallback is used, remove any claim that only applied to the original material."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Collector Packaging: Let Material Support the Story | MTT Packaging"
+    "seoTitle": "Collector Packaging: Materials, Finishes and Claims | MTT"
   },
   "modular-perfume-packaging-analysis": {
     "angle": "Design Analysis",
     "title": "Personalized Perfume Sets: Plan the Insert Around Every Combination",
-    "summary": "Plan shared perfume gift boxes and variant inserts around a configuration matrix, fit checks and packing instructions.",
-    "intro": "A personalised perfume set needs an approved configuration list before a shared insert can be chosen. Compare the smallest, largest and differently shaped assemblies, including caps and accessories. A common outer box with variant inserts may be practical, but it adds packing and stock-control work. Test each distinct support condition rather than extrapolating from one attractive arrangement.",
-    "dateModified": "2026-10-26",
+    "summary": "Plan personalized perfume sets around a configuration matrix: count real support conditions, compare a shared box with variant inserts and check fit.",
+    "intro": "Personalized perfume sets need an approved configuration list before a shared insert can be chosen. Compare the smallest, largest and differently shaped assemblies, including caps and accessories. A common outer box with variant inserts is often the practical route under a per-design minimum, but it adds packing and stock-control work. Count the distinct support conditions and test each one, rather than extrapolating from one attractive arrangement.",
+    "dateModified": "2026-12-03",
     "sections": [
       [
         "EDIT (036): a reference for interchangeable components",
@@ -1118,30 +1350,51 @@
         "Personalization increases the number of combinations an insert may need to hold. A cavity developed around one bottle assembly can fail when the stopper, base or accessory changes. Define the allowed configurations before choosing a common box."
       ],
       [
-        "Compare a common box with separate insert variants",
-        "Create a dimensional envelope for each assembly and compare a shared outer box with variant-specific inserts. A removable insert component may be worth evaluating, but it adds packing instructions and inventory. Keep the customer’s selection visible in the SKU or pack-out documentation."
+        "Worked example: count support conditions, not combinations",
+        "<p>The range below is illustrative.</p><ul><li>Three bottle bodies × two cap styles = 6 configurations a customer can order.</li><li>The cavity grips the body, so the bodies set 3 different cavity shapes.</li><li>The caps change only height, so one box depth set by the tallest body-and-cap pair can serve all 6.</li><li>Result: 1 outer box, 3 insert variants, 6 pack-out instructions. Sample the 3 inserts with both caps fitted: 6 fit checks.</li></ul><p>If one cap is also wider than the bottle shoulder, it adds a fourth support condition and the count changes. Do the count before asking for a universal insert.</p>"
+      ],
+      [
+        "Compare a shared box with insert variants",
+        "<table class=\"comparison-table\"><thead><tr><th>Approach</th><th>Tooling</th><th>Packing and stock risk</th><th>When not to choose it</th></tr></thead><tbody><tr><td>One box, one universal insert</td><td>One die set</td><td>Smaller bottles move or tilt</td><td>When bodies differ in shape, not only height</td></tr><tr><td>One box, variant inserts</td><td>One box die plus one die per insert</td><td>Wrong insert packed with the wrong bottle</td><td>When each variant is too small to justify its own insert stock</td></tr><tr><td>Separate box per configuration</td><td>One set of tools per design</td><td>Simple packing, more SKUs to store</td><td>When each design would fall below the minimum quantity</td></tr></tbody></table><p class=\"table-source\">Sources: MTT order terms (1,000 pieces per design) and export-team practice that a shared box structure with SKU-specific inserts, sleeves or labels is the usual way to cover several small SKUs; each artwork change still needs its own print setup.</p>"
       ],
       [
         "Try every shape that changes a support point",
-        "Sample the smallest and largest approved configurations and any shape that introduces a new contact point. Review clearance, movement and removal. A render of one configuration cannot demonstrate that all combinations fit. Do not label a pack universal until its approved scope is documented."
+        "Sample the smallest and largest approved configurations and any shape that introduces a new contact point. Review clearance, movement and removal. A render of one configuration cannot demonstrate that all combinations fit. Do not label a pack universal until its approved scope is documented. Review <a href=\"/insights/perfume-box-insert-design\">bottle support and clearance</a> for the single-bottle checks."
       ],
       [
-        "Use a configuration matrix at pack-out",
-        "<ul><li>Configuration code and fitted cap or base.</li><li>Maximum assembled dimensions and filled weight.</li><li>Compatible insert revision.</li><li>Accessories and label version.</li><li>Physical fit check status.</li></ul>Include shape changes as well as size extremes: the tallest version is not necessarily the hardest to support."
+        "Labelling and transit responsibilities",
+        "<p>In the EU, <a href=\"https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1223/2009</a> is the main framework for finished cosmetic products, and it names a responsible person for each product placed on the market. Personalised sets still need the required information for each fragrance, so plan where variant information sits on the insert card or sleeve. For parcel shipping, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for the packed unit.</p>"
+      ],
+      [
+        "Configuration matrix checklist",
+        "<ul><li>☐ Configuration code and fitted cap or base.</li><li>☐ Maximum assembled dimensions and filled weight.</li><li>☐ Compatible insert revision.</li><li>☐ Accessories and label version.</li><li>☐ Physical fit check status.</li></ul>Include shape changes as well as size extremes: the tallest version is not necessarily the hardest to support."
       ],
       [
         "Price each insert variant against the shared outer box",
-        "Provide a configuration matrix, assembly dimensions, filled weights, quantity by option and accessory list. Request the common outer box and each insert variant as separate items so the effect of personalization is visible. <a href=\"/insights/perfume-box-insert-design\">Review bottle support and clearance</a>."
+        "Provide a configuration matrix, assembly dimensions, filled weights, quantity by option and accessory list. Request the common outer box and each insert variant as separate items so the effect of personalization is visible. Compare structures in the <a href=\"/insights/best-luxury-perfume-rigid-box-structures-1000-moq-guide\">perfume rigid box structure guide</a> or browse <a href=\"/industries/perfume-fragrance-packaging\">perfume packaging</a>."
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the configuration matrix, assembled dimensions and quantities by option. MTT can compare a common box with variant-specific inserts.",
-    "faq": [],
+    "cta": "Send the configuration matrix, assembled dimensions and quantities by option. MTT can compare a common box with variant-specific inserts. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "faq": [
+      [
+        "Can one insert hold every bottle in a personalized perfume set?",
+        "Only if the bottles share a body shape and differ in height alone. When body shapes differ, a universal insert lets smaller bottles move, so variant inserts in a shared outer box are usually safer."
+      ],
+      [
+        "Do variant inserts count as separate designs for the MOQ?",
+        "The outer box can be one design when its structure and artwork are shared. Inserts and printed parts that change by variant are separate items, so ask for each to be priced and counted on its own line."
+      ],
+      [
+        "How many fit samples does a personalized set need?",
+        "One for each distinct support condition, with the caps or accessories that change height or width fitted. Count conditions from the configuration matrix rather than sampling every combination blindly."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Personalized Perfume Sets: Insert Layout Planning | MTT Packaging"
+    "seoTitle": "Personalized Perfume Sets: Insert Layout Planning | MTT"
   },
   "custom-box-structure-guide": {
     "angle": "Structure",

@@ -1,4 +1,4 @@
-const december03Paths = new Set(['insights']);
+const december03Paths = new Set(['insights','case-studies']);
 const december02Paths = new Set(['insights','products','zh/products']);
 const december01Paths = new Set(['industries/cosmetics-skincare-packaging','industries/jewelry-watch-packaging','industries/gift-set-pr-kit-packaging','insights','products','zh/products',...['custom-round-cylinder-hat-rigid-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
 const november30Paths = new Set(['how-we-work','quality-control','insights','products','zh/products',...['custom-influencer-pr-mailer-rigid-box','custom-tamper-evident-cosmetic-folding-carton'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);

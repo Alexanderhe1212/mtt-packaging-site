@@ -1,0 +1,586 @@
+[
+  {
+    "slug": "custom-packaging-cost-guide",
+    "primaryQuery": "custom packaging costs",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 67.8, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to compare two box quotations on the same scope before choosing a supplier.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 91,
+    "reviewEvidence": [
+      "Cost-line comparison table (box, insert, tooling, samples, freight) with the gap each line hides",
+      "Worked setup-per-box and chargeable-weight calculation from the MTT 25-carton freight estimate and DHL 5,000 divisor",
+      "Quotation checklist; UPS/FedEx/DHL divisors and ICC Incoterms linked next to the claims",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions",
+      "https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight.page",
+      "https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html"
+    ]
+  },
+  {
+    "slug": "packaging-inserts-for-handmade-glass-products",
+    "primaryQuery": "handmade glass packaging inserts",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 68.5, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to size and choose an insert when handmade glass pieces vary in size.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Worked five-piece fit-envelope calculation showing side play for the smallest piece",
+      "Insert-type table (paperboard, EVA 38-45 kg/m3, EPE/PU, molded pulp) with when-not-to-choose",
+      "Transit section separates ISTA 1-series screening from 3A simulation; no test claims",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://store.astm.org/d5276-19.html"
+    ]
+  },
+  {
+    "slug": "corrugated-fiberboard-flute-ect-shipping-box-guide",
+    "primaryQuery": "corrugated fiberboard",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 68.7, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Which corrugated board build to specify for a mailer or master carton and how caliper changes size.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Removed unsourced flute-caliper and ECT-rating numbers; caliper now confirmed on sample",
+      "Board-build decision table and ECT vs burst explained with FEFCO methods 4/8/50 and ASTM D642",
+      "Worked internal/external size from MTT calculator corrugated defaults",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://www.fefco.org/technical-information/fefco-testing-methods-recommendations",
+      "https://store.astm.org/d0642-20.html",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "hexagonal-rigid-gift-box-structure-analysis",
+    "primaryQuery": "hexagonal gift box",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 69.6, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to size a hexagonal rigid box and its insert without the lid catching.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Across-flats vs across-corners worked calculation for the largest round product",
+      "Structure table: lift-off, hinged, hexagonal tuck carton",
+      "Six-corner sample checklist; ISTA 3A, ASTM D4169 and D5264 cited where relevant",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://store.astm.org/d5264-98r19.html",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html"
+    ]
+  },
+  {
+    "slug": "removable-tile-sample-presentation-case",
+    "primaryQuery": "tile sample case",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 70.6, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to design a carried tile sample case with removable pockets and a courier leg.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Pocket-layout comparison table",
+      "Worked loaded-weight and balance example labelled illustrative; DHL volumetric example",
+      "Replaced a competitor link with ASTM D5276 and ISTA 3A for transport claims",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://store.astm.org/d5276-19.html",
+      "https://ista.org/test_procedures.php",
+      "https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions"
+    ]
+  },
+  {
+    "slug": "electronics-paperboard-insert-analysis",
+    "primaryQuery": "electronics packaging inserts",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 70.8, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to lay out device and accessory storage and which shipping rules apply to battery devices.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Insert-layout table with effect on box size",
+      "Worked stacked vs side-by-side depth calculation with MTT rigid board allowance",
+      "IATA January 2025 3 m stack-test note for lithium batteries in equipment; no ESD claim",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.metsagroup.com/metsaboard/products-and-services/paperboard-applications/consumer-electronics/",
+      "https://www.iata.org/en/programs/cargo/dgr/lithium-batteries/",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html"
+    ]
+  },
+  {
+    "slug": "skincare-gift-kit-filled-weight-quote",
+    "primaryQuery": "skincare gift kit quote",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 71.3, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to get a usable quote before filled skincare units exist.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Table of what empty containers can and cannot settle on a quote",
+      "Worked filled-mass assumption showing the dummy shortfall; DHL chargeable-weight link",
+      "Removed unsourced greyboard gsm/mm and 3x weight claims from the FAQ",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ista.org/docs/2020_ISTA_Guidelines.pdf",
+      "https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "modular-perfume-packaging-analysis",
+    "primaryQuery": "personalized perfume sets",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.0, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How many inserts and fit samples a personalised perfume set needs.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Worked count of support conditions vs configurations",
+      "Shared box vs variant insert vs separate box table tied to per-design MOQ",
+      "EU Cosmetics Regulation 1223/2009 labelling note; configuration checklist",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.my-muse.com/en/home/showcases/pentawards-2024.html",
+      "https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "collectors-packaging-story-material-analysis",
+    "primaryQuery": "collector packaging",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.4, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Which collector packaging materials and claims can be supported for a full run.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 88,
+    "reviewEvidence": [
+      "Material/finish vs evidence table with FSC label types",
+      "Claim checklist before artwork approval",
+      "ASTM D5264 rub comparison offered for long-term handling",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.my-muse.com/en/home/showcases/pentawards-2024.html",
+      "https://fsc.org/en/fsc-labels",
+      "https://store.astm.org/d5264-98r19.html"
+    ]
+  },
+  {
+    "slug": "tea-gift-box-drawer-analysis",
+    "primaryQuery": "tea gift box",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.5, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to lay out a tea drawer box and where food-contact responsibility sits.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Tea gift box format table",
+      "Worked divider-width to drawer-size calculation with MTT calculator defaults",
+      "EU 1935/2004 framework cited; primary pack kept separate from the gift box",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.pentagram.com/work/teabox/story",
+      "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "window-carton-presentation-analysis",
+    "primaryQuery": "window cartons",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.5, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How large a carton window can be and what film adds.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Window option table",
+      "Worked panel-area removal and border-width calculation",
+      "Food-contact (1935/2004, plastics rules) and PPWR component record notes",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.metsagroup.com/link/a570f61639d3422fa1ec4fbf5c5535ff.aspx",
+      "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en",
+      "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en"
+    ]
+  },
+  {
+    "slug": "fragrance-packaging-brand-pattern-analysis",
+    "primaryQuery": "patterned fragrance packaging",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.6, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Which surface owns the pattern and how to stop the repeat breaking at the join.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Surface-role table",
+      "Worked pattern-repeat vs wrapped-length calculation with three fixes",
+      "ASTM D5264 rub and EU 1223/2009 label-space notes; ΔE00 named from KB",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.commarts.com/exhibit/lbty-packaging",
+      "https://store.astm.org/d5264-98r19.html",
+      "https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en"
+    ]
+  },
+  {
+    "slug": "jewelry-packaging-repeat-use-analysis",
+    "primaryQuery": "jewelry box inserts",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.6, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Which insert holds each jewelry piece and how to test repeated handling.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 88,
+    "reviewEvidence": [
+      "Piece-by-piece retention table",
+      "Worked tray-width budget including lining thickness",
+      "Repeated-handling checklist; tarnish questions routed to the dedicated guide to avoid cannibalisation",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://casale.studio/work/jewelry-packaging",
+      "https://store.astm.org/d5264-98r19.html",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "skincare-packaging-series-analysis",
+    "primaryQuery": "skincare packaging range",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.7, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "What a skincare range can share and how many tools it really needs.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Shared-element table (paper, colour, die, artwork, plate)",
+      "Worked tool count for five SKUs in three container sizes",
+      "EU 1223/2009 labelling and GS1 barcode checks on the smallest carton",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://xaimebetancur.com/work/bellegirl/",
+      "https://single-market-economy.ec.europa.eu/sectors/cosmetics/legislation_en",
+      "https://ref.gs1.org/standards/genspecs/"
+    ]
+  },
+  {
+    "slug": "skincare-insert-label-scuff-sample",
+    "primaryQuery": "label scuffing",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 72.8, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to find which operation causes label scuffing before changing the insert.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Mark-timing diagnostic table",
+      "Removed unsourced EVA movement and clearance numbers; kept owner-stated EVA density",
+      "ASTM D5264 for label rub comparison; investigation checklist",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://store.astm.org/d5264-98r19.html",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html"
+    ]
+  },
+  {
+    "slug": "euro-tote-bags-wholesale-gsm-handle-load-guide",
+    "primaryQuery": "euro tote bags wholesale",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 73.1, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to specify a wholesale Euro tote for a boxed product.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Kept only owner-stated paper and card weights; removed unsourced handle-load and turnover figures",
+      "Worked bag sizing from box dimensions with inch conversion (NIST)",
+      "Handle table; ASTM D5276 bag drop, FSC label types and PPWR component record",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.nist.gov/pml/owm/si-units-length",
+      "https://store.astm.org/d5276-19.html",
+      "https://fsc.org/en/fsc-labels",
+      "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en"
+    ]
+  },
+  {
+    "slug": "perfume-box-insert-design",
+    "primaryQuery": "perfume box insert fit",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 73.1, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Why a perfume bottle rattles and how to fix the insert.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 90,
+    "reviewEvidence": [
+      "Worked tolerance stack (70.0-70.8 mm glass vs 71.0 +/- 0.5 mm opening)",
+      "Insert material table with mould cost noted as export-quoting experience",
+      "Transit section cites ISTA 3A, ASTM D4169 and D5276; no completed tests claimed",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://store.astm.org/d5276-19.html"
+    ]
+  },
+  {
+    "slug": "nail-wrap-carton-window-registration",
+    "primaryQuery": "nail wrap carton window",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 73.8, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "How to keep the intended nail wrap motif in the window.",
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Worked dependable-window calculation and folded-stop effect",
+      "Removed unsourced registration tolerance, PET thickness and board grade claims",
+      "Window/pocket option table; PPWR film record and D5264 rub notes",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en",
+      "https://store.astm.org/d5264-98r19.html",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "emboss-vs-deboss-rigid-box-tooling-paper-guide",
+    "primaryQuery": "emboss vs deboss on rigid boxes",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 73.9, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Whether to emboss or deboss a rigid box and what the tooling adds.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 17,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 88,
+    "reviewEvidence": [
+      "Removed unsourced die-life, bevel and line-width numbers",
+      "Finish comparison table with a real MTT quote (157 gsm wrap over 1200 gsm board, foil logo with embossing)",
+      "Worked plate-cost-per-box example; D5264, D4332 and PPWR cited",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://store.astm.org/d5264-98r19.html",
+      "https://store.astm.org/d4332-22.html",
+      "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en"
+    ]
+  },
+  {
+    "slug": "fold-flat-triangular-gift-box-shipping-volume",
+    "primaryQuery": "triangular fold-flat cartons",
+    "searchEvidence": "Selected from the seo-geo-assistant audit of 2026-12-03 (gate score 74.7, failing). No GSC query data was used; search volume not claimed.",
+    "customerDecision": "Whether a triangular fold-flat carton really saves freight.",
+    "score": {
+      "customer": 9,
+      "insight": 17,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 4
+    },
+    "total": 89,
+    "reviewEvidence": [
+      "Route table (carton blank, collapsible rigid, set-up rigid)",
+      "Worked flat vs erected CBM and volumetric weight using MTT illustrative CBM fact and DHL divisor",
+      "Assembly trial checklist; no shipment or saving claimed",
+      "sga score after revision: 100.0, gate PASS (built HTML)"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions",
+      "https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight.page",
+      "https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html"
+    ]
+  }
+]

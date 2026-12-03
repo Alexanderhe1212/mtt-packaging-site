@@ -347,29 +347,33 @@
   },
   {
     "title": "Removable Tile Sample Cases: Protect the Edge and Show the Finish",
-    "seoTitle": "Removable Tile Sample Cases: Protect the Edge and Show the Finish",
-    "summary": "Sourcing guide for building product manufacturers designing portable, protective presentation cases with removable ceramic and stone samples.",
-    "intro": "Design the case around two different moments: carrying every tile upright and lifting one tile out on a meeting table. Record the heaviest piece, the most vulnerable edge and the surfaces the buyer needs to see. Approve the loaded handle, the pocket and the removal motion together before signing off on the outer finish.",
+    "seoTitle": "Tile Sample Case: Removable Pockets and Edge Care | MTT",
+    "summary": "Design a tile sample case with removable pockets: compare layouts, weigh the loaded case, protect edges and separate showroom use from parcel testing.",
+    "intro": "Design a tile sample case around two moments: carrying every tile upright and lifting one tile out on a meeting table. Record the heaviest piece, the most vulnerable edge and the surfaces the buyer needs to see. Weigh the loaded case before choosing a handle. Approve the handle, the pocket and the removal motion together before signing off on the outer finish, and treat parcel shipping as a separate approval.",
     "sections": [
       [
         "Let the buyer see the edge",
         "<p>At a specification meeting, a designer may want to set one tile beside a worktop sample and inspect its edge profile. A glued display board makes that awkward. In a removable layout, show which end lifts first and leave room for fingers on a non-decorative edge. Keep the item code visible after removal so that two similar finishes can be returned to the correct pockets.</p>"
       ],
       [
-        "Compare a fitted recess with a removable tray",
-        "<p>A fitted recess keeps a consistent showroom layout. A removable tray can travel from case to meeting table, but adds another interface that can shift during carrying. Mock up both with real pieces. Check whether the lid presses on a proud corner, whether two samples can touch after the case is turned upright, and whether dust from a cut edge transfers onto a polished face.</p>"
+        "Compare pocket layouts",
+        "<table class=\"comparison-table\"><thead><tr><th>Layout</th><th>Best for</th><th>Carrying risk</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Fitted recess in a fixed insert</td><td>Consistent showroom layout</td><td>Low movement; lid may press a proud corner</td><td>Ranges that change every season</td></tr><tr><td>Removable tray</td><td>Moving a set from case to table</td><td>Extra interface that can shift when upright</td><td>Very heavy sets, where the tray flexes when lifted</td></tr><tr><td>Slotted divider, tiles on edge</td><td>Thick or heavy tiles</td><td>Edges carry load against the base</td><td>Polished edges that must not touch anything</td></tr></tbody></table><p class=\"table-source\">Sources: MTT drawer and insert checks (clearance, travel and support tested with the product loaded). See <a href=\"/insights/removable-drawer-partitions-fit-sampling\">removable partition fit and sampling</a> and <a href=\"/insights/replaceable-flooring-sample-boards-dealer-kits\">replaceable flooring sample boards</a>.</p>"
       ],
       [
-        "Work from weighed samples",
-        "<p>If ten actual samples each weigh 230 grams, the contents alone weigh 2.3 kilograms. Add the measured tray, handle, lid and hardware before specifying carrying performance. Removing two tiles from one side changes balance even though overall weight falls. Test both the fully loaded case and a partly emptied case while resting it on a counter; note whether the open lid or tray tips.</p>"
+        "Worked example: weigh the loaded case",
+        "<p>All figures are illustrative. Weigh your own samples before specifying the handle.</p><ul><li>Ten tiles at 230 g each: 10 × 230 = 2,300 g, so 2.3 kg of contents.</li><li>Add a measured insert, tray, lid and hardware, say 0.9 kg: loaded case = 3.2 kg.</li><li>Remove two tiles from one side: contents fall to 1.84 kg, but the case now tips toward the full side when opened.</li><li>Test both the full case and a partly emptied case resting on a counter; note whether the open lid or tray tips.</li></ul>"
       ],
       [
         "Separate showroom handling from parcel approval",
-        "<p>Lift each piece out and put it back without prying against a corner. Look for marks, particles and shifts at the pocket walls after representative handling. A case that passes this review may still need a separate outer carton and transport test for parcel distribution. Agree the distribution route, test method and acceptance criteria with the buyer before quoting any performance requirement.</p>"
+        "<p>Lift each piece out and put it back without prying against a corner. Look for marks, particles and shifts at the pocket walls after representative handling. A case that passes this review may still need an outer carton and transport test for parcel distribution. <a href=\"https://store.astm.org/d5276-19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5276</a> covers free-fall drop testing of loaded boxes, and <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is a general simulation for parcel shipments up to 70 kg. Agree the route, test method and acceptance criteria with the buyer before quoting any performance requirement.</p>"
+      ],
+      [
+        "Price the courier leg before choosing the case size",
+        "<p>Sample kits are often sent by courier, where a bulky case is billed on volume. <a href=\"https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions\" target=\"_blank\" rel=\"noopener noreferrer\">DHL calculates volumetric weight as length × width × height in cm divided by 5,000</a>, so a 40 × 30 × 15 cm case bills as 3.6 kg even if it weighs less. Check the outer carton size against this before adding a deep lid or thick foam.</p>"
       ],
       [
         "Build the RFQ around the worst-fit piece",
-        "<p>Send measurements at the thickest and thinnest edges, unit weights, edge finishes and an annotated view of permitted contact points. Identify the largest footprint and most brittle profile, even if they belong to different tiles. Ask for separate line items for the insert, removable tray, case, branding and shipping outer so that a change in one component can be evaluated independently.</p><p>For format examples, see <a href=\"https://bdbox.com.tr/en/sample-kits\">BD Box Design’s material sample kits</a>. For the prototype review, see our <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling guide</a>.</p> <p>Review heavy-load <a href=\"/packaging/custom-inserts\">die-cut EVA foam and board inserts</a> inside <a href=\"/packaging/custom-rigid-boxes\">custom rigid boxes</a>.</p>"
+        "<p>Send measurements at the thickest and thinnest edges, unit weights, edge finishes and an annotated view of permitted contact points. Identify the largest footprint and most brittle profile, even if they belong to different tiles. Ask for separate line items for the insert, removable tray, case, branding and shipping outer so that a change in one component can be evaluated independently.</p><p>For the prototype review, see our <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling guide</a>. Review heavy-load <a href=\"/packaging/custom-inserts\">die-cut EVA foam and board inserts</a> inside <a href=\"/packaging/custom-rigid-boxes\">custom rigid boxes</a>.</p>"
       ]
     ],
     "slug": "removable-tile-sample-presentation-case",
@@ -378,8 +382,21 @@
     "image": "/design/customization/molded-pulp.webp",
     "imageAlt": "Formed insert illustrating the use of separate nesting pockets",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-11-27",
-    "faq": [],
+    "dateModified": "2026-12-03",
+    "faq": [
+      [
+        "How heavy can a tile sample case be?",
+        "There is no single limit. Weigh the actual tiles and the case parts, then choose handle anchoring and board for that loaded weight. Test the case full and partly emptied, because balance changes when tiles are removed."
+      ],
+      [
+        "Should tiles sit flat or on edge in a sample case?",
+        "Flat recesses protect polished faces and keep a fixed layout. On-edge slots suit thick or heavy tiles but put load on the edge, so avoid them when the edge finish is what the buyer inspects."
+      ],
+      [
+        "Does a sample case need a separate shipping carton?",
+        "Usually, if it travels by parcel. The presentation case is designed for handling at a meeting; the courier route needs an outer carton and a transport check agreed with the buyer."
+      ]
+    ],
     "cta": "Send the material samples, quantity per design, expected update schedule and destination for a packaging review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees."
   }
 ]
