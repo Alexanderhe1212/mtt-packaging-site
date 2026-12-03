@@ -166,5 +166,34 @@
       "https://mttpackaging.com/insights/two-piece-rigid-box-lid-fit",
       "https://mttpackaging.com/insights/magnetic-rigid-box-magnet-strength-sizing"
     ]
+  },
+  {
+    "slug": "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide",
+    "primaryQuery": "greyboard thickness 1.5mm vs 2mm vs 2.5mm vs 3mm rigid box",
+    "searchEvidence": "High-intent B2B technical buyer specification query for custom rigid box caliper, gsm range, crush stiffness, and export freight cost; complements general V-groove overview (#173) and single quotation GSM case (#55) with dedicated 4-caliper engineering rules.",
+    "customerDecision": "How to select and specify 1.5 mm, 2.0 mm, 2.5 mm, or 3.0 mm greyboard (950 to 2,000 gsm) by box span, product weight, internal cavity tolerance, V-groove corner depth, and LCL CBM vs. air-freight weight at a 1,000-piece MOQ.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "reviewEvidence": [
+      "Dual-panel inline SVG technical diagram illustrating GSM-to-mm caliper bars (1.5 mm to 3.0 mm duplex) alongside 90-degree V-groove corner geometry and 0.4-0.5 mm fiber bridge",
+      "4-caliper engineering specification table + worked internal cavity loss calculation (+1.0 mm wall trims 2.0 mm single-wall and 4.0 mm nested-wall clearance)",
+      "Export freight distinction (set-up LCL CBM vs. air courier / collapsible flat-pack dead weight) and 5-point physical white sample RFQ checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.tappi.org/",
+      "https://ista.org/test_procedures.php",
+      "https://mttpackaging.com/insights/paper-gsm-vs-board-thickness",
+      "https://mttpackaging.com/insights/custom-rigid-box-greyboard-v-groove-guide"
+    ]
   }
 ]

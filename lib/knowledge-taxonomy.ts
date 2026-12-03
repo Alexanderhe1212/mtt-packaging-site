@@ -185,6 +185,7 @@ export const knowledgeTopics = [
     "title": "Materials and finishes",
     "description": "Compare board, inserts and decoration, then define the evidence behind environmental claims.",
     "slugs": [
+      "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide",
       "hot-foil-stamping-vs-cold-foil-packaging-guide",
       "packaging-color-tolerance-delta-e-pantone-proof-guide",
       "wet-press-vs-dry-press-molded-pulp-inserts-guide",
