@@ -224,5 +224,33 @@
       "https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide",
       "https://mttpackaging.com/insights/eva-vs-paperboard-inserts"
     ]
+  },
+  {
+    "slug": "sliding-drawer-rigid-box-vs-book-style-magnetic-rigid-box-guide",
+    "primaryQuery": "sliding drawer rigid box vs book style magnetic rigid box",
+    "searchEvidence": "High-intent B2B rigid box structural comparison query covering unit cost, magnet hardware vs sleeve-tray tolerance, freight CBM, and unboxing feel at 1,000 pieces; distinct from magnetic vs two-piece lift-off lid comparison.",
+    "customerDecision": "How to choose between a sliding drawer rigid box and a book-style magnetic rigid box based on product weight, 1,000-piece unit cost, recyclability, freight volume, and inside-lid branding.",
+    "score": {
+      "customer": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "reviewEvidence": [
+      "7-row side-by-side comparison table covering opening motion, hardware, unit cost at 1,000 pcs, freight volume, product weight, inside-lid branding, and recycling",
+      "Inline SVG cross-section diagram illustrating double-wall sleeve clearance and ribbon pull vs spine hinge and concealed neodymium magnets",
+      "3 real-world failure modes (humid transit sleeve binding, ribbon pull tear-out on heavy trays, magnetic lid lifting) and 4-step physical sample verification checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://mttpackaging.com/insights/magnetic-closure-rigid-box-vs-two-piece-lift-off-lid-box-guide",
+      "https://mttpackaging.com/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide",
+      "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide"
+    ]
   }
 ]
