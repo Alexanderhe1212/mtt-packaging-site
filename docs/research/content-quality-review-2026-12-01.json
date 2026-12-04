@@ -252,5 +252,60 @@
       "https://mttpackaging.com/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide",
       "https://mttpackaging.com/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide"
     ]
+  },
+  {
+    "slug": "proforma-invoice-purchase-order-custom-packaging-guide",
+    "primaryQuery": "proforma invoice custom packaging",
+    "searchEvidence": "High-intent B2B order-stage query from real buyer inquiries asking for a proforma invoice to raise a PO, payment terms, sample credit, and ISO 2859-1 AQL inspection clauses.",
+    "customerDecision": "What fields, payment terms, Incoterms, and ISO 2859-1 AQL sampling numbers a buyer must lock in a proforma invoice and purchase order before paying a deposit.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 100.0/100 with zero unsourced numbers and zero banned AI phrases",
+      "3-row PI vs PO vs CI/PL decision table plus worked ISO 2859-1 Level II AQL sample-size comparison (1,000 vs 5,000 pcs)",
+      "6-point pre-PO verification checklist tied to verified KB facts and official ISO/ICC/Your Europe sources"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/2859-1",
+      "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "https://europa.eu/youreurope/business/product-requirements/labels-markings/ce-marking/index_en.htm"
+    ]
+  },
+  {
+    "slug": "air-freight-vs-sea-freight-custom-packaging-boxes-guide",
+    "primaryQuery": "air freight vs sea freight packaging",
+    "searchEvidence": "High-intent B2B quote-stage query from buyer inquiries comparing air vs sea freight transit times, volumetric weight vs CBM math, and humid sea-container warping risks.",
+    "customerDecision": "Whether to ship custom rigid boxes by air freight, sea freight, or a split air+sea batch based on 25-carton CBM, volumetric weight, transit days, and launch date.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate with zero unsourced numbers and zero banned AI phrases",
+      "Worked 1,000-box freight calculation (25 cartons, 312.5 kg gross, 1.71 CBM vs 342 kg illustrative air volumetric weight)",
+      "Air vs Sea vs Split Shipment decision table with Holmen paperboard humidity guidance and 5-point RFQ checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "https://www.holmen.com/en/paperboard/"
+    ]
   }
 ]

@@ -408,5 +408,105 @@
         "<p>When we review custom rigid box samples at our Changzhou facility, most production problems trace back to three predictable structural issues:</p><ol><li><strong>Drawer sleeve binding in humid transit:</strong> If slide clearance is under 0.8mm, ocean-freight humidity causes greyboard and wrap paper to swell slightly, locking the tray inside the sleeve. Conversely, a gap over 2.0mm lets the tray slide out when tilted.</li><li><strong>Ribbon pull tear-out on heavy trays:</strong> A glued satin or grosgrain ribbon works well for lightweight jewelry or perfume discovery sets. When a tray holds heavy glass jars, pulling the ribbon puts all friction load on one small glue tab. Review our <a href=\"/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide\">ribbon pull vs thumb notch guide</a> before specifying heavy drawers, or switch to a book-style magnetic box.</li><li><strong>Book-style magnetic lid lifting or bowing:</strong> If the insert sits 1mm too high or the magnets are undersized for a tall box, the lid will not snap shut flush. Always test closure with the real filled product and any booklet or tissue paper inside.</li></ol><p>Before approving mass production from a white dummy or printed sample, run four physical checks with your actual product inside:</p><ul><li><strong>Tilt and slide test (Drawer Box):</strong> Load the tray, hold the box vertically, and gently shake it once. The tray should stay seated without sliding out on its own, yet pull open smoothly with two fingers.</li><li><strong>One-hand flip and snap test (Book-Style Box):</strong> Open and close the lid 20 times to confirm the spine hinge does not crack the lamination or textured wrap paper and the magnets snap flat.</li><li><strong>Full packout clearance check:</strong> Place every item inside, including instruction cards and inserts, to verify nothing rubs the sleeve roof or pushes up against the magnetic lid.</li><li><strong>Export carton drop check:</strong> Pack the filled rigid box inside its planned corrugated master carton and verify corner protection with zero loose void space.</li></ul>"
       ]
     ]
+  },
+  {
+    "slug": "proforma-invoice-purchase-order-custom-packaging-guide",
+    "number": "209",
+    "angle": "Quoting & Quality Control",
+    "image": "/products/mtt-r0103-0.webp",
+    "imageAlt": "Custom rigid box specification review for proforma invoice, purchase order, and ISO 2859-1 AQL inspection",
+    "title": "Proforma Invoice Custom Packaging: What to Lock Before Raising a PO",
+    "seoTitle": "Proforma Invoice Custom Packaging: PO & AQL Guide",
+    "summary": "What a custom packaging proforma invoice must list before you raise a PO, including payment terms, sample credit, Incoterms, and ISO 2859-1 AQL.",
+    "intro": "A proforma invoice custom packaging buyers use to raise a purchase order is a pre-shipment billing document that locks box dimensions, board specification, unit price, payment terms, Incoterms, and inspection rules before any deposit moves. Confirming these fields upfront prevents surprise tooling charges, freight disputes, and unagreed defect tolerances when mass production finishes. At MTT Packaging in Changzhou, Jiangsu, China, bulk orders start at 1,000 pieces per design and US$2,000 in product value per order.",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "Can I raise a purchase order before paying the sample fee?",
+        "Yes, you can issue a sample-only PO first and hold the bulk PO until you approve the physical sample. The US$300 sample fee is paid before sampling starts, and it covers the sample, courier, cutting die, and dieline drawing."
+      ],
+      [
+        "Why do custom packaging suppliers rarely offer net-30 on a first order?",
+        "Custom printed boxes carry your brand logo, dimensions, and artwork, so the factory cannot resell them if an order is cancelled. First orders therefore use 50% deposit with 50% before shipment after inspection, or 100% advance on smaller runs."
+      ],
+      [
+        "Does custom packaging need CE marking on the box?",
+        "Packaging itself does not automatically require CE marking, only products covered by specific EU directives do. When CE marking is required on the product packaging, Your Europe states a general minimum height of 5 mm unless the relevant product legislation says otherwise."
+      ],
+      [
+        "What is the difference between a proforma invoice and a commercial invoice?",
+        "A proforma invoice is issued before production so your finance team can approve the PO and wire the deposit. A commercial invoice and packing list are issued after production and packing, using final carton counts, net weights, and gross weights for customs clearance."
+      ]
+    ],
+    "cta": "Send your product dimensions, quantity per design, target finish, and delivery country so our team in Changzhou, Jiangsu, China can prepare an itemized quote and proforma invoice. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Can you send a proforma invoice so we can raise a PO?",
+        "<p>Yes. A proforma invoice (PI) is a pre-shipment invoice used for internal purchase order (PO) approval and deposit payment. It is different from the commercial invoice and packing list (CI/PL), which are issued later for customs clearance after goods are packed.</p><p>Before you sign a PI or issue a PO, check the payment structure. Export-team quotation templates often list 100% payment in advance for smaller or first-time jobs, with the sample fee paid before sampling begins. For standard first bulk orders, a 50% deposit and 50% balance before shipment after inspection is common because custom printed packaging carries your logo and cannot be resold. A 30% deposit arrangement is sometimes approved case by case by management for established schedules.</p><p>Do not accept a vague PI that only states \"custom gift box\" and a lump sum. Every line item should match the signed specification sheet and the approved golden sample.</p>"
+      ],
+      [
+        "What inspection standard should I write into my purchase order?",
+        "<p>Write the <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a> sampling plan directly into your PO rather than relying on phrases like \"good commercial quality.\" Under ISO 2859-1 General Inspection Level II, a lot of 501 to 1,200 units uses sample code J, which means inspecting 80 pieces; at AQL 2.5, you accept the lot at 5 major defects and reject at 6. For a larger lot of 3,201 to 10,000 units, sample code L requires 200 inspected pieces; at AQL 2.5, you accept at 10 major defects and reject at 11.</p><p>Pair the AQL table with a short box-specific defect list. Classify wrong barcodes, inverted magnets, or structural collapse as critical. Classify cracked wrap corners, visible glue smears, or lid fit failures as major. Review our full <a href=\"/insights/custom-packaging-inspection-checklist\">custom packaging inspection checklist &amp; aql</a> when drafting your PO addendum.</p>"
+      ],
+      [
+        "How do I compare custom packaging quotes and sample fees fairly?",
+        "<p>Before you convert a quote into a PI, normalize all supplier bids to the exact same <a href=\"https://iccwbo.org/business-solutions/incoterms-rules/\" target=\"_blank\" rel=\"noopener\">ICC Incoterms</a> rule and named place. Competing quotes must use the same named term, such as FOB Shanghai rather than a bare \"FOB,\" before you compare unit prices. MTT quotes EXW, FOB, CIF, or DDP separately once master carton CBM, gross weight, and delivery address are confirmed. See our guide on how to <a href=\"/insights/compare-custom-packaging-supplier-quotes\">compare custom packaging supplier quotes</a> for a full audit.</p><p>A custom sample fee is commonly quoted at US$300 including international express, and 50% or all of it is often credited against a later bulk order. On export quotation templates, an optional US$300 sample for one size and design covers the physical sample, express courier, cutting-die fee, and dieline drawing, with sample making taking about 1 week. Reference photos and videos of similar structures cost nothing, so ask for those first before paying for a printed sample.</p>"
+      ],
+      [
+        "Comparison table: PI, PO, and CI/PL in custom packaging orders",
+        "<table><thead><tr><th>Document</th><th>Issued By</th><th>When Used</th><th>Key Fields to Verify</th><th>When Not to Rely on It Alone</th></tr></thead><tbody><tr><td><strong>Proforma Invoice (PI)</strong></td><td>Supplier</td><td>Before deposit and PO approval</td><td>Unit price, MOQ, sample credit, payment split, Incoterm + place</td><td>Do not use for final customs clearance; carton weights are still estimates.</td></tr><tr><td><strong>Purchase Order (PO)</strong></td><td>Buyer</td><td>To lock production after PI review</td><td>ISO 2859-1 AQL level, defect definitions, signed golden sample ref</td><td>Do not omit artwork version numbers or delivery cut-off dates.</td></tr><tr><td><strong>Commercial Invoice &amp; Packing List (CI/PL)</strong></td><td>Supplier</td><td>After packing, before shipment</td><td>HS code, net/gross weight, carton count, CBM, final shipped qty</td><td>Do not use to negotiate unit price or payment terms after production.</td></tr></tbody></table><p><em>Source: MTT Packaging export-team quotation workflow and <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a>.</em></p>"
+      ],
+      [
+        "Worked example: AQL sample size and pre-PO verification checklist",
+        "<p>Here is how the <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a> General Inspection Level II numbers change between an illustrative 1,000-piece pilot run and a 5,000-piece retail run:</p><ol><li><strong>1,000-piece lot (501 to 1,200 bracket):</strong> Code letter J = 80 boxes pulled at random. At AQL 2.5 major, accept at 5 or fewer major defects; reject and sort at 6 or more.</li><li><strong>5,000-piece lot (3,201 to 10,000 bracket):</strong> Code letter L = 200 boxes pulled at random. At AQL 2.5 major, accept at 10 or fewer major defects; reject and sort at 11 or more.</li></ol><p>Before signing the PI and releasing your deposit, run this 6-point checklist:</p><ul><li>Confirm box internal dimensions, product dimensions, and board spec match the signed dieline.</li><li>Confirm MOQ (1,000 pieces per design) and minimum order value (US$2,000 product value).</li><li>Lock the exact Incoterm and named place (for example, FOB Shanghai or DDP destination postcode).</li><li>State whether the US$300 sample fee is credited at 50% or 100% on the bulk PI.</li><li>Attach the ISO 2859-1 Level II AQL table and reference the signed golden sample date.</li><li>Verify any regulatory marks required on artwork, such as the 5 mm minimum CE-marking height per <a href=\"https://europa.eu/youreurope/business/product-requirements/labels-markings/ce-marking/index_en.htm\" target=\"_blank\" rel=\"noopener\">Your Europe</a> when applicable, and review our <a href=\"/insights/fsc-certified-custom-packaging-buyers-guide\">fsc custom packaging</a> steps if ordering certified board.</li></ul>"
+      ]
+    ]
+  },
+  {
+    "slug": "air-freight-vs-sea-freight-custom-packaging-boxes-guide",
+    "number": "210",
+    "angle": "Freight & Landed Cost",
+    "image": "/products/mtt-r0103-0.webp",
+    "imageAlt": "Master carton freight comparison between air freight and sea freight for custom rigid packaging boxes",
+    "title": "Air Freight vs Sea Freight Packaging: Weight, CBM, and Lead Time",
+    "seoTitle": "Air Freight vs Sea Freight Packaging: CBM & Lead Time",
+    "summary": "Compare air freight vs sea freight packaging for custom rigid boxes: transit days, 25-carton CBM math, humidity warping risks, and when to split shipments.",
+    "intro": "Choosing between air freight vs sea freight packaging comes down to carton volume, launch deadline, and moisture control. For custom rigid boxes shipped from China, sea freight costs far less per carton because rigid boxes are bulky, but door-to-door transit plus production often takes 60 to 75 days. Air freight cuts transit to roughly 7 to 9 days for urgent launches, yet volumetric weight can double the landed box cost.",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "Is air freight ever worth it for custom rigid boxes?",
+        "Air freight makes sense for pre-production samples, light folding cartons, or a small launch batch (for example, 100 to 200 boxes) when missing a retail launch date costs more than the extra freight. For a full 1,000-piece assembled rigid box run, sea freight is usually far more economical."
+      ],
+      [
+        "How can I cut sea freight CBM without giving up a rigid box look?",
+        "Use a fold-flat collapsible rigid box with concealed magnets and corner adhesive strips. It ships flat in lower-height master cartons and assembles in seconds at your fulfillment warehouse, reducing both sea CBM and warehouse storage space."
+      ],
+      [
+        "What information do you need to quote both air and sea freight?",
+        "Send your product dimensions, box style, order quantity (starting at 1,000 pieces per design), and destination country or postcode. Once we calculate master carton size, CBM, and gross weight, we quote EXW, FOB, and DDP air or sea options side by side."
+      ]
+    ],
+    "cta": "Send your product L x W x H, quantity per design, target finish, and delivery country so our team in Changzhou, Jiangsu, China can quote EXW, FOB, and DDP sea or air freight side by side. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Is the shipping estimate for air or sea freight?",
+        "<p>Always ask your supplier to state the freight mode and <a href=\"https://iccwbo.org/business-solutions/incoterms-rules/\" target=\"_blank\" rel=\"noopener\">ICC Incoterms</a> rule on the same line as the price. Competing quotes must use the same named Incoterm and place, such as FOB Shanghai or DDP destination, before unit prices can be compared fairly.</p><p>MTT quotes EXW, FOB, CIF, or DDP separately once master carton CBM, gross weight, and delivery address are confirmed. A bare unit price without carton dimensions hides the biggest cost driver for rigid boxes: shipping air inside assembled lids and bases. See our <a href=\"/insights/custom-packaging-cost-guide\">custom packaging costs</a> and <a href=\"/insights/packaging-incoterms-exw-fob-ddp-buyer-guide\">custom packaging incoterms</a> guides for full landed-cost breakdowns.</p>"
+      ],
+      [
+        "How long does sea freight take and why do rigid boxes warp in transit?",
+        "<p>Transit time depends on your destination port, customs clearance, and whether you ship LCL (less-than-container load) or FCL (full container load). Based on export-team shipping records, sea freight transit to Australia is about 25 to 30 days, and total door-to-door time including production is about 60 to 75 days. For the UK, indicative DDP sea delivery runs 45 to 55 days while air delivery runs 7 to 9 days, excluding factory production time. Launch-driven buyers who cannot absorb a 60 to 85 day total lead time often split the order: ship a small launch batch by air and send the balance by sea.</p><p>Sea containers cross warm ocean routes where relative humidity swings sharply. Paperboard mill guidance from <a href=\"https://www.holmen.com/en/paperboard/\" target=\"_blank\" rel=\"noopener\">Holmen</a> recommends 45% to 60% relative humidity and 20 to 23 °C for paperboard printing and converting to help prevent curl and misregistration. For sea shipments, specify moisture-barrier PE liners inside master cartons, add desiccant packs, and review our guide on how to <a href=\"/insights/prevent-rigid-box-warping-grain-direction-humidity\">prevent rigid box warping in sea freight</a>.</p>"
+      ],
+      [
+        "Decision table: air freight vs sea freight for custom boxes",
+        "<table><thead><tr><th>Criterion</th><th>Air Freight (Express / Air Cargo)</th><th>Sea Freight (LCL / FCL)</th><th>Split Shipment (Air + Sea)</th></tr></thead><tbody><tr><td><strong>Indicative Transit (excl. production)</strong></td><td>7 to 9 days (UK DDP example)</td><td>25 to 30 days (AU sea) / 45 to 55 days (UK DDP)</td><td>7 to 9 days for first batch; sea for balance</td></tr><tr><td><strong>Primary Cost Driver</strong></td><td>Volumetric weight (L x W x H / divisor)</td><td>Cubic metres (CBM) and port handling fees</td><td>Dual customs clearance + air portion</td></tr><tr><td><strong>Moisture / Warp Risk</strong></td><td>Low (short transit)</td><td>Higher (humid container exposure)</td><td>Low for air batch; requires PE liner for sea</td></tr><tr><td><strong>Best Fit</strong></td><td>Urgent launch, light folding cartons, samples</td><td>Assembled rigid boxes, 1,000+ pcs bulk runs</td><td>Fixed retail launch date with tight budget</td></tr><tr><td><strong>When Not to Choose It</strong></td><td>Do not ship 1,000+ assembled rigid boxes by air unless launch penalties exceed freight.</td><td>Do not choose sea if your launch is under 60 days away.</td><td>Do not split very small orders where dual customs fees erase savings.</td></tr></tbody></table><p><em>Source: MTT Packaging export-team quotation records and <a href=\"https://www.holmen.com/en/paperboard/\" target=\"_blank\" rel=\"noopener\">Holmen Paperboard</a>.</em></p>"
+      ],
+      [
+        "Worked example: 1,000 rigid boxes freight calculation and RFQ checklist",
+        "<p>Here is a real MTT freight estimate case for 1,000 rigid boxes measuring 240 x 170 x 35 mm, packed 40 boxes per master carton = 25 cartons. Each master carton is estimated at 500 x 360 x 380 mm and 12.5 kg gross weight:</p><ol><li><strong>Total gross weight:</strong> 25 cartons x 12.5 kg = 312.5 kg (rounded to 313 kg for freight budgeting).</li><li><strong>Volume per carton (CBM):</strong> 0.50 m x 0.36 m x 0.38 m = 0.0684 CBM.</li><li><strong>Total shipment volume:</strong> 25 cartons x 0.0684 CBM = 1.71 CBM.</li><li><strong>Illustrative air volumetric weight (standard courier divisor 5,000 cm3/kg):</strong> (50 x 36 x 38) / 5,000 = 13.68 kg per carton x 25 cartons = 342 kg chargeable weight (higher than the 313 kg actual weight).</li></ol><p>Because sea LCL bills by the cubic metre (1.71 CBM here), switching from a fixed two-piece box to a <a href=\"/products/custom-fold-flat-collapsible-rigid-gift-box\">custom fold-flat collapsible rigid box</a> reduces carton height and directly cuts both sea CBM and air volumetric weight. Before requesting a freight quote, confirm these 5 items:</p><ul><li>Provide product L x W x H, filled weight, quantity per design, and destination postcode.</li><li>Distinguish product dimensions, internal box size, and external shipping carton size.</li><li>Request separate EXW, FOB, and DDP sea/air lines so you can compare freight fairly.</li><li>Specify PE-lined master cartons and desiccant packs for any sea-freight rigid box order.</li><li>Check whether a fold-flat structure or split air/sea batch fits your launch date better.</li></ul>"
+      ]
+    ]
   }
 ]
