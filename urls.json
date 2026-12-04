@@ -1,5 +1,10 @@
 {
  "https://mttpackaging.com/insights/5-things-before-ordering-custom-packaging": "baseline",
+ "https://mttpackaging.com/insights/air-freight-vs-sea-freight-custom-packaging-boxes-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/anti-tarnish-jewelry-packaging-velvet-suede-glue-guide": {
   "accepted": true,
   "remain": 7,
@@ -267,17 +272,37 @@
   "run": "47241554407"
  },
  "https://mttpackaging.com/insights/otoscope-display-box-door-clearance": "baseline",
- "https://mttpackaging.com/insights/packaging-aql-sampling-plan-defect-classification-guide": "pending",
+ "https://mttpackaging.com/insights/packaging-aql-sampling-plan-defect-classification-guide": {
+  "accepted": true,
+  "remain": 8,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/packaging-artwork-dieline-preflight": "baseline",
- "https://mttpackaging.com/insights/packaging-barcodes-compliance-symbols-print-guide": "pending",
- "https://mttpackaging.com/insights/packaging-color-tolerance-delta-e-pantone-proof-guide": "pending",
+ "https://mttpackaging.com/insights/packaging-barcodes-compliance-symbols-print-guide": {
+  "accepted": true,
+  "remain": 7,
+  "run": "47401939532"
+ },
+ "https://mttpackaging.com/insights/packaging-color-tolerance-delta-e-pantone-proof-guide": {
+  "accepted": true,
+  "remain": 6,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/packaging-design-to-production-china": "baseline",
- "https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide": "pending",
+ "https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide": {
+  "accepted": true,
+  "remain": 5,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/packaging-inserts-for-handmade-glass-products": "baseline",
  "https://mttpackaging.com/insights/packaging-material-selection": "baseline",
  "https://mttpackaging.com/insights/packaging-materials-guide": "baseline",
  "https://mttpackaging.com/insights/packaging-reorder-specification-change-control": "baseline",
- "https://mttpackaging.com/insights/packaging-typography-small-print": "pending",
+ "https://mttpackaging.com/insights/packaging-typography-small-print": {
+  "accepted": true,
+  "remain": 4,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/paired-airless-pumps-carton-variant-fit": "baseline",
  "https://mttpackaging.com/insights/paired-eyepiece-drum-box-insert-rotation": "baseline",
  "https://mttpackaging.com/insights/paper-bag-material-selection": "baseline",
@@ -294,13 +319,30 @@
  "https://mttpackaging.com/insights/perfume-gift-box-shipping-brief": "baseline",
  "https://mttpackaging.com/insights/perfume-refill-set-box-packaging-guide": "baseline",
  "https://mttpackaging.com/insights/perfume-travel-spray-label-scuff-insert-review": "baseline",
- "https://mttpackaging.com/insights/photo-print-box-sleeve-or-folder": "pending",
+ "https://mttpackaging.com/insights/photo-print-box-sleeve-or-folder": {
+  "accepted": true,
+  "remain": 3,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/plastic-lamination-free-packaging-boxes": "baseline",
- "https://mttpackaging.com/insights/pms-pantone-color-matching-packaging-print-guide": "pending",
+ "https://mttpackaging.com/insights/pms-pantone-color-matching-packaging-print-guide": {
+  "accepted": true,
+  "remain": 2,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/ppwr-packaging-requirements": "baseline",
  "https://mttpackaging.com/insights/pr-kit-packaging-packout-checklist": "baseline",
- "https://mttpackaging.com/insights/prevent-rigid-box-warping-grain-direction-humidity": "pending",
+ "https://mttpackaging.com/insights/prevent-rigid-box-warping-grain-direction-humidity": {
+  "accepted": true,
+  "remain": 1,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/printing-finishing-guide": "baseline",
+ "https://mttpackaging.com/insights/proforma-invoice-purchase-order-custom-packaging-guide": {
+  "accepted": true,
+  "remain": 0,
+  "run": "47401939532"
+ },
  "https://mttpackaging.com/insights/pulse-oximeter-sensor-kit-packaging-pouch-fit": "baseline",
  "https://mttpackaging.com/insights/pump-refill-pouch-gift-box-fit-brief": "baseline",
  "https://mttpackaging.com/insights/qr-code-on-packaging-print-test": "baseline",
