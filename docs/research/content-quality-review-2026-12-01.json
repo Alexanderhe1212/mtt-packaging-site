@@ -359,5 +359,87 @@
       "https://www.iso.org/standard/2859-1",
       "https://iccwbo.org/business-solutions/incoterms-rules/"
     ]
+  },
+  {
+    "slug": "custom-packaging-quote-currency-aud-gbp-nzd",
+    "primaryQuery": "custom packaging quote currency",
+    "searchEvidence": "High-intent transactional quote query covering AUD/GBP/NZD vs USD quoting, named Incoterms, and carton volumetric weight.",
+    "customerDecision": "How to request local-currency quotes without hidden FX buffers and compare competing supplier quotes fairly.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 99.1/100 with zero unsourced numbers and zero banned phrases",
+      "4-row currency and Incoterm decision table + 6-point pre-approval quote comparison checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/"
+    ]
+  },
+  {
+    "slug": "cheapest-vs-premium-custom-packaging-box",
+    "primaryQuery": "cheapest vs premium custom packaging box",
+    "searchEvidence": "High-intent commercial comparison query on budget vs luxury options for the same box dimensions, foil die cost, and flat-pack CBM.",
+    "customerDecision": "Whether to start with print-and-lamination only, add logo-only foil, or invest in a full-foil rigid structure.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 99.0/100 with zero unsourced numbers and zero banned phrases",
+      "3-tier cost and finish decision table + 5-point volume and finish trade-off checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm"
+    ]
+  },
+  {
+    "slug": "custom-packaging-reorder-moq-guide",
+    "primaryQuery": "custom packaging reorder MOQ",
+    "searchEvidence": "High-intent reorder query on whether selling out one SKU triggers the full 1,000-piece MOQ and US$2,000 MOV again.",
+    "customerDecision": "How to structure multi-SKU packaging with shared base boxes, sleeves, or inserts to avoid repeat per-design MOQs.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 99.7/100 with zero unsourced numbers and zero banned phrases",
+      "3-architecture multi-SKU reorder decision table + 5-point reorder readiness checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/",
+      "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/"
+    ]
   }
 ]

@@ -76,6 +76,9 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "custom-packaging-reorder-moq-guide",
+      "cheapest-vs-premium-custom-packaging-box",
+      "custom-packaging-quote-currency-aud-gbp-nzd",
       "custom-packaging-sample-fee-white-dummy-vs-printed-guide",
       "custom-packaging-payment-terms-deposit-guide",
       "air-freight-vs-sea-freight-custom-packaging-boxes-guide",

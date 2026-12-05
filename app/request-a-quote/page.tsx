@@ -75,11 +75,30 @@ export default function RequestAQuotePage() {
             Get a Custom Packaging Quote
           </h1>
           <p style={{ fontSize: "17px", lineHeight: 1.65, color: "#5f6961", maxWidth: "660px" }}>
-            Tell us what you are packing, how many you need and where the order will ship. Our minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees. If the structure is undecided, ask for a recommendation. Final pricing follows a review of your specification.
+            Takes 30 seconds: share what you are packing, your estimated quantity and delivery country. Hugo reviews every brief and replies within 24 hours with structure advice and pricing. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).
           </p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 20px", alignItems: "center" }}>
-            <a className="button" href="#quote-details">Start your packaging enquiry →</a>
-            <a href="https://wa.me/8617207110964" target="_blank" rel="noreferrer">Discuss your project on WhatsApp</a>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 16px", alignItems: "center", marginTop: "20px" }}>
+            <a className="button" href="#quote-details">Start 30-second quote form →</a>
+            <a
+              href="https://wa.me/8617207110964?text=Hi%20Hugo!%20I%27d%20like%20to%20discuss%20a%20custom%20packaging%20project."
+              target="_blank"
+              rel="noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "8px",
+                padding: "13px 22px",
+                borderRadius: "7px",
+                border: "1.5px solid #253c2e",
+                color: "#253c2e",
+                background: "#fff",
+                fontWeight: 700,
+                fontSize: "14px",
+                textDecoration: "none",
+              }}
+            >
+              WhatsApp Hugo directly →
+            </a>
           </div>
         </div>
       </header>
@@ -119,12 +138,12 @@ export default function RequestAQuotePage() {
               </div>
               <div className="rfq-grid-2">
                 <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                  <span>Company / Brand</span>
-                  <input name="company" autoComplete="organization" type="text" placeholder="Company name" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
-                </label>
-                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
                   <span>Delivery country <span style={{ color: "#cc4444" }}>*</span></span>
                   <input name="country" autoComplete="country-name" type="text" required placeholder="e.g. United States" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
+                </label>
+                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                  <span>Company / Brand (optional)</span>
+                  <input name="company" autoComplete="organization" type="text" placeholder="Company name" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
                 </label>
               </div>
             </fieldset>
@@ -163,52 +182,54 @@ export default function RequestAQuotePage() {
                   </select>
                 </label>
               </div>
-              <div className="rfq-grid-2">
-                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                  <span>Finished Internal Box Dimensions (L × W × H)</span>
-                  <input name="boxDimensions" type="text" placeholder="e.g. 200 × 150 × 80 mm" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
-                </label>
-                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                  <span>Product Dimensions</span>
-                  <input name="productDimensions" type="text" placeholder="e.g. 180 × 130 × 60 mm" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
-                </label>
-              </div>
+              <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                <span>What are you packing? (optional)</span>
+                <textarea name="message" rows={3} placeholder="Product type, rough size or weight, and target delivery date — even 1–2 sentences is enough to start." style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", resize: "vertical" }} />
+              </label>
             </fieldset>
 
             {/* Calculator data summary — renders nothing if no calculator data */}
             <CalcQuoteSummary />
 
-            <fieldset style={{ border: "1px solid rgba(23,32,25,.17)", borderRadius: "8px", padding: "24px", background: "#fff", display: "flex", flexDirection: "column", gap: "16px" }}>
-              <legend style={{ fontSize: "12px", fontWeight: 700, textTransform: "uppercase", letterSpacing: ".12em", color: "#5f6961", padding: "0 8px" }}>
-                Project Details
-              </legend>
-              <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                <span>Message / Project Details</span>
-                <textarea name="message" rows={5} placeholder="What will go inside? Include the item size and weight, any protection needed and your target delivery date." style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", resize: "vertical" }} />
-              </label>
-              <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                <span>Reference image or artwork link (optional)</span>
-                <input name="artwork_url" type="url" placeholder="https://…" maxLength={2000} style={{padding:"11px 14px",border:"1px solid #d0c9b8",borderRadius:6}}/>
-                <small style={{ fontSize: "12px", color: "#5f6961", lineHeight: 1.6 }}>
-                  Share a viewable file link, or email artwork and reference files to{" "}
-                  <a href="mailto:info@mttpackaging.com" style={{ fontWeight: 700, color: "#172019" }}>info@mttpackaging.com</a>
-                  {" "}after submitting this form.
-                </small>
-              </label>
-              <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
-                <span>How did you find MTT Packaging? (optional)</span>
-                <select name="how_did_you_hear" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", cursor: "pointer" }}>
-                  <option value="">Select source (optional)</option>
-                  <option value="ChatGPT">ChatGPT</option>
-                  <option value="Google Search">Google Search</option>
-                  <option value="Bing Search">Bing Search</option>
-                  <option value="Perplexity / Gemini / Claude">Perplexity / Gemini / Claude</option>
-                  <option value="YouTube">YouTube</option>
-                  <option value="Referral">Referral / Trade Contact</option>
-                  <option value="Other">Other</option>
-                </select>
-              </label>
-            </fieldset>
+            <details open style={{ border: "1px solid rgba(23,32,25,.17)", borderRadius: "8px", padding: "18px 24px", background: "#fff" }}>
+              <summary style={{ fontSize: "13px", fontWeight: 700, color: "#253c2e", cursor: "pointer" }}>
+                + Add exact dimensions, artwork link or source (optional)
+              </summary>
+              <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginTop: "16px" }}>
+                <div className="rfq-grid-2">
+                  <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                    <span>Finished Internal Box Dimensions (L × W × H)</span>
+                    <input name="boxDimensions" type="text" placeholder="e.g. 200 × 150 × 80 mm" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
+                  </label>
+                  <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                    <span>Product Dimensions</span>
+                    <input name="productDimensions" type="text" placeholder="e.g. 180 × 130 × 60 mm" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial" }} />
+                  </label>
+                </div>
+                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                  <span>Reference image or artwork link (optional)</span>
+                  <input name="artwork_url" type="text" placeholder="Paste Google Drive / Dropbox link or file name" maxLength={2000} style={{ background: "#fff", padding: "11px 14px", border: "1px solid #d0c9b8", borderRadius: 6, color: "#172019", font: "14px Arial" }} />
+                  <small style={{ fontSize: "12px", color: "#5f6961", lineHeight: 1.6 }}>
+                    Share a viewable link, or email files to{" "}
+                    <a href="mailto:info@mttpackaging.com" style={{ fontWeight: 700, color: "#172019" }}>info@mttpackaging.com</a>
+                    {" "}after submitting.
+                  </small>
+                </label>
+                <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
+                  <span>How did you find MTT Packaging? (optional)</span>
+                  <select name="how_did_you_hear" style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", cursor: "pointer" }}>
+                    <option value="">Select source (optional)</option>
+                    <option value="ChatGPT">ChatGPT</option>
+                    <option value="Google Search">Google Search</option>
+                    <option value="Bing Search">Bing Search</option>
+                    <option value="Perplexity / Gemini / Claude">Perplexity / Gemini / Claude</option>
+                    <option value="YouTube">YouTube</option>
+                    <option value="Referral">Referral / Trade Contact</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </label>
+              </div>
+            </details>
 
             <div style={{ textAlign: "center", paddingTop: "8px" }}>
               <button
