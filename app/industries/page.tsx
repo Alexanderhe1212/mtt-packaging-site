@@ -64,15 +64,15 @@ export default function IndustriesPage() {
     <main id="main-content" className="industries-index">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <SiteNav />
-      <header className="page-hero" style={{ background: '#fff', gridTemplateColumns: '1fr', minHeight: 0, paddingBottom: '40px' }}>
+      <header className="page-hero industries-hero">
         <div>
-          <p style={{ textTransform: 'uppercase', letterSpacing: '.18em', fontSize: '10px', fontWeight: 700 }}>Industries</p>
-          <h1 style={{ font: '600 clamp(46px,4.8vw,70px)/1 Arial,Helvetica,sans-serif', letterSpacing: '-.055em', margin: '22px 0' }}>Industries We Serve</h1>
-          <p style={{ fontSize: '17px', lineHeight: 1.65, color: '#5f6961', maxWidth: '660px' }}>Custom packaging engineered for the specific needs of each industry.</p>
+          <p>Industries</p>
+          <h1>Industries We Serve</h1>
+          <p>Custom packaging engineered for the specific needs of each industry.</p>
         </div>
       </header>
-      <section style={{ padding: '60px 7vw 100px', background: '#fff' }}>
-        <div className="industry-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
+      <section className="industries-grid-section">
+        <div className="industry-grid">
           {industries.map((item) => (
             <a href={`/industries/${item.slug}`} key={item.slug}>
               <img src={item.image} alt={item.imageAlt} width="800" height="640" loading="lazy" />

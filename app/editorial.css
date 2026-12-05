@@ -342,3 +342,375 @@ body.mtt-editorial .ed-nav .ed-mobile-menu summary{white-space:nowrap}
 
 /* Bring packaging into the first mobile screen while retaining all buyer facts. */
 @media(max-width:850px){.home-v4 .ed-hero{display:flex;flex-direction:column;height:auto;min-height:0;padding:24px}.home-v4 .ed-hero-copy{display:contents}.home-v4 .ed-hero .ed-eyebrow{order:0;margin:0 0 12px}.home-v4 .ed-hero h1{order:1;font-size:clamp(32px,8.5vw,44px);margin:0 0 18px;max-width:620px}.home-v4 .home-hero-scene{order:2;width:100%;height:auto;margin:0 0 20px}.home-v4 .home-hero-plane{height:auto}.home-v4 .home-hero-plane .ed-hero-image{height:auto;aspect-ratio:4/3;object-fit:contain}.home-v4 .ed-hero .ed-lead{order:3;margin:0 0 18px;font-size:16px}.home-v4 .ed-hero .ed-actions{order:4;margin:0 0 16px}.home-v4 .hp-hero-points{order:5;margin:0}}
+
+/* === Quiet-Luxury B2B Unification across Core Pages (2026-12-05) === */
+/* Aligns Homepage, Packaging, Industries, and Insights with the /products/[slug] design system:
+   warm ivory (#f1eee5), pure white cards (#ffffff), Swiss hairline borders, deep forest green (#253c2e),
+   #172019 ink, #4a524b WCAG AAA muted text, Georgia serif display headings, and generous whitespace. */
+body.mtt-editorial {
+  --cream: #f1eee5;
+  --ink: #172019;
+  --green: #253c2e;
+  --muted: #4a524b;
+  --line: rgba(23, 32, 25, 0.14);
+  --line-strong: rgba(23, 32, 25, 0.22);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+/* Shared card surface & typography tokens */
+.mtt-editorial .product-note {
+  color: var(--muted);
+}
+.mtt-editorial .page-hero {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+.mtt-editorial .page-hero > div > p:last-child,
+.mtt-editorial .page-hero > p:last-child {
+  color: var(--muted);
+}
+.mtt-editorial .page-hero > img {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+/* 1. Homepage (app/page.tsx) */
+.mtt-editorial .home-v4 .ed-hero {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+.mtt-editorial .home-v4 .ed-lead,
+.mtt-editorial .home-v4 .ed-section-heading p,
+.mtt-editorial .home-v4 .ed-product p,
+.mtt-editorial .home-v4 .hp-finish-grid figcaption p,
+.mtt-editorial .home-v4 .home-buyer-faq details p {
+  color: var(--muted);
+}
+.mtt-editorial .home-v4 .ed-product {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .home-v4 .ed-product:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.24);
+}
+.mtt-editorial .home-v4 .ed-product .home-image-frame {
+  display: block;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #f6f4ee;
+  border: 1px solid rgba(23, 32, 25, 0.08);
+}
+.mtt-editorial .home-v4 .ed-product .ed-text-link {
+  margin-top: auto;
+  align-self: flex-start;
+  color: var(--green);
+  border-bottom-color: var(--green);
+}
+.mtt-editorial .home-v4 .hp-paths a {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .home-v4 .hp-paths a:hover {
+  border-color: var(--green);
+  box-shadow: 0 10px 24px -18px rgba(23, 32, 25, 0.22);
+}
+.mtt-editorial .home-v4 .hp-industry-row {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.mtt-editorial .home-v4 .hp-finish-grid figure {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 14px 20px;
+}
+.mtt-editorial .home-v4 .hp-finish-grid img {
+  border-radius: 6px;
+}
+.mtt-editorial .home-v4 .home-buying-table {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.mtt-editorial .home-v4 .home-buyer-faq {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+}
+
+/* 2. Packaging Catalog (app/packaging/page.tsx) */
+.mtt-editorial .solutions {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+.mtt-editorial .solutions .section-head > p {
+  color: var(--muted);
+}
+.mtt-editorial .solution-grid {
+  gap: 20px;
+}
+.mtt-editorial .solution-card,
+.mtt-editorial .solution-card.sage,
+.mtt-editorial .solution-card.sand,
+.mtt-editorial .solution-card.clay,
+.mtt-editorial .solution-card.gold {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+  min-height: 0;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .solution-card:hover {
+  border-color: var(--green);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.24);
+}
+.mtt-editorial .solution-card > span:first-child {
+  font: 12px Georgia, serif;
+  color: var(--muted);
+}
+.mtt-editorial .solution-card .capability-image {
+  border-radius: 6px;
+  background: #f6f4ee;
+  border: 1px solid rgba(23, 32, 25, 0.08);
+}
+.mtt-editorial .solution-card h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.mtt-editorial .solution-card p {
+  color: var(--muted);
+}
+
+/* 3. Industries Index & Detail Pages (app/industries/page.tsx & app/industries/[slug]/page.tsx) */
+.mtt-editorial .industries-index {
+  background: var(--cream);
+}
+.mtt-editorial .industries-hero {
+  grid-template-columns: 1fr;
+  min-height: 0;
+  padding-bottom: 48px;
+}
+.mtt-editorial .industries-grid-section {
+  padding: 64px 4.5% 88px;
+  background: var(--cream);
+}
+.mtt-editorial .industries-index .industry-grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  border: 0;
+}
+.mtt-editorial .industries-index .industry-grid a {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 20px 24px;
+  min-height: 0;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .industries-index .industry-grid a:hover,
+.mtt-editorial .industries-index .industry-grid a:focus-visible {
+  background: #ffffff;
+  border-color: var(--green);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.24);
+}
+.mtt-editorial .industries-index .industry-grid a > img {
+  margin-top: 0;
+  border-radius: 6px;
+}
+.mtt-editorial .industries-index .industry-grid a > p {
+  color: var(--muted);
+  margin: 20px 0 10px;
+}
+.mtt-editorial .industries-index .industry-grid h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .industries-index .industry-grid small {
+  color: var(--green);
+  padding-top: 16px;
+}
+
+.mtt-editorial .industry-page {
+  background: var(--cream);
+}
+.mtt-editorial .industry-page .tag-row span {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+}
+.mtt-editorial .industry-page .structure-list,
+.mtt-editorial .structure-list {
+  gap: 20px;
+}
+.mtt-editorial .industry-page .structure-list > article,
+.mtt-editorial .structure-list > article {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+}
+.mtt-editorial .industry-page .structure-list h3,
+.mtt-editorial .structure-list h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .industry-page .structure-list p,
+.mtt-editorial .structure-list p,
+.mtt-editorial .brief-list li b,
+.mtt-editorial .industry-page .industry-faq details p,
+.mtt-editorial .industry-faq details p,
+.mtt-editorial .buyer-faq details p {
+  color: var(--muted) !important;
+}
+
+/* 4. Insights Index & Article Template (app/insights/page.tsx & app/insights/[slug]/page.tsx) */
+.mtt-editorial .guide-question-hub {
+  background: var(--cream);
+}
+.mtt-editorial .guide-question-hub > h2,
+.mtt-editorial .knowledge-jump h2,
+.mtt-editorial .knowledge-topic-heading h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .guide-question-hub > div {
+  gap: 20px;
+}
+.mtt-editorial .guide-question-hub article {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .guide-question-hub article:hover {
+  border-color: var(--green);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.22);
+}
+.mtt-editorial .guide-question-hub h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  margin-top: 0;
+}
+.mtt-editorial .guide-question-hub article p {
+  color: var(--muted);
+}
+.mtt-editorial .knowledge-jump {
+  background: var(--cream);
+  border-block: 1px solid var(--line);
+}
+.mtt-editorial .knowledge-jump a {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .knowledge-jump a:hover {
+  border-color: var(--green);
+  box-shadow: 0 10px 24px -18px rgba(23, 32, 25, 0.22);
+}
+.mtt-editorial .knowledge-jump span,
+.mtt-editorial .knowledge-guide-angle,
+.mtt-editorial .knowledge-guide-card p {
+  color: var(--muted);
+}
+.mtt-editorial .knowledge-topic .guide-article-grid {
+  border: 0;
+  gap: 24px;
+}
+.mtt-editorial .knowledge-guide-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .knowledge-guide-card:hover {
+  border-color: var(--green);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.22);
+}
+.mtt-editorial .knowledge-image-link {
+  border-radius: 6px;
+  overflow: hidden;
+  background: #f6f4ee;
+  border: 1px solid rgba(23, 32, 25, 0.08);
+}
+.mtt-editorial .knowledge-guide-card h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .knowledge-read {
+  color: var(--green);
+}
+
+.mtt-editorial .article-page {
+  background: var(--cream);
+}
+.mtt-editorial .article-page header > p:last-child,
+.mtt-editorial .article-body p,
+.mtt-editorial .article-breadcrumb,
+.mtt-editorial .article-page header > .article-byline {
+  color: var(--muted);
+}
+.mtt-editorial .article-body h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .article-decisions,
+.mtt-editorial .article-designs {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.mtt-editorial .article-design-grid article,
+.mtt-editorial .article-related-grid a {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .article-design-grid article:hover,
+.mtt-editorial .article-related-grid a:hover {
+  border-color: var(--green);
+  box-shadow: 0 10px 24px -18px rgba(23, 32, 25, 0.22);
+}
+.mtt-editorial .article-design-grid h3,
+.mtt-editorial .article-related-grid h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+}
+.mtt-editorial .article-design-grid p,
+.mtt-editorial .article-related-grid p {
+  color: var(--muted);
+}
+.mtt-editorial .knowledge-table,
+.mtt-editorial .comparison-table {
+  border-color: var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .mtt-editorial .industries-grid-section {
+    padding: 40px 24px 64px;
+  }
+}
