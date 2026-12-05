@@ -43,17 +43,10 @@ export const knowledgeTopics = [
       "microscope-objective-set-packaging-capped-well-sizing",
       "machinist-level-mailer-vial-clearance",
 
-      "otoscope-display-box-door-clearance",
-      "dermatoscope-kit-removable-tray-load-support",
-      "paired-eyepiece-drum-box-insert-rotation",
-      "audiometer-headset-mailer-partition-sizing",
       "six-trial-lens-sample-case-slot-spacing",
 
-      "ultrasound-probe-packaging-insert-cable-routing",
       "lensmeter-packaging-optical-head-clearance",
       "holter-recorder-kit-packaging-lead-set-identification",
-      "reference-thermometer-probe-packaging-tip-clearance",
-      "pulse-oximeter-sensor-kit-packaging-pouch-fit",
 
       "skincare-insert-label-scuff-sample",
       "shade-assortment-envelope-carton-packing",

@@ -356,34 +356,51 @@
   "perfume-box-inserts": {
     "angle": "Fragrance Packaging",
     "title": "Perfume Insert Materials: Paperboard, Molded Fibre or Foam?",
-    "summary": "Compare perfume insert material routes by bottle contact, appearance, tooling and sample requirements before selecting an inner tray.",
-    "intro": "Choose a perfume insert material by the support the bottle needs, the surface it can tolerate and the appearance required inside the box. Paperboard, molded fibre and foam offer different construction routes. None guarantees protection by name. Compare the same filled bottle in representative samples, including removal access and the final outer packaging.",
-    "dateModified": "2026-09-15",
-    "seoTitle": "Perfume Insert Materials: Paperboard, Molded Fibre or Foam? | MTT",
+    "seoTitle": "Perfume Insert Materials: Paperboard vs Foam | MTT",
+    "summary": "Compare perfume insert materials (350 gsm SBS paperboard, molded pulp, and 38-45 kg/m³ EVA foam) by bottle support, tooling cost, and sample checks.",
+    "intro": "Choose perfume insert materials based on bottle weight, permitted surface contact, and target presentation inside the rigid box. Folded 350 gsm SBS paperboard cradles suit lightweight bottles and recyclable briefs, wet-pressed molded fibre fits high-volume plastic-free sets, and 38-45 kg/m³ closed-cell EVA foam delivers crisp die-cut retention for heavy glass. Compare all shortlisted routes with the same filled bottle and outer shipping carton before approving tooling.",
+    "dateModified": "2026-12-05",
     "sections": [
       [
-        "Paperboard: start with the support layout",
-        "A folded platform can locate a bottle and provide a printable interior. We would check whether it supports the base and limits movement without relying only on a narrow cut-out. Panel spans, folds and attachment to the box affect the result. A paperboard insert should not be dismissed as purely decorative or assumed to cushion every bottle."
+        "Decision table: paperboard vs. molded fibre vs. EVA foam",
+        "<table class=\"comparison-table\"><thead><tr><th>Insert material</th><th>Typical specification</th><th>Tooling and cost driver</th><th>Surface and recyclability</th><th>Best fit for perfume</th></tr></thead><tbody><tr><td>Folded paperboard cradle</td><td>350-400 gsm SBS or E-flute laminated board</td><td>Steel-rule cutting die; low unit cost</td><td>Printable, mono-material curbside recyclable</td><td>30-100 ml bottles, gift sets, EU plastic-free briefs</td></tr><tr><td>Wet-pressed molded fibre</td><td>Bagasse or wood-pulp thermoformed tray</td><td>Custom aluminum mould (often US$3,000+)</td><td>Smooth matte fibre; paper-stream recyclable</td><td>Stable high-volume SKUs needing 3D contours</td></tr><tr><td>Die-cut EVA foam</td><td>38-45 kg/m³ closed-cell EVA (±0.5 mm cut)</td><td>Cutting die plus multi-layer lamination</td><td>Raw matte, velvet flocked, or paper-wrapped top</td><td>Heavy glass flacons, luxury retail, tight drop control</td></tr><tr><td>EPE or PU foam</td><td>20-30 kg/m³ EPE or open-cell PU</td><td>Low tooling; economical sheet stock</td><td>Utilitarian bead or sponge texture</td><td>Outer transit cushioning rather than luxury reveal</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging insert engineering specifications (38-45 kg/m³ EVA standard, 350 gsm SBS cradles, ±0.5 mm die-cut tolerance, 8-10 mm minimum bridge width).</p>"
       ],
       [
-        "Molded fibre: review geometry before tooling",
-        "A formed support can follow a three-dimensional layout, but removal from the tool, wall geometry and the chosen process constrain the shape. Ask for examples made by the proposed process. The cavity needs to accommodate the actual bottle variation rather than exactly copy a nominal CAD outline. See the <a href=\"/insights/molded-pulp-inserts-cosmetic-packaging\">molded fibre development guide</a>."
+        "Paperboard cradles: start with the support layout",
+        "<p>A folded paperboard platform locates a glass flacon while giving brands a printable, mono-material interior aligned with <a href=\"https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en\" target=\"_blank\" rel=\"noopener noreferrer\">EU Packaging and Packaging Waste Regulation (PPWR)</a> recyclability goals and <a href=\"https://fsc.org/en/chain-of-custody-certification\" target=\"_blank\" rel=\"noopener noreferrer\">FSC Chain of Custody</a> paperboard sourcing. Check whether the cradle supports the base and shoulder without relying on a single narrow cut-out that can tear under glass weight. Compare a folded cradle in our <a href=\"/products/custom-perfume-bottle-tuck\">perfume bottle tuck-end carton</a> or <a href=\"/products/perfume-duo-collapsible-magnetic-rigid-box\">perfume duo collapsible magnetic rigid box</a>.</p><figure style=\"margin:24px 0\"><img src=\"/design/perfume-insert-editorial.webp\" alt=\"Perfume glass bottle seated inside a fitted paperboard recess with collar clearance\" width=\"800\" height=\"533\" loading=\"lazy\" style=\"display:block;width:100%;max-width:640px;height:auto\"/><figcaption>Fitted perfume box insert showing base support and shoulder clearance around the glass flacon; verify cap clearance and removal grip on a loaded physical sample.</figcaption></figure>"
       ],
       [
-        "Foam: compare the final covered component",
-        "Foam options differ in density, thickness, cutting and compression behaviour. A fabric or paper cover also changes contact and usable space. Review odour, surface marking and removal with the intended bottle finish. A neat cut profile is not evidence of a successful transport test."
+        "Molded fibre: review draft angles before mould tooling",
+        "<p>A wet-pressed molded fibre tray follows complex three-dimensional bottle contours, but draft angles, wall radii, and press demoulding constrain sharp corners. Request production examples made by the exact wet-press process before paying mould tooling. The cavity must absorb normal glass diameter tolerances rather than copying a zero-clearance CAD shell. Review our <a href=\"/insights/molded-pulp-inserts-cosmetic-packaging\">molded fibre development guide</a> before locking mould drawings.</p>"
       ],
       [
-        "A practical comparison brief",
-        "<ul><li>Use the same bottle, filled weight and outer box.</li><li>Mark permitted contact and clearance around the cap.</li><li>Identify visible surfaces and plastic-reduction priorities.</li><li>Separate tooling and sample charges from unit cost.</li><li>Compare retention, removal and appearance on the assembled samples.</li></ul>Do not trade away required product support to achieve a material claim."
+        "EVA foam: inspect the covered and flocked component",
+        "<p>Closed-cell EVA foam (38-45 kg/m³) holds crisp die-cut edges and supports velvet flocking or colour-matched paper lamination on top. Leave at least 8-10 mm of foam wall between adjacent cavities and 10-12 mm to the outer rigid box wall so thin bridges do not tear during bottle insertion. Review odour, label scuffing, and finger-notch removal with the actual decorated bottle, as shown in our <a href=\"/products/custom-eva-foam-insert-rigid-box\">custom EVA foam insert rigid box</a>.</p>"
       ],
       [
-        "Where material selection ends and geometry starts",
-        "Once a route is shortlisted, define cavity depth, support zones and permitted movement. The <a href=\"/insights/perfume-box-insert-design\">bottle movement and clearance guide</a> covers that next decision. Use the complete transport pack when agreeing performance validation; the decorative box and insert are only part of it."
+        "A practical comparison brief and transit check",
+        "<ul><li>Test every shortlisted insert with the same filled bottle, cap weight, and outer box.</li><li>Mark permitted contact zones and keep the sprayer collar and cap free of vertical load.</li><li>Separate mould tooling, cutting dies, and sample charges from unit pricing.</li><li>Validate the complete retail box plus outer corrugated shipper against <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> distribution cycles or <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a> before mass production.</li></ul><p>Once a material route is shortlisted, define cavity depth, support zones, and permitted movement using our <a href=\"/insights/perfume-box-insert-design\">bottle movement and clearance guide</a>.</p>"
       ]
     ],
-    "cta": "Send the filled bottle measurements, photos, desired presentation and quantity. MTT can shortlist insert materials for a like-for-like sample comparison.",
-    "faq": [],
+    "cta": "Send your filled bottle dimensions, weight, target box style, quantity per design, and destination to compare paperboard, molded fibre, and EVA insert samples. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and tooling.",
+    "faq": [
+      [
+        "Which perfume box insert material is best for heavy 100 ml glass bottles?",
+        "For heavy 100 ml glass flacons, 38-45 kg/m³ closed-cell EVA foam or a reinforced multi-layer corrugated and SBS paperboard cradle provides the most reliable lateral retention. Always test the filled bottle inside the complete shipping pack."
+      ],
+      [
+        "How much does custom molded pulp tooling cost compared with die-cut paperboard or EVA?",
+        "Folded paperboard and die-cut EVA foam use steel-rule cutting dies with modest setup costs, whereas wet-pressed molded fibre requires custom aluminum moulds that often start around US$3,000 or more. Molded pulp is typically economical only at higher, stable SKU volumes."
+      ],
+      [
+        "How do I stop an insert from scuffing metallic foil or matte glass perfume bottles?",
+        "Specify velvet flocking or soft uncoated paper lamination on contact surfaces, avoid tight interference fits along decorated panels, and run a loaded vibration check with the actual coated bottle before approving production."
+      ],
+      [
+        "What is MTT Packaging's minimum order quantity for custom perfume boxes and inserts?",
+        "MTT Packaging manufactures custom fragrance boxes and fitted inserts in Changzhou, Jiangsu, China from 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample fees, and custom tooling. Send your brief to info@mttpackaging.com."
+      ]
+    ],
     "append": false
   },
   "molded-pulp-inserts-cosmetic-packaging": {

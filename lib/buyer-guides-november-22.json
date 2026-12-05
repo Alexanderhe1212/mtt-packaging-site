@@ -103,46 +103,51 @@
     "angle": "Packaging sample and procurement",
     "image": "/products/mtt-r1311-0.webp",
     "imageAlt": "Illustrative premium custom packaging concept, colours and logo customizable",
-    "title": "A Candle Gift Box With a Wick Tool: Plan the Accessory Channel",
+    "title": "Candle Gift Box Wick Tool Insert Guide: Channel and Packout",
     "seoTitle": "Candle Gift Box Wick Tool Insert Guide | MTT",
-    "summary": "Plan a protected channel for a candle accessory, check tool clearance and agree the packing sequence before approving a gift box sample.",
-    "intro": "Measure the complete tool in its packed condition, including loops, hinges, sleeves or a protective cover. Note any surface that can scratch glass, ink or foil. Confirm which party supplies and packs the tool. A rendered accessory illustrates a possible layout; the customer’s actual object controls the recess.",
+    "summary": "Use this candle gift box wick tool insert guide to size accessory channels, protect glass candle jars from metal scratches, and approve loaded samples.",
+    "intro": "This candle gift box wick tool insert guide covers how to size a protected accessory channel without letting metal trimmers or snuffers scratch adjacent glass candle jars. Measure the actual tool in its packed state, including handle loops, pivot screws, and any protective sleeve, before cutting the insert. Confirm whether the brand or factory packs the tool, and validate removal order and transit rub on a loaded sample.",
     "datePublished": "2026-11-22",
-    "dateModified": "2026-11-22",
-    "faq": [],
-    "cta": "Share your filled product dimensions, weight, quantity per design and destination. Minimum 1,000 pieces per design and US$2,000 in product value per order; freight, samples and other fees are excluded.",
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "How do I stop a metal wick trimmer from scratching a glass candle jar in transit?",
+        "Keep a solid physical divider wall (at least 8-10 mm in 38-45 kg/m³ EVA foam or a double-wall folded paperboard partition) between the metal tool channel and the glass jar cavity, and test the loaded closed box inverted and shaken."
+      ],
+      [
+        "Which retention style works best for a wick trimmer or snuffer inside a gift box?",
+        "A recessed die-cut channel with opposing finger notches works best for heavy stainless-steel trimmers, while a folded paperboard pocket or ribbon strap suits lighter snuffers. Compare all options with the actual tool before locking tooling."
+      ],
+      [
+        "Should the candle jar or the wick tool be removed first?",
+        "Design the insert so the buyer can lift the wick tool cleanly without levering against the glass jar rim or snagging the candle label. Make the finger recess visible and reachable from the top edge."
+      ],
+      [
+        "What is the minimum order quantity for custom candle and wick tool gift boxes?",
+        "MTT Packaging manufactures custom candle gift sets from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and custom dies."
+      ]
+    ],
+    "cta": "Share your filled candle jar dimensions, wick tool sample or drawing, quantity per design, and destination. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and tooling.",
     "sections": [
       [
-        "Define the accessory, including sharp and moving parts",
-        "<p>Measure the complete tool in its packed condition, including loops, hinges, sleeves or a protective cover. Note any surface that can scratch glass, ink or foil. Confirm which party supplies and packs the tool. A rendered accessory illustrates a possible layout; the customer’s actual object controls the recess.</p>"
+        "Decision table: wick tool retention options inside candle gift boxes",
+        "<table class=\"comparison-table\"><thead><tr><th>Retention method</th><th>Best accessory type</th><th>Scratch protection vs. glass</th><th>Packout speed &amp; cost</th><th>Key sample check</th></tr></thead><tbody><tr><td>Die-cut EVA foam channel (38-45 kg/m³)</td><td>Heavy metal wick trimmer or snuffer</td><td>High, with 8-10 mm solid foam bridge</td><td>Fast drop-in packing; medium insert cost</td><td>Finger-notch lift without prying against jar</td></tr><tr><td>Folded 350 gsm SBS paperboard pocket</td><td>Flat snuffer, matches, or slim trimmer</td><td>Medium-high if full divider wall separates jar</td><td>Moderate folding time; recyclable mono-material</td><td>Check lid closure and pocket mouth tearing</td></tr><tr><td>Ribbon or elastic retention strap</td><td>Lightweight decorative tools</td><td>Low unless backed by recessed bay</td><td>Slower manual threading on packing line</td><td>Pull test strap anchorage under inverted shake</td></tr><tr><td>Separate wrapped sleeve compartment</td><td>Sharp-edged or oiled steel tools</td><td>Very high (double barrier)</td><td>Extra sleeve cost and packing step</td><td>Verify sleeve fits cavity without migrating</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging multi-SKU insert engineering standards (38-45 kg/m³ EVA foam, 8-10 mm minimum bridge width, 350 gsm SBS folded cradles).</p>"
       ],
       [
-        "Choose a removal sequence before die-cutting",
-        "<p>If the customer must remove the tool before the candle, make its grip visible and accessible without levering against the jar. Compare a dedicated paperboard pocket, strap or separate wrapped compartment using the actual part. The chosen retention must allow removal without trapping a finger or dropping the accessory into the presentation box.</p>"
+        "Measure the complete accessory, including hinges and sleeves",
+        "<p>Measure the complete wick tool in its packed condition, including scissor loops, pivot rivets, snuffer bells, and any polybag or kraft sleeve. Note every hard or sharp edge that can mark matte glass, hot foil, or uncoated wrap paper. Confirm in writing who supplies the accessory and whether it is packed at the candle filler or in China. A 3D concept illustrates one layout, while the physical tool controls the real cavity dimensions.</p>"
       ],
       [
-        "Keep hard edges apart",
-        "<p>Place a physical boundary between a metal component and glass or labelled surfaces. Check both the position at rest and the positions it can reach if the assembled box is turned. If a protective sleeve is proposed, include it in the cavity dimensions and the packing instructions; a loose sleeve may migrate during handling.</p>"
+        "Keep hard metal edges separated from glass jars",
+        "<p>Place an unbroken structural barrier between the metal accessory channel and every glass jar or printed label. Check both the resting position and the worst-case shift if the gift box is inverted during parcel sorting. If you use a protective paper sleeve around the trimmer, include its folded thickness in the channel tolerances and write its exact orientation into the packing SOP so it cannot slide out during handling.</p>"
       ],
       [
-        "Record the sample, not a universal tolerance",
-        "<p>Mark the actual tool revision, tray material, folds, adhesive areas and sample version. Inspect the contact points after the supplier and buyer agree representative handling conditions. A simple observation on one sample is not a certified transport result. Review the full distribution pack and whether a changed tool, material or route requires new testing: <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA retesting guidance</a>.</p>"
+        "Record the sample revision and validate transit performance",
+        "<p>Document the exact tool supplier revision, insert material grade, board thickness, and sample version on one sign-off sheet. A neat desk sample does not prove parcel survival: validate the loaded gift box and outer corrugated carton against <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> or <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>. Whenever the accessory supplier, jar weight, or outer shipper changes, check <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA retesting guidance</a> to determine whether a new transit check is required.</p>"
       ],
       [
-        "Ask for a useful quote",
-        "<p>Supply the tool drawing and physical sample, filled candle dimensions and weight, approved artwork, quantities and destination. Ask for accessory packing, any protective sleeve, insert and shell as distinct scope items. MTT can assess the packaging brief; projects start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample and other fees.</p>"
-      ],
-      [
-        "Compare retention options",
-        "<p>A paperboard pocket conceals the tool and can protect a neighbouring jar, but its opening must allow access. A strap makes the object visible but requires an attachment that cannot pull through the tray in normal handling. A separate wrapped compartment adds a packing step and must have space for the wrapping. Compare all three with the same actual accessory and record the packing sequence before selecting one.</p>"
-      ],
-      [
-        "Plan replenishment and artwork",
-        "<p>If the tool is sourced separately, a revision in its supplier, finish or protective sleeve can affect the fit. Name the approved reference and surface condition in the packing sheet. Keep the tool’s narrow compartment clear of artwork essential to the recipient if the object will cover it. A packing proof should show which side faces up and where any safety sleeve is placed.</p>"
-      ],
-      [
-        "Explore the related packaging",
-        "<p>See the <a href=\"/products/two-candle-jar-wick-tool-drawer-box\">illustrative custom packaging concept</a> and the related <a href=\"/insights/custom-inserts-product-protection\">buyer guide</a>. Artwork, colours and logo are customised for the project; fit and materials require a physical sample.</p>"
+        "Prepare a comparable quote brief and explore structures",
+        "<p>Supply the physical wick tool or CAD drawing, filled candle jar dimensions and weight, artwork files, quantity per design, and destination. Request separate line items for the rigid outer box, fitted insert, optional protective sleeve, tooling, and freight. Compare layouts on our <a href=\"/products/two-candle-jar-wick-tool-drawer-box\">two candle jar and wick tool drawer gift box</a>, <a href=\"/products/custom-candle-packaging-set\">amber candle jar presentation box</a>, and our <a href=\"/insights/custom-inserts-product-protection\">custom inserts and product protection guide</a>. Projects at MTT Packaging start at 1,000 pieces per design and US$2,000 product value per order.</p>"
       ]
     ]
   },
