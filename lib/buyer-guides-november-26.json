@@ -62,32 +62,44 @@
     "title": "Foam Inserts for Packaging: EVA vs. EPE vs. PU Comparison",
     "seoTitle": "Foam Inserts for Packaging: EVA vs EPE vs PU | MTT",
     "summary": "Compare EVA, EPE, and PU foam inserts for custom rigid boxes: density, die-cut edge precision, surface scuffing, cost, and when to choose paperboard instead.",
-    "intro": "Choose EVA foam (38–45 kg/m³) when you need crisp die-cut edges, velvet flocking, and firm retention for luxury glass bottles or instruments. Choose EPE (expanded polyethylene) when cost and shock absorption in shipping cartons matter more than visual presentation, and reserve soft open-cell PU foam for lightweight items that need gentle compression. Always test filled glass containers in the exact foam cavity to check label scuffing and finger-notch removal.",
+    "intro": "Foam inserts for packaging fall into three main production grades. Choose closed-cell EVA foam (38-45 kg/m³) when you need crisp die-cut edges, velvet flocking, and firm retention for luxury glass bottles or instruments. Choose EPE (expanded polyethylene) when unit cost and repeated shock absorption in shipping cartons matter more than visual presentation, and reserve soft open-cell PU foam for lightweight items that need gentle compression. Always test filled glass containers in the exact foam cavity to check label scuffing and finger-notch removal.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-05",
     "faq": [
       [
         "What density of EVA foam is standard for luxury rigid boxes?",
-        "Most cosmetics, fragrance, and electronics presentation boxes use 38–45 kg/m³ closed-cell EVA foam. Lower densities feel spongy and tear around thin bridges, while 60 kg/m³+ feels overly stiff for finger-pull removal."
+        "Most cosmetics, fragrance, and electronics presentation boxes use 38-45 kg/m³ closed-cell EVA foam. Lower densities feel spongy and tear around thin bridges, while 60 kg/m³+ feels overly stiff for finger-pull removal."
       ],
       [
         "Can EVA foam inserts be velvet flocked?",
         "Yes. A thin rayon or nylon flock sheet can be laminated onto the top surface of EVA before die-cutting, or the entire molded cavity can be flocked. Note that die-cut vertical walls still show the base EVA colour unless CNC-routed or flocked post-cut."
+      ],
+      [
+        "How much clearance should I leave between a glass bottle and an EVA foam cavity?",
+        "Leave 8-10 mm of foam wall between adjacent cavities and 10-12 mm to the outer rigid box wall. Cavity fit depends on glass tolerance and foam density, so confirm the exact clearance and finger notches on a physical sample with the filled bottle."
+      ],
+      [
+        "Can MTT supply paperboard or molded pulp inserts instead of foam for EU markets?",
+        "Yes. For brands targeting mono-material paper recycling under EU PPWR rules, MTT can engineer multi-layered 350 gsm SBS paperboard cradles or wet-pressed molded pulp trays and compare them against EVA in your quotation."
       ]
     ],
     "cta": "Send your product CAD or photos, filled weight, target box style, quantity per design, and destination to compare EVA, EPE, and paperboard insert options. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.",
     "sections": [
       [
         "EVA vs. EPE vs. PU: how they behave in production",
-        "<p><strong>EVA (Ethylene-Vinyl Acetate)</strong> is a closed-cell cross-linked foam with a smooth, fine-cell surface. It holds tight ±0.5 mm die-cut tolerances, supports velvet flocking or paper lamination on top, and resists crumbling. It is the most expensive of the three but standard for <a href=\"/products/custom-eva-foam-insert-rigid-box\">custom EVA foam insert rigid boxes</a>.</p><p><strong>EPE (Expanded Polyethylene)</strong> has a visible bead-like cell structure and lower unit cost. It absorbs repeated transit impacts well in outer corrugated cartons, though its rougher cut edge looks utilitarian inside a retail gift box. <strong>PU (Polyurethane)</strong> is an open-cell sponge foam that compresses easily around irregular shapes, but yellows under UV light and offers less lateral support for heavy glass.</p>"
+        "<p><strong>EVA (Ethylene-Vinyl Acetate)</strong> is a closed-cell cross-linked foam with a smooth, fine-cell surface. It holds tight ±0.5 mm die-cut tolerances, supports velvet flocking or paper lamination on top, and resists crumbling. It is the most expensive of the three but standard for <a href=\"/products/custom-eva-foam-insert-rigid-box\">custom EVA foam insert rigid boxes</a> and <a href=\"/products/signature-perfume-lift-off\">signature perfume lift-off boxes</a>.</p><p><strong>EPE (Expanded Polyethylene)</strong> has a visible bead-like cell structure and lower unit cost. It absorbs repeated transit impacts well in outer corrugated cartons, though its rougher cut edge looks utilitarian inside a retail gift box. <strong>PU (Polyurethane)</strong> is an open-cell sponge foam that compresses easily around irregular shapes, but yellows under UV light and offers less lateral support for heavy glass.</p>"
       ],
       [
-        "Design rules for cavity bridges and finger notches",
-        "<p>Leave at least 8–10 mm of foam wall between adjacent bottle cavities and 10–12 mm between any cavity and the outer rigid box wall; thinner bridges tear during die-cutting or bottle insertion. Add opposing semi-circular finger notches (14–18 mm wide) on heavy or snug-fitting items so customers can lift the product without prying at the label.</p>"
+        "Decision table: EVA vs. EPE vs. PU vs. paperboard",
+        "<table class=\"comparison-table\"><thead><tr><th>Insert material</th><th>Cell structure &amp; edge</th><th>Typical density &amp; support</th><th>Surface finish</th><th>Best use case</th></tr></thead><tbody><tr><td>EVA foam</td><td>Closed-cell, smooth fine grain (±0.5 mm die-cut)</td><td>38-45 kg/m³, firm lateral retention</td><td>Raw matte, velvet flocked, or paper-laminated top</td><td>Luxury fragrance, skincare, and instrument rigid boxes</td></tr><tr><td>EPE foam</td><td>Closed-cell, visible bead texture</td><td>20-30 kg/m³, high repeated-impact cushioning</td><td>Uncoated white or black; rougher cut wall</td><td>Heavy electronics and outer corrugated shipping cartons</td></tr><tr><td>PU foam</td><td>Open-cell soft sponge</td><td>18-28 kg/m³, gentle compression, low side support</td><td>Uncoated charcoal or white; yellows under UV</td><td>Lightweight fragile items and low-cost inner padding</td></tr><tr><td>350 gsm SBS / molded pulp</td><td>Mono-material paper fibre</td><td>Structural folds or wet-pressed ribs</td><td>Printed, dyed, or natural uncoated paper</td><td>EU PPWR plastic-free and curbside-recyclable gift sets</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging insert engineering practice (38-45 kg/m³ closed-cell EVA standard; ±0.5 mm die-cut tolerance; 8-10 mm minimum bridge width).</p>"
+      ],
+      [
+        "Design rules for cavity bridges, finger notches, and transit tests",
+        "<p>Leave at least 8-10 mm of foam wall between adjacent bottle cavities and 10-12 mm between any cavity and the outer rigid box wall; thinner bridges tear during die-cutting or bottle insertion. Add opposing semi-circular finger notches (14-18 mm wide) on heavy or snug-fitting items so customers can lift the product without prying at the label.</p><p>A snug desk fit does not prove parcel survival. For e-commerce or export shipments, validate the loaded box and insert against <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169</a> distribution cycle testing or the relevant <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a> so drop, vibration, and label-rub risks are caught before mass production.</p>"
       ],
       [
         "When to switch from foam to paperboard or molded pulp",
-        "<p>If your target market enforces strict plastic-reduction rules or EU PPWR recyclability targets, a multi-layered 350 gsm SBS paperboard cradle or wet-pressed molded pulp tray can replace EVA while keeping mono-material paper recycling. Compare both paths in our <a href=\"/insights/eva-vs-paperboard-inserts\">EVA vs. paperboard inserts guide</a>.</p><p>Before choosing any insert material, check whether a fitted insert is needed at all; our <a href=\"/insights/void-fill-vs-fitted-inserts\">void fill vs fitted inserts guide</a> starts from the movement the pack must control.</p>"
+        "<p>If your target market enforces strict plastic-reduction rules or EU <a href=\"https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en\" target=\"_blank\" rel=\"noopener noreferrer\">PPWR packaging recyclability targets</a>, a multi-layered 350 gsm SBS paperboard cradle or wet-pressed molded pulp tray can replace EVA while keeping mono-material paper recycling. Compare both paths in our <a href=\"/insights/eva-vs-paperboard-inserts\">EVA vs. paperboard inserts guide</a>, or review a multi-SKU layout on our <a href=\"/products/skincare-ritual-book\">skincare ritual book box</a>.</p><p>Before choosing any insert material, check whether a fitted insert is needed at all; our <a href=\"/insights/void-fill-vs-fitted-inserts\">void fill vs fitted inserts guide</a> starts from the movement the pack must control.</p>"
       ]
     ]
   },
