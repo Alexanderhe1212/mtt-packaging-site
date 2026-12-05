@@ -9,12 +9,12 @@ import PackagingCustomization from "../../components/PackagingCustomization";
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: "Custom Packaging Partner: Rigid Boxes, Cartons & Bags | MTT",
+  title: "Custom Packaging: Rigid Boxes, Cartons & Bags | MTT",
   description:
     "Custom rigid boxes, folding cartons, paper bags and fitted inserts from MTT Packaging in Changzhou, China. Physical sampling first. MOQ 1,000 pcs.",
   alternates: { canonical: "/packaging" },
   openGraph: { type: 'website' as const,
-    title: "Custom Packaging Partner: Rigid Boxes, Cartons & Bags | MTT",
+    title: "Custom Packaging: Rigid Boxes, Cartons & Bags | MTT",
     description:
       "Custom rigid boxes, folding cartons, paper bags and fitted inserts from MTT Packaging in Changzhou, China. Physical sampling first. MOQ 1,000 pcs.",
     url: "/packaging",

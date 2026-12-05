@@ -47,7 +47,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0413-0.webp", "/products/mtt-r0402-0.webp", "/products/mtt-r0401-0.webp", "/design/industry-structures/jewelry-sleeve.webp"],
     guides: [["Anti-tarnish jewelry inserts & sulfur-free glue", "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide"], ["Prevent necklace chain tangling", "necklace-packaging-chain-management"], ["Compare repeat-use jewelry packaging", "jewelry-packaging-repeat-use-analysis"], ["Choose inserts for product protection", "custom-inserts-product-protection"]],
-    slug: 'jewelry-watch-packaging', eyebrow: 'Jewelry & watches',
+    slug: 'jewelry-watch-packaging', eyebrow: 'Jewelry & Watches',
     image: "/design/jewelry-editorial.webp", imageAlt: "Concept: burgundy ring and necklace boxes with ivory linings and a matching bag",
     title: 'Jewelry and watch boxes with precise presentation at a small scale.',
     summary: 'Compact rigid boxes, drawer cases and soft-touch inserts designed to hold fine products securely while keeping every visible edge considered.',
