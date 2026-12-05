@@ -45,7 +45,11 @@
  "https://mttpackaging.com/insights/candle-accessory-channel-packout-check": "baseline",
  "https://mttpackaging.com/insights/candle-box-glass-jar-protection": "baseline",
  "https://mttpackaging.com/insights/ce-marking-custom-packaging-artwork-guide": "baseline",
- "https://mttpackaging.com/insights/cheapest-vs-premium-custom-packaging-box": "pending",
+ "https://mttpackaging.com/insights/cheapest-vs-premium-custom-packaging-box": {
+  "accepted": true,
+  "remain": 9,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/chocolate-gift-box-secondary-packaging": "baseline",
  "https://mttpackaging.com/insights/christmas-drawer-gift-box-packout-review": "baseline",
  "https://mttpackaging.com/insights/clip-on-tuner-packaging-display-hinge-clearance": {
@@ -95,10 +99,26 @@
  "https://mttpackaging.com/insights/custom-inserts-product-protection": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-cost-guide": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-inspection-checklist": "baseline",
- "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-guide": "pending",
- "https://mttpackaging.com/insights/custom-packaging-quote-currency-aud-gbp-nzd": "pending",
- "https://mttpackaging.com/insights/custom-packaging-reorder-moq-guide": "pending",
- "https://mttpackaging.com/insights/custom-packaging-sample-fee-white-dummy-vs-printed-guide": "pending",
+ "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-guide": {
+  "accepted": true,
+  "remain": 8,
+  "run": "47545837479"
+ },
+ "https://mttpackaging.com/insights/custom-packaging-quote-currency-aud-gbp-nzd": {
+  "accepted": true,
+  "remain": 7,
+  "run": "47545837479"
+ },
+ "https://mttpackaging.com/insights/custom-packaging-reorder-moq-guide": {
+  "accepted": true,
+  "remain": 6,
+  "run": "47545837479"
+ },
+ "https://mttpackaging.com/insights/custom-packaging-sample-fee-white-dummy-vs-printed-guide": {
+  "accepted": true,
+  "remain": 5,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/custom-packaging-sampling-process": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-storage-scheduled-delivery": "baseline",
  "https://mttpackaging.com/insights/custom-printed-tissue-paper-gift-box-guide": {
@@ -355,21 +375,41 @@
  "https://mttpackaging.com/insights/reduce-custom-packaging-costs": "baseline",
  "https://mttpackaging.com/insights/reduce-packaging-sampling-rounds": "baseline",
  "https://mttpackaging.com/insights/reduce-shipping-costs-rigid-boxes": "baseline",
- "https://mttpackaging.com/insights/reed-diffuser-room-spray-gift-box-insert": "pending",
+ "https://mttpackaging.com/insights/reed-diffuser-room-spray-gift-box-insert": {
+  "accepted": true,
+  "remain": 4,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/reference-thermometer-probe-packaging-tip-clearance": "baseline",
  "https://mttpackaging.com/insights/removable-drawer-partitions-fit-sampling": "baseline",
- "https://mttpackaging.com/insights/removable-tile-sample-presentation-case": "pending",
- "https://mttpackaging.com/insights/replaceable-flooring-sample-boards-dealer-kits": "pending",
+ "https://mttpackaging.com/insights/removable-tile-sample-presentation-case": {
+  "accepted": true,
+  "remain": 3,
+  "run": "47545837479"
+ },
+ "https://mttpackaging.com/insights/replaceable-flooring-sample-boards-dealer-kits": {
+  "accepted": true,
+  "remain": 2,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/retail-barcode-placement-gift-boxes": "baseline",
  "https://mttpackaging.com/insights/rigid-box-ribbon-lid-stay-sample-checks": "baseline",
  "https://mttpackaging.com/insights/rigid-box-vs-folding-carton": "baseline",
  "https://mttpackaging.com/insights/rigid-box-with-window-design": "baseline",
- "https://mttpackaging.com/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide": "pending",
+ "https://mttpackaging.com/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide": {
+  "accepted": true,
+  "remain": 1,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/rigid-gift-box-shipping-outer-carton": "baseline",
  "https://mttpackaging.com/insights/roller-bottle-drawer-insert-removal": "baseline",
  "https://mttpackaging.com/insights/round-packaging-barcode-curvature-review": "baseline",
  "https://mttpackaging.com/insights/round-rigid-tube-box-fit": "baseline",
- "https://mttpackaging.com/insights/sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board": "pending",
+ "https://mttpackaging.com/insights/sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board": {
+  "accepted": true,
+  "remain": 0,
+  "run": "47545837479"
+ },
  "https://mttpackaging.com/insights/scented-cards-cosmetic-gift-box-supplier-brief": "baseline",
  "https://mttpackaging.com/insights/sedex-smeta-packaging-supplier-audit-guide": "baseline",
  "https://mttpackaging.com/insights/shade-assortment-envelope-carton-packing": "baseline",
