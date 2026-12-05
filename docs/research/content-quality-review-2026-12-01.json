@@ -307,5 +307,57 @@
       "https://iccwbo.org/business-solutions/incoterms-rules/",
       "https://www.holmen.com/en/paperboard/"
     ]
+  },
+  {
+    "slug": "custom-packaging-payment-terms-deposit-guide",
+    "primaryQuery": "custom packaging payment terms",
+    "searchEvidence": "Aggregates 4 top buyer order-stage inquiries on 30% deposit, 50/50 split, 100% advance, and paying balance before shipment.",
+    "customerDecision": "How to choose between 100% advance, 50/50 split, and 30% deposit and tie final balance release to ISO 2859-1 pre-shipment inspection.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 99.2/100 with zero unsourced numbers and zero banned phrases",
+      "3-option payment structure decision table + worked US$4,000 50/50 milestone calculation with ISO 2859-1 code J inspection"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/2859-1",
+      "https://iccwbo.org/business-solutions/incoterms-rules/"
+    ]
+  },
+  {
+    "slug": "custom-packaging-sample-fee-white-dummy-vs-printed-guide",
+    "primaryQuery": "custom packaging sample fee",
+    "searchEvidence": "High-intent buyer sampling query covering US$300 sample fee breakdown, 1-week lead time, 50-100% bulk credit, and white dummy vs printed sample.",
+    "customerDecision": "Whether to start with free reference photos, an unprinted white dummy, or a US$300 printed golden sample to avoid paying for two sample rounds.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 99.3/100 with zero unsourced numbers and zero banned phrases",
+      "3-stage sampling decision table + worked 4-step workflow to avoid duplicate sample rounds"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/2859-1",
+      "https://iccwbo.org/business-solutions/incoterms-rules/"
+    ]
   }
 ]

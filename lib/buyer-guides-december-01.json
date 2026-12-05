@@ -6,7 +6,7 @@
     "image": "/products/mtt-c0101-0.webp",
     "imageAlt": "Custom printed cosmetic folding carton demonstrating controlled brand color consistency and crisp ink coverage",
     "title": "Packaging Color Tolerance: Delta-E Limits, Proofs & Press Checks",
-    "seoTitle": "Packaging Color Tolerance: Delta-E & Press Checks | MTT",
+    "seoTitle": "Packaging Color Tolerance: Delta-E & Press Checks",
     "summary": "Set realistic Delta-E (ΔE2000) color tolerances for custom boxes across coated, uncoated, and laminated stocks, plus wet proofs and golden samples.",
     "intro": "Prevent repeat-order shade drift on custom boxes and folding cartons by specifying a measurable spectrophotometer color tolerance—typically ΔE2000 ≤ 2.0 for hero Pantone spot brand colors on coated C1S/C2S stock and ≤ 3.0 on uncoated or textured specialty papers—alongside a signed wet press proof laminated with your exact production film or varnish. Remember that matte BOPP or soft-touch lamination shifts perceived lightness and saturation after printing, so always judge final brand color on the laminated physical sample under D50/D65 lighting rather than on a backlit screen.",
     "datePublished": "2026-12-01",
@@ -266,7 +266,7 @@
     "image": "/products/mtt-r0105-0.webp",
     "imageAlt": "Custom shoulder-neck rigid gift box built with wrapped greyboard walls and crisp corners",
     "title": "Greyboard Thickness Guide (1.5mm to 3.0mm / 1000-1800gsm) for Rigid Boxes",
-    "seoTitle": "Greyboard Thickness: 1.5mm, 2mm, 2.5mm & 3mm Boxes | MTT",
+    "seoTitle": "Greyboard Thickness: 1.5mm, 2mm, 2.5mm & 3mm Boxes",
     "summary": "Compare 1.5mm, 2.0mm, 2.5mm, and 3.0mm greyboard (1000 to 1800+ gsm) for custom rigid boxes: caliper, crush strength, V-groove corners, and export cost.",
     "intro": "Use 2.0 mm greyboard (1,200 to 1,300 gsm) as your default board for custom perfume, skincare, candle, and gift rigid boxes. Step down to 1.5 mm (950 to 1,050 gsm) for small jewelry or serum boxes under 150 mm wide. Step up to 2.5 mm (1,500 to 1,600 gsm) for wide gift kits or heavy bottles. Save 3.0 mm board (1,800+ gsm) for large chests where thin walls bow.",
     "datePublished": "2026-12-03",
@@ -316,7 +316,7 @@
     "image": "/products/mtt-r0101-0.webp",
     "imageAlt": "Custom luxury rigid gift box fitted with a smooth plastic-free molded pulp insert tray",
     "title": "5 Best Eco-Friendly Alternatives to EVA Foam Inserts for Rigid Boxes (2026)",
-    "seoTitle": "5 Eco-Friendly Alternatives to EVA Foam Inserts (2026) | MTT",
+    "seoTitle": "5 Eco-Friendly Alternatives to EVA Foam Inserts",
     "summary": "Compare 5 eco-friendly alternatives to EVA foam inserts for luxury rigid boxes: molded pulp, folded paperboard, corrugated flutes, honeycomb, and wrapped board.",
     "intro": "The best eco-friendly alternatives to EVA foam inserts for luxury rigid boxes are wet-press molded pulp, die-cut folded paperboard trays, corrugated E-flute or F-flute inserts, layered honeycomb paperboard, and paper-wrapped greyboard cradles. For most 1,000-piece orders, folded paperboard or corrugated fluted inserts keep tooling costs low and stay 100% curbside recyclable. For curved glass perfume or skincare bottles that need a sculpted luxury cradle, wet-press molded pulp delivers the closest plastic-free fit.",
     "datePublished": "2026-12-03",
@@ -366,7 +366,7 @@
     "image": "/products/mtt-r0103-0.webp",
     "imageAlt": "Comparison of sliding drawer rigid box and book-style magnetic rigid box structures for custom gift packaging",
     "title": "Sliding Drawer Rigid Box vs Book-Style Magnetic Rigid Box: Cost & Fit",
-    "seoTitle": "Sliding Drawer vs Book-Style Magnetic Rigid Box: Cost & Fit",
+    "seoTitle": "Sliding Drawer vs Book-Style Magnetic Rigid Box: Cost",
     "summary": "Compare sliding drawer rigid boxes and book-style magnetic rigid boxes by unit cost, freight volume, insert depth, and unboxing feel at 1,000 pieces.",
     "intro": "Choose a sliding drawer rigid box when you want a sleek horizontal reveal, zero magnets, and easy mono-material recycling for lightweight to medium-weight items like jewelry, perfume vials, or skincare tubes. Choose a book-style magnetic rigid box when you need a wide single-hand opening, a strong front-flap snap, or a deep display frame for heavier bottles and multi-item gift sets. Both structures ship pre-assembled and take similar carton volume, so your choice comes down to hardware cost, slide tolerance, and how buyers lift the product out.",
     "datePublished": "2026-12-04",
@@ -506,6 +506,94 @@
       [
         "Worked example: 1,000 rigid boxes freight calculation and RFQ checklist",
         "<p>Here is a real MTT freight estimate case for 1,000 rigid boxes measuring 240 x 170 x 35 mm, packed 40 boxes per master carton = 25 cartons. Each master carton is estimated at 500 x 360 x 380 mm and 12.5 kg gross weight:</p><ol><li><strong>Total gross weight:</strong> 25 cartons x 12.5 kg = 312.5 kg (rounded to 313 kg for freight budgeting).</li><li><strong>Volume per carton (CBM):</strong> 0.50 m x 0.36 m x 0.38 m = 0.0684 CBM.</li><li><strong>Total shipment volume:</strong> 25 cartons x 0.0684 CBM = 1.71 CBM.</li><li><strong>Illustrative air volumetric weight (standard courier divisor 5,000 cm3/kg):</strong> (50 x 36 x 38) / 5,000 = 13.68 kg per carton x 25 cartons = 342 kg chargeable weight (higher than the 313 kg actual weight).</li></ol><p>Because sea LCL bills by the cubic metre (1.71 CBM here), switching from a fixed two-piece box to a <a href=\"/products/custom-fold-flat-collapsible-rigid-gift-box\">custom fold-flat collapsible rigid box</a> reduces carton height and directly cuts both sea CBM and air volumetric weight. Before requesting a freight quote, confirm these 5 items:</p><ul><li>Provide product L x W x H, filled weight, quantity per design, and destination postcode.</li><li>Distinguish product dimensions, internal box size, and external shipping carton size.</li><li>Request separate EXW, FOB, and DDP sea/air lines so you can compare freight fairly.</li><li>Specify PE-lined master cartons and desiccant packs for any sea-freight rigid box order.</li><li>Check whether a fold-flat structure or split air/sea batch fits your launch date better.</li></ul>"
+      ]
+    ]
+  },
+  {
+    "slug": "custom-packaging-payment-terms-deposit-guide",
+    "number": "211",
+    "angle": "Quoting & Payment",
+    "image": "/products/mtt-r0103-0.webp",
+    "imageAlt": "Custom packaging payment terms milestone review for deposit, inspection, and balance before shipment",
+    "title": "Custom Packaging Payment Terms: 30% Deposit, 50/50 Split, or 100% Advance",
+    "seoTitle": "Custom Packaging Payment Terms: 30%, 50/50, or 100%",
+    "summary": "Compare custom packaging payment terms for China factories: 30% deposit, 50/50 split, and 100% advance, plus how to protect your balance before shipment.",
+    "intro": "Custom packaging payment terms from China factories normally follow a 50% deposit with 50% balance before shipment after inspection, or 100% payment in advance on smaller runs. Because custom printed boxes carry your brand logo, dimensions, and artwork, the factory cannot resell them if an order is cancelled, so net-30 open account is not offered on a first order. At MTT Packaging in Changzhou, Jiangsu, China, bulk orders start at 1,000 pieces per design and US$2,000 in product value per order.",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "Can we pay a 30% deposit instead of 50% on our first order?",
+        "Standard first orders use 50% deposit and 50% before shipment after inspection, or 100% advance on smaller runs. A 30% deposit is occasionally approved case by case by management once order volume and specifications are confirmed."
+      ],
+      [
+        "Can we pay the balance after the goods arrive at our warehouse?",
+        "No. Custom printed packaging cannot be resold if a shipment is refused, so the balance is settled before shipment after pre-shipment inspection is approved."
+      ],
+      [
+        "Is it better to pay everything upfront for boxes, bags, and inserts together?",
+        "Paying 100% advance can simplify bank wire fees on smaller orders near US$2,000. For larger multi-SKU orders, a 50/50 split tied to pre-shipment inspection gives you stronger quality control before goods leave the factory."
+      ]
+    ],
+    "cta": "Send your product dimensions, quantity per design, target finish, and delivery country so our team in Changzhou, Jiangsu, China can prepare an itemized quote and proforma invoice with clear payment milestones. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Why do custom packaging factories ask for a deposit before production?",
+        "<p>Unlike stock commodities, custom packaging is built to one buyer's exact dieline, Pantone colour, and brand artwork. Once greyboard is cut, wrap paper is printed, and foil dies are made, the materials have zero resale value to any other customer.</p><p>On export-team quotation templates, smaller orders often state 100% payment in advance, with the sample fee paid before sampling starts. For standard first bulk orders, a 50% deposit plus 50% balance before shipment after inspection is the standard structure. A 30% deposit arrangement is sometimes approved case by case by management for established schedules.</p>"
+      ],
+      [
+        "Should I pay the balance before shipment or after inspection?",
+        "<p>Always tie your final balance payment to a completed pre-shipment inspection rather than an arbitrary calendar date. Write an <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a> sampling plan into your purchase order so both sides agree on pass and fail thresholds before production starts.</p><p>Under ISO 2859-1 General Inspection Level II, a lot of 501 to 1,200 boxes uses sample code J (80 inspected pieces; at AQL 2.5, accept 5 major defects and reject 6). A lot of 3,201 to 10,000 boxes uses code L (200 inspected pieces; at AQL 2.5, accept 10 and reject 11). Review our <a href=\"/insights/proforma-invoice-purchase-order-custom-packaging-guide\">proforma invoice custom packaging</a> guide and <a href=\"/insights/custom-packaging-inspection-checklist\">custom packaging inspection checklist &amp; aql</a> to align your PO and balance release trigger.</p>"
+      ],
+      [
+        "Decision table: comparing custom packaging payment structures",
+        "<table><thead><tr><th>Payment Structure</th><th>Typical Use Case</th><th>Buyer Cash-Flow Impact</th><th>How to Protect Your Balance</th><th>When Not to Choose It</th></tr></thead><tbody><tr><td><strong>100% Payment in Advance</strong></td><td>Small first runs near US$2,000 MOV or urgent schedules</td><td>Highest upfront outlay</td><td>Approve physical sample and signed dieline before wiring funds</td><td>Do not wire 100% upfront without a written spec sheet and sample sign-off.</td></tr><tr><td><strong>50% Deposit + 50% Before Shipment</strong></td><td>Standard first bulk order (1,000+ pcs)</td><td>Balanced risk for buyer and factory</td><td>Release final 50% only after ISO 2859-1 inspection photos or third-party report</td><td>Do not skip pre-shipment inspection before releasing the final 50%.</td></tr><tr><td><strong>30% Deposit + 70% Before Shipment</strong></td><td>Case-by-case management approval on larger or repeat schedules</td><td>Lower upfront cash lock-up</td><td>Same inspection gate before loading; confirm currency and bank fees on PI</td><td>Do not assume 30% is automatic on a first small custom run.</td></tr></tbody></table><p><em>Source: MTT Packaging export-team quotation records, <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a>, and <a href=\"https://iccwbo.org/business-solutions/incoterms-rules/\" target=\"_blank\" rel=\"noopener\">ICC Incoterms</a>.</em></p>"
+      ],
+      [
+        "Worked example: 50/50 payment schedule for an illustrative US$4,000 rigid box order",
+        "<p>Suppose you place an illustrative first bulk order for 1,000 custom rigid boxes at US$4.00/piece EXW Changzhou (US$4,000 total product value, above the US$2,000 minimum order value):</p><ol><li><strong>Sample stage:</strong> Pay the US$300 custom sample fee upfront (covers sample, express courier, cutting die, and dieline drawing).</li><li><strong>Bulk deposit (50%):</strong> Wire US$2,000 after approving the physical sample and signing the PI.</li><li><strong>Pre-shipment inspection:</strong> Pull 80 boxes (ISO 2859-1 Level II, code J for 501 to 1,200 units) and confirm major defects are 5 or fewer.</li><li><strong>Final balance (50% minus sample credit):</strong> If 100% of the US$300 sample fee is credited on bulk, wire US$1,700 before shipment dispatch.</li></ol><p>Keep freight quotes separate from unit box prices; see our <a href=\"/insights/packaging-incoterms-exw-fob-ddp-buyer-guide\">custom packaging incoterms</a> and <a href=\"/insights/air-freight-vs-sea-freight-custom-packaging-boxes-guide\">air freight vs sea freight packaging</a> guides.</p>"
+      ]
+    ]
+  },
+  {
+    "slug": "custom-packaging-sample-fee-white-dummy-vs-printed-guide",
+    "number": "212",
+    "angle": "Sampling & Pre-Production",
+    "image": "/products/mtt-r0103-0.webp",
+    "imageAlt": "Comparison of free reference photos, unprinted white dummy, and custom printed packaging sample",
+    "title": "Custom Packaging Sample Fee: White Dummy vs Printed Sample Guide",
+    "seoTitle": "Custom Packaging Sample Fee: White Dummy vs Printed",
+    "summary": "What a US$300 custom packaging sample fee covers, how 1-week sampling works, when it is credited on bulk orders, and when a white dummy is enough.",
+    "intro": "A custom packaging sample fee is commonly quoted at US$300 for one size and design, including international express courier, cutting-die setup, and dieline drawing, with sample making taking about 1 week. Reference photos and videos of similar boxes cost nothing, while 50% or all of the custom sample fee is often credited against a later bulk order. At MTT Packaging in Changzhou, Jiangsu, China, bulk runs start at 1,000 pieces per design and US$2,000 in product value per order.",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "How much does a custom packaging sample cost?",
+        "A custom printed sample for one size and design is commonly quoted at US$300, which covers the physical sample, international express courier, cutting-die fee, and dieline drawing."
+      ],
+      [
+        "Is the sample fee refunded when I place the bulk order?",
+        "Yes, 50% or all of the US$300 sample fee is commonly credited against a subsequent bulk order that meets the 1,000-piece per design and US$2,000 minimum order value."
+      ],
+      [
+        "How long does custom sample making take?",
+        "Standard custom sample making takes about 1 week after dieline confirmation and sample fee payment, plus international express courier transit time."
+      ]
+    ],
+    "cta": "Send your product dimensions, filled weight, quantity per design, and delivery country so our team in Changzhou, Jiangsu, China can share free reference photos or quote a custom sample. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "sections": [
+      [
+        "Why do factories charge a custom packaging sample fee?",
+        "<p>The sample fee covers real machine setup and material costs rather than factory profit. Making even one custom rigid box requires CAD dieline engineering, cutting-die preparation, paper laminating, die-cutting, manual wrapping, and international express courier.</p><p>Because export-team quotation templates require the sample fee to be paid before sampling starts, you should first decide which exact questions the sample needs to answer. Do not pay for a full printed sample if you have not yet locked your bottle height or insert layout. See our <a href=\"/insights/custom-packaging-sampling-process\">custom packaging sampling process</a> and <a href=\"/insights/reduce-packaging-sampling-rounds\">reduce packaging sampling rounds</a> guides.</p>"
+      ],
+      [
+        "Decision table: reference photos vs white dummy vs printed sample",
+        "<table><thead><tr><th>Sample Type</th><th>Typical Fee &amp; Timeline</th><th>What It Verifies</th><th>Bulk Order Credit</th><th>When Not to Choose It</th></tr></thead><tbody><tr><td><strong>Reference Photos &amp; Video</strong></td><td>Free (1 to 2 days)</td><td>General box style, corner finish, structure options</td><td>Not applicable</td><td>Do not rely on photos to verify tight glass-bottle cavity clearance.</td></tr><tr><td><strong>Unprinted White Dummy</strong></td><td>Lower setup cost; fast CAD cut</td><td>Internal L x W x H fit, insert grip, lid slide/lift feel</td><td>Discussed on bulk quote</td><td>Do not use a white dummy to approve brand colour or foil registration.</td></tr><tr><td><strong>Custom Printed Sample (1 size/design)</strong></td><td>Commonly US$300 incl. express, cutting die, dieline; about 1 week</td><td>Full artwork colour, lamination, foil/emboss, magnet snap</td><td>Often 50% or 100% credited against bulk order</td><td>Do not order a printed sample before product dimensions are final.</td></tr></tbody></table><p><em>Source: MTT Packaging export-team quotation templates and <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a> golden-sample reference workflow.</em></p>"
+      ],
+      [
+        "Worked example: how to avoid paying for two sample rounds",
+        "<p>Suppose you are launching an illustrative skincare gift set with 1,000 rigid boxes. Sending incomplete measurements causes a second sample round and adds another week of delay:</p><ol><li><strong>Send complete inputs first:</strong> Product L x W x H, filled weight, quantity, delivery country, opening preference, artwork, and accessories.</li><li><strong>Separate three dimension types:</strong> Clearly distinguish product dimensions, finished internal box size, and external shipping carton dimensions.</li><li><strong>Order one US$300 printed sample</strong> (about 1 week making time) once dimensions and artwork are locked.</li><li><strong>Apply the sample credit on bulk:</strong> When you release the 1,000-piece bulk PO, 50% (US$150) or 100% (US$300) of the sample fee is credited on the bulk proforma invoice.</li></ol><p>Keep one signed golden sample at the factory and one at your office for <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener\">ISO 2859-1</a> AQL checks. Also review our <a href=\"/insights/custom-packaging-cost-guide\">custom packaging costs</a>, <a href=\"/insights/proforma-invoice-purchase-order-custom-packaging-guide\">proforma invoice custom packaging</a>, and <a href=\"/insights/custom-packaging-payment-terms-deposit-guide\">custom packaging payment terms</a> guides.</p>"
       ]
     ]
   }
