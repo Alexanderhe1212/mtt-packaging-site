@@ -47,12 +47,25 @@
     "image": "/design/customization/handles.webp",
     "imageAlt": "Perfume gift bag concept with ribbon handles for discussing loaded carrying",
     "title": "Perfume Gift Bag Handles: Check the Loaded Box, Anchors and Base",
-    "seoTitle": "Perfume Gift Bag Handle & Base Checks | MTT",
-    "summary": "Specify a matching perfume gift bag around the finished box, carrying load, handle attachment and sample review.",
+    "seoTitle": "Perfume Gift Bag Handle & Base Load Check Guide",
+    "summary": "Check perfume gift bag handle anchoring, bottom board stiffness, and clearance around heavy glass fragrance boxes before approving bulk production.",
     "intro": "We begin a matching perfume bag with the complete filled gift box, not just the bottle. The box must slide into the bag, sit on its base and leave the customer enough room to hold the handles. We would review the handle attachment, top reinforcement and bottom construction as a complete loaded sample before agreeing a project-specific carrying check.",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
-    "faq": [],
+    "dateModified": "2026-12-05",
+    "faq": [
+      [
+        "Why do perfume gift bags sag or tear at the bottom?",
+        "Glass perfume bottles concentrate weight in a small footprint. Without a stiff glued bottom board and tight gusset fit, the bottle corner presses directly against the base fold seam and causes sagging."
+      ],
+      [
+        "Should a perfume gift bag use ribbon or cotton cord handles?",
+        "Both work well for fragrance retail when paired with a reinforced cardboard turnover top. Choose cotton cord for heavier multi-bottle sets and wide grosgrain ribbon for lighter single-bottle boutique boxes."
+      ],
+      [
+        "How much clearance should I leave between the perfume box and bag walls?",
+        "Leave enough clearance on width and gusset so store staff can slide the box in with tissue paper without scuffing foil or matte lamination, and verify that internal handle knots sit above the box top."
+      ]
+    ],
     "cta": "Send the finished box dimensions, full carrying weight, bag orientation, handle preference, quantity per design and destination. MTT can review the bag brief for orders from 1,000 pieces per design.",
     "sections": [
       [
@@ -78,6 +91,10 @@
       [
         "Sources",
         "<ol><li id=\"source-1\"><a href=\"https://www.eurosac.org/fileadmin/pdf/eurosac_publications/2023_01_Industry_Guidelines_HQ_paper_bags.pdf\">CEPI Eurokraft and EUROSAC: industry guidelines for quality paper bags</a>, accessed 16 November 2026.</li></ol>"
+      ],
+      [
+        "Standards and pre-production verification checklist",
+        "<p>Before signing off bulk production on a perfume retail bag, verify handle anchoring and base stiffness with the actual filled glass bottle inside its rigid box. Reference <a href=\"https://store.astm.org/d5276-19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5276</a> for loaded drop testing, confirm <a href=\"https://fsc.org/en/fsc-labels\" target=\"_blank\" rel=\"noopener noreferrer\">FSC chain-of-custody labels</a> when required, and record separate material weights for EU <a href=\"https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en\" target=\"_blank\" rel=\"noopener noreferrer\">PPWR</a> reporting. Compare structures on our <a href=\"/packaging/custom-paper-bags\">custom paper bags</a> page and <a href=\"/products/custom-perfume-bottle-ribbon-bag\">custom perfume bottle ribbon bag</a> product page.</p>"
       ]
     ]
   }
