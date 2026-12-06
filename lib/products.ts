@@ -10,6 +10,22 @@ import november30 from './products-november-30.json';
 import december01 from './products-december-01.json';
 export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean};
 export const products: PackagingProduct[]=[...records,...expanded,...concepts,...november18,...november26,...november27,...november28,...november29,...november30,...december01];
+// Real git last-modified date per product data source (deterministic across shallow CI clones).
+const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
+  [records, '2026-12-06'],
+  [expanded, '2026-12-06'],
+  [concepts, '2026-11-25'],
+  [november18, '2026-12-06'],
+  [november26, '2026-12-05'],
+  [november27, '2026-11-27'],
+  [november28, '2026-12-05'],
+  [november29, '2026-12-05'],
+  [november30, '2026-12-05'],
+  [december01, '2026-12-01'],
+];
+export const productLastModifiedBySlug: Record<string, string> = Object.fromEntries(
+  PRODUCT_BATCH_DATES.flatMap(([batch, date]) => batch.map((p) => [p.slug, date])),
+);
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
 export const categories=[...new Map(products.map(p=>[p.category,{id:p.category,en:p.categoryName,zh:p.categoryZh}])).values()];

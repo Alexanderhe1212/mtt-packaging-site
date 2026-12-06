@@ -3,6 +3,7 @@ import VisualCaseLink from "../components/VisualCaseLink";
 import QuoteForm from '../components/QuoteForm';
 import HomeImageMotion from '../components/HomeImageMotion';
 import { industries } from '../lib/industries';
+import { articles } from '../lib/articles';
 import { organization, siteUrl } from '../lib/seo';
 import { SiteNav, SiteFooter } from '../components/SiteNav';
 
@@ -44,6 +45,10 @@ const buyerPaths = [
   ['Browse packaging designs', 'Filter ready-to-customise structures by product and family.', '/products'],
   ['Plan your box size', 'Start with your product measurements to estimate the inside dimensions of your box.', '/tools/box-size-calculator'],
 ];
+const latestBuyerGuides = [...articles]
+  .sort((a, b) => (b.dateModified || b.datePublished).localeCompare(a.dateModified || a.datePublished))
+  .slice(0, 6);
+
 const buyerGuides = [
   ['Custom Packaging Brief Checklist: What to Send for a Quote', '/insights/how-to-write-a-packaging-brief'],
   ['Custom Packaging Costs: How to Compare a Box Quotation', '/insights/custom-packaging-cost-guide'],
@@ -215,6 +220,34 @@ export default function Home() {
       <div className="hp-selected-cta hp-reveal">
         <a className="button" href="/packaging">View All Structures →</a>
       </div>
+    </section>
+
+    <section className="hp-latest-guides" aria-labelledby="latest-guides-title">
+      <header>
+        <p className="hp-kicker">Latest buyer guides</p>
+        <h2 id="latest-guides-title">Recently updated packaging guides.</h2>
+        <p>Fresh specification, freight, cost and sampling guides from our Changzhou factory.</p>
+      </header>
+      <ul className="hp-latest-guides-grid">
+        {latestBuyerGuides.map((guide) => {
+          const guideDate = guide.dateModified || guide.datePublished;
+          return (
+            <li key={guide.slug}>
+              <a href={`/insights/${guide.slug}`}>
+                <span className="hp-latest-guides-meta">
+                  <time dateTime={guideDate}>Updated {guideDate}</time>
+                  <span>·</span>
+                  <span>{guide.angle}</span>
+                </span>
+                <h3>{guide.title}</h3>
+                <p>{guide.summary}</p>
+                <span className="hp-latest-guides-cta">Read guide <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <a className="ed-text-link" href="/insights">Browse all {articles.length} packaging guides →</a>
     </section>
 
     <section className="hp-guides" aria-labelledby="buyer-guides-title">

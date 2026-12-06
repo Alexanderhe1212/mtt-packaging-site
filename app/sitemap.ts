@@ -1,29 +1,109 @@
-const december06Paths = new Set(['tools', 'tools/freight-cbm-calculator']);
-const december05Paths = new Set(['insights']);
-const december04Paths = new Set(['insights']);
-const december03Paths = new Set(['insights','case-studies']);
-const december02Paths = new Set(['insights','products','zh/products']);
-const december01Paths = new Set(['industries/cosmetics-skincare-packaging','industries/jewelry-watch-packaging','industries/gift-set-pr-kit-packaging','insights','products','zh/products',...['custom-round-cylinder-hat-rigid-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november30Paths = new Set(['how-we-work','quality-control','insights','products','zh/products',...['custom-influencer-pr-mailer-rigid-box','custom-tamper-evident-cosmetic-folding-carton'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november29Paths = new Set(['insights','products','zh/products',...['custom-advent-calendar-drawer-rigid-box','custom-molded-pulp-insert-rigid-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november28Paths = new Set(['how-we-work','insights','products','zh/products',...['matted-print-edition-portfolio-box','sleeved-art-print-flat-mailer','custom-fold-flat-collapsible-rigid-gift-box','custom-cotton-cord-luxury-retail-paper-bag'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november27Paths = new Set(['insights','products','zh/products',...['custom-litho-laminated-corrugated-mailer','custom-auto-bottom-retail-folding-carton'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november26Paths = new Set(['insights','products','zh/products','packaging/custom-skincare-gift-set-boxes',...['perfume-bottle-travel-spray-book-box','bridal-fragrance-double-door','custom-v-groove-magnetic-rigid-box','custom-foil-stamped-folding-carton'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const musicPaths = new Set(["","zh","about","industries","industries/perfume-fragrance-packaging","industries/cosmetics-skincare-packaging","packaging","packaging/corrugated-boxes","packaging/custom-rigid-boxes","packaging/folding-cartons","packaging/custom-skincare-gift-set-boxes","packaging/custom-perfume-discovery-set-boxes","ppwr-compliant-packaging","request-a-quote","zh/request-a-quote","insights","products","zh/products","reed-diffuser-and-room-spray-magnetic-book-box","dropper-serum-and-refill-shoulder-rigid-box","cased-harmonica-hinged-presentation-box", "glass-guitar-slide-trio-drawer-box", "spring-guitar-capo-lift-off-box", "guitar-pick-assortment-presentation-tube", "clip-on-tuner-folded-saddle-mailer"].flatMap(s=>['cased-harmonica-hinged-presentation-box','glass-guitar-slide-trio-drawer-box','spring-guitar-capo-lift-off-box','guitar-pick-assortment-presentation-tube','clip-on-tuner-folded-saddle-mailer','reed-diffuser-and-room-spray-magnetic-book-box','dropper-serum-and-refill-shoulder-rigid-box'].includes(s)?['products/'+s,'zh/products/'+s]:[s]));
-const november24Paths = new Set(['products','zh/products','insights',...["bayonet-lens-hood-hinged-box","camera-filter-trio-drawer-box","camera-l-bracket-lift-off-box","camera-neck-strap-presentation-tube","folded-photography-grey-target-mailer","digital-caliper-hinged-presentation-box", "outside-micrometer-and-standard-drawer-box", "dial-indicator-lift-off-instrument-box", "capped-microscope-objective-trio-drum-box", "machinist-level-folded-saddle-mailer"].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november23Paths = new Set(['products','zh/products',...['otoscope-double-door-display-box','dermatoscope-and-dock-two-tier-box','slit-lamp-eyepiece-pair-drum-box','portable-audiometer-headset-roll-end-mailer','six-trial-lens-hexagonal-presentation-case','ultrasound-transducer-and-cable-presentation-box','portable-lensmeter-lift-off-presentation-box','holter-ecg-recorder-and-lead-set-drawer-box','reference-thermometer-probe-and-readout-box','handheld-pulse-oximeter-and-sensor-kit-box','two-tea-tins-scoop-book-gift-box','drip-coffee-sachet-divider-drawer-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-import {products} from '../lib/products';
 import type { MetadataRoute } from 'next';
+import { products, productLastModifiedBySlug } from '../lib/products';
 import { articles } from '../lib/articles';
 import { industries } from '../lib/industries';
 import { siteUrl } from '../lib/seo';
-const november22Paths = new Set(['products','zh/products',...['perfume-bottle-travel-spray-book-box','two-candle-jar-wick-tool-drawer-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november20Paths = new Set(['industries/cosmetics-skincare-packaging','insights','products','zh/products',...['window-envelope-carton-nail-wrap-sheets','twin-airless-pump-carton-paperboard-cradle'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])]);
-const november19Products = new Set(['hinged-lid-drawer-two-tier-gift-box','double-door-upright-frame-gift-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug]));
-const november18Products = new Set(['skincare-pump-refill-pouch-book-box','four-vial-perfume-discovery-drawer-card-pocket','earring-display-card-book-gift-box','six-vial-paperboard-discovery-sleeve-tray','hinged-hexagonal-radial-insert-gift-box','half-moon-two-piece-rigid-gift-box'].flatMap(slug=>['products/'+slug,'zh/products/'+slug]));
-const updatedProducts = new Set(products.flatMap(p=>['products/'+p.slug,'zh/products/'+p.slug]));
+
 export const dynamic = 'force-static';
+
+// Real content/git last-modified dates per static route (never build date for unchanged pages).
+const PAGE_LASTMOD: Record<string, string> = {
+  '': '2026-12-06',
+  zh: '2026-11-25',
+  about: '2026-11-25',
+  'how-we-work': '2026-11-30',
+  'quality-control': '2026-11-30',
+  sustainability: '2026-11-23',
+  'case-studies': '2026-11-23',
+  'request-a-quote': '2026-12-05',
+  'zh/request-a-quote': '2026-11-25',
+  'ppwr-compliant-packaging': '2026-11-25',
+  'privacy-policy': '2026-11-23',
+  'cookie-policy': '2026-11-23',
+  tools: '2026-12-06',
+  'tools/box-size-calculator': '2026-12-06',
+  'tools/freight-cbm-calculator': '2026-12-06',
+  'tools/gift-box-solution-builder': '2026-12-06',
+  packaging: '2026-12-05',
+  'packaging/corrugated-boxes': '2026-11-25',
+  'packaging/custom-inserts': '2026-11-23',
+  'packaging/custom-metal-tins': '2026-11-23',
+  'packaging/custom-paper-bags': '2026-11-23',
+  'packaging/custom-perfume-discovery-set-boxes': '2026-11-25',
+  'packaging/custom-rigid-boxes': '2026-11-25',
+  'packaging/custom-skincare-gift-set-boxes': '2026-11-26',
+  'packaging/folding-cartons': '2026-11-25',
+  'packaging/paperboard-sleeve-tray-boxes': '2026-11-23',
+  industries: '2026-12-05',
+  products: '2026-12-06',
+  'zh/products': '2026-12-06',
+};
+
+const INDUSTRY_LASTMOD = '2026-12-05';
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ['products','zh/products',...products.flatMap(p=>['products/'+p.slug,'zh/products/'+p.slug]),'zh','zh/request-a-quote','', 'packaging', 'industries', 'how-we-work', 'sustainability', 'case-studies', 'insights', 'request-a-quote', 'about', 'quality-control', 'ppwr-compliant-packaging', 'privacy-policy', 'cookie-policy', 'tools', 'tools/box-size-calculator', 'tools/freight-cbm-calculator', 'tools/gift-box-solution-builder', ...['paperboard-sleeve-tray-boxes', 'custom-metal-tins', 'custom-rigid-boxes', 'corrugated-boxes', 'folding-cartons', 'custom-paper-bags', 'custom-inserts', 'custom-skincare-gift-set-boxes', 'custom-perfume-discovery-set-boxes'].map(s => `packaging/${s}`), ...industries.map(i => `industries/${i.slug}`)];
-  return [...paths.map(path => ({ url: path ? `${siteUrl}/${path}` : siteUrl, ...(december06Paths.has(path) ? {lastModified:'2026-12-06'} : december05Paths.has(path) ? {lastModified:'2026-12-05'} : december04Paths.has(path) ? {lastModified:'2026-12-04'} : december03Paths.has(path) ? {lastModified:'2026-12-03'} : december02Paths.has(path) ? {lastModified:'2026-12-02'} : december01Paths.has(path) ? {lastModified:'2026-12-01'} : november30Paths.has(path) ? {lastModified:'2026-11-30'} : november29Paths.has(path) ? {lastModified:'2026-11-29'} : november28Paths.has(path) ? {lastModified:'2026-11-28'} : november27Paths.has(path) ? {lastModified:'2026-11-27'} : november26Paths.has(path) ? {lastModified:'2026-11-26'} : musicPaths.has(path) ? {lastModified:'2026-11-25'} : november24Paths.has(path) ? {lastModified:'2026-11-24'} : november23Paths.has(path) ? {lastModified:'2026-11-23'} : november22Paths.has(path) ? {lastModified:'2026-11-22'} : november20Paths.has(path) ? {lastModified:'2026-11-20'} : november19Products.has(path) ? {lastModified:'2026-11-19'} : november18Products.has(path) ? {lastModified:'2026-11-18'} : path === 'sustainability' ? {lastModified:'2026-11-07'} : path === '' ? {lastModified:'2026-11-05'} : ['insights','industries/gift-set-pr-kit-packaging'].includes(path) ? {lastModified:'2026-10-30'} : ['industries/cosmetics-skincare-packaging','industries/perfume-fragrance-packaging','packaging/custom-paper-bags'].includes(path) ? {lastModified:'2026-10-29'} : ['insights','packaging/corrugated-boxes','privacy-policy','cookie-policy'].includes(path) ? {lastModified:'2026-10-16'} : path === 'request-a-quote' ? {lastModified:'2026-10-10'} : ['industries/cosmetics-skincare-packaging','industries/perfume-fragrance-packaging'].includes(path) ? {lastModified:'2026-10-04'} : (['industries/jewelry-watch-packaging','industries/gift-set-pr-kit-packaging',...['anniversary-ring-pair-lift-off','boutique-accessory-gift-shoulder'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])].includes(path)) ? {lastModified:'2026-09-30'} : (path.startsWith('industries/') || ['packaging/custom-rigid-boxes','packaging/folding-cartons', ...['signature-perfume-lift-off','skincare-ritual-collapsible-magnetic-rigid-box','custom-wrapped-mooncakes-window-tuck'].flatMap(slug=>['products/'+slug,'zh/products/'+slug])].includes(path)) ? {lastModified:'2026-09-29'} : ['how-we-work','industries','industries/cosmetics-skincare-packaging','products/skincare-ritual-collapsible-magnetic-rigid-box','zh/products/skincare-ritual-collapsible-magnetic-rigid-box'].includes(path) ? {lastModified:'2026-09-28'} : updatedProducts.has(path) ? {lastModified:'2026-09-17'} : ['case-studies','quality-control','tools','tools/box-size-calculator','tools/gift-box-solution-builder','packaging/paperboard-sleeve-tray-boxes','packaging/custom-metal-tins','packaging/custom-inserts','products','zh/products','packaging/folding-cartons'].includes(path) ? {lastModified:'2026-09-15'} : {lastModified:'2026-09-14'}) })), ...articles.map(article => ({ url: `${siteUrl}/insights/${article.slug}`, lastModified: article.dateModified || article.datePublished }))];
+  const latestArticleDate = articles.reduce((latest, article) => {
+    const d = article.dateModified || article.datePublished;
+    return d > latest ? d : latest;
+  }, '2026-09-14');
+
+  const staticPaths = [
+    '',
+    'zh',
+    'zh/request-a-quote',
+    'packaging',
+    'industries',
+    'how-we-work',
+    'sustainability',
+    'case-studies',
+    'insights',
+    'request-a-quote',
+    'about',
+    'quality-control',
+    'ppwr-compliant-packaging',
+    'privacy-policy',
+    'cookie-policy',
+    'tools',
+    'tools/box-size-calculator',
+    'tools/freight-cbm-calculator',
+    'tools/gift-box-solution-builder',
+    'products',
+    'zh/products',
+    ...[
+      'paperboard-sleeve-tray-boxes',
+      'custom-metal-tins',
+      'custom-rigid-boxes',
+      'corrugated-boxes',
+      'folding-cartons',
+      'custom-paper-bags',
+      'custom-inserts',
+      'custom-skincare-gift-set-boxes',
+      'custom-perfume-discovery-set-boxes',
+    ].map((s) => `packaging/${s}`),
+  ];
+
+  const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
+    url: path ? `${siteUrl}/${path}` : siteUrl,
+    lastModified: path === 'insights' ? latestArticleDate : (PAGE_LASTMOD[path] ?? '2026-11-23'),
+  }));
+
+  const industryEntries: MetadataRoute.Sitemap = industries.map((industry) => ({
+    url: `${siteUrl}/industries/${industry.slug}`,
+    lastModified: INDUSTRY_LASTMOD,
+  }));
+
+  const productEntries: MetadataRoute.Sitemap = products.flatMap((product) => {
+    const lastModified = productLastModifiedBySlug[product.slug] ?? '2026-11-25';
+    return [
+      { url: `${siteUrl}/products/${product.slug}`, lastModified },
+      { url: `${siteUrl}/zh/products/${product.slug}`, lastModified },
+    ];
+  });
+
+  const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
+    url: `${siteUrl}/insights/${article.slug}`,
+    lastModified: article.dateModified || article.datePublished,
+  }));
+
+  return [...staticEntries, ...industryEntries, ...productEntries, ...articleEntries];
 }
