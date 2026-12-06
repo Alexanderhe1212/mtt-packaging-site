@@ -92,7 +92,7 @@
     "title": "Shoulder-Neck Rigid Boxes: Neck Reveal, Tolerance & Lid Fit",
     "seoTitle": "Shoulder-Neck Rigid Box: Neck Reveal & Fit | MTT",
     "summary": "Engineer shoulder-neck rigid boxes correctly: inner neck board caliper (1.0–1.5 mm), flush vs. recessed 5–12 mm reveals, and 0.3–0.6 mm lid glide tolerance.",
-    "intro": "A shoulder-neck rigid box uses three glued rigid assemblies—a base tray, a shorter lid, and an inner shoulder collar glued inside the base—to align the lid cleanly on closure. Specify 1,000–1,200 gsm greyboard for outer shells with a slightly thinner 600–900 gsm inner neck collar, add 0.3–0.6 mm per-side slip clearance between the wrapped neck outer wall and wrapped lid inner wall, and choose between an exposed metallic/contrast reveal (3–12 mm gap) or a flush meeting seam. Confirm lid slide speed on a wrapped sample with the actual loaded insert installed.",
+    "intro": "A shoulder-neck rigid box uses three glued rigid assemblies (a base tray, a shorter lid, and an inner shoulder collar glued inside the base) to align the lid cleanly on closure. Specify 1,000–1,200 gsm greyboard for outer shells with a slightly thinner 600–900 gsm inner neck collar, add 0.3–0.6 mm per-side slip clearance between the wrapped neck outer wall and wrapped lid inner wall, and choose between an exposed metallic/contrast reveal (3–12 mm gap) or a flush meeting seam. Confirm lid slide speed on a wrapped sample with the actual loaded insert installed.",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "faq": [
@@ -176,13 +176,13 @@
     "title": "Die-Cut Packaging Tolerances: Steel-Rule Dies, Nicks & Windows",
     "seoTitle": "Die-Cut Packaging: Steel-Rule Dies & Nicks | MTT",
     "summary": "Compare packaging die-cutting tolerances: 2 pt vs. 3 pt steel-rule kerfs, perforation nicks, ±0.3–1.5 mm substrate tolerances, and 12–15 mm window borders.",
-    "intro": "Every die-cut folding carton, corrugated mailer, or EVA foam insert has real mechanical cutting tolerances set by steel-rule blade gauge and board density—typically ±0.3–0.5 mm on 350 gsm SBS folding cartons, ±1.0–1.5 mm on E/B-flute corrugated sheets, and ±0.5–1.0 mm on die-cut EVA foam. Keep window borders at least 12–15 mm clear of panel edges so die-cut boxes do not buckle, specify clean nick placement away from display typography on perforated tear-strips, and approve a physical die-cut sample before committing mass tooling.",
+    "intro": "Every die-cut folding carton, corrugated mailer, or EVA foam insert has real mechanical cutting tolerances set by steel-rule blade gauge and board density: typically ±0.3–0.5 mm on 350 gsm SBS folding cartons, ±1.0–1.5 mm on E/B-flute corrugated sheets, and ±0.5–1.0 mm on die-cut EVA foam. Keep window borders at least 12–15 mm clear of panel edges so die-cut boxes do not buckle, specify clean nick placement away from display typography on perforated tear-strips, and approve a physical die-cut sample before committing mass tooling.",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "faq": [
       [
         "What are nicks on a die-cut packaging box and why are they needed?",
-        "Nicks are tiny 0.4–0.8 mm uncut notches ground into the steel-rule cutting blade. They hold punched-out scrap pieces and carton blanks loosely connected to the press sheet during automatic die-cutting before stripping, preventing jams—though visible paper burrs appear if placed on aesthetic front edges."
+        "Nicks are tiny 0.4–0.8 mm uncut notches ground into the steel-rule cutting blade. They hold punched-out scrap pieces and carton blanks loosely connected to the press sheet during automatic die-cutting before stripping, preventing jams, though visible paper burrs appear if placed on aesthetic front edges."
       ],
       [
         "How wide should the border around a die-cut carton window be?",
