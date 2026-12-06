@@ -66,10 +66,20 @@ export default function ToolsPage() {
       </section>
 
       <aside className="page-cta">
-        <p className="section-kicker light">Need Packaging?</p>
-        <h2>Have a Packaging Project?</h2>
-        <p>Share your product details and our team will respond within 24 hours with a focused recommendation.</p>
-        <a className="button inverse" href="/request-a-quote">Request a Quote →</a>
+        <p className="section-kicker light">Direct Changzhou Factory · MOQ 1,000 pcs/design</p>
+        <h2>Ready to Turn Your Spec into a Physical Sample?</h2>
+        <p>Share your product dimensions, target quantity and delivery country. Hugo responds within 24 hours with a focused factory quote.</p>
+        <div className="tools-cta-row">
+          <a className="button inverse" href="/request-a-quote?source=tools">Request a 24h Factory Quote →</a>
+          <a
+            className="button-wa-inverse"
+            href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20am%20using%20MTT%20Packaging%20Tools%20and%20would%20like%20a%20custom%20packaging%20quote."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp Hugo Direct
+          </a>
+        </div>
       </aside>
       <SiteFooter />
     </main>

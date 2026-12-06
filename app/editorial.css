@@ -714,3 +714,110 @@ body.mtt-editorial {
     padding: 40px 24px 64px;
   }
 }
+
+/* === Quiet-Luxury B2B Unification for /tools and Tools CTA Handoff (2026-12-06) === */
+.mtt-editorial .tools-page {
+  background: var(--cream);
+  color: var(--ink);
+}
+.mtt-editorial .tools-grid-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 56px 5vw 80px;
+}
+.mtt-editorial .tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.mtt-editorial .tool-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.mtt-editorial .tool-card:not(.tool-card-disabled):hover {
+  border-color: var(--green);
+  box-shadow: 0 12px 26px -20px rgba(23, 32, 25, 0.24);
+}
+.mtt-editorial .tool-card-disabled {
+  background: #f7f4ec;
+  border-style: dashed;
+}
+.mtt-editorial .tool-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #eae5d9;
+  color: var(--muted);
+}
+.mtt-editorial .tool-status-live {
+  background: var(--green);
+  color: #ffffff;
+}
+.mtt-editorial .tool-card h3 {
+  font: 400 24px/1.2 Georgia, serif;
+  color: var(--ink);
+  margin: 4px 0 0;
+}
+.mtt-editorial .tool-card p {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 0;
+  flex: 1;
+}
+.mtt-editorial .tool-card .button {
+  margin-top: 8px;
+  background: var(--green);
+  color: #ffffff;
+}
+.mtt-editorial .tools-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+.mtt-editorial .button-wa-inverse {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+.mtt-editorial .button-wa-inverse:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+@media (max-width: 960px) {
+  .mtt-editorial .tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .mtt-editorial .tools-grid-section {
+    padding: 36px 20px 60px;
+  }
+  .mtt-editorial .tools-grid {
+    grid-template-columns: 1fr;
+  }
+}

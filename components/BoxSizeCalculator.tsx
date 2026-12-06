@@ -718,12 +718,26 @@ export default function BoxSizeCalculator() {
             {/* Quote CTA */}
             <div className="calc-v2-quote-cta">
               <p className="calc-v2-quote-cta-label">Your next step</p>
-              <h3 className="calc-v2-quote-cta-title">Take These Dimensions into Your Design</h3>
-              <p className="calc-v2-quote-cta-desc">Choose a structure, add your artwork, then send Hugo one complete packaging brief.</p>
-              <button type="button" className="button calc-v2-quote-btn" onClick={handleDesignerCta}>Use these dimensions in Design Your Box →</button>
-              <button type="button" className="button calc-v2-quote-btn" onClick={handleQuoteCta}>
-                Get a Custom Quote →
-              </button>
+              <h3 className="calc-v2-quote-cta-title">Turn These Dimensions into a Factory Quote</h3>
+              <p className="calc-v2-quote-cta-desc">Send your calculated internal and external dimensions straight into our quote brief, preview in Design Your Box, or message Hugo on WhatsApp.</p>
+              <div className="calc-v2-quote-actions">
+                <button type="button" className="calc-v2-adv-btn calc-v2-quote-btn calc-v2-quote-studio" onClick={handleDesignerCta}>
+                  Open in Design Your Box →
+                </button>
+                <button type="button" className="button calc-v2-quote-btn calc-v2-quote-primary" onClick={handleQuoteCta}>
+                  Send Dimensions for 24h Factory Quote →
+                </button>
+                <a
+                  className="button-wa calc-v2-quote-wa"
+                  href={`https://wa.me/8617207110964?text=${encodeURIComponent(
+                    `Hi Hugo, I used the MTT Box Size Calculator. Internal: ${fmt(result.internal.l)}×${fmt(result.internal.w)}×${fmt(result.internal.h)} ${unit}, External: ${fmt(result.external.l)}×${fmt(result.external.w)}×${fmt(result.external.h)} ${unit}. I would like a factory quote.`
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp Hugo with Dimensions
+                </a>
+              </div>
             </div>
 
             <p className="calc-v2-disclaimer">

@@ -35,3 +35,66 @@ export function productSeoTitle(product: Pick<PackagingProduct,'seoTitle'>) {
   if(title.length>PRODUCT_TITLE_LIMIT)title=title.replace(/ \| MTT Packaging$/,' | MTT');
   return title;
 }
+
+const CJK_CHAR_RE=/[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]/;
+function seoDisplayWidth(text: string): number {
+  let w=0;
+  for(const ch of text)w+=CJK_CHAR_RE.test(ch)?2:1;
+  return w;
+}
+
+// Meta description for Chinese product pages: keeps display width in 120-160 (CJK=2)
+// using only verified product attributes and MOQ terms, without altering body copy.
+export function productSeoDescriptionZh(
+  product: Pick<PackagingProduct,'descriptionZh'|'wrapZh'|'finishZh'>
+): string {
+  let desc=(product.descriptionZh||'').trim().replace(/—/g,'，');
+  if(seoDisplayWidth(desc)>160){
+    desc=desc.replace(/图片为\s*AI\s*定制示意.*$/,'').trim();
+  }
+  if(seoDisplayWidth(desc)>160){
+    const parts=desc.split(/(?<=[。！？；])/).filter(Boolean);
+    let out='';
+    for(const part of parts){
+      if(seoDisplayWidth(out+part)<=158)out+=part;
+      else break;
+    }
+    if(out&&seoDisplayWidth(out)>=120){
+      desc=out;
+    }else{
+      let cur='';
+      for(const ch of desc){
+        if(seoDisplayWidth(cur+ch)>156)break;
+        cur+=ch;
+      }
+      desc=cur.replace(/[，、；：\s]+$/,'')+'。';
+    }
+  }
+  if(seoDisplayWidth(desc)<120){
+    if(!/[。！？]$/.test(desc))desc+='。';
+    const wrap=(product.wrapZh||'').split(/[；，]/)[0].trim();
+    const finish=(product.finishZh||'').split(/[；，]/)[0].trim();
+    const specs: string[]=[];
+    if(wrap&&!desc.includes(wrap)&&!wrap.includes('按样'))specs.push(wrap);
+    if(finish&&!desc.includes(finish)&&!finish.includes('按样')&&!finish.includes('示意'))specs.push(finish);
+    if(specs.length){
+      const clause=`可选${specs.join('与')}工艺。`;
+      if(seoDisplayWidth(desc+clause)<=158)desc+=clause;
+    }
+    if(seoDisplayWidth(desc)<120){
+      const tails=[
+        '常州工厂直供，每款起订1,000件，支持实物打样。',
+        '每款起订1,000件，先实物打样确认。',
+        '支持每款1,000件起订与实物打样。',
+        '每款起订1,000件，先打样确认。',
+        '起订1,000件，先打样。',
+        '每款起订1,000件。',
+        '起订1,000件。',
+      ];
+      const fit=tails.find(t=>{const w=seoDisplayWidth(desc+t);return w>=120&&w<=160;})
+        ||[...tails].reverse().find(t=>seoDisplayWidth(desc+t)<=160);
+      if(fit)desc+=fit;
+    }
+  }
+  return desc;
+}

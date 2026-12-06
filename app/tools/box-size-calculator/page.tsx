@@ -76,7 +76,7 @@ export default function BoxSizeCalculatorPage() {
 
           <article>
             <h2>Internal vs External Box Dimensions</h2>
-            <p><strong>Internal dimensions</strong> describe the usable space inside the box — the area available for your product, inserts and any protective materials. When specifying packaging requirements to a manufacturer, internal dimensions are typically the primary reference.</p>
+            <p><strong>Internal dimensions</strong> describe the usable space inside the box: the area available for your product, inserts and any protective materials. When specifying packaging requirements to a manufacturer, internal dimensions are typically the primary reference.</p>
             <p><strong>External dimensions</strong> include the material thickness of the box walls. These matter for shipping calculations, carton packing and pallet planning, since carriers and freight forwarders work with the outer envelope of the package.</p>
           </article>
 
@@ -113,7 +113,7 @@ export default function BoxSizeCalculatorPage() {
           </details>
           <details>
             <summary>Does board thickness affect the external box size?</summary>
-            <p>Yes. The external dimension of each side is the internal dimension plus twice the board thickness — one thickness for each wall of the box. Thicker board material produces a larger external box for the same internal space.</p>
+            <p>Yes. The external dimension of each side is the internal dimension plus twice the board thickness (one thickness for each wall of the box). Thicker board material produces a larger external box for the same internal space.</p>
           </details>
           <details>
             <summary>How much clearance should I leave around a product?</summary>
@@ -163,10 +163,20 @@ export default function BoxSizeCalculatorPage() {
       </section>
 
       <aside className="page-cta">
-        <p className="section-kicker light">Need Packaging?</p>
-        <h2>Have a Packaging Project?</h2>
-        <p>Share your product dimensions, quantity and packaging requirements. Our team can develop the structure, materials, inserts and finishing.</p>
-        <a className="button inverse" href="/request-a-quote">Get a Custom Packaging Quote →</a>
+        <p className="section-kicker light">Direct Changzhou Factory · MOQ 1,000 pcs/design</p>
+        <h2>Have Your Dimensions Ready?</h2>
+        <p>Share your product dimensions, quantity and packaging requirements. Hugo can confirm board thickness, inserts, finishing and a 24h factory quote.</p>
+        <div className="tools-cta-row">
+          <a className="button inverse" href="/request-a-quote?source=calculator">Get a 24h Factory Quote →</a>
+          <a
+            className="button-wa-inverse"
+            href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20just%20estimated%20my%20box%20dimensions%20with%20the%20MTT%20Box%20Size%20Calculator%20and%20would%20like%20a%20quote."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp Hugo Direct
+          </a>
+        </div>
       </aside>
       <SiteFooter />
     </main>
