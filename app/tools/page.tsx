@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 const tools = [
   { title: 'Design Your Box', status: 'Available' as const, href: '/tools/gift-box-solution-builder', desc: 'Plan your box structure, materials, finishes and artwork, then send the completed packaging brief to MTT.', cta: 'Start designing' },
   { title: 'Box Size Calculator', status: 'Available' as const, href: '/tools/box-size-calculator', desc: 'Estimate recommended internal and external box dimensions from product size, clearance and board thickness.' },
+  { title: 'Freight CBM & Chargeable Weight Calculator', status: 'Available' as const, href: '/tools/freight-cbm-calculator', desc: 'Estimate export master cartons, total CBM, air express (/5000) and air freight (/6000) chargeable weight, sea container share and collapsible flat-pack volume savings.', cta: 'Calculate CBM →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
-  { title: 'CBM Calculator', status: 'Coming Soon' as const },
   { title: 'Dieline Generator', status: 'Coming Soon' as const },
 ];
 

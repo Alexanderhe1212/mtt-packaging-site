@@ -12,6 +12,7 @@ export function discoveryText(){
   ['Custom inserts','/packaging/custom-inserts','Compare paperboard, molded pulp, foam and other insert options.'],
   ['Design Your Box','/tools/gift-box-solution-builder','Choose a structure and prepare a design brief; engineering review is required.'],
   ['Box size calculator','/tools/box-size-calculator','Plan size and handling clearance before a physical sample.'],
+  ['Freight CBM and chargeable weight calculator','/tools/freight-cbm-calculator','Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.'],
   ['Request a quote','/request-a-quote','Send dimensions, quantity, destination and artwork or reference links.'],
   ['How we work','/how-we-work','Specification review, sampling, production and delivery.'],
   ['Quality control','/quality-control','Fit, opening, surface and packing checks.'],

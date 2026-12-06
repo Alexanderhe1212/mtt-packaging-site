@@ -15,6 +15,7 @@ Website: https://mttpackaging.com
 - [Custom inserts](https://mttpackaging.com/packaging/custom-inserts): Compare paperboard, molded pulp, foam and other insert options.
 - [Design Your Box](https://mttpackaging.com/tools/gift-box-solution-builder): Choose a structure and prepare a design brief; engineering review is required.
 - [Box size calculator](https://mttpackaging.com/tools/box-size-calculator): Plan size and handling clearance before a physical sample.
+- [Freight CBM and chargeable weight calculator](https://mttpackaging.com/tools/freight-cbm-calculator): Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.
 - [Request a quote](https://mttpackaging.com/request-a-quote): Send dimensions, quantity, destination and artwork or reference links.
 - [How we work](https://mttpackaging.com/how-we-work): Specification review, sampling, production and delivery.
 - [Quality control](https://mttpackaging.com/quality-control): Fit, opening, surface and packing checks.
