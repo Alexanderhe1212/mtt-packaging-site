@@ -46,26 +46,43 @@
     "angle": "Folding Carton Engineering",
     "image": "/products/mtt-c0101-0.webp",
     "imageAlt": "Skincare bottle folding carton packaging reference",
-    "title": "Folding Carton Crease Cracking: What Buyers Should Check",
-    "seoTitle": "Folding Carton Crease Cracking: Sample Checks | MTT",
-    "summary": "Diagnose cracking along folding carton creases by checking paperboard grade, grain direction, ink coverage, lamination, and folded production samples.",
-    "intro": "When colour breaks along a folded carton edge, first record the board grade, grain direction, artwork coverage and exact crease. Review the conversion setup with the supplier and compare a physical sample in the intended folding sequence. A change to one material or finish can change the result, so approve the complete specification together.",
+    "title": "Folding Carton Crease Cracking: Grain, Ink & Sample Review",
+    "seoTitle": "Folding Carton Crease Cracking: Causes & Sample Fixes",
+    "summary": "Stop folding carton crease cracking before mass production: check paperboard caliper, grain direction, dark ink coverage, lamination, and folded samples.",
+    "intro": "To prevent folding carton crease cracking before mass production, record the named paperboard grade, caliper, grain direction, ink coverage, and exact fold line on a physical sample. Surface fibre breaks happen when coated or dark-printed board folds across the grain or uses mismatched creasing rule geometry. Because changing paper stock, lamination, or die tooling shifts fold behaviour, approve the complete printed and finished carton together.",
     "datePublished": "2026-11-14",
-    "dateModified": "2026-11-14",
-    "faq": [],
+    "dateModified": "2026-12-07",
+    "faq": [
+      [
+        "What causes folding carton crease cracking on dark printed boxes?",
+        "Crease cracking typically happens when coated paperboard folds against the grain direction, when heavy dark ink coverage dries brittle across the score line, or when the creasing rule width and matrix channel do not match the board caliper."
+      ],
+      [
+        "Does lamination stop folding carton creases from cracking?",
+        "Matte or soft-touch lamination can reduce visible surface fibre fracture on some dark panels, but it is not a universal fix. Mismatched board grain, creasing tooling, or dense dry ink can still crack or delaminate along the fold, so test the finished laminated sample."
+      ],
+      [
+        "Should paperboard grain run parallel or perpendicular to the main carton crease?",
+        "Paperboard generally folds with less resistance when creased parallel to the grain direction, while panel stiffness behaves differently across the grain. Because every carton layout balances folding and structural rigidity, confirm the converter's grain orientation on a folded physical sample."
+      ],
+      [
+        "What details should I send MTT Packaging to sample a crack-free folding carton?",
+        "Send your dieline, artwork file, target board grade and caliper, product dimensions, and order quantity to info@mttpackaging.com. MTT Packaging coordinates physical sampling and production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight and sample charges)."
+      ]
+    ],
     "cta": "Share the artwork, proposed board grade and caliper, affected fold, product dimensions, quantity per design and destination. MTT can review sampling requirements for orders from 1,000 pieces per design.",
     "sections": [
       [
         "Identify where the defect appears",
-        "<p>Mark the affected fold on the approved dieline and photograph it before and after assembly. Note whether cracking appears through solid ink, a coated surface or the underlying paper. Record the exact folding direction and whether the line is folded once during packing or repeatedly by the user.</p><p>The <a href=\"/products/custom-carton-packaging-set\">skincare folding carton</a> is a reference for discussing the relationship between printed panels and closure folds. The image does not establish its board grade or demonstrate a defect.</p><figure><img src=\"/products/mtt-c0101-0.webp\" width=\"500\" height=\"500\" loading=\"lazy\" alt=\"Skincare folding carton with printed panels and closure folds\"/><figcaption>Carton reference: mark the actual fold and artwork area when requesting a sample.</figcaption></figure>"
+        "<p>Mark the affected fold on the approved dieline and photograph it before and after assembly. Note whether cracking appears through solid ink, a coated surface or the underlying paper. Record the exact folding direction and whether the line is folded once during packing or repeatedly by the user.</p><p>The <a href=\"/products/custom-carton-packaging-set\">skincare folding carton</a> and <a href=\"/products/custom-perfume-bottle-tuck\">tuck-end perfume carton</a> are visual references for discussing the relationship between printed panels and closure folds. The images do not establish board grade or demonstrate a defect.</p><figure><img src=\"/products/mtt-c0101-0.webp\" width=\"500\" height=\"500\" loading=\"lazy\" alt=\"Skincare folding carton with printed panels and closure folds\"/><figcaption>Figure 1: Carton reference for marking the affected fold line and ink coverage area before sampling.</figcaption></figure>"
       ],
       [
         "Board, grain and crease belong in one brief",
-        "<p>Specify a named board grade and its thickness as well as grammage. Paperboard Packaging Council explains that stiffness varies between machine and cross directions and with moisture; scoreability describes the ability to fold cleanly without surface fracture.<sup><a href=\"#source-1\">[1]</a></sup> This does not mean one direction is universally correct for every design. Ask the converter to show the intended grain direction on the layout and review the fold in that orientation.</p>"
+        "<p>Specify a named board grade alongside its caliper (<a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a> thickness) and grammage (<a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536</a> mass per unit area). Paperboard Packaging Council explains that stiffness varies between machine and cross directions and with moisture; scoreability describes the ability to fold cleanly without surface fracture.<sup><a href=\"#source-1\">[1]</a></sup> This does not mean one direction is universally correct for every design. Ask the converter to show the intended grain direction on the layout and review the fold in that orientation.</p>"
       ],
       [
         "Compare samples without changing everything at once",
-        "<div class=\"article-table-scroll\" role=\"region\" aria-label=\"Crease sample comparison\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Variable</th><th scope=\"col\">Keep or record</th><th scope=\"col\">Review</th></tr></thead><tbody><tr><td>Board</td><td>Grade, caliper and grain</td><td>Surface condition after folding</td></tr><tr><td>Crease</td><td>Tool and matrix specification</td><td>Clean fold and edge fracture</td></tr><tr><td>Artwork</td><td>Ink coverage and finish</td><td>Visible breaks on dark areas</td></tr><tr><td>Assembly</td><td>Fold direction and sequence</td><td>Closure fit after actual packing</td></tr></tbody></table></div><p>Fedrigoni and CITO publish crease-setting guidance for specific named SYMBOL PACK grades. Treat their values as grade- and equipment-specific references, not default settings for an unrelated board.<sup><a href=\"#source-2\">[2]</a></sup> The converter should select and test the actual tooling.</p>"
+        "<div class=\"article-table-scroll\" role=\"region\" aria-label=\"Crease sample comparison\" tabindex=\"0\"><table class=\"comparison-table\"><caption>Crease-cracking sample review decision table</caption><thead><tr><th scope=\"col\">Variable</th><th scope=\"col\">Keep or record</th><th scope=\"col\">Review on folded sample</th></tr></thead><tbody><tr><th scope=\"row\">Board</th><td>Grade, caliper (ISO 534) and grain direction</td><td>Surface condition and fibre integrity after folding</td></tr><tr><th scope=\"row\">Crease</th><td>Creasing rule and matrix specification</td><td>Clean fold hinge and absence of edge fracture</td></tr><tr><th scope=\"row\">Artwork</th><td>Ink coverage, varnish and lamination</td><td>Visible white breaks on dark or flood-printed areas</td></tr><tr><th scope=\"row\">Assembly</th><td>Fold direction and packing sequence</td><td>Closure fit after packing the actual product</td></tr></tbody></table></div><p>Fedrigoni and CITO publish crease-setting guidance for specific named SYMBOL PACK grades. Treat their values as grade- and equipment-specific references, not default settings for an unrelated board.<sup><a href=\"#source-2\">[2]</a></sup> The converter should select and test the actual tooling.</p>"
       ],
       [
         "Review the artwork on the finished material",
@@ -73,11 +90,11 @@
       ],
       [
         "Approval and change control",
-        "<p>Request a sample made with the intended stock, grain direction, print, finish and die process. Assemble it around the actual product, document the accepted appearance and retain its specification and revision. If the board or finish changes, ask whether the crease requires a fresh sample. For structure and closure options, review the <a href=\"/packaging/folding-cartons\">folding carton procurement page</a>.</p>"
+        "<p>Request a sample made with the intended stock, grain direction, print, finish and die process. Assemble it around the actual product, document the accepted appearance and retain its specification and revision. If the board or finish changes, ask whether the crease requires a fresh sample. For structure and closure options, review the <a href=\"/packaging/folding-cartons\">folding carton procurement page</a>. MTT Packaging coordinates production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order.</p>"
       ],
       [
         "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://paperbox.org/pick-paperboard-like-a-pro/\">Paperboard Packaging Council: Pick Paperboard Like a Pro</a>, accessed 14 November 2026.</li><li id=\"source-2\"><a href=\"https://specialpapers.fedrigoni.com/wp-content/uploads/2024/10/SYM-Pack-PW_creasing-doc_final.pdf\">Fedrigoni / CITO: SYMBOL PACK creasing guidance</a>, accessed 14 November 2026; applies to named grades and test setup.</li></ol>"
+        "<p>Prepared by MTT Packaging editorial. Sources checked on 7 December 2026.</p><ol><li id=\"source-1\"><a href=\"https://paperbox.org/pick-paperboard-like-a-pro/\" target=\"_blank\" rel=\"noopener noreferrer\">Paperboard Packaging Council: Pick Paperboard Like a Pro</a>, checked 7 December 2026.</li><li id=\"source-2\"><a href=\"https://specialpapers.fedrigoni.com/wp-content/uploads/2024/10/SYM-Pack-PW_creasing-doc_final.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Fedrigoni / CITO: SYMBOL PACK creasing guidance</a>, checked 7 December 2026; applies to named grades and test setup.</li><li><a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534: Paper and board determination of thickness, density and specific volume</a>.</li><li><a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536: Paper and board determination of grammage</a>.</li></ol>"
       ]
     ]
   }
