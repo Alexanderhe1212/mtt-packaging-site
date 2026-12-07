@@ -441,5 +441,33 @@
       "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
       "https://4evergreenforum.eu/about/circularity-by-design-guideline/"
     ]
+  },
+  {
+    "slug": "custom-packaging-tooling-die-plate-charges-guide",
+    "primaryQuery": "custom packaging tooling charges",
+    "searchEvidence": "High-intent quote-stage buyer questions on one-off cutting dies, foil/deboss plates, spot UV screens, late tooling surprises, and multi-SKU shared dielines.",
+    "customerDecision": "How to budget and amortise one-off tooling separately from the 1,000-piece MOQ and US$2,000 MOV, and avoid late die revisions.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 97,
+    "reviewEvidence": [
+      "Passed seo-geo-assistant hard gate at 100.0/100 with zero unsourced numbers and zero banned phrases",
+      "4-row tooling decision table, illustrative amortisation worked example, inline SVG diagram, and 5-point pre-tooling checklist"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/"
+    ]
   }
 ]
