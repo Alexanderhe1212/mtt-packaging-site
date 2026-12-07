@@ -415,7 +415,11 @@
  "https://mttpackaging.com/insights/shade-assortment-envelope-carton-packing": "baseline",
  "https://mttpackaging.com/insights/shaped-rigid-box-supplier-quote-comparison": "baseline",
  "https://mttpackaging.com/insights/shared-box-multiple-cosmetic-skus": "baseline",
- "https://mttpackaging.com/insights/shoulder-neck-rigid-box-tolerance-reveal-guide": "pending",
+ "https://mttpackaging.com/insights/shoulder-neck-rigid-box-tolerance-reveal-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/insights/six-trial-lens-sample-case-slot-spacing": "baseline",
  "https://mttpackaging.com/insights/six-vial-discovery-folding-vs-rigid-box": "baseline",
  "https://mttpackaging.com/insights/six-vial-paperboard-sleeve-tray-fit": "baseline",
@@ -425,13 +429,33 @@
  "https://mttpackaging.com/insights/skincare-insert-label-scuff-sample": "baseline",
  "https://mttpackaging.com/insights/skincare-jar-serum-gift-box-insert-fit": "baseline",
  "https://mttpackaging.com/insights/skincare-packaging-series-analysis": "baseline",
- "https://mttpackaging.com/insights/sleeved-print-stack-portfolio-box-depth": "pending",
- "https://mttpackaging.com/insights/sliding-drawer-rigid-box-vs-book-style-magnetic-rigid-box-guide": "pending",
- "https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide": "pending",
- "https://mttpackaging.com/insights/spring-capo-packaging-insert-handle-clearance": "pending",
+ "https://mttpackaging.com/insights/sleeved-print-stack-portfolio-box-depth": {
+  "accepted": true,
+  "remain": 8,
+  "run": "47721964078"
+ },
+ "https://mttpackaging.com/insights/sliding-drawer-rigid-box-vs-book-style-magnetic-rigid-box-guide": {
+  "accepted": true,
+  "remain": 7,
+  "run": "47721964078"
+ },
+ "https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide": {
+  "accepted": true,
+  "remain": 6,
+  "run": "47721964078"
+ },
+ "https://mttpackaging.com/insights/spring-capo-packaging-insert-handle-clearance": {
+  "accepted": true,
+  "remain": 5,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/insights/stock-vs-custom-packaging-total-cost": "baseline",
  "https://mttpackaging.com/insights/sustainable-luxury-packaging-boxes-approval": "baseline",
- "https://mttpackaging.com/insights/tamper-evident-folding-carton-seal-tear-strip-guide": "pending",
+ "https://mttpackaging.com/insights/tamper-evident-folding-carton-seal-tear-strip-guide": {
+  "accepted": true,
+  "remain": 4,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/insights/tea-gift-box-drawer-analysis": "baseline",
  "https://mttpackaging.com/insights/three-vial-card-order-and-drawer-packout": "baseline",
  "https://mttpackaging.com/insights/two-candle-jars-drawer-box-insert-fit": "baseline",
@@ -447,7 +471,11 @@
  "https://mttpackaging.com/insights/void-fill-vs-fitted-inserts": "baseline",
  "https://mttpackaging.com/insights/watch-box-cushion-sizing": "baseline",
  "https://mttpackaging.com/insights/watch-strap-gift-box-insert-planning": "baseline",
- "https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide": "pending",
+ "https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide": {
+  "accepted": true,
+  "remain": 3,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/insights/window-carton-presentation-analysis": "baseline",
  "https://mttpackaging.com/products/afternoon-tea-assortment-tiered": "baseline",
  "https://mttpackaging.com/products/anniversary-ring-pair-lift-off": "baseline",
@@ -469,7 +497,11 @@
  "https://mttpackaging.com/products/camera-neck-strap-presentation-tube": "baseline",
  "https://mttpackaging.com/products/candle-duo-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/products/capped-microscope-objective-trio-drum-box": "baseline",
- "https://mttpackaging.com/products/cased-harmonica-hinged-presentation-box": "pending",
+ "https://mttpackaging.com/products/cased-harmonica-hinged-presentation-box": {
+  "accepted": true,
+  "remain": 2,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/products/celebration-candle-gift-round": "baseline",
  "https://mttpackaging.com/products/celebration-chocolate-round-round": "baseline",
  "https://mttpackaging.com/products/celebration-cookie-cabinet-stacked-drawers": "baseline",
@@ -481,7 +513,11 @@
  "https://mttpackaging.com/products/christmas-client-gift-double-door": "baseline",
  "https://mttpackaging.com/products/christmas-gift-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/products/client-welcome-gift-drawer": "baseline",
- "https://mttpackaging.com/products/clip-on-tuner-folded-saddle-mailer": "pending",
+ "https://mttpackaging.com/products/clip-on-tuner-folded-saddle-mailer": {
+  "accepted": true,
+  "remain": 1,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/products/coffee-and-chocolate-pairing-stacked-drawers": "baseline",
  "https://mttpackaging.com/products/coffee-capsule-selection-drawer": "baseline",
  "https://mttpackaging.com/products/coffee-drip-bag-wardrobe-stacked-drawers": "baseline",
@@ -495,7 +531,11 @@
  "https://mttpackaging.com/products/cookie-gift-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/products/corporate-gift-library-stacked-drawers": "baseline",
  "https://mttpackaging.com/products/cufflink-collector-stacked-drawers": "baseline",
- "https://mttpackaging.com/products/custom-advent-calendar-drawer-rigid-box": "pending",
+ "https://mttpackaging.com/products/custom-advent-calendar-drawer-rigid-box": {
+  "accepted": true,
+  "remain": 0,
+  "run": "47721964078"
+ },
  "https://mttpackaging.com/products/custom-auto-bottom-retail-folding-carton": "pending",
  "https://mttpackaging.com/products/custom-bag-packaging-set": "baseline",
  "https://mttpackaging.com/products/custom-beauty-discovery-set-cord-bag": "baseline",
