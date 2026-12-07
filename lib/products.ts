@@ -30,6 +30,8 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'double-door-upright-frame-gift-box': '2026-12-07',
   'perfume-bottle-travel-spray-book-box': '2026-12-07',
   'skincare-ritual-book': '2026-12-07',
+  'tea-tin-pairing-lift-off': '2026-12-07',
+  'face-cream-presentation-shoulder': '2026-12-07',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
