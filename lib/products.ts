@@ -23,9 +23,14 @@ const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
   [november30, '2026-12-05'],
   [december01, '2026-12-01'],
 ];
-export const productLastModifiedBySlug: Record<string, string> = Object.fromEntries(
-  PRODUCT_BATCH_DATES.flatMap(([batch, date]) => batch.map((p) => [p.slug, date])),
-);
+export const productLastModifiedBySlug: Record<string, string> = {
+  ...Object.fromEntries(
+    PRODUCT_BATCH_DATES.flatMap(([batch, date]) => batch.map((p) => [p.slug, date])),
+  ),
+  'double-door-upright-frame-gift-box': '2026-12-07',
+  'perfume-bottle-travel-spray-book-box': '2026-12-07',
+  'skincare-ritual-book': '2026-12-07',
+};
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
 export const categories=[...new Map(products.map(p=>[p.category,{id:p.category,en:p.categoryName,zh:p.categoryZh}])).values()];
