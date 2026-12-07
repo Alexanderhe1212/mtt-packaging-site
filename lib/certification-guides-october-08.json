@@ -128,14 +128,31 @@
     "angle": "Packaging Buying Guide",
     "image": "/design/customization/window-carton.webp",
     "imageAlt": "Packaging design reference: carton structure for checking artwork placement",
-    "title": "Does Custom Packaging Need CE Marking? An Artwork Approval Guide",
-    "seoTitle": "CE Marking on Custom Packaging: Buyer Guide | MTT",
-    "summary": "Understand when CE marking belongs on product packaging, who supplies approved compliance artwork and what to check before printing cartons or gift boxes.",
-    "intro": "An ordinary empty paper box or shopping bag does not need CE marking merely because it is packaging. CE applies to products covered by specific EU legislation. When a mark is required on the packaged product, whether it also appears on packaging depends on the applicable rules. Obtain product-specific instructions from the responsible manufacturer before printing, and keep those instructions linked to the correct SKU and artwork revision.",
+    "title": "CE Marking on Packaging: Rules, 5 mm Size and Artwork Approval",
+    "seoTitle": "CE Marking on Packaging: Rules, 5 mm Size & Artwork Check",
+    "summary": "When is CE marking on packaging required? Check EU rules, the 5 mm minimum height, SKU artwork handoff, and physical proof checks before printing.",
+    "intro": "CE marking on packaging is not required for an ordinary empty paper box or shopping bag simply because it is packaging. CE marking applies only to products covered by specific EU legislation, and whether it also appears on the outer box depends on the applicable product rules. Obtain written compliance artwork instructions from the responsible manufacturer before printing, and tie them to the exact SKU revision.",
     "datePublished": "2026-10-08",
-    "dateModified": "2026-10-08",
+    "dateModified": "2026-12-07",
     "cta": "Share the product category, target market and compliance-approved artwork instructions. MTT can review how the required information fits the packaging structure before print approval.",
-    "faq": [],
+    "faq": [
+      [
+        "Does empty custom packaging need a CE mark?",
+        "No. Under EU rules, CE marking is mandatory only for products covered by specific EU directives or regulations and must not be placed on unregulated items. An ordinary empty rigid box, folding carton or paper bag does not carry a CE mark on its own."
+      ],
+      [
+        "What is the minimum size for CE marking on product packaging?",
+        "European Union guidance states a general minimum vertical height of 5 mm for the CE mark while preserving its exact proportions, unless the specific product legislation sets a different rule. Always verify the printed height on a 1:1 physical proof."
+      ],
+      [
+        "Who is responsible for approving CE marking artwork on custom boxes?",
+        "The responsible product manufacturer or authorised compliance owner must determine whether CE marking applies and supply the approved mark, identifiers and placement rules. The packaging supplier coordinates dieline placement, print legibility and physical proofs."
+      ],
+      [
+        "How do I avoid printing CE marks on the wrong SKU box?",
+        "Maintain a product-to-artwork matrix linking each SKU, contents list, language version and dieline revision, and verify the assembled physical sample before mass production. For custom print runs from Changzhou, Jiangsu, China (minimum 1,000 pieces per design and US$2,000 product value per order), send your approved artwork brief to info@mttpackaging.com."
+      ]
+    ],
     "sections": [
       [
         "Separate the product obligation from the empty box",
@@ -155,11 +172,11 @@
       ],
       [
         "Approve the physical proof and keep the record",
-        "<p>Review required text and marks on a representative assembled sample, not only on a flat screen. Check legibility, placement, correct identifiers and whether any added sleeve or sticker changes what the buyer sees. Preserve the approved file and instructions with the order.</p><p>The <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling process</a> provides the physical approval stage. Use <a href=\"/insights/packaging-reorder-specification-change-control\">artwork and specification change control</a> if product contents, market, language or responsible-party information changes.</p><p>Other packaging requirements still need their own assessment. CE is not a shortcut for material restrictions, environmental claims or packaging-waste obligations. The <a href=\"/insights/ppwr-packaging-requirements\">PPWR packaging guide</a> discusses a separate EU packaging topic. Ask the responsible compliance owner to confirm current requirements for the actual product and market before release.</p>"
+        "<p>Review required text and marks on a representative assembled sample, not only on a flat screen. Check legibility, placement, correct identifiers and whether any added sleeve or sticker changes what the buyer sees. Preserve the approved file and instructions with the order.</p><p>The <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling process</a> provides the physical approval stage. Use <a href=\"/insights/packaging-reorder-specification-change-control\">artwork and specification change control</a> if product contents, market, language or responsible-party information changes.</p><p>Other packaging requirements still need their own assessment. CE is not a shortcut for material restrictions, environmental claims or packaging-waste obligations under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">EU Regulation (EU) 2025/40 (PPWR)</a>. The <a href=\"/insights/ppwr-packaging-requirements\">PPWR packaging guide</a> discusses that separate EU packaging framework. Ask the responsible compliance owner to confirm current requirements for the actual product and market before release.</p>"
       ],
       [
         "Sources and evidence boundaries",
-        "<p>Prepared by MTT Packaging editorial. Sources checked on 8 October 2026.</p><ul><li><a href=\"https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm\">European Union: CE marking scope, dimensions and placement</a></li><li><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XC0629(04)\">European Commission: Blue Guide on EU product rules, 2022</a></li></ul><p>MTT is a China packaging development and manufacturing partner. Credential references in this guide concern the relevant production partner, not certification held by MTT itself. Partner documents, current status and the scope applicable to an order must be checked before making a purchasing or artwork claim. The checklists and scenarios are editorial buying guidance, not published customer results or a certification audit.</p>"
+        "<p>Prepared by MTT Packaging editorial. Sources checked on 7 December 2026.</p><ul><li><a href=\"https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/index_en.htm\" target=\"_blank\" rel=\"noopener noreferrer\">European Union: CE marking scope, dimensions and placement</a></li><li><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XC0629(04)\" target=\"_blank\" rel=\"noopener noreferrer\">European Commission: Blue Guide on EU product rules, 2022</a></li><li><a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">Official Journal of the European Union: Regulation (EU) 2025/40 on packaging and packaging waste (PPWR)</a></li></ul><p>MTT Packaging is a China packaging development and manufacturing partner based in Changzhou, Jiangsu, China. Credential references in this guide concern the relevant production partner, not certification held by MTT itself. Partner documents, current status and the scope applicable to an order must be checked before making a purchasing or artwork claim. The checklists and scenarios are editorial buying guidance, not published customer results or a certification audit.</p>"
       ]
     ]
   },

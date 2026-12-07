@@ -3,19 +3,36 @@
   "number": "69",
   "angle": "Finish Specification",
   "image": "/insights/blind-debossed-logo-box.webp",
-  "imageAlt": "Original MTT packaging concept: ivory lid-and-base box with a recessed MTT mark and an empty paper insert",
-  "title": "Blind Debossed Logo Boxes: What to Approve on a Sample",
-  "seoTitle": "Blind Debossed Logo Packaging Boxes: Sample Checks",
-  "summary": "Specify paper stock, final logo scale and board backing before approving blind debossed boxes, with a sample checklist for depth and clarity.",
-  "intro": "For blind debossed logo packaging boxes, approve the recessed mark on the actual paper and box construction, at the final artwork size. A screen rendering cannot establish legibility, surface damage or the result after wrapping. Separate the desired appearance from the production settings: agree how the finished logo should look and feel, then let the converter establish the tooling and process through samples.",
+  "imageAlt": "Original MTT Packaging concept: ivory lid-and-base box with a recessed MTT mark and an empty paper insert",
+  "title": "Blind Debossed Logo Boxes: Paper Stack, Depth and Sample Checks",
+  "seoTitle": "Blind Debossed Logo Boxes: Paper, Depth & Sample Check",
+  "summary": "How to specify blind debossed logo boxes: wrap paper, board backing, vector stroke limits and physical sample checks. MOQ 1,000 pcs, 24h MTT review.",
+  "intro": "Blind debossed logo boxes must be approved on the actual wrap paper, board backing and box construction at final artwork size. A screen rendering cannot establish legibility, surface cracking or wrap distortion. Separate the visual target from production settings: agree how the recessed mark should look and feel, then confirm tooling and depth on a physical sample.",
   "datePublished": "2026-11-04",
-  "dateModified": "2026-11-04",
-  "faq": [],
+  "dateModified": "2026-12-07",
+  "faq": [
+    [
+      "What is the difference between blind debossing and embossing on rigid boxes?",
+      "Debossing presses the logo downward into the paper surface, while embossing raises it upward. Blind means no ink or metallic foil is applied to the mark. On wrapped rigid lids, debossing is typically easier to register and hold cleanly than embossing."
+    ],
+    [
+      "Why does wrap paper and greyboard backing change blind deboss depth?",
+      "Wrap paper fibre length, texture, coating and the underlying greyboard stiffness determine how cleanly the sheet stretches into the die without cracking or polishing the surface. Always test the exact wrap paper laminated onto the production board rather than approving a loose paper swatch."
+    ],
+    [
+      "Can fine script logos or small letters be blind debossed cleanly?",
+      "Very narrow strokes and tight letter counters can close up or disappear once paper wraps over rigid board. Supply vector artwork at 1:1 scale on a dedicated layer and test a physical trial at final size before locking the die."
+    ],
+    [
+      "What are MTT Packaging order terms for custom blind debossed boxes?",
+      "MTT Packaging manufactures custom rigid boxes from Changzhou, Jiangsu, China with a minimum order of 1,000 pieces per design and US$2,000 product value per order (excluding freight and sample charges). Send your vector logo, box size and paper reference to info@mttpackaging.com for a physical sample review."
+    ]
+  ],
   "cta": "Send your vector logo, intended size and position, paper reference, box structure and quantity. MTT can review a blind-deboss sample brief with the appropriate production partner before the finish is approved.",
   "sections": [
     [
       "Define the recessed mark before quoting the tool",
-      "<p>The ivory lid-and-base design shown here keeps the logo separate from the opening mechanism. The removable lid carries the mark; the base and paper insert handle the presentation of the contents. It is an MTT packaging concept, useful for discussing the finish without committing to a customer-specific product size.</p><p><a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/embossing-and-debossing-paperboard/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen distinguishes raised embossing from indented debossing</a>. Specify which direction you want from the outside of the box. For a blind finish, state that no ink or foil is applied to the mark. A metallic logo requires a separate finish specification, even if its shape is also recessed. If the design also uses foil, see how to <a href=\"/insights/match-gold-foil-perfume-box-paper-bag\">match gold foil across a box and paper bag</a>.</p><p>For a similar opening format, compare the <a href=\"/products/engagement-ring-keepsake-lift-off\">engagement-ring lift-off box</a>. Its product layout is a structure reference, not a promise that its existing materials will reproduce this finish.</p>"
+      "<p>The ivory lid-and-base design shown here keeps the logo separate from the opening mechanism. The removable lid carries the mark; the base and paper insert handle the presentation of the contents. It is an MTT Packaging concept, useful for discussing the finish without committing to a customer-specific product size.</p><p><a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/embossing-and-debossing-paperboard/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen distinguishes raised embossing from indented debossing</a>. Specify which direction you want from the outside of the box. For a blind finish, state that no ink or foil is applied to the mark. A metallic logo requires a separate finish specification, even if its shape is also recessed. If the design also uses foil, see how to <a href=\"/insights/match-gold-foil-perfume-box-paper-bag\">match gold foil across a box and paper bag</a>.</p><p>For a similar opening format, compare the <a href=\"/products/engagement-ring-keepsake-lift-off\">engagement-ring lift-off box</a>. Its product layout is a structure reference, not a promise that its existing materials will reproduce this finish.</p>"
     ],
     [
       "Give the converter the complete material stack",
@@ -35,7 +52,7 @@
     ],
     [
       "Carry the approved finish through production and reorders",
-      "<p>Holmen notes that paperboard construction limits the relief that can be achieved and that surface integrity matters during forming. Its guidance concerns paperboard; a wrapped rigid lid adds material layers and assembly steps that need their own trial.</p><p>Retain the signed physical sample, final artwork, paper reference, drawing revision and agreed inspection points together. Ask the production partner to identify the tool revision and relevant process record. If the paper or converter changes on a reorder, request a new comparison instead of relying on the previous screen file.</p><p>Quote the tooling and sample work separately where applicable, and state which charges are reusable. For larger <a href=\"/packaging/custom-rigid-boxes\">custom rigid boxes</a>, check whether changing the lid size or logo position changes the manufacturing route. The useful approval is a repeatable specification of the complete lid, not an instruction to make the impression “more luxurious”.</p>"
+      "<p>Holmen notes that paperboard construction limits the relief that can be achieved and that surface integrity matters during forming. Its guidance concerns paperboard; a wrapped rigid lid adds material layers and assembly steps that need their own trial.</p><p>Retain the signed physical sample, final artwork, paper reference, drawing revision and agreed inspection points together. Ask the production partner to identify the tool revision and relevant process record, and define lot acceptance checks using <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 sampling procedures</a> when inspecting mass-production lids. If the paper or converter changes on a reorder, request a new comparison instead of relying on the previous screen file.</p><p>Quote the tooling and sample work separately where applicable, and state which charges are reusable. For larger <a href=\"/packaging/custom-rigid-boxes\">custom rigid boxes</a>, check whether changing the lid size or logo position changes the manufacturing route. The useful approval is a repeatable specification of the complete lid, not an instruction to make the impression “more luxurious”.</p>"
     ]
   ]
 }
