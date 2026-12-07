@@ -4,6 +4,7 @@ export type Industry = {
   title: string;
   summary: string;
   seoTitle?: string;
+  seoDescription?: string;
   image: string;
   imageAlt: string;
   products: string[];
@@ -21,28 +22,40 @@ export const industries: Industry[] = [
     guides: [["Perfume discovery set spacing and presentation", "perfume-discovery-set-packaging"], ["Plan book-style magnetic box construction", "book-style-magnetic-box-design"], ["Coordinate perfume boxes and paper bags", "perfume-box-and-bag-packaging"], ["Reed diffuser and room spray inserts", "reed-diffuser-room-spray-gift-box-insert"], ["Approve foil across boxes and bags", "match-gold-foil-perfume-box-paper-bag"]],
     slug: 'perfume-fragrance-packaging', eyebrow: 'Perfume & fragrance',
     image: "/design/fragrance-premium.webp", imageAlt: "Concept: ivory fragrance box with deep blue insert for a bottle and three travel sprays",
-    seoTitle: 'Custom Perfume Boxes, Inserts & Discovery Sets | MTT',
-    title: 'Custom perfume packaging boxes, bottle inserts and discovery sets.',
-    summary: 'Custom perfume rigid boxes, bottle inserts, discovery sets and coordinated paper bags. Physical sample before production. MOQ 1,000 pcs per design.',
+    seoTitle: 'Custom Perfume Packaging & Fragrance Boxes | MTT',
+    seoDescription: 'Custom perfume packaging and fragrance packaging boxes with fitted bottle inserts and discovery sets. Sample first, 1,000 pcs MOQ, 24h quote.',
+    title: 'Custom perfume packaging and fragrance packaging boxes with fitted inserts.',
+    summary: 'Custom perfume packaging boxes, fitted bottle inserts, discovery sets and coordinated paper bags. Physical sample before production. MOQ 1,000 pieces per design (US$2,000 minimum order value).',
     products: ['Eau de parfum bottles', 'Travel sprays', 'Discovery sets', 'Fragrance gift sets'],
     structures: [['Shoulder-neck rigid box', 'A controlled lift-off reveal with a visible neck that can introduce a second brand color.'], ['Book-style magnetic box', 'A presentation-led opening suited to gift sets, launches and multi-piece arrangements.'], ['Lift-off lid box', 'A refined, versatile structure for single bottles and coordinated collections.'], ['Drawer box', 'A sleeve-and-tray format that creates a deliberate reveal and works well with ribbon pulls.']],
     priorities: [['Bottle security', 'The insert should control movement without marking the bottle, cap or decoration.'], ['Opening feel', 'Lid friction, magnet strength and drawer tolerance influence perceived quality.'], ['Finish durability', 'Soft-touch, foil and dark colors need scuff risk considered before production.']],
     brief: ['Bottle dimensions and weight', 'Cap width and fragile details', 'Single bottle or set layout', 'Retail, gifting or PR use', 'Quantity and delivery country'],
-    faq: [['Which insert works best for glass perfume bottles?', 'The right choice depends on bottle weight, tolerance, presentation and sustainability target. Compare paperboard, molded pulp and foam on a physical sample. Retention, surface contact and local recycling compatibility depend on the selected construction.'], ['Can you package a perfume discovery set?', 'Yes. Share the vial dimensions, count and preferred sequence so the tray spacing, finger access and lid clearance can be evaluated.']],
+    faq: [
+      ['Which insert works best for heavy glass perfume bottles?', 'The right choice depends on filled bottle weight, cap clearance, surface finish and recyclability target. Compare folded paperboard, wet-press molded pulp and EVA foam on a physical sample with the filled bottle before approving bulk tooling.'],
+      ['Can you produce custom fragrance packaging boxes for perfume discovery sets?', 'Yes. Share the vial diameter, height, count and reading sequence so cavity spacing, finger-lift access, scent card pockets and lid clearance can be engineered on a sample.'],
+      ['What is the minimum order quantity for custom perfume packaging?', 'Custom perfume packaging orders start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees. MTT responds to project briefs within 24 hours.'],
+      ['How do you match color and foil across a perfume box and paper bag?', 'Because textured rigid-box wrap papers and smooth bag stocks absorb ink and foil differently, review both finished components side by side under consistent lighting during the physical sample stage before mass production.'],
+    ],
   },
   {
     structureImages: ["/products/mtt-r0103-0.webp", "/products/mtt-c0104-0.webp", "/products/mtt-r0112-0.webp", "/products/mtt-r0106-0.webp"],
     guides: [["Plan one box for multiple cosmetic SKUs", "shared-box-multiple-cosmetic-skus"], ["Dropper serum shoulder-neck box fit", "dropper-serum-shoulder-neck-box-fit"], ["Wet-press vs. dry-press molded pulp inserts", "wet-press-vs-dry-press-molded-pulp-inserts-guide"], ["Tamper-evident cosmetic folding cartons", "tamper-evident-folding-carton-seal-tear-strip-guide"], ["Packaging color tolerance & ΔE2000 proofs", "packaging-color-tolerance-delta-e-pantone-proof-guide"], ["Check skincare pump bottle clearance", "cosmetic-pump-bottle-gift-box-clearance"]],
     slug: 'cosmetics-skincare-packaging', eyebrow: 'Cosmetics & skincare',
     image: "/design/cosmetics-editorial.webp", imageAlt: "Concept: dusty rose skincare presentation box with ivory insert and matching cartons",
-    seoTitle: 'Custom Cosmetic Gift Box with Logo & Skincare Kits | MTT',
-    title: 'Custom cosmetic packaging boxes for skincare, biotech kits and logo gift sets.',
-    summary: 'Custom cosmetic gift boxes with logo foil or debossing, biotech skincare kits, tamper-evident cartons and fitted inserts. Sample first. MOQ 1,000 pcs.',
+    seoTitle: 'Custom Cosmetic Packaging & Skincare Boxes | MTT',
+    seoDescription: 'Custom cosmetic packaging and skincare packaging boxes with fitted inserts and foil logos. Sample first, MOQ 1,000 pcs per design, 24h quote.',
+    title: 'Custom cosmetic packaging and skincare packaging boxes with fitted inserts.',
+    summary: 'Custom cosmetic packaging boxes, skincare gift sets, tamper-evident folding cartons and fitted inserts built around measured containers. Sample first. MOQ 1,000 pieces per design (US$2,000 minimum order value).',
     products: ['Serums and droppers', 'Cream jars', 'Biotech skincare kits', 'Makeup & PR sets'],
     structures: [['Magnetic rigid box', 'A strong option for launch kits, influencer mailers and multi-SKU presentations.'], ['Premium folding carton', 'Efficient for individual retail units while supporting foil, embossing and tactile finishes.'], ['Drawer box', 'Creates a controlled reveal for sets, palettes and accessories.'], ['Multi-level presentation kit', 'Separates products, samples and printed information into an intentional sequence.']],
     priorities: [['Mixed product heights', 'Insert levels and lid clearance should be planned from actual containers, not nominal fill volume.'], ['Surface protection', 'Glass, metallic caps and printed components need separation to reduce rubbing in transit.'], ['Range consistency', 'A shared outer format with adapted inserts can help unify several SKUs.']],
     brief: ['Container dimensions and weights', 'Number of SKUs per pack', 'Retail carton or gift-set purpose', 'Artwork and finish references', 'Quantity by SKU'],
-    faq: [['Can one box hold several skincare SKUs?', 'Yes. A common outer box can use a purpose-built insert for the chosen assortment, provided each product dimension, weight and orientation is confirmed.'], ['How do you customize a cosmetic gift box with a brand logo?', 'Logos are applied via metallic hot foil stamping, blind debossing, raised embossing, or spot UV over anti-scuff matte BOPP or uncoated specialty paper, controlled to Pantone wet proofs before 1,000-piece production.'], ['What insert works best for biotech skincare gift kits with glass droppers and ampoules?', 'High-density EVA foam, smooth wet-press molded sugarcane pulp, or folded 350–400 gsm SBS paperboard cradles keep glass dropper pipettes suspended and prevent label scuffing during parcel transit.'], ['Should I choose a rigid box or folding carton?', 'Rigid boxes suit high-impact gifting and launches. Folding cartons are usually more space-efficient for individual retail products. Budget, volume and distribution determine the better choice.']],
+    faq: [
+      ['What is the minimum order quantity for custom cosmetic packaging and skincare boxes?', 'Custom cosmetic packaging orders start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees. Share measured container dimensions for a quote review within 24 hours.'],
+      ['How do you customize a skincare packaging box with a brand logo?', 'Brand marks are applied via metallic hot foil stamping, blind debossing, raised embossing or spot UV over anti-scuff matte BOPP or uncoated specialty paper, verified on a physical sample before production.'],
+      ['What insert works best for glass dropper serums and cream jars?', 'High-density EVA foam, smooth wet-press molded pulp or folded 350 to 400 gsm SBS paperboard cradles suspend dropper pipettes and separate glass jars to reduce label scuffing during transit.'],
+      ['Should I choose a rigid box or folding carton for skincare SKUs?', 'Rigid boxes suit multi-piece gift sets, biotech kits and PR launches where unboxing weight matters. Folding cartons ship flat and suit single retail bottles, jars and refills. Order volume and shipping route determine the better option.'],
+    ],
   },
   {
     structureImages: ["/products/mtt-r0413-0.webp", "/products/mtt-r0402-0.webp", "/products/mtt-r0401-0.webp", "/design/industry-structures/jewelry-sleeve.webp"],

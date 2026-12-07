@@ -20,18 +20,19 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const item = getIndustry((await params).slug);
   if (!item) return {};
+  const metaDesc = item.seoDescription ?? item.summary;
   return {
     title: item.seoTitle ?? `${item.eyebrow} Packaging | MTT Packaging`,
-    description: item.summary,
+    description: metaDesc,
     alternates: { canonical: `/industries/${item.slug}` },
     openGraph: {
       title: item.seoTitle ?? `${item.eyebrow} Packaging | MTT Packaging`,
-      description: item.summary,
+      description: metaDesc,
       url: `/industries/${item.slug}`,
       type: "website",
       images: [{ url: item.image, alt: item.imageAlt }],
     },
-    twitter: { card: "summary_large_image", title: item.seoTitle ?? `${item.eyebrow} Packaging | MTT Packaging`, description: item.summary, images: [item.image] },
+    twitter: { card: "summary_large_image", title: item.seoTitle ?? `${item.eyebrow} Packaging | MTT Packaging`, description: metaDesc, images: [item.image] },
   };
 }
 
@@ -54,7 +55,7 @@ export default async function IndustryPage({
       {
         "@type": "Service",
         name: `Custom ${item.eyebrow} Packaging`,
-        description: item.summary,
+        description: item.seoDescription ?? item.summary,
         provider: {
           "@id": `${siteUrl}/#organization`,
         },
@@ -105,7 +106,7 @@ export default async function IndustryPage({
           {item.structures.map(([title, copy], i) => (
             <article key={title}>
               <b>0{i + 1}</b>
-              {item.structureImages?.[i] && <img src={item.structureImages[i]} alt={`${title} — packaging structure example`} width="720" height="720" loading="lazy" decoding="async" style={{display:"block",width:"100%",height:"auto",marginTop:18}}/>}
+              {item.structureImages?.[i] && <img src={item.structureImages[i]} alt={`${title}: packaging structure example`} width="720" height="720" loading="lazy" decoding="async" style={{display:"block",width:"100%",height:"auto",marginTop:18}}/>}
               <h3>{title}</h3>
               <p>{copy}</p>
             </article>

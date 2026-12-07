@@ -27,7 +27,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   packaging: '2026-12-05',
   'packaging/corrugated-boxes': '2026-11-25',
   'packaging/custom-inserts': '2026-11-23',
-  'packaging/custom-metal-tins': '2026-11-23',
+  'packaging/custom-metal-tins': '2026-12-07',
   'packaging/custom-paper-bags': '2026-11-23',
   'packaging/custom-perfume-discovery-set-boxes': '2026-11-25',
   'packaging/custom-rigid-boxes': '2026-11-25',
@@ -40,6 +40,10 @@ const PAGE_LASTMOD: Record<string, string> = {
 };
 
 const INDUSTRY_LASTMOD = '2026-12-05';
+const INDUSTRY_LASTMOD_BY_SLUG: Record<string, string> = {
+  'cosmetics-skincare-packaging': '2026-12-07',
+  'perfume-fragrance-packaging': '2026-12-07',
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestArticleDate = articles.reduce((latest, article) => {
@@ -89,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const industryEntries: MetadataRoute.Sitemap = industries.map((industry) => ({
     url: `${siteUrl}/industries/${industry.slug}`,
-    lastModified: INDUSTRY_LASTMOD,
+    lastModified: INDUSTRY_LASTMOD_BY_SLUG[industry.slug] ?? INDUSTRY_LASTMOD,
   }));
 
   const productEntries: MetadataRoute.Sitemap = products.flatMap((product) => {
