@@ -121,7 +121,11 @@
  },
  "https://mttpackaging.com/insights/custom-packaging-sampling-process": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-storage-scheduled-delivery": "baseline",
- "https://mttpackaging.com/insights/custom-packaging-tooling-die-plate-charges-guide": "pending",
+ "https://mttpackaging.com/insights/custom-packaging-tooling-die-plate-charges-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/insights/custom-printed-tissue-paper-gift-box-guide": {
   "accepted": true,
   "remain": 6,
@@ -537,7 +541,11 @@
   "remain": 0,
   "run": "47721964078"
  },
- "https://mttpackaging.com/products/custom-auto-bottom-retail-folding-carton": "pending",
+ "https://mttpackaging.com/products/custom-auto-bottom-retail-folding-carton": {
+  "accepted": true,
+  "remain": 8,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-bag-packaging-set": "baseline",
  "https://mttpackaging.com/products/custom-beauty-discovery-set-cord-bag": "baseline",
  "https://mttpackaging.com/products/custom-beauty-discovery-set-corr-sleeve": "baseline",
@@ -555,33 +563,65 @@
  "https://mttpackaging.com/products/custom-coffee-pouches-flat-handle-bag": "baseline",
  "https://mttpackaging.com/products/custom-coffee-pouches-sleeve-carton": "baseline",
  "https://mttpackaging.com/products/custom-corrugated-packaging-set": "baseline",
- "https://mttpackaging.com/products/custom-cotton-cord-luxury-retail-paper-bag": "pending",
+ "https://mttpackaging.com/products/custom-cotton-cord-luxury-retail-paper-bag": {
+  "accepted": true,
+  "remain": 7,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-diffuser-packaging-set": "baseline",
- "https://mttpackaging.com/products/custom-euro-tote-luxury-paper-bag": "pending",
- "https://mttpackaging.com/products/custom-eva-foam-insert-rigid-box": "pending",
+ "https://mttpackaging.com/products/custom-euro-tote-luxury-paper-bag": {
+  "accepted": true,
+  "remain": 6,
+  "run": "47965067604"
+ },
+ "https://mttpackaging.com/products/custom-eva-foam-insert-rigid-box": {
+  "accepted": true,
+  "remain": 5,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-festive-confectionery-pillow": "baseline",
  "https://mttpackaging.com/products/custom-festive-confectionery-ribbon-bag": "baseline",
  "https://mttpackaging.com/products/custom-festive-confectionery-rsc": "baseline",
- "https://mttpackaging.com/products/custom-foil-stamped-folding-carton": "pending",
- "https://mttpackaging.com/products/custom-fold-flat-collapsible-rigid-gift-box": "pending",
+ "https://mttpackaging.com/products/custom-foil-stamped-folding-carton": {
+  "accepted": true,
+  "remain": 4,
+  "run": "47965067604"
+ },
+ "https://mttpackaging.com/products/custom-fold-flat-collapsible-rigid-gift-box": {
+  "accepted": true,
+  "remain": 3,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-hand-cream-duo-corr-sleeve": "baseline",
  "https://mttpackaging.com/products/custom-hand-cream-duo-flat-handle-bag": "baseline",
  "https://mttpackaging.com/products/custom-hand-cream-duo-pillow": "baseline",
  "https://mttpackaging.com/products/custom-honey-jar-rsc": "baseline",
  "https://mttpackaging.com/products/custom-honey-jar-sleeve-carton": "baseline",
  "https://mttpackaging.com/products/custom-honey-jar-twisted-bag": "baseline",
- "https://mttpackaging.com/products/custom-influencer-pr-mailer-rigid-box": "pending",
+ "https://mttpackaging.com/products/custom-influencer-pr-mailer-rigid-box": {
+  "accepted": true,
+  "remain": 2,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-jewelry-pouch-corr-sleeve": "baseline",
  "https://mttpackaging.com/products/custom-jewelry-pouch-ribbon-bag": "baseline",
  "https://mttpackaging.com/products/custom-jewelry-pouch-sleeve-carton": "baseline",
  "https://mttpackaging.com/products/custom-lipstick-trio-flat-handle-bag": "baseline",
  "https://mttpackaging.com/products/custom-lipstick-trio-hex-carton": "baseline",
  "https://mttpackaging.com/products/custom-lipstick-trio-rsc": "baseline",
- "https://mttpackaging.com/products/custom-litho-laminated-corrugated-mailer": "pending",
+ "https://mttpackaging.com/products/custom-litho-laminated-corrugated-mailer": {
+  "accepted": true,
+  "remain": 1,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-miniature-fragrance-hex-carton": "baseline",
  "https://mttpackaging.com/products/custom-miniature-fragrance-mailer": "baseline",
  "https://mttpackaging.com/products/custom-miniature-fragrance-ribbon-bag": "baseline",
- "https://mttpackaging.com/products/custom-molded-pulp-insert-rigid-box": "pending",
+ "https://mttpackaging.com/products/custom-molded-pulp-insert-rigid-box": {
+  "accepted": true,
+  "remain": 0,
+  "run": "47965067604"
+ },
  "https://mttpackaging.com/products/custom-perfume-bottle-mailer": "baseline",
  "https://mttpackaging.com/products/custom-perfume-bottle-ribbon-bag": "baseline",
  "https://mttpackaging.com/products/custom-perfume-bottle-tuck": "baseline",
