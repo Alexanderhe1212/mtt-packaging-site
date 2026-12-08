@@ -53,10 +53,27 @@
     "angle": "Materials",
     "title": "Choosing Board and Wrapping Paper for a Premium Box",
     "summary": "Choose rigid-box board and wrapping paper by span, fit, finish and sample performance instead of thickness or price alone.",
-    "intro": "Select the structural board and visible paper separately. The board must suit the box span, contents and opening; the wrap must suit the colour, touch and finishing you want. Compare samples of the complete combination. A heavier board or a textured paper can introduce new folding, wrapping and fit problems rather than automatically improving a premium box.",
-    "dateModified": "2026-10-25",
-    "faq": [],
+    "intro": "Choosing board and wrapping paper for a premium box requires specifying the structural core and visible face paper separately. Select the greyboard or paperboard for panel span, product weight and opening mechanics, then match the wrapping paper to your colour, texture and finish requirements. Always verify the complete bonded stack on a physical sample before production.",
+    "dateModified": "2026-12-08",
+    "faq": [
+      [
+        "Can I specify a rigid box by paper GSM alone?",
+        "No. Grammage (g/m²) measures paper mass per unit area, whereas structural fit depends on finished board caliper in millimetres (measured per ISO 534) plus wrapping-paper thickness and turn-in allowance."
+      ],
+      [
+        "When should I choose uncoated specialty paper over coated art paper for box wrapping?",
+        "Choose uncoated dyed or textured paper when tactile character and understated foil or blind debossing are the main brand signal. Choose coated art paper with protective lamination when you need sharp multi-colour offset printing and higher scuff resistance."
+      ],
+      [
+        "What documentation is needed for EU-bound or certified paper packaging?",
+        "Request a component-level material breakdown covering board, wrap, liner, insert and finishes to support EU PPWR Regulation (EU) 2025/40 documentation, and verify FSC chain-of-custody claims against the actual certified paper grade."
+      ]
+    ],
     "sections": [
+      [
+        "Material stack comparison for premium boxes",
+        "<p>Evaluate every layer of the packaging build together rather than swapping a single sheet late in sampling. Verify board thickness and density per <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>, confirm EU component documentation obligations under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EU) 2025/40 (EU PPWR)</a>, and check certified fibre claims against <a href=\"https://fsc.org/en/chain-of-custody\" target=\"_blank\" rel=\"noopener noreferrer\">FSC chain-of-custody guidance</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Structural board and wrapping paper comparison</caption><thead><tr><th scope=\"col\">Material layer</th><th scope=\"col\">Primary role</th><th scope=\"col\">Specification to confirm</th><th scope=\"col\">Sample check</th></tr></thead><tbody><tr><th scope=\"row\">Rigid greyboard core</th><td>Panel stiffness, sharp edges and box weight.</td><td>Board grade, thickness (mm) and warp flatness.</td><td>Check lid deflection, corner sharpness and hinge flex.</td></tr><tr><th scope=\"row\">Coated art paper wrap</th><td>High-detail offset print and protective lamination.</td><td>Paper weight, coating side and matte/gloss finish.</td><td>Check ink consistency, corner turn-ins and scuff marks.</td></tr><tr><th scope=\"row\">Uncoated / textured wrap</th><td>Tactile luxury feel for foil and blind deboss.</td><td>Dyed-through vs. surface-printed colour and grain direction.</td><td>Inspect white edge cracking on folds and rub resistance.</td></tr><tr><th scope=\"row\">Folding carton / E-flute</th><td>Lightweight retail shell or corrugated outer protection.</td><td>Board caliper (SBS/CCNB/kraft) or flute profile and grain.</td><td>Test crease cracking, flap lock and loaded stacking.</td></tr></tbody></table></div>"
+      ],
       [
         "Start with the unsupported span",
         "A broad lid and a compact ring box present different stiffness problems. We would check panel span, loaded weight and how the customer lifts the box before discussing thicker board. More thickness also changes mating sizes, wrapped corners and hinge allowances. Approve those details together rather than substituting board late in production."
@@ -84,7 +101,7 @@
     ],
     "cta": "Send the box structure, product weight and two material references. MTT can compare a practical board-and-wrap combination for sampling.",
     "append": false,
-    "seoTitle": "Choosing Board and Wrapping Paper for a Premium Box | MTT Packaging"
+    "seoTitle": "Choosing Board and Wrapping Paper for a Premium Box | MTT"
   },
   "packaging-materials-guide": {
     "angle": "Materials",
@@ -187,10 +204,31 @@
     "angle": "Buyer Guide",
     "title": "Before Ordering Custom Packaging: Five Decisions to Settle",
     "summary": "Resolve product fit, packing route, appearance, quantity and sample approval before committing to a custom packaging order.",
-    "intro": "Before ordering custom packaging, settle five decisions: what goes inside, how it will be packed and delivered, what presentation matters, what quantity is usable, and what approval evidence is required. An early design can remain flexible, but unresolved product dimensions or delivery scope should be marked provisional rather than silently built into a quotation.",
-    "dateModified": "2026-09-15",
-    "faq": [],
+    "intro": "Before ordering custom packaging, settle five decisions: exact filled product dimensions, packing and transit route, primary visual finish hierarchy, usable quantity per SKU (MTT minimum is 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees), and physical sample sign-off criteria. Marking unresolved dimensions as provisional prevents inaccurate quotations and costly re-tooling.",
+    "dateModified": "2026-12-08",
+    "faq": [
+      [
+        "What measurements should I send before requesting a custom packaging quote?",
+        "Provide finished product length, width and height in millimetres with caps, pumps, labels and accessories fitted, plus filled weight. Nominal bottle volume alone is not enough to engineer an insert or rigid shell."
+      ],
+      [
+        "What is MTT Packaging's minimum order quantity for custom boxes?",
+        "MTT Packaging in Changzhou, Jiangsu, China starts custom production at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees."
+      ],
+      [
+        "Why is a physical sample required before mass production?",
+        "A physical sample on the intended board and wrapping paper verifies structural fit, opening resistance, insert removal and finish registration. Visual mock-ups cannot verify dimensional clearance or adhesive performance."
+      ],
+      [
+        "Should I compare quotes on unit price alone?",
+        "No. Ask each supplier to separate the box shell, insert, finishes, tooling, sampling and export freight so you compare identical materials, trade terms and inspection standards."
+      ]
+    ],
     "sections": [
+      [
+        "Five pre-order decisions at a glance",
+        "<p>Use this pre-quotation matrix to lock down inputs before requesting factory pricing. Board caliper and paper thickness are verified under <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>, production lot acceptance follows <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>, and export transit readiness should be reviewed against <a href=\"https://ista.org/\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Pre-order specification matrix for custom packaging briefs</caption><thead><tr><th scope=\"col\">Decision</th><th scope=\"col\">What to confirm in your brief</th><th scope=\"col\">Risk if left unresolved</th></tr></thead><tbody><tr><th scope=\"row\">1. Product envelope</th><td>Measured L × W × H (mm) with caps/accessories and filled weight.</td><td>Loose cavities, cap interference or crushed insert walls.</td></tr><tr><th scope=\"row\">2. Packing &amp; transit route</th><td>Retail hand-pack vs. parcel courier vs. palletised export carton.</td><td>Presentation box scuffs or collapses in parcel handling.</td></tr><tr><th scope=\"row\">3. Finish hierarchy</th><td>One primary brand signal (paper texture, foil or emboss) tested on real stock.</td><td>Over-layered finishes raise setup cost and registration drift.</td></tr><tr><th scope=\"row\">4. Quantity per version</th><td>Split by size and artwork; confirm 1,000 pcs/design and US$2,000 order floor.</td><td>Blended totals hide per-version plate and changeover charges.</td></tr><tr><th scope=\"row\">5. Sample sign-off</th><td>Named approver, revision ID and loaded fit check on the physical sample.</td><td>Mass production runs from an outdated dieline or substitute stock.</td></tr></tbody></table></div>"
+      ],
       [
         "1. Which product version is being packed?",
         "Use the dimensions with caps, labels and accessories fitted. If the product is still changing, identify the frozen and provisional measurements. We would delay final insert tooling when the bottle or accessory envelope remains uncertain, while still discussing opening styles and visual references."
@@ -214,7 +252,7 @@
     ],
     "cta": "Send the product details, launch timing and decisions still open. MTT can help turn them into a packaging brief that can be quoted.",
     "append": false,
-    "seoTitle": "Before Ordering Custom Packaging: Five Decisions to Settle | MTT"
+    "seoTitle": "Before Ordering Custom Packaging: 5 Key Decisions | MTT"
   },
   "reduce-shipping-costs-rigid-boxes": {
     "angle": "Cost Saving",
@@ -1521,23 +1559,27 @@
     "angle": "Print & Finish",
     "title": "Matte, Gloss, Foil or Spot UV: Custom Packaging Finishes",
     "summary": "Compare matte and gloss surfaces, foil, embossing and spot UV for custom packaging. Learn what to specify and check on the actual paper sample.",
-    "intro": "Choose the finish around the visual or tactile detail you want buyers to notice, then test it on the intended paper. Matte, gloss, foil and spot effects respond differently to substrate and artwork. Review small details, joins and handling marks before combining processes. A screen mock-up cannot establish registration, adhesion or the final surface appearance.",
-    "dateModified": "2026-09-15",
+    "intro": "Choosing between matte, gloss, foil or spot UV starts with the tactile and visual signal buyers notice first, then proving that finish on the intended paper stock. Coatings, film laminations, hot foil stamping and spot UV behave differently on coated versus uncoated boards. A screen mock-up cannot verify ink adhesion, rub resistance or multi-pass registration.",
+    "dateModified": "2026-12-08",
     "faq": [
       [
-        "Can I combine foil, embossing and spot UV?",
-        "A combination may be feasible, but the substrate, operation sequence, detail and registration need review. Specify the intended areas and ask for a sample before committing to production."
+        "Can I combine foil stamping, embossing and spot UV on one box?",
+        "Combining finishes is feasible when the substrate, press sequence and registration tolerances are reviewed together. Separate each finish onto its own vector layer and approve a physical proof on the actual stock before tooling."
       ],
       [
-        "Will a gloss finish make any material look the same?",
-        "No. The base material, printed coverage and coating or lamination route affect appearance. Compare the actual materials."
+        "Will a gloss finish make coated and uncoated paper look identical?",
+        "No. Base paper smoothness, ink absorption and whether you specify aqueous varnish, UV coating or film lamination all change surface reflection and colour depth. Compare physical proofs on the actual wrap."
       ],
       [
-        "Does more finishing always mean better packaging?",
-        "No. Choose effects that support the design and remain clear in production. Several competing effects can make the hierarchy less readable and add setup costs."
+        "How should brand colour be approved across a rigid box and matching paper bag?",
+        "Evaluate the printed box wrap and bag paper side by side under standardised viewing lighting per ISO 3664, because textured and smooth papers reflect the same ink differently."
       ]
     ],
     "sections": [
+      [
+        "Finish comparison matrix: surface, substrate and proof checks",
+        "<p>Compare surface treatments by substrate compatibility and proofing requirements rather than visual renders. Offset process colour control references <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2</a>, visual colour inspection uses standardised lighting under <a href=\"https://www.iso.org/standard/43234.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 3664</a>, and production finish consistency is inspected using <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Custom packaging finish comparison for production briefs</caption><thead><tr><th scope=\"col\">Finish process</th><th scope=\"col\">Visual &amp; tactile effect</th><th scope=\"col\">Best substrate match</th><th scope=\"col\">Physical sample check</th></tr></thead><tbody><tr><th scope=\"row\">Matte lamination / varnish</th><td>Low-glare, muted tone and scuff protection.</td><td>Coated art paper (C1S/C2S) with solid ink coverage.</td><td>Check dark panels for rub marks and fold-edge cracking.</td></tr><tr><th scope=\"row\">Gloss lamination / varnish</th><td>High reflection and saturated colour contrast.</td><td>Smooth coated stock for photographic or vibrant graphics.</td><td>Inspect glare over fine typography and barcode readability.</td></tr><tr><th scope=\"row\">Hot foil stamping</th><td>Opaque metallic or pigment accent without ink shift.</td><td>Smooth coated or lightly textured dyed specialty paper.</td><td>Verify fine-line bridging, foil adhesion and wrap-corner clearance.</td></tr><tr><th scope=\"row\">Embossing / debossing</th><td>Raised or recessed 3D tactile relief in the paper.</td><td>Heavier uncoated cotton or dyed paper over dense board.</td><td>Check relief depth, paper cracking and register with printed logo.</td></tr><tr><th scope=\"row\">Spot UV</th><td>Selective gloss contrast over a matte background.</td><td>Matte-laminated coated stock (avoid absorbent uncoated paper).</td><td>Confirm UV alignment to ink edges and crease-line flex.</td></tr></tbody></table></div>"
+      ],
       [
         "Matte versus gloss: start with the broad surface",
         "A matte surface gives a less reflective appearance; a gloss surface emphasizes reflections and printed colour. Coatings and film laminations are different specifications and should not be treated as interchangeable. Compare the <a href=\"/products/signature-perfume-lift-off\">gloss perfume design</a> with the <a href=\"/products/collagen-routine-set-book\">matte collagen set</a> as visual directions, then approve physical paper samples. A screen cannot reproduce surface feel."
@@ -1563,7 +1605,7 @@
         "Identify ordinary print, foil, UV and relief areas separately. Keep key information away from cuts, folds and wrap joins using the allowances agreed for that structure; there is no single safe-zone value for all packaging. Ask for each setup or tooling charge and sample scope. Send your artwork and preferred finish, using the <a href=\"/insights/how-to-write-a-packaging-brief\">brief checklist</a> if the specification is still open."
       ]
     ],
-    "seoTitle": "Matte, Gloss, Foil or Spot UV: Custom Packaging Finishes | MTT",
+    "seoTitle": "Matte, Gloss, Foil or Spot UV: Packaging Finishes | MTT",
     "append": false,
     "cta": "Send the artwork, paper reference and finish priorities. MTT can review which details need a physical proof before tooling."
   },

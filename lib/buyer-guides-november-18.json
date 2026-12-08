@@ -316,12 +316,29 @@
     "title": "Comparing Quotes for Shaped Rigid Boxes: Hinged Hexagon vs Half-Moon Lid",
     "seoTitle": "Shaped Rigid Box Quote Comparison | MTT",
     "summary": "Compare shaped gift box quotes using the same insert layout, artwork, sample scope and delivery terms. Ask each supplier to itemise tooling and packing costs.",
-    "intro": "When two suppliers quote a shaped gift box, the lower price may describe a different package. A hinged six-sided box with a radial insert and a separate-lid half-moon box are different assemblies. Compare each quote against a common brief and an agreed sample, then separate one-time costs from per-piece costs before deciding.",
+    "intro": "An accurate shaped rigid box quote comparison starts by ensuring every supplier prices the exact same structure, insert geometry, artwork scope and delivery terms. A hinged hexagonal box with a radial insert and a separate-lid half-moon box require different tooling, hand assembly and export carton packing; separate one-time setup charges from unit prices before deciding.",
     "datePublished": "2026-11-18",
-    "dateModified": "2026-11-18",
-    "faq": [],
+    "dateModified": "2026-12-08",
+    "faq": [
+      [
+        "Why do two quotes for a shaped rigid box vary so widely?",
+        "Suppliers often quote different board calipers, wrap papers, insert constructions or omit tooling, sampling and export master cartons. Itemising each line reveals whether a lower quote actually describes a simpler build."
+      ],
+      [
+        "How do hinged hexagonal and half-moon rigid boxes affect export freight?",
+        "Non-rectangular footprints leave dead space inside rectangular master cartons and may require custom corrugated dividers. Always request packed master carton dimensions, units per carton and total CBM alongside unit pricing."
+      ],
+      [
+        "What is MTT Packaging's commercial minimum for shaped rigid boxes?",
+        "MTT Packaging in Changzhou, Jiangsu, China quotes custom shaped rigid boxes from 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees, subject to physical sample approval."
+      ]
+    ],
     "cta": "Share your product dimensions, desired structure and quantity. MTT reviews custom packaging briefs from 1,000 pieces per design.",
     "sections": [
+      [
+        "Line-by-line quote comparison: hinged hexagon vs. half-moon lid",
+        "<p>Align every supplier quotation against this engineering checklist before comparing unit prices. Verify lot inspection scope under <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>, export transit protection under <a href=\"https://ista.org/\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>, and folding paperboard insert behaviour via <a href=\"https://www.iggesund.com/insights/paperboard-know-how/paperboard-manual/paperboard-manual-publication/printing-and-converting-performance/die-cutting-and-creasing/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen Iggesund converting guidance</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Shaped rigid box supplier quote comparison matrix</caption><thead><tr><th scope=\"col\">Quote line item</th><th scope=\"col\">Hinged hexagonal box</th><th scope=\"col\">Half-moon lift-off box</th><th scope=\"col\">What to equalise across quotes</th></tr></thead><tbody><tr><th scope=\"row\">Shell construction</th><td>Six faceted walls with rear hinge and closure flap.</td><td>Curved outer wall, straight back and separate telescope lid.</td><td>Greyboard thickness (mm), wrap paper grade and inner liner.</td></tr><tr><th scope=\"row\">Insert geometry</th><td>Radial multi-compartment tray aligned to six facets.</td><td>Curved-contour cavity matching the half-moon inner radius.</td><td>Insert material, cavity count and loaded removal clearance.</td></tr><tr><th scope=\"row\">Tooling &amp; sampling</th><td>Facet cutting dies, hinge jig and radial insert die.</td><td>Curved forming mandrel/tooling plus separate lid and base dies.</td><td>Separate one-time tooling, sample fee and revision policy.</td></tr><tr><th scope=\"row\">Export packing</th><td>Hexagonal nesting pattern and outer master carton dividers.</td><td>Paired half-moon orientation to reduce wasted carton volume.</td><td>Packed master carton L × W × H, pcs/carton and total CBM.</td></tr><tr><th scope=\"row\">Commercial terms</th><td>Per-design MOQ 1,000 pcs / US$2,000 order floor.</td><td>Per-design MOQ 1,000 pcs / US$2,000 order floor.</td><td>Trade term (EXW/FOB/DDP), lead time and AQL inspection level.</td></tr></tbody></table></div>"
+      ],
       [
         "Make the two structures explicit",
         "<p>For the hinged format, identify the cover-to-base connection, closing method if any, insert layout and the number of compartments. For the half-moon format, identify the separate lid, curved wall, straight edge and the intended presentation orientation. Give inside and outside dimensions separately and identify the exact object or protective wrapping included in the fit. Ask each supplier to identify assumptions on its quote.</p> <p>A visual reference can communicate shape, color and mood. It cannot confirm board grade, hinge durability, compartment count, tested load or material certifications. Treat the image as a concept until a structural drawing and representative physical sample have been reviewed.</p>"
