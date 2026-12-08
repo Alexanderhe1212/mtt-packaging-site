@@ -469,5 +469,33 @@
       "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
       "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/"
     ]
+  },
+  {
+    "slug": "greyboard-vs-mdf-rigid-gift-box-guide",
+    "primaryQuery": "greyboard vs mdf gift box",
+    "searchEvidence": "High-intent B2B RFQ structural selection query comparing paper-wrapped greyboard rigid boxes against thicker MDF wrapped or lacquered collector boxes on weight, stiffness, inserts, and freight.",
+    "customerDecision": "When to specify 800-1,500 gsm V-grooved greyboard vs. MDF panels, and how to validate physical samples before 1,000-piece bulk production.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 97,
+    "reviewEvidence": [
+      "Verified against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "6-row engineering comparison table, inline SVG cross-section diagram, illustrative weight worked example, 5-point sampling checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/53060.html",
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://ista.org/test_procedures.php",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+    ]
   }
 ]

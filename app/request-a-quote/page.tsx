@@ -100,6 +100,64 @@ export default function RequestAQuotePage() {
               WhatsApp Hugo directly →
             </a>
           </div>
+          <div
+            aria-label="Commercial Terms and Buyer Assurance"
+            style={{
+              marginTop: "28px",
+              padding: "20px 24px",
+              background: "#fff",
+              border: "1px solid rgba(23,32,25,.17)",
+              borderRadius: "8px",
+            }}
+          >
+            <p
+              style={{
+                margin: "0 0 14px",
+                fontSize: "11px",
+                fontWeight: 700,
+                textTransform: "uppercase",
+                letterSpacing: ".14em",
+                color: "#253c2e",
+              }}
+            >
+              Commercial Terms &amp; Buyer Assurance
+            </p>
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+                gap: "16px 24px",
+              }}
+            >
+              {[
+                [
+                  "Bilingual NNN Agreement",
+                  "Available on request before sharing confidential structural briefs or artwork.",
+                ],
+                [
+                  "Physical Sampling & Fee Policy",
+                  "Pre-production physical sampling before bulk runs; single-design sample fee deduction terms confirmed in writing on qualifying bulk orders (excluding shipping).",
+                ],
+                [
+                  "Turnkey Multi-Component Kitting & Incoterms",
+                  "Coordinated boxes, fitted inserts, pouches, ribbons, cards, and export quotes under EXW, FOB, or DDP.",
+                ],
+                [
+                  "MOQ & Multi-SKU Cost Control",
+                  "1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees); shared dieline + interchangeable sleeve/label options available for multi-SKU lines.",
+                ],
+              ].map(([title, desc]) => (
+                <div key={title} style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <strong style={{ fontSize: "13px", fontWeight: 700, color: "#172019", lineHeight: 1.35 }}>
+                    {title}
+                  </strong>
+                  <span style={{ fontSize: "12.5px", color: "#4a524b", lineHeight: 1.55 }}>
+                    {desc}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </header>
 
