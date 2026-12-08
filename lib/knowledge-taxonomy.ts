@@ -69,6 +69,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data",
       "greyboard-vs-mdf-rigid-gift-box-guide",
       "custom-packaging-tooling-die-plate-charges-guide",
       "custom-packaging-reorder-moq-guide",

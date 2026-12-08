@@ -205,7 +205,7 @@
       ],
       [
         "Functional tests that matter beyond visual inspection",
-        "<p>Visual AQL checks alone will miss latent transit failures. Add a small functional subsample (typically 5–10 boxes, Special Inspection Level S-2) to test actual product fit, 10-cycle magnetic lid opening, barcode scanner readability, carton flat-table warp (&le;1.0 mm gap), and 3M tape adhesion over hot-foil and UV zones. Review our <a href=\"/insights/prevent-rigid-box-warping-grain-direction-humidity\">rigid box warp prevention guide</a> and <a href=\"/insights/packaging-barcodes-compliance-symbols-print-guide\">barcode print verification guide</a> to build your one-page QC spec sheet.</p>"
+        "<p>Visual AQL checks alone will miss latent transit failures. Add a small functional subsample (typically 5–10 boxes, Special Inspection Level S-2) to test actual product fit, 10-cycle magnetic lid opening, barcode scanner readability, carton flat-table warp (&le;1.0 mm gap), and 3M tape adhesion over hot-foil and UV zones. Review our <a href=\"/insights/prevent-rigid-box-warping-grain-direction-humidity\">rigid box warp prevention guide</a>, <a href=\"/insights/packaging-barcodes-compliance-symbols-print-guide\">barcode print verification guide</a>, and <a href=\"/insights/custom-gift-box-freight-cbm-eu-ppwr-benchmark-data\">export carton CBM and ISO 2859-1 sampling QC benchmark</a> to build your one-page QC spec sheet.</p>"
       ]
     ]
   }

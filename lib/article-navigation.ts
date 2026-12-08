@@ -4,7 +4,7 @@ import {products} from './products';
 // Editorial groupings: shared buying decisions, not catalogue position or keyword stuffing.
 const topics = [
   {"articles": ["best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes", "wet-press-vs-dry-press-molded-pulp-inserts-guide", "eva-vs-paperboard-inserts", "foam-inserts-eva-vs-epe-vs-pu-packaging-guide", "e-flute-vs-b-flute-vs-f-flute-corrugated-mailer-box-guide"], "products": ["custom-molded-pulp-insert-rigid-box", "custom-eva-foam-insert-rigid-box", "signature-perfume-lift-off"]},
-  {"articles": ["greyboard-vs-mdf-rigid-gift-box-guide", "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide", "custom-rigid-box-greyboard-v-groove-guide", "paper-gsm-vs-board-thickness", "prevent-rigid-box-warping-grain-direction-humidity", "collapsible-fold-flat-rigid-box-cbm-freight-guide"], "products": ["custom-v-groove-magnetic-rigid-box", "face-cream-presentation-shoulder", "custom-fold-flat-collapsible-rigid-gift-box"]},
+  {"articles": ["custom-gift-box-freight-cbm-eu-ppwr-benchmark-data", "greyboard-vs-mdf-rigid-gift-box-guide", "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide", "custom-rigid-box-greyboard-v-groove-guide", "paper-gsm-vs-board-thickness", "prevent-rigid-box-warping-grain-direction-humidity", "collapsible-fold-flat-rigid-box-cbm-freight-guide"], "products": ["custom-v-groove-magnetic-rigid-box", "face-cream-presentation-shoulder", "custom-fold-flat-collapsible-rigid-gift-box"]},
   {"articles": ["custom-packaging-tooling-die-plate-charges-guide",
   "custom-packaging-reorder-moq-guide",
   "cheapest-vs-premium-custom-packaging-box",

@@ -497,5 +497,37 @@
       "https://ista.org/test_procedures.php",
       "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
     ]
+  },
+  {
+    "slug": "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data",
+    "primaryQuery": "custom gift box freight cbm",
+    "searchEvidence": "Flagship engineering benchmark & own-data link-magnet page answering 1,000-unit export freight CBM across rigid, tinplate, fold-flat, and folding carton structures alongside EU PPWR Annex VII BOM documentation and ISO 2859-1 / ASTM D4169-23e1 QC gates.",
+    "customerDecision": "Compare reproducible FEFCO 0201 BC-flute 1,000-unit CBM, EU PPWR Annex VII component BOM requirements, and pre-production sampling / AQL / transit QC gates before locking custom tooling.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "Three reproducible engineering tables (FEFCO 0201 BC-flute CBM model, EU PPWR Annex VII BOM matrix, ISO 2859-1 / ASTM D4169-23e1 QC gate reference), inline SVG benchmark chart, 5-point engineering checklist, and 4 buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://www.iso.org/standard/2859-1",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://ista.org/test_procedures.php",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "https://www.iso.org/standard/82662.html"
+    ]
   }
 ]
