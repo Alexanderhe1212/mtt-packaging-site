@@ -92,7 +92,7 @@
     "title": "Shoulder-Neck Rigid Boxes: Neck Reveal, Tolerance & Lid Fit",
     "seoTitle": "Shoulder-Neck Rigid Box: Neck Reveal & Fit | MTT",
     "summary": "Engineer shoulder-neck rigid boxes correctly: inner neck board caliper (1.0–1.5 mm), flush vs. recessed 5–12 mm reveals, and 0.3–0.6 mm lid glide tolerance.",
-    "intro": "A shoulder-neck rigid box uses three glued rigid assemblies (a base tray, a shorter lid, and an inner shoulder collar glued inside the base) to align the lid cleanly on closure. Specify 1,000–1,200 gsm greyboard for outer shells with a slightly thinner 600–900 gsm inner neck collar, add 0.3–0.6 mm per-side slip clearance between the wrapped neck outer wall and wrapped lid inner wall, and choose between an exposed metallic/contrast reveal (3–12 mm gap) or a flush meeting seam. Confirm lid slide speed on a wrapped sample with the actual loaded insert installed.",
+    "intro": "A shoulder-neck rigid box uses three glued rigid assemblies—a base tray, a shorter lid, and an inner shoulder collar—to align the lid cleanly on closure. Specify 1,000–1,200 gsm greyboard for outer shells with a thinner inner neck collar, calibrate per-side slip clearance between the wrapped neck and lid inner walls on a physical sample, and choose between an exposed contrast reveal or a flush meeting seam. Confirm lid slide speed on a wrapped sample with the loaded insert installed.",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "faq": [

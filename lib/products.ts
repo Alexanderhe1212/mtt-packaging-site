@@ -65,11 +65,43 @@ export function productSeoTitle(product: Pick<PackagingProduct,'seoTitle'>) {
   return title;
 }
 
+export function productH1(product: Pick<PackagingProduct,'seoTitle'>): string {
+  return productSeoTitle(product).replace(/\s*\|.*$/,'').trim();
+}
+
 const CJK_CHAR_RE=/[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]/;
 function seoDisplayWidth(text: string): number {
   let w=0;
   for(const ch of text)w+=CJK_CHAR_RE.test(ch)?2:1;
   return w;
+}
+
+export function productSeoTitleZh(product: Pick<PackagingProduct,'nameZh'|'code'>): string {
+  const raw=product.nameZh.trim();
+  const base=raw.startsWith('定制')?raw:`定制${raw}`;
+  const candidates=[
+    `${base} | ${product.code} | MTT`,
+    `${base} | MTT`,
+    `${base} | MTT包装`,
+    base,
+  ];
+  for(const cand of candidates){
+    const w=seoDisplayWidth(cand);
+    if(w>=30&&w<=60)return cand;
+  }
+  if(seoDisplayWidth(`${base} | MTT`)>60){
+    let out='';
+    for(const ch of base){
+      if(seoDisplayWidth(`${out}${ch} | MTT`)>60)break;
+      out+=ch;
+    }
+    return `${out.replace(/[ ·（(]+$/,'')} | MTT`;
+  }
+  return `${base} | MTT Packaging`;
+}
+
+export function productH1Zh(product: Pick<PackagingProduct,'nameZh'|'code'>): string {
+  return productSeoTitleZh(product).replace(/\s*\|.*$/,'').trim();
 }
 
 // Meta description for Chinese product pages: keeps display width in 120-160 (CJK=2)

@@ -134,7 +134,7 @@
     ],
     "cta": "Send the material lines from your quotation and the intended box format. MTT can clarify missing grades, layers and sample references.",
     "append": false,
-    "seoTitle": "Packaging Materials: Greyboard, SBS, Kraft & Corrugated | MTT"
+    "seoTitle": "Packaging Materials: Greyboard, SBS & Corrugated | MTT"
   },
   "custom-packaging-sampling-process": {
     "angle": "Process",
@@ -297,7 +297,7 @@
       ],
       [
         "Evidence and project status",
-        "<p>The case is based on an MTT packaging quotation dated 6 October 2026. The source describes packing allowances and sea/air budgets subject to actual packing, carrier acceptance and final rates. Customer identifiers and commercial pricing are withheld. The quotation is evidence of the proposed scope, not production approval or delivery.</p><p>Official carrier guidance checked on 24 October 2026: <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\">[1] FedEx: What is dimensional weight?</a>; <a href=\"https://dct.dhl.com/help\">[2] DHL: About weight</a>. These sources support the charging explanation, not the project’s estimated weights or packing feasibility. The current documented outcome is a cost-planning basis with outstanding checks; no realised freight saving is claimed.</p>"
+        "<p>The case is based on an MTT Packaging quotation dated 6 October 2026. The source describes packing allowances and sea/air budgets subject to actual packing, carrier acceptance and final rates. Customer identifiers and commercial pricing are withheld. The quotation is evidence of the proposed scope, not production approval or delivery.</p><p>Official carrier guidance checked on 24 October 2026: <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\">[1] FedEx: What is dimensional weight?</a>; <a href=\"https://dct.dhl.com/help\">[2] DHL: About weight</a>. These sources support the charging explanation, not the project’s estimated weights or packing feasibility. The current documented outcome is a cost-planning basis with outstanding checks; no realised freight saving is claimed.</p>"
       ]
     ],
     "cta": "Send the box quantity, current packing photos, carton dimensions and gross weights, insert details, destination and available assembly setup. MTT can review packing alternatives and identify which measurements and sample checks are needed before a freight comparison.",
@@ -501,7 +501,7 @@
     "cta": "Send container drawings, filled weights, quantity and the intended box layout. MTT can review whether a molded fibre route merits tooling and sampling.",
     "faq": [],
     "append": false,
-    "seoTitle": "Molded Pulp Cosmetic Inserts: What to Resolve Before Tooling | MTT"
+    "seoTitle": "Molded Pulp Cosmetic Inserts: Pre-Tooling Checklist | MTT"
   },
   "ppwr-packaging-requirements": {
     "angle": "PPWR / EU Regulation",
@@ -538,7 +538,7 @@
     ],
     "cta": "Send the destination market, packaging component list, material records and the documentation your compliance team requires. MTT can help identify specification gaps and coordinate available supplier information.",
     "append": false,
-    "seoTitle": "PPWR Packaging Requirements: EU Buyer Checklist | MTT Packaging"
+    "seoTitle": "PPWR Packaging Requirements: EU Buyer Checklist | MTT"
   },
   "double-door-wine-gift-box-design-review": {
     "angle": "Design Analysis",
@@ -633,7 +633,7 @@
     "cta": "Send the gift list, dimensions, weights and quantities by message or logo. MTT can review the drawer layout and packing sequence.",
     "faq": [],
     "append": false,
-    "seoTitle": "Christmas Gift Boxes: Four-Drawer Packing Guide | MTT Packaging"
+    "seoTitle": "Christmas Gift Boxes: Four-Drawer Packing Guide | MTT"
   },
   "perfume-box-and-bag-packaging": {
     "angle": "Fragrance Planning",
@@ -1551,7 +1551,7 @@
         "Shortlist two structures with the same contents and quantity. Ask for the board, wrap, insert, print, finishes, setup charges and shipping scope to be identified separately. A comparison with different inserts or delivery terms is not a like-for-like price comparison. Use <a href=\"/tools/gift-box-solution-builder\">Design Your Box</a> to record an initial visual direction if useful."
       ]
     ],
-    "seoTitle": "Custom Box Structures: Lift-Off, Magnetic, Drawer or Carton? | MTT",
+    "seoTitle": "Custom Box Structures: Rigid, Magnetic & Carton Guide | MTT",
     "append": false,
     "cta": "Send product dimensions, weight and two preferred openings. MTT can compare the structures with the same insert and delivery requirements."
   },
@@ -1765,7 +1765,7 @@
         "Attach the current artwork revision and identify who approves structure, colour and the physical sample. Do not approve print files while the structure is still changing. Start with the <a href=\"/tools/gift-box-solution-builder\">box planning tool</a> if a visual draft helps, or send the checklist directly. Neither an account nor a completed tool design is required to enquire."
       ]
     ],
-    "seoTitle": "Custom Packaging Brief Checklist: What to Send for a Quote | MTT",
+    "seoTitle": "Custom Packaging Brief Checklist for Factory Quotes | MTT",
     "append": false,
     "cta": "Send your product photos, measurements, quantity and draft brief. MTT can identify missing inputs needed for a comparable quotation."
   }

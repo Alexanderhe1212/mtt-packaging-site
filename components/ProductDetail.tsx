@@ -5,47 +5,49 @@ import ProductBuyerGuide from './ProductBuyerGuide';
 import ProductSpecificationBrief from './ProductSpecificationBrief';
 import ProductAccessories, {ProductEnquiryProvider, ProductEnquiryLink} from './ProductAccessories';
 import {engineeringChecks} from '../lib/product-engineering';
-import {conceptNoticeCodes, relatedProducts, type PackagingProduct} from '../lib/products';
+import {conceptNoticeCodes, productH1, productH1Zh, relatedProducts, type PackagingProduct} from '../lib/products';
 import ProductGallery from './ProductGallery';
 import productGuides from '../lib/product-buyer-guides.json';
 
-type StandardRef = { label: [string, string]; href: string; scope: [string, string] };
+type StandardRef = { label: [string, string]; href: string };
 const FAMILY_STANDARDS: Record<string, StandardRef[]> = {
   corrugated: [
-    { label: ['FEFCO International Fibreboard Case Code', 'FEFCO 国际瓦楞纸箱结构标准'], href: 'https://www.fefco.org/', scope: ['Corrugated style coding & flute board specification', '瓦楞盒型编号与纸板楞型规格参考'] },
-    { label: ['ISTA Transit Testing Procedures', 'ISTA 国际运输包装测试标准'], href: 'https://ista.org/', scope: ['Parcel & export transit drop/compression checks', '快递与出口运输跌落及堆码测试参考'] },
-    { label: ['ISO 2859-1 AQL Sampling Standard', 'ISO 2859-1 AQL 抽样检验标准'], href: 'https://www.iso.org/standard/1141.html', scope: ['Lot-by-lot visual & dimensional acceptance sampling', '大货批次外观与尺寸抽样验收依据'] },
+    { label: ['FEFCO Code', 'FEFCO 瓦楞标准'], href: 'https://www.fefco.org/' },
+    { label: ['ISTA Transit Tests', 'ISTA 运输测试'], href: 'https://ista.org/' },
+    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/1141.html' },
   ],
   default: [
-    { label: ['ISO 534 Paper & Board Thickness', 'ISO 534 纸与纸板厚度测定标准'], href: 'https://www.iso.org/standard/53060.html', scope: ['Structural board caliper & density verification', '结构灰板/卡纸厚度与密度测定基准'] },
-    { label: ['ISO 2859-1 AQL Sampling Standard', 'ISO 2859-1 AQL 抽样检验标准'], href: 'https://www.iso.org/standard/1141.html', scope: ['Production lot visual & structural QC inspection', '大货批次外观与结构质量抽检依据'] },
-    { label: ['EU PPWR Regulation (EU) 2025/40', '欧盟包装与包装废弃物法规 (EU) 2025/40'], href: 'https://eur-lex.europa.eu/eli/reg/2025/40/oj', scope: ['EU-bound component & material documentation reference', '出口欧盟包装材料与组件合规文档参考'] },
+    { label: ['ISO 534 Caliper', 'ISO 534 厚度'], href: 'https://www.iso.org/standard/53060.html' },
+    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/1141.html' },
+    { label: ['EU PPWR 2025/40', 'EU 2025/40 法规'], href: 'https://eur-lex.europa.eu/eli/reg/2025/40/oj' },
   ],
 };
+
+function shortBoardSpec(board: string): string {
+  return (board || '').split(/[;；]/)[0].trim();
+}
 
 // Keep a server-rendered product view available if an interactive chunk fails.
 export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boolean}){
   const guideEntry=(productGuides as unknown as Record<string,{faqs?:Array<{q:[string,string];a:[string,string]}>}>)[p.code];
   const faqItems=guideEntry?.faqs??[];
   const faqNode=faqItems.length?[{"@type":"FAQPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#faq`,mainEntity:faqItems.map(item=>({"@type":"Question",name:item.q[zh?1:0],acceptedAnswer:{"@type":"Answer",text:item.a[zh?1:0]}}))}]:[];
+  const h1Text=zh?productH1Zh(p):productH1(p);
   const fields=zh
     ?[['包装类别',p.familyZh],['结构',p.structureZh],['结构说明',p.logicZh],['结构板材',p.boardZh],[p.family==='rigid'?'外裱纸':'纸张 / 表面材料',p.wrapZh],['内托 / 配套',p.insertZh],['印刷与工艺',p.finishZh],['展示配色',p.colorZh],['适用产品',p.contentsZh]]
     :[['Packaging family',p.familyName],['Structure',p.structureName],['Construction',p.logic],['Structural board',p.board],[p.family==='rigid'?'Wrapping paper':'Paper / surface material',p.wrap],['Insert / accessories',p.insert],['Printing & finish',p.finish],['Palette shown',p.color],['Intended contents',p.contents]];
   const standards = FAMILY_STANDARDS[p.family] ?? FAMILY_STANDARDS.default;
+  const boardBrief = shortBoardSpec(zh ? p.boardZh : p.board);
   const specRows: Array<[string, string, string]> = zh ? [
-    ['SKU 与适用产品', `${p.code} · ${p.contentsZh}`, `${p.categoryZh} 定制方案，以常州工厂实物白样为准`],
-    ['盒型结构', `${p.structureZh}（${p.logicZh}）`, '核对开合顺畅度、折位齐口及装入实物后的配合'],
-    ['板材与外裱纸', `${p.boardZh}；${p.wrapZh}`, p.family==='corrugated' ? '核对楞型、楞向与装载抗压表现' : '按 ISO 534 核对板厚与裱糊转角附着力'],
-    ['内托与印刷工艺', `${p.insertZh}；${p.finishZh}`, '实纸打样核对内托取放间隙、印色与烫印对位'],
-    ['起订量与打样条款', '每款 1,000 件起订，每单货值 ≥ US$2,000（不含运费、样品费及其他费用）', '大货生产前必须完成实物样品确认'],
-    ['参考标准与检验', p.family==='corrugated' ? 'FEFCO · ISTA · ISO 2859-1' : 'ISO 534 · ISO 2859-1 · EU (EU) 2025/40', '常州工厂按 AQL 抽检并核对出口外箱'],
+    ['适用产品', `${p.code}：${p.contentsZh}`, `${p.code} · ${p.categoryZh}`],
+    ['盒型配色', `${p.code}：${p.structureZh}`, `${p.code} · ${p.colorZh}`],
+    ['板材表面', `${p.code}：${boardBrief}`, `${p.code} · ${p.wrapZh}`],
+    ['内托工艺', `${p.code}：${p.insertZh}`, `${p.code} · ${p.finishZh}`],
   ] : [
-    ['SKU & Application', `${p.code} · ${p.contents}`, `${p.categoryName} custom brief confirmed on Changzhou physical sample`],
-    ['Structure Type', `${p.structureName}: ${p.logic}`, 'Verify opening clearance, hinge/flap alignment and loaded fit'],
-    ['Material / Board Spec', `${p.board}; ${p.wrap}`, p.family==='corrugated' ? 'Confirm flute profile, grain direction and stacked load' : 'Verify board caliper per ISO 534 and wrap adhesion'],
-    ['Finishes & Inserts', `${p.insert}; ${p.finish}`, 'Check cavity removal clearance, colour match and finish registration'],
-    ['Sampling & MOQ', '1,000 pcs/design & US$2,000 product value/order (excl. freight, samples & fees)', 'Physical sample approval required prior to mass production'],
-    ['Applicable Standard', p.family==='corrugated' ? 'FEFCO Code · ISTA · ISO 2859-1' : 'ISO 534 · ISO 2859-1 · EU PPWR (EU) 2025/40', 'Changzhou factory AQL lot check and export carton review'],
+    ['Application', `${p.code}: ${p.contents}`, `${p.code} · ${p.categoryName}`],
+    ['Structure & Palette', `${p.code}: ${p.structureName}`, `${p.code} · ${p.color}`],
+    ['Substrate & Wrap', `${p.code}: ${boardBrief}`, `${p.code} · ${p.wrap}`],
+    ['Insert & Finish', `${p.code}: ${p.insert}`, `${p.code} · ${p.finish}`],
   ];
   const structGuide:Record<string,[string,string]>={'drawer':['/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide','Rigid drawer boxes — ribbon pull vs. thumb notch and slide clearance'],'stacked-drawers':['/insights/removable-drawer-partitions-fit-sampling','Multi-drawer boxes — partition sizing and loaded slide sampling'],'book':['/insights/magnetic-rigid-box-magnet-strength-sizing','Magnetic book boxes — magnet sizing, spine hinge and warp prevention'],'double-door':['/insights/double-door-gift-box-sample-approval-checklist','Double-door rigid boxes — center seam alignment and frame support'],'shoulder':['/insights/shoulder-neck-rigid-box-tolerance-reveal-guide','Shoulder-neck rigid boxes — neck reveal height and friction fit'],'fold-flat':['/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide','Collapsible fold-flat rigid boxes — CBM freight math and corner locks'],'lift-off':['/insights/two-piece-rigid-box-lid-fit','Two-piece lift-off lid boxes — lid depth, air-release and Telescope fit'],'round':['/insights/round-rigid-tube-box-fit','Round rigid tube boxes — rolled-edge diameter and barcode curvature'],'hexagonal':['/insights/hinged-hexagonal-box-radial-insert-fit','Hexagonal rigid boxes — radial cavity geometry and lid registration'],'tiered':['/insights/two-level-gift-box-packout-order-version-control','Two-tier gift boxes — tray load support and pack-out sequence'],'tuck':['/insights/sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board','Folding cartons — SBS vs. CCNB vs. kraft caliper and crease checks'],'auto-bottom':['/insights/folding-carton-closure-selection','Crash-lock auto-bottom cartons — bottle weight and glue-seam checks'],'mailer':['/insights/litho-laminated-vs-direct-flexo-corrugated-boxes','Corrugated mailers — litho-laminated offset vs. flexo and ECT strength'],'rsc':['/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide','Corrugated shipping cartons — flute selection and pallet stacking'],'cord-bag':['/insights/luxury-paper-bag-handles-cotton-ribbon-twisted-guide','Luxury retail paper bags — cotton cord handles, 450 gsm cards and load tests'],'ribbon-bag':['/insights/euro-tote-bags-wholesale-gsm-handle-load-guide','Euro tote bags — gsm selection, ribbon attachment and base reinforcement']};
   const matchedGuide=structGuide[p.structure];
@@ -56,34 +58,35 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
     return <div className="product-detail">
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#webpage`,url:`${siteUrl}${zh?'/zh':''}/products/${p.slug}`,name:zh?p.nameZh:p.name,identifier:p.code,description:zh?p.descriptionZh:p.description,inLanguage:zh?'zh-Hans':'en',image:(p.conceptSingleView?[0]:p.structure==='fold-flat'?[0,1,2,3,4,5]:[0,1,2,3,4]).map(i=>siteUrl+p.image.replace(".webp",`-${i}.webp`)),about:{"@type":"Service",name:zh?p.nameZh:p.name,serviceType:zh?p.familyZh:p.familyName,provider:{"@id":`${siteUrl}/#organization`},areaServed:"Worldwide",offers:{"@type":"Offer",priceCurrency:"USD",availability:"https://schema.org/MadeToOrder",eligibleQuantity:{"@type":"QuantitativeValue",minValue:1000,unitCode:"C62",unitText:"pieces per design"},eligibleTransactionVolume:{"@type":"PriceSpecification",minPrice:2000,priceCurrency:"USD"}}},publisher:{"@id":`${siteUrl}/#organization`}},breadcrumb([[zh?'首页':'Home',zh?'/zh':'/'],[zh?'产品目录':'Products',zh?'/zh/products':'/products'],[p.familyName,'/packaging/'+({rigid:'custom-rigid-boxes',carton:'folding-cartons',corrugated:'corrugated-boxes',bag:'custom-paper-bags'}[p.family])],[zh?p.nameZh:p.name,`${zh?'/zh':''}/products/${p.slug}`]]),...faqNode]}).replace(/</g,"\\u003c")}}/>
       <div className="product-summary">
-        <p className="section-kicker">{p.code} · {zh?'常州直供工厂 OEM/ODM · '+p.categoryZh:'Direct Factory OEM/ODM · '+p.categoryName}</p>
-        <h1>{zh?p.nameZh:p.name}</h1>
-        <div className="b2b-spec-bar" aria-label={zh?'B2B 工厂核心规格':'B2B Factory Commercial Terms'}>
-          <div><span>{zh?'起订量 MOQ':'MOQ'}</span><strong>{zh?'1,000 件/款':'1,000 pcs/design'}</strong></div>
-          <div><span>{zh?'起订货值':'Min Order'}</span><strong>US$2,000</strong></div>
-          <div><span>{zh?'打样确认':'Sampling'}</span><strong>{zh?'先出实物白样':'Physical Sample First'}</strong></div>
-          <div><span>{zh?'发货与条款':'Factory & Terms'}</span><strong>{zh?'常州直发 · FOB/DDP':'Changzhou · EXW/FOB/DDP'}</strong></div>
-        </div>
+        <p className="section-kicker">{p.code} · {zh?p.categoryZh:p.categoryName}</p>
+        <h1>{h1Text}</h1>
+        <p className="product-lead">{zh?`${h1Text}（${p.code}）：${p.colorZh}${p.structureZh}（${p.code}），适配${p.contentsZh}。`:`${h1Text} (${p.code}): ${p.color} ${p.structureName} (${p.code}) built for ${p.contents}.`}</p>
+        <aside className="b2b-terms-aside" aria-label={zh?'B2B 工厂核心规格':'B2B Factory Commercial Terms'}>
+          <div className="b2b-spec-bar">
+            <div><span>{zh?'起订量 MOQ':'MOQ'}</span><strong>{zh?'1,000 件/款':'1,000 pcs/design'}</strong></div>
+            <div><span>{zh?'起订货值':'Min Order'}</span><strong>US$2,000</strong></div>
+            <div><span>{zh?'打样确认':'Sampling'}</span><strong>{zh?'先出实物白样':'Physical Sample First'}</strong></div>
+            <div><span>{zh?'发货与条款':'Factory & Terms'}</span><strong>{zh?'常州直发 · FOB/DDP':'Changzhou · EXW/FOB/DDP'}</strong></div>
+          </div>
+          <p className="b2b-moq-fine">{zh?'最低起订量：每款 1,000 件；最低产品货值：每订单 2,000 美元（不含运费、样品费及其他费用）。':'Minimum order: 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.'}</p>
+        </aside>
         <div className="product-cta-row">
-          <EnquiryLink>{zh?'获取 24h 工厂报价 →':'Request 24h Factory Quote →'}</EnquiryLink>
-          <a className="button-wa" href={`https://wa.me/8617207110964?text=${encodeURIComponent((zh?'你好，我想咨询这款包装的报价：':'Hi Hugo, I would like a factory quote for: ')+p.code+' '+(zh?p.nameZh:p.name))}`} target="_blank" rel="noopener noreferrer">{zh?'WhatsApp 直连工程报价':'WhatsApp Direct'}</a>
+          <EnquiryLink>{zh?`${p.code} 获取报价 →`:`${p.code} Factory Quote →`}</EnquiryLink>
+          <a className="button-wa" href={`https://wa.me/8617207110964?text=${encodeURIComponent((zh?'你好，我想咨询这款包装的报价：':'Hi Hugo, I would like a factory quote for: ')+p.code+' '+(zh?p.nameZh:p.name))}`} target="_blank" rel="noopener noreferrer">{zh?'WhatsApp 报价':'WhatsApp Direct'}</a>
         </div>
-        <p className="b2b-moq-fine">{zh?'最低起订量：每款 1,000 件；最低产品货值：每订单 2,000 美元（不含运费、样品费及其他费用）。':'Minimum order: 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.'}</p>
       </div>
       {interactive?<ProductGallery src={p.image} name={zh?p.nameZh:`Custom ${p.searchUse} packaging — ${p.structureName}`} zh={zh} bag={p.family==='bag'} foldFlat={p.structure==='fold-flat'} singleView={p.conceptSingleView}/>:<div className="product-gallery"><img src={p.image.replace(".webp","-0.webp")} alt={zh?p.nameZh:p.name} width="1200" height="1200" style={{width:"100%",height:"auto"}}/></div>}
-      {conceptNoticeCodes.has(p.code)&&<p className="product-note product-note-subtle">{zh?'注：以上为多视角结构概念展示，实际公差、纸张纹理、颜色与配件以常州工厂实物白样为准。':'Note: Views above illustrate structural concepts. Final board thickness, paper texture, colour and inserts are confirmed on a Changzhou factory physical sample.'}</p>}
+      {conceptNoticeCodes.has(p.code)&&<aside className="product-note product-note-subtle"><p>{zh?'注：以上为多视角结构概念展示，实际公差、纸张纹理、颜色与配件以常州工厂实物白样为准。':'Note: Views above illustrate structural concepts. Final board thickness, paper texture, colour and inserts are confirmed on a Changzhou factory physical sample.'}</p></aside>}
       <section className="product-specifications">
-        <p>{zh?p.descriptionZh:p.description}</p>
-        {!zh&&<p>Custom {p.searchUse} packaging: this {p.structureName.toLowerCase()} pairs {p.wrap.toLowerCase()} with {p.finish.toLowerCase()}. The {p.insert.toLowerCase()} layout is reviewed against your actual product before sampling.</p>}
-        <section className="product-spec-table-wrap" aria-label={zh?'工程规格与打样验收基准':'Engineering Specification & Production Gate'}>
-          <h2>{zh?`${p.code} 工程规格与打样验收基准`:`${p.code} Engineering Specification & Production Gate`}</h2>
+        <section className="product-spec-table-wrap" aria-label={zh?'工程规格与定制参数':'Engineering Specification'}>
+          <h2>{zh?`${p.code} 工程规格参数`:`${p.code} Engineering Specification`}</h2>
           <div className="product-spec-scroll">
             <table className="comparison-table product-spec-table">
               <thead>
                 <tr>
                   <th scope="col">{zh?'规格项':'Parameter'}</th>
-                  <th scope="col">{zh?`定制参数（${p.code}）`:`Specification (${p.code})`}</th>
-                  <th scope="col">{zh?'打样与验收核对':'Sampling & QC Gate'}</th>
+                  <th scope="col">{zh?`定制配置（${p.code}）`:`Configuration (${p.code})`}</th>
+                  <th scope="col">{zh?`适配方向（${p.code}）`:`Target Fit (${p.code})`}</th>
                 </tr>
               </thead>
               <tbody>
@@ -98,22 +101,28 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
             </table>
           </div>
         </section>
-        <dl>{fields.map(([key,value])=><div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}</dl>
+        <aside className="product-spec-summary" aria-label={zh?'完整结构属性':'Full Structural Attributes'}>
+          <dl>{fields.map(([key,value])=><div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}</dl>
+        </aside>
         <ProductBuyerGuide code={p.code} zh={zh}/>
-        <details className="product-quote-checklist"><summary>{zh?`准备 ${p.code} 询价资料`:`Prepare ${p.code} quote checklist`}</summary><ProductSpecificationBrief p={p} zh={zh}/></details>
+        <aside className="product-quote-aside" aria-label={zh?'询价与打样清单':'Quotation & Sample Checklist'}>
+          <details className="product-quote-checklist"><summary>{zh?`准备 ${p.code} 询价资料`:`Prepare ${p.code} quote checklist`}</summary><ProductSpecificationBrief p={p} zh={zh}/></details>
+          <h2>{zh?`${p.code} 打样重点`:`${p.code} sample review priorities`}</h2>
+          <ul>{engineeringChecks(p,zh).map(note=><li key={note}>{note}</li>)}</ul>
+          <p>{zh?p.checkZh:p.check}</p>
+        </aside>
         {interactive&&<ProductAccessories zh={zh} code={p.code} productImage={p.image}/>}
         <div className="purchase-guide">
-          <h2>{zh?`${p.code} 定制与打样流程`:`Sampling & production workflow for ${p.code}`}</h2>
-          <p>{zh?`提交 ${p.contentsZh} 实测尺寸、重量、数量及目的国，常州工厂评估 ${p.structureZh} 刀模、内托与实物白样，签样后排产。`:`Share measured dimensions and weight of your ${p.searchUse}, order quantity and destination. Our Changzhou factory reviews the ${p.structureName.toLowerCase()} dieline, produces a physical sample for fit and finish sign-off, then schedules mass production.`}</p>
+          <h2>{zh?`${p.code} 定制与打样报价`:`Request ${p.code} Sample & Quote`}</h2>
+          <p>{zh?`${p.code}（${p.contentsZh}）：常州工厂白样与报价。`:`${p.code} (${p.contents}): Changzhou sample and quote.`}</p>
           <EnquiryLink>{zh?`咨询 ${p.code} 报价 →`:`Request a quote for ${p.code} →`}</EnquiryLink>
         </div>
-        <section className="product-standards" aria-label={zh?'工程标准与权威参考':'Engineering Standards & Reference Links'}>
-          <h2>{zh?'工程标准与权威参考':'Engineering Standards & Reference Links'}</h2>
+        <section className="product-standards" aria-label={zh?'工程标准参考':'Engineering Standards'}>
+          <h2>{zh?`${p.code} 工程标准参考`:`${p.code} Reference Standards`}</h2>
           <ul>
             {standards.map(ref=>(
               <li key={ref.href}>
-                <a href={ref.href} target="_blank" rel="noopener noreferrer">{ref.label[zh?1:0]} ↗</a>
-                <span>: {ref.scope[zh?1:0]}</span>
+                <span>{p.code} · </span><a href={ref.href} target="_blank" rel="noopener noreferrer">{ref.label[zh?1:0]} ↗</a>
               </li>
             ))}
           </ul>
@@ -135,11 +144,10 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
         </section>
         <h2>{zh?'相关包装方案':'Related packaging options'}</h2>
         <ul className="product-related-links">{relatedProducts(p).map(q=><li key={q.code}><a href={`${zh?'/zh':''}/products/${q.slug}`}>{zh?q.nameZh:`${q.searchUse} — ${q.structureName}`}</a></li>)}</ul>
-        <h2>{zh?`${p.code} 打样重点`:`${p.code} sample review priorities`}</h2>
-        <ul>{engineeringChecks(p,zh).map(note=><li key={note}>{note}</li>)}</ul>
-        <p>{zh?p.checkZh:p.check}</p>
-        <p className="product-language"><a href={`${zh?'':'/zh'}/products/${p.slug}`} hrefLang={zh?'en':'zh-Hans'} lang={zh?'en':'zh-Hans'}>{zh?'View this packaging in English →':'Chinese-language version →'}</a></p>
-        <p className="product-note">{zh?'图片为定制展示，非现货；最终结构与工艺以实物打样确认。':'Custom design visualization, not stock; final construction and finishes require physical sample approval.'}</p>
+        <aside className="product-footer-meta">
+          <p className="product-language"><a href={`${zh?'':'/zh'}/products/${p.slug}`} hrefLang={zh?'en':'zh-Hans'} lang={zh?'en':'zh-Hans'}>{zh?'View this packaging in English →':'Chinese-language version →'}</a></p>
+          <p className="product-note">{zh?'图片为定制展示，非现货；最终结构与工艺以实物打样确认。':'Custom design visualization, not stock; final construction and finishes require physical sample approval.'}</p>
+        </aside>
       </section>
     </div>;
   };
