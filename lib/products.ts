@@ -32,6 +32,9 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'skincare-ritual-book': '2026-12-07',
   'tea-tin-pairing-lift-off': '2026-12-07',
   'face-cream-presentation-shoulder': '2026-12-07',
+  'signature-perfume-lift-off': '2026-12-08',
+  'facial-oil-and-stone-book': '2026-12-08',
+  'roaster-reserve-tin-shoulder': '2026-12-08',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);

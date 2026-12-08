@@ -160,34 +160,46 @@
     "image": "/products/mtt-r1220-0.webp",
     "imageAlt": "Packaging dieline layout showing cut, crease, bleed, and foil layers",
     "title": "Dieline Artwork Setup: Bleed, Crease & Glue-Flap Rules",
-    "seoTitle": "Dieline Artwork Setup: Bleed, Crease & Glue Flaps",
-    "summary": "Prepare production-ready dielines for folding cartons and rigid boxes: 3 mm bleed, spot-colour technical layers, glue-flap knockouts, and wrap turn-ins.",
-    "intro": "A production-ready packaging dieline separates structural cut and crease lines from printed artwork on locked, non-printing spot-colour layers. Extend all background colours and images at least 3 mm past the outer cut line (bleed), keep critical text 3–4 mm inside fold lines (safety margin), and leave glue flaps free of ink and lamination so hot-melt or cold-PVA adhesives bond reliably.",
+    "seoTitle": "Dieline Artwork Setup: Bleed, Crease & Glue Flaps | MTT",
+    "summary": "Prepare press-ready dieline artwork setup for folding cartons and rigid boxes: 3 mm bleed, spot layers, glue-flap knockouts and wrap turn-ins. MOQ 1,000 pcs.",
+    "intro": "Proper dieline artwork setup keeps structural cut and crease lines on locked, non-printing spot-colour layers separate from print graphics. Extend backgrounds at least 3 mm past folding-carton cut lines, allow 15 to 18 mm wrap turn-in on rigid boxes, and keep glue flaps free of ink and lamination so adhesive bonds to raw fibers. At MTT Packaging in Changzhou, Jiangsu, China, orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), with physical sample approval before mass production.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-08",
     "faq": [
       [
         "How much bleed does a packaging dieline need?",
-        "Use a minimum of 3 mm (0.125 in) bleed past all outer die-cut edges for folding cartons, and 15–18 mm wrap turn-in allowance on rigid box wrapping sheets so the paper folds cleanly over the greyboard edge."
+        "Extend background colours and artwork at least 3 mm past all outer die-cut edges on folding cartons so trim shifts never leave a white edge. For paper-wrapped rigid boxes, allow a 15 to 18 mm turn-in margin around the greyboard flat so the wrap paper folds cleanly over the board edges."
       ],
       [
         "Why must glue flaps be kept free of ink and lamination?",
-        "Standard aqueous varnish, UV coating, and BOPP lamination block carton glue from penetrating the paperboard fibers, causing side seams or bottom flaps to pop open in transit."
+        "Aqueous varnish, UV coating, and BOPP lamination seal the paperboard surface and block hot-melt or cold PVA glue from penetrating the fibers. Knocking out ink and film with a 3 to 5 mm clear margin inside bonding zones prevents side seams and auto-lock bottoms from popping open in transit."
+      ],
+      [
+        "How should I separate dieline, foil and spot UV layers in Illustrator or PDF?",
+        "Place Dieline_Cut, Dieline_Crease, Foil_Stamp and Spot_UV on dedicated top-level layers using named spot swatches set to overprint, kept strictly separate from the CMYK artwork layer. Verify the separations in Acrobat Output Preview so structural lines never knock out print or appear on the press plates."
+      ],
+      [
+        "When should I request the converter's CAD dieline during sampling?",
+        "Start by estimating preliminary internal and external dimensions with a box size calculator, then request the factory CAD dieline after your board caliper and insert clearances are confirmed on a physical white sample. Laying out final typography on the approved CAD drawing avoids rework when board thickness changes."
       ]
     ],
-    "cta": "Send your product dimensions and target box style to receive a custom dieline template, or share your existing AI/PDF artwork for a preflight check. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.",
+    "cta": "Send your product dimensions and target box style to receive a custom dieline template, or share your existing AI/PDF artwork for a preflight check. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges and other fees.",
     "sections": [
       [
-        "Separate structural layers from print layers",
-        "<p>Always build your Adobe Illustrator or PDF file with distinct, clearly named layers: <code>Dieline_Cut</code> (solid line, spot colour), <code>Dieline_Crease</code> (dashed line, spot colour), <code>Foil_Stamp</code> or <code>Spot_UV</code> (100% K or dedicated spot swatch set to overprint), and <code>Artwork</code>. Never flatten the dieline into the CMYK image layer, or the cut lines will print on the press sheet.</p>"
+        "Separate structural, finish and print layers",
+        "<p>Build every Adobe Illustrator or PDF production file with distinct, clearly named top-level layers: <code>Dieline_Cut</code> (solid stroke, spot colour), <code>Dieline_Crease</code> (dashed stroke, spot colour), <code>Foil_Stamp</code> or <code>Spot_UV</code> (dedicated spot swatch set to overprint), and <code>Artwork</code>. Never flatten structural lines into the CMYK print layer, or the cut and crease marks will print onto the press sheet.</p><p>As outlined in <a href=\"https://helpx.adobe.com/creative-cloud/apps/colors/spot-and-process-colors.html\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe's spot and process colour documentation</a>, spot channels separate cleanly from CMYK process plates during RIP output. Before exporting your press-ready PDF, inspect ink separations and overprint behaviour using <a href=\"https://helpx.adobe.com/acrobat/using/previewing-output-acrobat-pro.html\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe Acrobat Output Preview</a> to confirm that turning off the dieline spot swatch leaves the underlying artwork intact with no white knockout lines.</p>"
       ],
       [
-        "Folding carton glue-flap and safety-margin rules",
-        "<p>On tuck-end folding cartons, knock out all ink, varnish, and film lamination on the side glue flap, leaving a 1.5–2 mm ink-free buffer inside the crease so adhesive wets raw board fibers. Keep barcodes, ingredient panels, and logos at least 3 mm away from crease lines to prevent distortion when the board folds. For rigid box wraps, allow 15–18 mm turn-in margin around the greyboard flat. Review our <a href=\"/insights/custom-box-structure-guide\">artwork preflight checklist</a> before sending files.</p>"
+        "Folding carton vs. rigid box dieline artwork setup",
+        "<p>Folding cartons and paper-wrapped rigid boxes use different structural layouts. A <a href=\"/packaging/folding-cartons\">custom folding carton</a> is die-cut and creased from a single paperboard sheet, whereas a <a href=\"/packaging/custom-rigid-boxes\">custom rigid box</a> wraps a printed face sheet around separate greyboard panels. Use the table below to check each pre-press parameter before laying out artwork.</p><table class=\"comparison-table\"><thead><tr><th>Pre-press parameter</th><th>Folding carton dieline</th><th>Rigid box wrap sheet</th><th>What to verify on sample</th></tr></thead><tbody><tr><td>Outer bleed / turn-in</td><td>Minimum 3 mm bleed past outer cut lines</td><td>15 to 18 mm turn-in margin around greyboard flat</td><td>No white edge after die-cutting or corner wrapping</td></tr><tr><td>Text safety margin</td><td>Keep critical text 3 to 4 mm inside crease lines</td><td>Keep text 3 to 4 mm away from board edges and spine hinges</td><td>No clipped copy or distorted barcodes across folds</td></tr><tr><td>Adhesive bonding zone</td><td>Knock out ink, varnish and film with 3 to 5 mm margin on glue flaps</td><td>Wrap adhesive bonds to greyboard; keep foil away from corner turn-ins</td><td>Pull-test side seam and corner wraps after conditioning</td></tr><tr><td>Board caliper dependency</td><td>Crease width and tuck clearances depend on board caliper</td><td>Lid-to-base gap and wrap flat size depend on greyboard thickness</td><td>Lock final CAD dieline only after white sample sign-off</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging pre-press engineering standards (Changzhou factory); <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen Paper Academy on paperboard creasing and folding</a>; <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/die-cutting-complex-shapes-in-paperboard/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen Paper Academy on die-cutting paperboard</a>.</p>"
       ],
       [
-        "Use the box size calculator before locking your dieline",
-        "<p>If your bottle or jar dimensions are still being finalized, estimate preliminary internal and external dimensions with our <a href=\"/tools/box-size-calculator\">box size calculator</a>, then request the converter's exact CAD dieline adjusted for board caliper before laying out final typography.</p>"
+        "Glue-flap knockouts, crease clearance and foil registration",
+        "<p>On tuck-end and auto-bottom folding cartons, knock out all ink, aqueous varnish, UV coating and BOPP lamination on the glue flap, leaving a 3 to 5 mm ink-free buffer inside the bonding zone so hot-melt or cold PVA adhesive wets raw paperboard fibers directly. <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen's creasing and folding guidance</a> notes that fiber direction and crease geometry control how cleanly a carton folds without cracking; keep logos, ingredient tables and barcodes at least 3 to 4 mm clear of every crease.</p><p>Special finishes add registration tolerances. <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/hot-foil-stamping-on-paperboard/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen's hot foil stamping reference</a> highlights how heat, pressure and dwell time interact with board coatings. Do not run hot foil across a folding-carton crease or rigid-box hinge without testing crack resistance on a physical pre-production sample. Compare finish tolerances in our <a href=\"/insights/hot-foil-stamping-vs-cold-foil-packaging-guide\">hot foil vs. cold foil guide</a> and review broader structural checks in our <a href=\"/insights/custom-box-structure-guide\">custom box structure guide</a>.</p>"
+      ],
+      [
+        "Pre-press dieline checklist before releasing production files",
+        "<p>Before locking final artwork, sanity-check preliminary internal and external dimensions with our <a href=\"/tools/box-size-calculator\">box size calculator</a> and estimate master carton volume with our <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>, then request the factory CAD dieline adjusted for confirmed board caliper.</p><ul><li>Confirm <code>Dieline_Cut</code> and <code>Dieline_Crease</code> are named spot colours set to overprint on locked top layers.</li><li>Verify minimum 3 mm bleed on folding cartons or 15 to 18 mm wrap turn-in on rigid boxes.</li><li>Check that all glue flaps have ink, varnish and lamination knocked out inside the bonding zone.</li><li>Outline all fonts (or embed compliant subsets) and supply linked raster images in CMYK at press resolution.</li><li>Verify foil, emboss and spot UV vectors on separate spot layers and approve a physical pre-production sample from our Changzhou factory before bulk conversion.</li></ul>"
       ]
     ]
   },
