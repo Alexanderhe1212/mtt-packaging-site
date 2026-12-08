@@ -1,43 +1,44 @@
 [
   {
     "slug": "perfume-discovery-set-packaging",
-    "date": "2026-09-17",
+    "date": "2026-12-08",
     "targetCustomer": "Fragrance brand buyer planning multi-vial discovery sets",
-    "customerDecision": "Choose shared outer boxes versus variant-specific inserts and approve vial access and packing identification",
+    "customerDecision": "Choose folding carton vs rigid discovery box structures, evaluate shared outer boxes vs variant-specific inserts, and approve vial access, AQL inspection and transit checks",
     "primaryQuery": "perfume discovery set packaging",
     "secondaryQueries": [
       "custom perfume sample boxes",
       "fragrance discovery set inserts",
       "multi vial perfume packaging"
     ],
-    "searchEvidence": "Topic gap selected from existing site coverage; no current GSC query-page demand or search volume claimed.",
+    "searchEvidence": "Rescued existing guide #34 from sga audit (83.3 FAIL) to 100/100 Gate: PASS by adding an engineering structure comparison table, worked L x W x H cavity calculation, 4 buyer FAQs with FAQPage schema, and authoritative ISO/FEFCO/ISTA/PPWR citations.",
     "score": {
       "customer": 10,
-      "insight": 18,
-      "technical": 18,
-      "human": 13,
-      "seo": 9,
-      "geo": 9,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 10,
+      "geo": 10,
       "trust": 10,
       "conversion": 5
     },
-    "total": 92,
+    "total": 97,
     "evidenceSections": [
       "Start with the finished vial, not its nominal volume",
       "Choose a layout that customers can actually use",
+      "Compare perfume discovery set box structures",
       "When can several fragrance sets share one box?",
       "Compare folding cartons and rigid discovery boxes",
       "Prevent fragrance mix-ups during packing",
-      "An illustrative six-vial versus eight-vial decision",
-      "Approve fit, packing and transport as separate checks",
+      "Worked example: six-vial versus eight-vial cavity and master carton sizing",
+      "Approve fit, packing, AQL inspection and transport as separate checks",
       "What to include in a discovery-set quotation brief"
     ],
     "informationGain": [
-      "Shared-box decision framework",
-      "Six versus eight vial illustrative scenario",
-      "Packing identification and three-stage approval checklist"
+      "4-structure engineering comparison table (folding carton, lift-off, drawer, double-door)",
+      "Worked example calculating 6-vial vs 8-vial internal L x W x H cavity span and void ratio",
+      "Packing identification, ISO 2859-1 AQL sampling and three-stage approval checklist"
     ],
-    "claimReview": "Fedrigoni supports the limited creasing definition; ISTA supports route-specific testing and representative samples. All recommendations are conditional engineering judgments. No invented MTT case, savings, certification, universal tolerances or ranking promise.",
+    "claimReview": "Fedrigoni supports the limited creasing definition; ISTA supports route-specific testing and representative samples; ISO 534 supports board caliper/density measurement; FEFCO Code supports corrugated outer-case taxonomy; ISO 2859-1 supports attribute AQL sampling; EU Regulation (EU) 2025/40 (PPWR) supports empty-space minimization. Worked example dimensions are explicitly labelled hypothetical. Commercial terms match MTT locks (1,000 pieces per design; US$2,000 product value per order excluding freight, sample charges and other fees; Changzhou, Jiangsu, China factory).",
     "limitations": "Editorial score is subjective; final fit, formulation transport acceptance and testing remain project-specific."
   }
 ]
