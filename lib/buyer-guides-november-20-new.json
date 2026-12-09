@@ -6,14 +6,35 @@
     "image": "/products/mtt-r1308-0.webp",
     "imageAlt": "Illustrative customizable packaging concept",
     "title": "Three Roller Bottles in a Drawer Box: Support and Removal",
-    "seoTitle": "Three Roller Bottles in a Drawer Box: Support and",
-    "summary": "Plan bottle cradle support, roller-cap clearance, and finger-notch removal access for a three-roller perfume drawer box before approving insert tooling.",
-    "intro": "A three-bottle drawer needs controlled bottle support and space for fingers to remove each vial. Measure the assembled bottles and cap diameters, map contact points, then review the loaded insert and sleeve with physical samples. The example layout is an illustration and its final construction depends on the actual products.",
+    "seoTitle": "Three Roller Bottles in a Drawer Box: Support & Removal",
+    "summary": "Engineer bottle cradle support, roller-cap clearance and finger-notch removal for three roller bottles in a drawer box before approving insert tooling.",
+    "intro": "Packing three roller bottles in a drawer box requires balancing firm lower-body glass support with unobstructed finger-notch removal so users never pull off the cap when lifting a vial. Measure assembled bottle lengths, maximum cap diameters and filled weights across every SKU variant, then validate sleeve slide friction and centre-vial removal on a loaded physical sample before freezing insert tooling.",
     "datePublished": "2026-11-20",
-    "dateModified": "2026-11-20",
-    "faq": [],
-    "cta": "Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.",
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "Why should you measure the capped roller bottle rather than the glass drawing alone?",
+        "Glass drawings often exclude crimped roller housings, over-caps, wrap-around labels and metallic foil collars. The installed cap diameter or total capped length frequently becomes the controlling dimension at the drawer sleeve entrance."
+      ],
+      [
+        "How do you prevent the roller cap from detaching when removing the centre bottle?",
+        "Position side finger notches below the bottle shoulder so the user grips the glass body directly rather than pulling upward on a friction-fit cap, and confirm the insert cavity retains the tray down without lifting with the vial."
+      ],
+      [
+        "Does a smooth physical fit review qualify a roller-bottle drawer box for parcel shipping?",
+        "No. A benchtop fit check verifies removal ergonomics and cosmetic clearance only. Parcel transit readiness must be validated as a complete packed system under defined distribution protocols such as ISTA procedures."
+      ],
+      [
+        "What is the minimum order for a custom three-roller perfume drawer box at MTT Packaging?",
+        "MTT Packaging in Changzhou, Jiangsu, China manufactures custom perfume drawer boxes and fitted inserts from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sample approval before mass production."
+      ]
+    ],
+    "cta": "Share assembled bottle dimensions, filled weights, artwork, quantity per design and destination with MTT Packaging. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sampling before mass production.",
     "sections": [
+      [
+        "Insert support and removal tolerance matrix",
+        "<p>Map every contact zone on the filled roller bottles before cutting production dies. Verify rigid greyboard and folding-board caliper under <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>, define production lot sampling for cavity cut accuracy and sleeve friction under <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>, and align master carton and transit validation with <a href=\"https://www.ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a> and the <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO corrugated code</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Engineering fit matrix for three roller bottles in a custom drawer box</caption><thead><tr><th scope=\"col\">Fit zone</th><th scope=\"col\">Critical measurement</th><th scope=\"col\">Common failure mode</th><th scope=\"col\">Physical sample sign-off check</th></tr></thead><tbody><tr><th scope=\"row\">Bottle body cradle</th><td>Maximum glass diameter plus label overlap.</td><td>Glass-to-glass rattle or scuffed foil labels during slide.</td><td>Load heaviest filled vials and shake gently with zero knock.</td></tr><tr><th scope=\"row\">Roller cap &amp; neck zone</th><td>Installed cap outer diameter and total capped height.</td><td>Cap roof rubs inner sleeve ceiling when drawer opens.</td><td>Cycle loaded tray through sleeve and inspect cap for witness marks.</td></tr><tr><th scope=\"row\">Finger-notch removal path</th><td>Centre-vial clearance between neighbouring bottles.</td><td>User grips cap instead of body, pulling off friction cap.</td><td>Have a first-time tester remove and re-seat the centre vial.</td></tr><tr><th scope=\"row\">Tray-to-sleeve slide fit</th><td>Outer tray width/height vs. wrapped sleeve internal opening.</td><td>Tray binds at entrance or slides out unintentionally.</td><td>Test smooth pull resistance with ribbon or thumb notch loaded.</td></tr></tbody></table></div>"
+      ],
       [
         "Measure the complete bottle",
         "<p>A bottle drawing can omit the installed cap, label overlap or decoration. Record the longest finished bottle, widest cap or shoulder, base shape and filled weight for every variant. Mark the surface that cannot rub. Ask the bottle supplier for dimensional ranges where available, then give the insert supplier a set of representative samples.</p>"
@@ -40,7 +61,7 @@
       ],
       [
         "Discuss the packaging brief",
-        "<p>See the <a href=\"/products/three-roller-perfume-drawer-card-box\">illustrative packaging concept</a> and send the actual components for a project-specific review. Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.</p>"
+        "<p>See the <a href=\"/products/three-roller-perfume-drawer-card-box\">three-roller perfume drawer card box concept</a> and explore rigid drawer formats on our <a href=\"/industries/perfume-fragrance-packaging\">perfume and fragrance packaging</a> page. Check internal tray dimensions with our <a href=\"/tools/box-size-calculator\">box size calculator</a> and estimate export carton volume with the <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>. MTT Packaging reviews sampling briefs from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.</p>"
       ]
     ]
   },
@@ -50,15 +71,36 @@
     "angle": "Discovery set pack-out",
     "image": "/products/mtt-r1308-0.webp",
     "imageAlt": "Illustrative customizable packaging concept",
-    "title": "Three-Vial Drawer Set: Keep the Scent Card in the Right Order",
-    "seoTitle": "Three-Vial Drawer Set: Keep the Scent Card in the",
-    "summary": "Keep three fragrance sample vials and their matching scent card in the intended reading order during custom drawer-box assembly and fulfilment pack-out.",
-    "intro": "When three similar bottles share a drawer, design the card and packing sequence so the intended scent order remains clear. Mark each vial position, define the reading direction and confirm the card is retained without touching decorated surfaces. Check the complete pack with the actual labels and card stack.",
+    "title": "Three-Vial Drawer Set: Scent Card Order and Pack-Out",
+    "seoTitle": "Three-Vial Drawer Set: Scent Card Order & Pack-Out",
+    "summary": "Keep a three-vial drawer set and its scent card in exact reading order during custom drawer-box assembly, labelling and fulfilment pack-out.",
+    "intro": "Keeping a three-vial drawer set aligned with its scent card requires locking the tray reading direction, vial slot markers and card retention pocket before mass pack-out begins. When three identical-size fragrance vials sit side by side, clear position indexing and a controlled card stack height stop fulfilment staff from reversing scents or snagging the drawer sleeve. Validate the full sequence with labelled bottles on a physical sample.",
     "datePublished": "2026-11-20",
-    "dateModified": "2026-11-20",
-    "faq": [],
-    "cta": "Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.",
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "How do you prevent fulfilment packers from reversing vials in a three-vial drawer set?",
+        "Define left-to-right reading order from the drawer pull end, print or emboss subtle slot numbers on the tray or pocket lip, and include a one-page photo pack-out sheet showing both open and closed orientations."
+      ],
+      [
+        "Where should the scent card sit so it does not catch on the drawer sleeve?",
+        "Place the scent card either inside a recessed lid pocket or beneath a dedicated retaining flap below the tray wall height, sized to the measured thickness of the complete printed card or folded leaflet stack."
+      ],
+      [
+        "What barcode rules apply if the scent card or drawer sleeve carries a retail GTIN?",
+        "Confirm the intended scanning environment with the brand and verify symbol placement, contrast and quiet zones against GS1 General Specifications before approving final print plates."
+      ],
+      [
+        "What is the minimum order for a custom three-vial discovery drawer set at MTT Packaging?",
+        "MTT Packaging in Changzhou, Jiangsu, China manufactures custom fragrance discovery drawer sets from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sample approval before mass production."
+      ]
+    ],
+    "cta": "Share vial dimensions, card thickness, artwork versions, quantity per design and destination with MTT Packaging. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sampling before mass production.",
     "sections": [
+      [
+        "Pack-out sequence and card retention control matrix",
+        "<p>Standardise pack-out checkpoints before releasing print plates and insert dies. Verify scent-card and paperboard insert caliper under <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>, set AQL inspection for kit sequence accuracy and print registration under <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>, confirm retail barcode quiet zones per <a href=\"https://ref.gs1.org/standards/genspecs/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 General Specifications</a>, and review mono-material paperboard recyclability for EU discovery kits under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng\" target=\"_blank\" rel=\"noopener noreferrer\">EU PPWR Regulation (EU) 2025/40</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Pack-out control matrix for a three-vial drawer set and scent card</caption><thead><tr><th scope=\"col\">Control point</th><th scope=\"col\">Fulfilment risk</th><th scope=\"col\">Structural or print control</th><th scope=\"col\">Sample rehearsal check</th></tr></thead><tbody><tr><th scope=\"row\">Vial slot sequence</th><td>Identical bottles loaded out of order vs. scent card copy.</td><td>Indexed tray positions matching left-to-right card reading order.</td><td>Have a non-designer pack 5 sets using only the photo SOP.</td></tr><tr><th scope=\"row\">Scent card retention</th><td>Loose card slides forward and jams the drawer opening.</td><td>Recessed card pocket or die-cut corner tabs sized to full stack height.</td><td>Open and close the loaded drawer repeatedly; check for edge scuffs.</td></tr><tr><th scope=\"row\">Label orientation</th><td>Round vials spin in transit, hiding fragrance names.</td><td>Snug cradle friction or flat-back label alignment cue in SOP.</td><td>Tilt and tap closed box gently to confirm labels remain readable.</td></tr><tr><th scope=\"row\">Revision &amp; market version</th><td>Old card edition paired with updated multilingual vial labels.</td><td>Matching revision code on card back, tray underside and control sheet.</td><td>Cross-check approved artwork version codes before mass pack-out.</td></tr></tbody></table></div>"
+      ],
       [
         "Start with the sequence",
         "<p>Write the intended scent sequence in a packing brief and show which side of the tray is the front. If each bottle has a different name or colour, compare the filled and labelled products in the proposed position. Leave room for the longest name and any barcode or required label. The illustrated sample artwork is a customizable concept.</p>"
@@ -85,7 +127,7 @@
       ],
       [
         "Discuss the packaging brief",
-        "<p>See the <a href=\"/products/three-roller-perfume-drawer-card-box\">illustrative packaging concept</a> and send the actual components for a project-specific review. Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.</p>"
+        "<p>See the <a href=\"/products/three-roller-perfume-drawer-card-box\">three-roller perfume drawer card box concept</a> and compare discovery kit structures on our <a href=\"/industries/perfume-fragrance-packaging\">perfume and fragrance packaging</a> page. Calculate drawer shell dimensions with our <a href=\"/tools/box-size-calculator\">box size calculator</a> and plan master carton shipping volume with the <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>. MTT Packaging reviews sampling briefs from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.</p>"
       ]
     ]
   },

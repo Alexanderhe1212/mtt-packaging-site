@@ -311,9 +311,13 @@
   {
     "title": "Fabric Swatch Book Binding for Midseason Replenishment",
     "seoTitle": "Fabric Swatch Book Binding for Midseason Replenishment",
-    "summary": "Strategic procurement guidance for contract textile brands sourcing refillable fabric swatch books and modular replacement leaf bindings.",
-    "intro": "Choose a binding after deciding who will update the book and where the replacement leaf sits. A post-bound spine can work for a stable range. If a showroom must change a fabric buried halfway through a thick volume, a ring mechanism or removable group of swatches deserves a hands-on comparison.",
+    "summary": "Compare screw-post, multi-ring and removable waterfall fabric swatch book bindings for midseason replenishment, spine caliper control and showroom updates.",
+    "intro": "Selecting the right fabric swatch book binding for midseason replenishment starts with deciding who swaps the leaf and where discontinued colourways sit inside the stack. A Chicago screw-post spine suits low-churn contract collections, whereas a multi-ring binder or removable waterfall folio lets showrooms replace a middle leaf without unthreading the entire volume. Verify cover board caliper, fabric pile compression and hardware clearance on a loaded physical sample before production.",
     "sections": [
+      [
+        "Binding comparison for midseason fabric replenishment",
+        "<p>Compare binding structures against actual showroom update workflows before locking cover board and hardware tooling. Verify cover board and mounting card caliper under <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>, set lot inspection criteria for punched leaf registration under <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a>, and review separable mono-material outer shipper considerations for European distribution under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng\" target=\"_blank\" rel=\"noopener noreferrer\">EU PPWR Regulation (EU) 2025/40</a>.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Engineering comparison of fabric swatch book bindings for midseason replenishment</caption><thead><tr><th scope=\"col\">Binding structure</th><th scope=\"col\">Middle-leaf swap workflow</th><th scope=\"col\">Spine &amp; fabric pile tolerance</th><th scope=\"col\">Sample sign-off check</th></tr></thead><tbody><tr><th scope=\"row\">Chicago screw-post spine</th><td>Loosen posts, lift upper stack intact, swap leaf, re-tighten posts.</td><td>Fixed by post barrel length; requires spacer washers if pile height drops.</td><td>Time a full middle-leaf swap and check screw heads for cover impression.</td></tr><tr><th scope=\"row\">Multi-ring binder mechanism</th><td>Open rings at the target divider and replace single punched leaves directly.</td><td>Accommodates uneven fabric hems if ring diameter leaves swing clearance.</td><td>Turn the thickest leaf flat and verify rings close without pinching cloth.</td></tr><tr><th scope=\"row\">Removable waterfall folio</th><td>Detach one colour-family card group and clip in the revised card set.</td><td>Distributes fabric bulk across stepped tiers to limit corner wedging.</td><td>Confirm removing a group does not pull active colourways out of sequence.</td></tr><tr><th scope=\"row\">Slipcase + modular binder set</th><td>Slide updated binder or refill pack into a rigid presentation slipcase.</td><td>Requires slipcase internal depth sized to the maximum expanded stack.</td><td>Check smooth one-handed slide clearance after adding maximum refill leaves.</td></tr></tbody></table></div>"
+      ],
       [
         "Start with the missing colourway",
         "<p>Imagine a designer pulling a midnight-blue upholstery fabric from a library binder. The name still exists, but the replacement cloth has a different backing. A note on the cover may never reach the designer. Give each swatch or removable leaf a durable reference, record the effective revision, and include an explicit remove-and-replace instruction with the new sample.</p>"
@@ -332,7 +336,7 @@
       ],
       [
         "What to send for a comparable bid",
-        "<p>Provide representative thick and thin fabrics, the mounted stack height, swatch dimensions, hole pattern if fixed, shelf depth and the maximum expected page count. Ask who cuts and mounts cloth, prints the reverse labels and collates updates. Approve the edge finish on each fabric family; inspection of one tightly woven sample tells little about an open weave.</p><p>For format examples, see <a href=\"https://www.samplebook.com/\">Harris Sample Book’s textile sampling formats</a>. For the prototype review, see our <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling guide</a>.</p> <p>Compare structural board and <a href=\"/packaging/custom-rigid-boxes\">rigid presentation box</a> options for showroom swatch binders.</p>"
+        "<p>Provide representative thick and thin fabrics, the mounted stack height, swatch dimensions, hole pattern if fixed, shelf depth and the maximum expected page count. Ask who cuts and mounts cloth, prints the reverse labels and collates updates. Approve the edge finish on each fabric family; inspection of one tightly woven sample tells little about an open weave.</p><p>For format examples, see <a href=\"https://www.samplebook.com/\">Harris Sample Book’s textile sampling formats</a>. For the prototype review, see our <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling guide</a>.</p> <p>Compare structural board and <a href=\"/packaging/custom-rigid-boxes\">rigid presentation box</a> options for showroom swatch binders.</p><p>Size the outer slipcase or presentation mailer with our <a href=\"/tools/box-size-calculator\">box size calculator</a>, and estimate master carton volume for multi-showroom replenishment shipments with the <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>.</p>"
       ]
     ],
     "slug": "fabric-swatch-book-binding-replenishment",
@@ -341,9 +345,26 @@
     "image": "/design/customization/texture.webp",
     "imageAlt": "Texture detail illustrating a material review",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-11-27",
-    "faq": [],
-    "cta": "Send the material samples, quantity per design, expected update schedule and destination for a packaging review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees."
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "Which binding works best when a textile showroom must replace a middle leaf midseason?",
+        "A multi-ring mechanism or clip-in waterfall folio allows direct access to an interior leaf without removing undisturbed swatches, whereas a screw-post spine requires loosening the posts and lifting out every leaf above the change."
+      ],
+      [
+        "Why does a flat card dummy fail to predict final fabric swatch book spine width?",
+        "Flat paperboard mock-ups omit fabric pile, selvedge hems, backing laminations and folded edges. Always measure the compressed stack height using actual thick and thin fabrics mounted in alternating positions so the closed book does not wedge."
+      ],
+      [
+        "How should replenishment swatch packets be specified for multi-library distribution?",
+        "Define the exact revision code on every leaf, supply collated packets sorted by showroom library, include a remove-and-replace sheet with target page order, and confirm outer shipper dimensions before dispatch."
+      ],
+      [
+        "What is the minimum order for custom fabric swatch books at MTT Packaging?",
+        "MTT Packaging in Changzhou, Jiangsu, China produces custom rigid swatch binders and presentation slipcases from 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sample approval before mass production."
+      ]
+    ],
+    "cta": "Send representative thick and thin fabrics, target page count, quantity per design and destination for a structural review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees, with physical sampling before mass production."
   },
   {
     "title": "Removable Tile Sample Cases: Protect the Edge and Show the Finish",
