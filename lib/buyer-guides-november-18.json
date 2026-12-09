@@ -229,31 +229,56 @@
     "number": "109",
     "angle": "Shaped Packaging",
     "image": "/products/mtt-r1304-0.webp",
-    "imageAlt": "AI generated illustrative shaped packaging concept",
-    "title": "How to Specify a Radial Insert for a Hinged Hexagonal Gift Box",
+    "imageAlt": "Illustrative hinged hexagonal rigid gift box with radial insert layout; final cavities and fit are confirmed by physical sample",
+    "title": "Hinged Hexagonal Box Radial Insert Fit: Brief & Sample Guide",
     "seoTitle": "Hinged Hexagonal Box Radial Insert Fit | MTT",
-    "summary": "Check the largest wrapped item against the narrow end of each radial compartment. On a loaded sample, check finger access and clearance under the hinged lid.",
-    "intro": "You have selected a six-sided presentation box and want customers to see a ring of individually presented pieces when they lift the cover. The next decision is the insert, not the exterior print: the layout must accommodate the largest actual wrapped item, leave a way to remove it and remain clear of the lid when the box closes. Treat the reference drawing as a starting shape; approve the final number and position of recesses against a physical sample.",
+    "summary": "Specify hinged hexagonal box radial insert fit around the largest wrapped item, inner-apex clearance, finger grip and hinged lid swing on a loaded white dummy.",
+    "intro": "Getting hinged hexagonal box radial insert fit right starts with the largest wrapped item, not the exterior artwork. Because radial compartments narrow toward the centre, the insert must clear the inner apex, keep adjacent dividers intact, leave finger access for removal and stay clear of the hinged lid when closing. Confirm the final cavity map on a loaded physical white dummy before cutting production dies. MTT Packaging in Changzhou, Jiangsu, China produces custom hexagonal rigid boxes from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
     "datePublished": "2026-11-18",
-    "dateModified": "2026-11-18",
-    "faq": [],
-    "cta": "Share your product dimensions, desired structure and quantity. MTT reviews custom packaging briefs from 1,000 pieces per design.",
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "Why do radial inserts bind more easily than rectangular grid inserts?",
+        "Radial compartments converge toward the centre of a hexagonal box, leaving a tight inner apex even when the outer rim looks wide. Checking the largest wrapped item against the narrowest section on a loaded white dummy prevents crushed wrappers and torn bridges."
+      ],
+      [
+        "What structural checks apply specifically to hexagonal rigid boxes?",
+        "On hexagonal boxes, inspect matching lid and base polygons, all six corner joints, wrap paper turn-ins and every corner for interference during opening and closing, plus spine hinge clearance on hinged designs."
+      ],
+      [
+        "Can a decorative radial insert touch unwrapped food directly?",
+        "No. Do not assume a decorative gift box or paperboard insert is suitable for direct food contact. State whether items are individually sealed and confirm market-specific food-contact documentation before sampling."
+      ],
+      [
+        "What is MTT Packaging's minimum order quantity for custom hexagonal rigid boxes?",
+        "MTT Packaging in Changzhou, Jiangsu, China starts custom production at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), with a physical white dummy approved before bulk runs."
+      ]
+    ],
+    "cta": "Share your wrapped product dimensions, item count, position map, artwork and quantity. MTT reviews custom briefs from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
     "sections": [
       [
+        "Decision table: radial insert and hexagonal box checkpoints",
+        "<p>Use this checkpoint table when preparing your specification brief and evaluating the physical white dummy before tooling:</p><div class=\"knowledge-table-wrap\"><table class=\"knowledge-table\"><caption>Hinged hexagonal box radial insert fit checkpoints</caption><thead><tr><th scope=\"col\">Interface</th><th scope=\"col\">Engineering risk</th><th scope=\"col\">What to specify in brief</th><th scope=\"col\">Loaded white-dummy check</th></tr></thead><tbody><tr><th scope=\"row\">Inner radial apex</th><td>Narrow tip pinches wrapper seams or distorts divider wall</td><td>Maximum wrapped L × W × H of every SKU in the assortment</td><td>Seat the largest wrapped piece in every cavity without forcing</td></tr><tr><th scope=\"row\">Bridge walls &amp; grip</th><td>Thin bridges tear during die-cutting or items cannot be lifted out</td><td>Finger-notch preference and removal sequence</td><td>Lift each item out cleanly without disturbing adjacent pieces</td></tr><tr><th scope=\"row\">Insert-to-base seat</th><td>Tray shifts toward spine and jams the hinged cover</td><td>Insert material family and whether a base riser or lift tab is needed</td><td>Open and close the hinged lid repeatedly with full load installed</td></tr><tr><th scope=\"row\">Six corners &amp; wrap</th><td>Polygon mismatch or thick wrap turn-ins cause corner interference</td><td>Target board family, wrap paper and closure hardware</td><td>Inspect all six corners, wrap seams and lid alignment under light</td></tr></tbody></table></div><p>For a broader look at tray materials and retention strategies, see our <a href=\"/packaging/custom-inserts\">custom inserts overview</a> and <a href=\"/insights/custom-box-structure-guide\">custom box structures guide</a>.</p>"
+      ],
+      [
         "Start with the object, including its wrapping",
-        "<p>Measure the maximum length, width and thickness of each packed item. Include the seam or twist of an individual wrapper, any label, and the way the item will enter its recess. For an assortment, compare every shape in the range rather than assuming that pieces with equal net weight have equal envelopes. Provide the supplier with a position map and an extra set of actual packed pieces for fitting.</p> <p>Radial compartments converge toward the center. That creates a narrow tip even when the outside edge looks generous. Ask for a section and plan showing the usable area of each recess, the bridge between adjacent recesses and the room required for fingers to grip the item. A recess that fits an item when pushed straight down may make it hard to lift out again.</p>"
+        "<p>Measure the maximum length, width and thickness of each packed item. Include wrapper seams, twists, labels and the angle at which the item enters its recess. In an assortment, measure every shape rather than assuming items with similar net weight share the same envelope. Send the factory a numbered position map and a spare set of actual wrapped items for fitting.</p><p>Radial compartments narrow toward the centre, creating a tight inner tip even when the outer edge looks generous. Request a plan and cross-section showing each cavity opening, the bridge width between adjacent recesses and finger room for lifting. Board thickness and caliper must be verified alongside grammage (<a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a> defines thickness measurement separately from sheet weight), because thicker board reduces usable cavity width.</p>"
       ],
       [
         "Separate product retention from insert retention",
-        "<p>The insert has to locate the items, while the box has to locate the insert. These are separate questions. Confirm whether the insert rests on the base, has a supporting layer beneath it or needs a finger notch to be removed. Ensure the insert does not ride into the hinge when the lid closes. Paperboard, wrapped board or other proposed supports should be reviewed with the actual item and finish; the reference image does not establish a material or thickness.</p> <p>For a food gift, identify whether the pieces are individually wrapped and whether any packaging surface contacts food. Ask the appropriate supplier to document the material for the intended contact and destination; do not assume a decorative gift box or an unverified material is suitable for direct contact.</p>"
+        "<p>The insert locates the items, while the rigid shell locates the insert. Treat those as separate engineering checks. Confirm whether the insert sits directly on the box floor, needs a lower riser or requires a finger notch for removal, and verify that the insert never creeps into the rear hinge when the lid closes. Paperboard, wrapped board or foam inserts should be reviewed with the actual contents; an illustrative render never establishes board grade or caliper.</p><p>For confectionery, tea or bakery sets, state clearly whether each piece has its own sealed primary wrapper. For European destinations, review the <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">EU food contact materials legislation framework</a> with the responsible food operator; a decorative gift box image never establishes direct food-contact suitability.</p>"
       ],
       [
-        "Test the opening sequence",
-        "<p>Place the full assortment in a representative sample, close the lid and reopen it in the way a customer would. Record whether the lid clears the product, the cover aligns with the base, and each item can be lifted out without disturbing its neighbours. If the closing system includes magnets, tabs or ribbons, verify their location on the sample rather than assuming they are present in the reference. Check the complete shipping pack for the intended distribution route; <a href=\"https://ista.org/test_procedures.php\">ISTA describes different packaged-product procedure families</a>.</p> <p><strong>Brief for MTT:</strong> provide the largest wrapped item, item count and position map, target dimensions, color and logo artwork, quantity per design and shipping destination. Custom briefs start at 1,000 boxes per design; construction and fit are confirmed through sampling.</p>"
+        "Test the opening sequence and pre-tooling checklist",
+        "<p>Load the full assortment into the physical white dummy, close the hinged lid and reopen it as a buyer would. Confirm every item below before approving cutting dies:</p><ul><li>☐ Every wrapped item seats fully without crushing seams or bowing radial bridges.</li><li>☐ Each item lifts out easily with bare fingers without tipping neighbouring pieces.</li><li>☐ All six hexagonal corners align cleanly with no wrap snagging along the rim.</li><li>☐ The hinged lid clears the tallest wrapped item and closes without pressing on contents.</li><li>☐ Closure hardware (magnets, ribbons or tabs) is verified on the physical sample, not assumed from a render.</li></ul><p>When the finished gift box ships in export cartons or parcels, evaluate the complete packed shipping unit rather than the empty box; <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a> outline separate procedure families for parcel, LTL and palletised routes. Follow our <a href=\"/insights/custom-packaging-sampling-process\">packaging sample approval checklist</a> to record revisions before production.</p>"
       ],
       [
-        "Explore the structure",
-        "<p>Review the <a href=\"/products/hinged-hexagonal-radial-insert-gift-box\">packaging concept</a> and send the actual contents and specification for a sample review. Images illustrate concepts, not completed projects.</p>"
+        "Explore related structures and brief MTT",
+        "<p>Compare the <a href=\"/products/hinged-hexagonal-radial-insert-gift-box\">hinged hexagonal radial-insert gift box</a> with a <a href=\"/products/festival-sweets-collection-hexagonal\">hexagonal lift-off sweets box</a> if you want a separate lid instead of a rear hinge. Send MTT Packaging in Changzhou, Jiangsu, China your largest wrapped item dimensions, item count, position map, artwork, quantity per design and destination. Custom orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), with physical white-dummy fit verified first.</p>"
+      ],
+      [
+        "Sources",
+        "<ol><li id=\"source-1\">International Safe Transit Association, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA Test Procedures</a>. Overview of packaged-product distribution test families.</li><li id=\"source-2\">International Organization for Standardization, <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534: Paper and board, determination of thickness, density and specific volume</a>.</li><li id=\"source-3\">European Commission (DG SANTE), <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Food Contact Materials Legislation</a>. Regulatory framework for packaging in contact with food.</li></ol>"
       ]
     ]
   },

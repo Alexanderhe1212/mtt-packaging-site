@@ -190,43 +190,60 @@
     "number": "125",
     "angle": "Accessory packing",
     "image": "/products/mtt-r1309-0.webp",
-    "imageAlt": "Illustrative customizable packaging concept",
+    "imageAlt": "Illustrative customizable skincare gift box concept with two jars and a cosmetic spatula recess",
     "title": "Cosmetic Spatula in a Gift Box: Pocket Fit and Packing Brief",
-    "seoTitle": "Cosmetic Spatula in a Gift Box: Pocket Fit and",
-    "summary": "Specify cosmetic spatula pocket fit, protective sleeve packaging, and pack-out responsibilities for a skincare gift box before white-sample approval.",
-    "intro": "A spatula recess needs to retain the actual accessory and let the customer remove it without disturbing the jars. Provide the wrapped accessory, its contact requirements and loading orientation. Check the finished set in a sample and agree which supplier owns hygiene and product-contact decisions.",
+    "seoTitle": "Cosmetic Spatula in a Gift Box: Pocket Fit | MTT",
+    "summary": "Specify a cosmetic spatula in a gift box before tooling: wrapped envelope size, finger relief, jar rim clearance, hygiene scope and white-dummy checks.",
+    "intro": "Specifying a cosmetic spatula in a gift box requires designing the recess around the actual supplied accessory, including any protective pouch or sleeve, so it stays retained in transit and lifts out without disturbing nearby jars. Confirm pocket depth, finger grip, lid clearance and pack-out sequence on a loaded physical white dummy before cutting production dies. Agree in writing who owns hygiene and product-contact compliance. MTT Packaging in Changzhou, Jiangsu, China supports custom skincare gift boxes from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
     "datePublished": "2026-11-20",
-    "dateModified": "2026-11-20",
-    "faq": [],
-    "cta": "Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.",
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "Should I size the gift box pocket for the bare cosmetic spatula or its protective sleeve?",
+        "Always size the insert recess for the complete supplied envelope, including any heat-sealed polybag, paper sleeve or backing card. Switching from an unwrapped spatula to a sleeved spatula after sampling can cause the pouch edge to catch or bind."
+      ],
+      [
+        "How do I stop a flat cosmetic spatula from sliding into adjacent cream jars?",
+        "Use a dedicated walled recess or die-cut pocket positioned clear of jar rims, with pocket depth matched to the spatula thickness so the closed lid cannot press on the accessory or push it sideways."
+      ],
+      [
+        "Who is responsible for cosmetic spatula hygiene and product-contact compliance?",
+        "The brand or responsible cosmetic product supplier defines hygiene, cleanliness and material-contact requirements. Packaging geometry and insert fit alone do not establish cosmetic safety or regulatory compliance."
+      ],
+      [
+        "What are MTT Packaging's minimum order terms for custom skincare gift boxes?",
+        "MTT Packaging manufactures custom rigid gift boxes and fitted inserts in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), with a physical white dummy verified first."
+      ]
+    ],
+    "cta": "Share jar and spatula dimensions, filled weights, artwork, quantity per design and destination with MTT. Custom projects start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
     "sections": [
       [
-        "Define the supplied accessory",
-        "<p>Ask whether the spatula is supplied loose, in a sleeve or in another protective pack. Measure its full length, widest point, thickness and wrapper. Identify which surfaces may touch the packaging. Packaging geometry alone does not establish cleanliness, product compatibility or regulatory compliance.</p>"
+        "Decision table: spatula pocket engineering checkpoints",
+        "<p>Resolve these four accessory-packing decisions before requesting your white dummy sample:</p><div class=\"knowledge-table-wrap\"><table class=\"knowledge-table\"><caption>Cosmetic spatula pocket fit and packing checkpoints</caption><thead><tr><th scope=\"col\">Decision point</th><th scope=\"col\">What fails if omitted</th><th scope=\"col\">What to specify in brief</th><th scope=\"col\">Loaded white-dummy check</th></tr></thead><tbody><tr><th scope=\"row\">Supplied accessory state</th><td>Pocket fits bare spatula but tears or jams on a sleeved pouch</td><td>Full wrapped L × W × thickness plus seam or flap overhang</td><td>Insert the exact production-wrapped spatula ten times</td></tr><tr><th scope=\"row\">Retention &amp; finger grip</th><td>Flat spatula sits flush and customers cannot lift it out</td><td>Finger-notch location, ribbon lift or angled pocket profile</td><td>Remove spatula with bare fingers while jars remain seated</td></tr><tr><th scope=\"row\">Lid &amp; jar clearance</th><td>Spatula shifts onto jar cap or scuffs printed inner lid</td><td>Jar max outer diameter with cap fitted and closed-lid clearance</td><td>Close, shake gently and reopen with both filled jars loaded</td></tr><tr><th scope=\"row\">Pack-out &amp; hygiene scope</th><td>Unclear who supplies, wraps or inspects the spatula on line</td><td>Supplier ownership, packing sequence and revision labels</td><td>Rehearse full kit loading and verify visual presence check</td></tr></tbody></table></div><p>Explore insert material options in our <a href=\"/packaging/custom-inserts\">custom inserts guide</a> and category considerations in <a href=\"/industries/cosmetics-skincare-packaging\">cosmetics and skincare packaging</a>.</p>"
       ],
       [
-        "Design retention and a grip",
-        "<p>A recess that shows the spatula may look neat but make it difficult to lift. Provide a finger relief or another agreed removal method and test it with the exact accessory. Keep the spatula from crossing a jar rim when the box closes. If a wrapper is required, allow for the complete wrapped envelope rather than the bare spatula.</p>"
+        "Define the supplied accessory and grip geometry",
+        "<p>Confirm whether the spatula arrives loose, in a sealed sleeve or on a backing card. Measure its full length, widest paddle point, thickness and wrapper overhang, and state which surfaces may contact the insert. Packaging geometry alone never establishes cleanliness, material compatibility or cosmetic regulatory compliance.</p><p>A tight recess may look clean in a render while making a thin metal or plastic spatula frustrating to remove. Add a finger relief notch or controlled retention lip and test it with the real wrapped accessory. Keep the spatula pocket clear of every jar rim so the closed lid cannot trap the handle across a cap.</p>"
       ],
       [
-        "Set the order of packing",
-        "<p>Write who supplies and loads the spatula, whether it arrives wrapped, and which version belongs to each set. Rehearse loading with both jars already in position. Check if the packer can see that the accessory is present without removing it. Use clear version labels for the insert and packing instruction.</p>"
+        "Set the order of packing and inspection scope",
+        "<p>Document who supplies and loads the spatula, whether it arrives pre-wrapped and which accessory revision pairs with each SKU. Rehearse pack-out with both filled jars already seated so packers can confirm the spatula is present at a glance without pulling jars back out. Label the insert revision and packing instruction clearly.</p><p>During bulk production, tie final kit verification to an agreed sampling plan such as <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a> so missing accessories, torn pouches or lifted insert walls are caught systematically against the signed golden sample. Follow our <a href=\"/insights/custom-packaging-sampling-process\">packaging sample approval checklist</a> to keep structural and artwork revisions aligned.</p>"
       ],
       [
-        "Inspect the loaded sample",
-        "<p>Close and reopen the complete set. Record whether the accessory shifts, touches a decorated lid or catches on the liner. If a pocket changes, check the space underneath and any adjacent support. Sample photographs should show the complete assembly and revision, not imply a confirmed production run. If the complete set will enter distribution, agree a test scope with the responsible shipper; <a href=\"https://www.ista.org/test_procedures.php\">ISTA lists test procedures</a> for different distribution situations.</p>"
+        "Pre-sample checklist and change control",
+        "<p>Confirm every item below before authorising a white dummy or modifying an approved insert:</p><ul><li>☐ Physical filled jars and exact wrapped spatula are sent to the sample room.</li><li>☐ Pocket dimensions account for the complete wrapper seam, not only the bare tool.</li><li>☐ Finger access allows single-hand removal without tipping adjacent cream jars.</li><li>☐ Closed lid does not contact the spatula handle or press against jar caps.</li><li>☐ Written quotation itemises box shell, insert, accessory supply and assembly responsibility separately.</li></ul><p><strong>Illustrative scenario.</strong> A brand switches from an unwrapped spatula to a sleeved spatula after approving the white dummy. Even when the rigid spatula length is unchanged, the sealed pouch adds width and stiffness at the corners. Place the sleeved accessory into the sample with both jars loaded, check that the sleeve does not catch and issue a revised insert drawing before tooling.</p>"
       ],
       [
-        "Coordinate the brief",
-        "<p>The brand or responsible product supplier should specify hygiene and product-contact requirements. Share those requirements, the physical accessory and intended packing environment before requesting a sample. Itemize the box, insert, accessory and assembly responsibility in the quotation.</p>"
+        "Validate the loaded set for distribution",
+        "<p>Close and reopen the complete loaded gift box, recording whether the spatula shifts, contacts the inner lid liner or catches during removal. If a pocket moves, check the board support underneath and adjacent divider walls. Sample photos document an assembly revision; they do not substitute for a finished production approval.</p><p>When the finished skincare kit ships through parcel or wholesale networks, agree a distribution test scope with the responsible shipper and laboratory. <a href=\"https://www.ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a> outline packaged-product test families, and the <a href=\"https://ista.org/docs/2020_ISTA_Guidelines.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA Guidelines</a> explain how to select a procedure around the real route and define damage criteria.</p>"
       ],
       [
-        "Decide what changes when the accessory changes",
-        "<p><strong>Illustrative scenario.</strong> A brand changes from an unwrapped spatula to a sleeve after a box sample has been approved. The wrapped piece may need a wider opening or a different finger recess even if its rigid length is unchanged. Place the complete supplied accessory into the sample, check the sleeve edge does not catch and close the box with both jars present. Record who approves the wrapper and contact surfaces, then issue a revised packing instruction if needed.</p>"
+        "Discuss the packaging brief with MTT",
+        "<p>Review the <a href=\"/products/two-cream-jars-spatula-book-gift-box\">two-cream-jars and spatula book gift box concept</a> and compare opening formats in our <a href=\"/insights/custom-box-structure-guide\">custom box structures guide</a>. Send your filled jar dimensions, wrapped spatula envelope, filled weights, artwork, quantity per design and destination to MTT Packaging in Changzhou, Jiangsu, China. Custom packaging briefs start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), verified on a physical white dummy first.</p>"
       ],
       [
-        "Discuss the packaging brief",
-        "<p>See the <a href=\"/products/two-cream-jars-spatula-book-gift-box\">illustrative packaging concept</a> and send the actual components for a project-specific review. Share dimensions, filled weights, artwork, quantity per design and destination with MTT. We can review a sampling brief for orders from 1,000 pieces per design.</p>"
+        "Sources",
+        "<ol><li id=\"source-1\">International Safe Transit Association, <a href=\"https://www.ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA Test Procedures</a>. Overview of packaged-product distribution test families.</li><li id=\"source-2\">International Safe Transit Association, <a href=\"https://ista.org/docs/2020_ISTA_Guidelines.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Guidelines for Selecting and Using ISTA Test Procedures</a>. Guidance on route selection and damage criteria.</li><li id=\"source-3\">International Organization for Standardization, <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1: Sampling procedures for inspection by attributes</a>. Lot-by-lot inspection framework for assembled kits.</li></ol>"
       ]
     ]
   },

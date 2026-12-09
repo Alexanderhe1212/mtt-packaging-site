@@ -105,34 +105,53 @@
   },
   "packaging-materials-guide": {
     "angle": "Materials",
-    "title": "Greyboard, SBS, Kraft and Corrugated: Reading a Packaging Specification",
-    "summary": "Understand which material details belong in a packaging quote, including structural board, face paper, liners and insert specifications.",
-    "intro": "A material name is only the start of a packaging specification. Greyboard identifies a structural board family, SBS describes a bleached solid board, and corrugated board combines liners with fluting. Ask for the actual grade, thickness or grammage, finish and component function. Compare equivalent specifications before approving a substitution or treating two quotations as the same product.",
-    "dateModified": "2026-09-15",
-    "faq": [],
+    "image": "/design/customization/greyboard.webp",
+    "imageAlt": "Illustration of greyboard structural core with exposed edges for packaging material comparison",
+    "title": "Packaging Materials: Greyboard, SBS, Kraft and Corrugated Guide",
+    "summary": "Compare packaging materials across rigid greyboard, SBS folding carton board, kraft and corrugated flute so quotes specify exact grade, caliper and finishes.",
+    "intro": "Choosing packaging materials starts with separating substrate family from box style, then confirming grade, grammage, caliper and surface finish on a physical sample. Greyboard forms wrapped rigid cores, SBS ivory card and kraft board fold into retail cartons, and corrugated board pairs liners with fluting for shipping protection. Never treat two quotes as equivalent from a gsm number alone. MTT Packaging in Changzhou, Jiangsu, China builds custom packaging from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), verifying a physical white dummy first.",
+    "dateModified": "2026-12-09",
+    "faq": [
+      [
+        "What is the difference between SBS paperboard and rigid greyboard?",
+        "SBS (Solid Bleached Sulphate) is a white paperboard (typically 300 to 400 gsm for MTT folding cartons) printed directly and creased into cartons. Rigid greyboard (typically 800 to 1,500 gsm) forms a stiff core wrapped in 128 to 157 gsm coated art paper or 120 gsm dyed specialty paper."
+      ],
+      [
+        "Why can two boards with the same gsm feel and fold differently?",
+        "Grammage (ISO 536) measures mass per square metre, while thickness and density (ISO 534) measure caliper and bulk. Two boards at the same gsm can have different thickness, grain stiffness and crease behaviour, changing lid fit or tuck-flap tension."
+      ],
+      [
+        "Does an FSC Chain of Custody claim on one paper make the whole box recyclable?",
+        "No. FSC Chain of Custody tracks certified fibre through the supply chain; it does not replace a full-pack recyclability review covering film lamination, magnets, foam inserts or adhesives. Confirm project-specific documentation before printing any claim."
+      ],
+      [
+        "What are MTT Packaging's minimum order terms for custom boxes?",
+        "MTT Packaging in Changzhou, Jiangsu, China produces custom rigid boxes, folding cartons, corrugated boxes and paper bags from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), starting with a physical white dummy."
+      ]
+    ],
     "sections": [
       [
         "Separate a material from a box style",
-        "A magnetic closure describes an opening, not a board grade. A kraft appearance describes neither payload nor complete fibre composition. Write the construction and material in separate fields. The <a href=\"/insights/custom-box-structure-guide\">structure guide</a> helps identify the opening before you compare material options."
+        "<p>A magnetic closure describes an opening mechanism, not a board grade. A kraft visual finish describes neither payload capacity nor complete fibre composition. Always record construction style and substrate in separate RFQ fields. Use our <a href=\"/insights/custom-box-structure-guide\">custom box structures guide</a> to narrow the opening format before comparing substrates.</p>"
       ],
       [
-        "What belongs on each material line?",
-        "<table class=\"comparison-table\"><thead><tr><th>Component</th><th>Ask the supplier to identify</th></tr></thead><tbody><tr><td>Rigid core</td><td>Board grade, thickness and component location</td></tr><tr><td>Folding carton</td><td>Paperboard grade, grammage, caliper and printable surfaces</td></tr><tr><td>Corrugated pack</td><td>Liners, flute configuration and agreed performance requirements</td></tr><tr><td>Wrap or liner</td><td>Stock reference, colour, coating and finishing</td></tr><tr><td>Insert</td><td>Material, construction, covering and fit reference</td></tr></tbody></table>"
+        "Decision table: what belongs on each material line",
+        "<p>Use this matrix to verify that every quotation specifies comparable board, wrap and insert lines before you compare unit prices:</p><div class=\"knowledge-table-wrap\"><table class=\"knowledge-table\"><caption>Packaging materials specification matrix for B2B RFQs</caption><thead><tr><th scope=\"col\">Component</th><th scope=\"col\">Typical MTT substrate family</th><th scope=\"col\">What to specify in the RFQ</th><th scope=\"col\">Physical white-dummy check</th></tr></thead><tbody><tr><th scope=\"row\">Rigid box core</th><td>800–1,500 gsm rigid greyboard</td><td>Board grade, nominal caliper and base vs lid wall assignment</td><td>Check corner stiffness, flat lid seating and loaded rigidity</td></tr><tr><th scope=\"row\">Rigid outer wrap &amp; liner</th><td>128–157 gsm C2S art paper or 120 gsm dyed specialty paper</td><td>Stock reference, colour, coating/lamination and inner balancing liner</td><td>Inspect corner turn-ins, fold cracking and scuff behaviour</td></tr><tr><th scope=\"row\">Folding carton</th><td>300–400 gsm SBS ivory card or kraft board</td><td>Board grade, grammage, caliper, grain direction and printable side</td><td>Test tuck-flap retention, crease cracking and glue seam</td></tr><tr><th scope=\"row\">Corrugated pack</th><td>Single-wall or double-wall corrugated board</td><td>Flute profile, liner grades and agreed transport test scope</td><td>Verify side-wing locking, flute direction and loaded movement</td></tr><tr><th scope=\"row\">Fitted insert</th><td>Paperboard, wrapped greyboard, EVA or moulded fibre</td><td>Material family, cavity geometry, lining and removal access</td><td>Test retention and finger lift with actual filled products</td></tr></tbody></table></div><p>For a closer look at why board weight and thickness must be recorded separately, read our <a href=\"/insights/paper-gsm-vs-board-thickness\">paper gsm vs board thickness guide</a>.</p>"
       ],
       [
         "Why equal grammage can still give a different result",
-        "Grammage measures mass per area, not finished-box stiffness or print quality. We would compare a proposed replacement on the same dieline and loading task. A changed thickness can affect crease behaviour, locks and internal space, even when the stated weight per square metre matches. Ask which sample checks need repeating before accepting the substitution."
+        "<p><a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536</a> measures grammage (mass per unit area), whereas <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a> measures thickness, density and specific volume. A quoted 1,200 gsm greyboard does not establish one fixed millimetre caliper, and adding a 180 gsm wrap weight to a 1,200 gsm board weight does not calculate finished wall thickness. Likewise, <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO style codes</a> name corrugated box geometries rather than board strength.</p><p>Always evaluate a proposed material substitution on the same dieline and loaded product. A change in caliper or fibre stiffness alters crease behaviour, tuck tension and internal clearance even when gsm stays identical. Ask which sample checks must be repeated before accepting a board change.</p>"
       ],
       [
-        "Keep environmental claims attached to evidence",
-        "Ask what a claim covers: one paper, an insert or the complete pack. Coatings, adhesives, windows and hardware remain part of the specification. FSC chain of custody addresses claims through the supply chain; it is not a substitute for a complete-pack recyclability assessment. See <a href=\"https://fsc.org/en/chain-of-custody\">FSC guidance</a>."
+        "Quote-review checklist and environmental claims",
+        "<p>Verify every item below before approving a material specification or printing sustainability claims:</p><ul><li>☐ Structural core, outer wrap, inner liner and insert are listed on separate quote lines.</li><li>☐ Board grade and thickness are confirmed on a loaded physical white dummy, not inferred from gsm alone.</li><li>☐ Environmental or food-contact claims state exact scope (single paper vs complete pack) and have supporting supplier documentation.</li><li>☐ Approved stock references and the signed physical sample are archived for reorders.</li></ul><p><a href=\"https://fsc.org/en/chain-of-custody\" target=\"_blank\" rel=\"noopener noreferrer\">FSC Chain of Custody guidance</a> tracks certified fibre across companies taking ownership; it does not substitute for a complete-pack recyclability assessment when coatings, adhesives, windows or hardware are present. Compare physical stocks using our <a href=\"/insights/packaging-material-selection\">board and wrap selection guide</a> and lock revisions with the <a href=\"/insights/custom-packaging-sampling-process\">packaging sample approval checklist</a>.</p>"
       ],
       [
-        "Build an approval record that survives a reorder",
-        "Retain stock references, the approved assembled sample and the permitted substitution process. Mark which side is visible and where a finish applies. A photograph can record appearance but cannot replace the material record. Use <a href=\"/insights/packaging-material-selection\">board and wrap selection</a> when deciding between physical samples."
+        "Sources",
+        "<ol><li id=\"source-1\">International Organization for Standardization, <a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536: Paper and board, determination of grammage</a>.</li><li id=\"source-2\">International Organization for Standardization, <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534: Paper and board, determination of thickness, density and specific volume</a>.</li><li id=\"source-3\">FEFCO, <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO International Fibreboard Case Code</a>. Standard naming for corrugated styles.</li><li id=\"source-4\">Forest Stewardship Council, <a href=\"https://fsc.org/en/chain-of-custody\" target=\"_blank\" rel=\"noopener noreferrer\">FSC Chain of Custody Certification</a>. Scope of supply-chain fibre claims.</li></ol>"
       ]
     ],
-    "cta": "Send the material lines from your quotation and the intended box format. MTT can clarify missing grades, layers and sample references.",
+    "cta": "Send the material lines from your quotation and the intended box format. MTT Packaging in Changzhou, Jiangsu, China reviews briefs from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
     "append": false,
     "seoTitle": "Packaging Materials: Greyboard, SBS & Corrugated | MTT"
   },
@@ -1507,53 +1526,59 @@
   },
   "custom-box-structure-guide": {
     "angle": "Structure",
+    "image": "/design/rigid-editorial.webp",
+    "imageAlt": "Concept: forest green rigid box with separate lid illustrating custom box structure comparison",
     "title": "Custom Box Structures: Lift-Off, Magnetic, Drawer or Carton?",
-    "summary": "Compare custom box opening styles for perfume, skincare and gift sets. Separate rigid, folding and corrugated structures before choosing materials and artwork.",
-    "intro": "Choose the box opening around loading, customer access and the intended presentation. A lift-off lid, magnetic cover and sliding drawer require different clearances and handling space. Separate wrapped rigid structures from paperboard cartons and corrugated mailers. Shortlist two workable openings before choosing decoration, then compare both with the actual contents and packing method.",
-    "dateModified": "2026-09-15",
+    "summary": "Compare custom box structures across lift-off rigid, magnetic book, drawer, fold-flat, folding carton and corrugated mailer builds before sampling and tooling.",
+    "intro": "Choosing between custom box structures starts with product dimensions, filled weight, packing speed and opening sequence, not exterior artwork. Lift-off lids, magnetic book boxes, sliding drawers, fold-flat rigid boxes, paperboard cartons and corrugated mailers each require distinct clearances and shipping plans. Shortlist two workable openings and test them on a loaded physical white dummy before locking artwork. MTT Packaging in Changzhou, Jiangsu, China produces custom packaging from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
+    "dateModified": "2026-12-09",
     "faq": [
       [
         "Is a magnetic box always more luxurious than a lift-off box?",
-        "No. Material feel, finish execution, fit and the intended opening experience matter. Compare physical samples for the same product rather than ranking quality by the closure alone."
+        "No. Board rigidity, wrap execution, insert fit and opening feel matter more than closure type alone. Compare loaded physical white dummies for the same product rather than ranking quality by the closure."
       ],
       [
-        "Can a rigid box ship flat?",
-        "Some purpose-designed collapsible rigid boxes can fold flat. A conventional assembled lift-off box does not. Confirm the actual supplied configuration and the assembly required at your packing location."
+        "Can a rigid box ship flat to save freight volume?",
+        "Purpose-designed collapsible (fold-flat) magnetic rigid boxes ship flat and erect at packing, whereas conventional assembled lift-off or drawer rigid boxes ship erected. Confirm the supplied configuration and assembly steps before quoting freight."
       ],
       [
-        "Does a hinged lid make a mailer a rigid gift box?",
-        "No. A corrugated mailer uses fluted board and folded locking parts. A wrapped rigid book box uses a different board and assembly method even though both can open from the rear."
+        "Does a hinged lid make a corrugated mailer a rigid gift box?",
+        "No. A corrugated mailer uses fluted board with folded locking wings, while a wrapped magnetic book box uses greyboard wrapped in paper. Both open from the rear, but their construction, tolerances and presentation differ."
+      ],
+      [
+        "What are MTT Packaging's minimum order terms for custom box structures?",
+        "MTT Packaging in Changzhou, Jiangsu, China manufactures custom rigid boxes, fold-flat boxes, folding cartons, corrugated mailers and paper bags from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), starting with a physical white dummy."
       ]
     ],
     "sections": [
       [
+        "Decision table: compare custom box structures side by side",
+        "<p>Separate construction family from opening style before requesting samples. The matrix below compares the core structures MTT engineers review during white-dummy sampling:</p><div class=\"knowledge-table-wrap\"><table class=\"knowledge-table\"><caption>Custom box structures comparison for B2B buyers</caption><thead><tr><th scope=\"col\">Structure</th><th scope=\"col\">Construction family</th><th scope=\"col\">Key white-dummy sample check</th><th scope=\"col\">Best-fit use case</th></tr></thead><tbody><tr><th scope=\"row\">Lift-off lid box</th><td>Wrapped rigid greyboard</td><td>Lid internal size vs wrapped base, insertion depth and removal force</td><td>Fragrance bottles, candles and classic retail gift sets</td></tr><tr><th scope=\"row\">Magnetic book box</th><td>Wrapped rigid greyboard</td><td>Spine hinge allowance, magnet alignment/polarity and cap clearance</td><td>Multi-piece skincare kits, watches and guided unboxing reveals</td></tr><tr><th scope=\"row\">Drawer rigid box</th><td>Wrapped rigid greyboard</td><td>Sleeve clearance against loaded tray, full travel and pull attachment</td><td>Confectionery flights, jewelry and compact discovery sets</td></tr><tr><th scope=\"row\">Fold-flat rigid box</th><td>Collapsible wrapped rigid</td><td>Cover, spine and magnetic flap alignment in both flat and erected states</td><td>Large gift boxes where sea or air freight CBM dominates landed cost</td></tr><tr><th scope=\"row\">Folding carton</th><td>Creased paperboard (SBS / kraft)</td><td>Tuck retention, auto-bottom lock engagement and crease cracking</td><td>High-volume retail SKUs requiring flat shipping and compact storage</td></tr><tr><th scope=\"row\">Corrugated mailer</th><td>Fluted corrugated board</td><td>Side-wing locking, flute direction and loaded movement in transit</td><td>Direct-to-consumer parcel shipments and protective outer packs</td></tr></tbody></table></div><p>Use our <a href=\"/insights/rigid-box-vs-folding-carton\">rigid box vs folding carton comparison</a> and <a href=\"/insights/packaging-materials-guide\">packaging materials guide</a> alongside this table when drafting your RFQ.</p>"
+      ],
+      [
         "Start with the product, not the decoration",
-        "Write down the assembled product dimensions, filled weight, number of pieces, sales channel and intended opening sequence. Distinguish internal box size from the outer size used to plan a bag or shipper. A screen image is useful for visual direction, but does not establish dimensions or closing clearances. Select the structure first so that artwork follows the real panels and seams."
+        "<p>Record assembled product dimensions with caps or pumps fitted, filled weight, piece count, sales channel and opening sequence. Separate internal box dimensions from external dimensions used to size a shopping bag or master carton. A visual render clarifies direction, but never confirms wall caliper or closing clearance; <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a> defines paperboard thickness measurement separately from sheet weight. Lock the structure first so artwork follows real panels, hinges and wrap seams.</p>"
       ],
       [
-        "Lift-off versus magnetic: what changes for a bottle?",
-        "A lift-off rigid box has a separate cap and base. It exposes the contents when the cap is removed, but the user needs somewhere to put the lid. A magnetic book box keeps its lid attached at the spine and needs room for that lid to swing. Both require a bottle support and clearance over the cap. Choose the handling experience before choosing the finish. Compare the <a href=\"/products/signature-perfume-lift-off\">single-bottle lift-off design</a> with the <a href=\"/products/skincare-ritual-book\">hinged skincare set layout</a>; the latter illustrates a different product arrangement, not an interchangeable bottle insert."
+        "Lift-off, magnetic, drawer and shaped rigid structures",
+        "<p>A lift-off rigid box uses a fully separate lid and base with no hinge, exposing contents immediately while requiring space to set the lid aside. A magnetic book box keeps its cover attached at the spine, so check swing clearance and ensure the closed cover never presses on the product. Compare the <a href=\"/products/signature-perfume-lift-off\">single-bottle lift-off design</a> with the <a href=\"/products/skincare-ritual-book\">hinged skincare set layout</a>; each reflects a distinct product arrangement rather than an interchangeable insert.</p><p>A drawer tray slides inside a sleeve, requiring loaded pull-tab and friction checks. A hexagonal lift-off box requires matching six-sided polygons and corner-interference checks, while a pillow carton closes at curved ends with a different usable envelope. Compare the <a href=\"/products/coffee-tasting-flight-drawer\">coffee drawer</a>, <a href=\"/products/festival-sweets-collection-hexagonal\">hexagonal sweets box</a> and <a href=\"/products/custom-festive-confectionery-pillow\">pillow carton</a> as illustrative structural references.</p>"
       ],
       [
-        "Drawer, hexagonal and pillow are different structural decisions",
-        "A drawer tray moves inside a sleeve: review the pull attachment and product retention while it slides. A hexagonal lift-off box has matching six-sided components and needs a deliberate internal layout. A pillow carton closes at curved ends and offers a different usable volume from a rectangular tray. Compare the <a href=\"/products/coffee-tasting-flight-drawer\">coffee drawer</a>, <a href=\"/products/festival-sweets-collection-hexagonal\">hexagonal sweets box</a> and <a href=\"/products/custom-festive-confectionery-pillow\">pillow carton</a>. These are selection references, not proof of a tested load or finished order."
+        "Keep packaging families and distribution scope clear",
+        "<p>Wrapped rigid greyboard, creased paperboard cartons and fluted corrugated packs belong to separate construction families. The <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO design catalogue</a> provides standard naming for corrugated styles, though a style code does not specify board grade or drop strength. When evaluating parcel, LTL or pallet distribution, match the complete loaded shipping unit to an appropriate <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedure</a> rather than assuming a presentation box alone handles transit.</p>"
       ],
       [
-        "Keep the packaging families clear",
-        "Wrapped rigid board is one construction family; creased paperboard cartons and fluted corrugated packs are others. A corrugated mailer may also have a rear-hinged lid, but its folded walls and side wings are not the same construction as a wrapped magnetic book box. Use the <a href=\"/insights/rigid-box-vs-folding-carton\">family comparison</a> to separate presentation and transport requirements. The <a href=\"https://www.fefco.org/technical-information/fefco-code\">FEFCO design catalogue</a> provides a common naming reference for corrugated styles; a style code does not specify board performance."
+        "Pre-sampling structure shortlist checklist",
+        "<p>Before requesting white-dummy samples or comparing supplier quotes, confirm every point below:</p><ul><li>☐ Product maximum L × W × H (with caps/accessories) and filled weight are measured.</li><li>☐ Two candidate structures are shortlisted with the same insert and quantity for like-for-like quoting.</li><li>☐ Internal cavity size, external box size and export carton plan are listed separately.</li><li>☐ Loaded white dummy is tested for opening force, finger access and tall-part clearance before print tooling.</li><li>☐ Board, wrap, insert, finishes, tooling, samples and freight are itemised on separate lines.</li></ul><p>Follow our <a href=\"/insights/custom-packaging-sampling-process\">packaging sample approval checklist</a> once dummies arrive, or use <a href=\"/tools/gift-box-solution-builder\">Design Your Box</a> to map an initial structural direction.</p>"
       ],
       [
-        "Approve opening and removal before print production",
-        "Load the sample with the actual contents. Remove the lid, slide the drawer or open the flap repeatedly as the customer would. Check the tall parts of the product, finger access, seam alignment and any ribbon pull. Then review artwork at the folds and wrap joins. Avoid assigning one clearance to every design: material thickness, dimensions and construction affect the fit."
-      ],
-      [
-        "Send two options for a useful comparison",
-        "Shortlist two structures with the same contents and quantity. Ask for the board, wrap, insert, print, finishes, setup charges and shipping scope to be identified separately. A comparison with different inserts or delivery terms is not a like-for-like price comparison. Use <a href=\"/tools/gift-box-solution-builder\">Design Your Box</a> to record an initial visual direction if useful."
+        "Sources",
+        "<ol><li id=\"source-1\">FEFCO, <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO International Fibreboard Case Code</a>. Standard naming for corrugated box styles.</li><li id=\"source-2\">International Safe Transit Association, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA Test Procedures</a>. Distribution test families for parcel, LTL and palletised shipments.</li><li id=\"source-3\">International Organization for Standardization, <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534: Paper and board, determination of thickness, density and specific volume</a>.</li></ol>"
       ]
     ],
     "seoTitle": "Custom Box Structures: Rigid, Magnetic & Carton Guide | MTT",
     "append": false,
-    "cta": "Send product dimensions, weight and two preferred openings. MTT can compare the structures with the same insert and delivery requirements."
+    "cta": "Send product dimensions, filled weight and two preferred openings. MTT Packaging in Changzhou, Jiangsu, China compares structures from 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees)."
   },
   "printing-finishing-guide": {
     "angle": "Print & Finish",
