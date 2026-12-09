@@ -3,12 +3,12 @@ import { SiteFooter, SiteNav } from '../../components/SiteNav';
 import { breadcrumb, organization } from '../../lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy | MTT Packaging',
+  title: 'Cookie Policy & Analytics Consent | MTT Packaging',
   description: 'How MTT Packaging uses cookies and similar technologies on mttpackaging.com, and how visitors can manage their preferences.',
   alternates: { canonical: '/cookie-policy' },
   robots: { index: true, follow: true },
-  openGraph: { type: 'website' as const, images: ['/og.jpg?v=gold-triangle'], title: 'Cookie Policy | MTT Packaging', description: 'How MTT Packaging uses cookies and similar technologies on mttpackaging.com.', url: '/cookie-policy' },
-  twitter: { card: 'summary', title: 'Cookie Policy | MTT Packaging', description: 'How MTT Packaging uses cookies and similar technologies on mttpackaging.com.' },
+  openGraph: { type: 'website' as const, images: ['/og.jpg?v=gold-triangle'], title: 'Cookie Policy & Analytics Consent | MTT Packaging', description: 'How MTT Packaging uses cookies and similar technologies on mttpackaging.com.', url: '/cookie-policy' },
+  twitter: { card: 'summary', title: 'Cookie Policy & Analytics Consent | MTT Packaging', description: 'How MTT Packaging uses cookies and similar technologies on mttpackaging.com.' },
 };
 
 const structuredData = {

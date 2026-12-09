@@ -68,7 +68,14 @@ export default function IndustriesPage() {
         <div>
           <p>Industries</p>
           <h1>Industries We Serve</h1>
-          <p>Custom packaging engineered for the specific needs of each industry.</p>
+          <p>
+            MTT Packaging engineers custom rigid boxes, folding cartons, fitted
+            inserts and matching paper bags for perfume, cosmetics, skincare,
+            jewelry, watches and corporate gift sets from our Changzhou factory.
+            Every order starts with a physical white-dummy sample before mass
+            production, from 1,000 pieces per design and US$2,000 product value
+            per order (excluding freight, samples and fees).
+          </p>
         </div>
       </header>
       <section className="industries-grid-section">

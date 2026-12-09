@@ -36,8 +36,12 @@ export default function ProcessPage() {
           <p>How we work</p>
           <h1>A clear path from product to packaging.</h1>
           <p>
-            One direct contact coordinates specification, sampling, production
-            and delivery details.
+            MTT Packaging manufactures custom rigid boxes, folding cartons and
+            fitted inserts at our Changzhou factory through four stages: product
+            brief review, physical white-dummy and decorated sampling, AQL
+            production inspection, and EXW, FOB or DDP export delivery. Orders
+            start at 1,000 pieces per design and US$2,000 product value per order
+            (excluding freight, samples and fees).
           </p>
         </div>
         <img

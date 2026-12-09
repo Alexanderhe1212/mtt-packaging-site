@@ -218,32 +218,44 @@
     "title": "How deep should a box be for a sleeved print edition?",
     "seoTitle": "How deep should a box be for a sleeved print edition?",
     "summary": "Size the cavity from the complete sleeved edition, including folded seams, mats and the certificate packet. Measure the loaded corners before sample approval.",
-    "intro": "Size the cavity from the complete sleeved edition, including folded seams, mats and the certificate packet. A stack measured at its centre can understate the height along one edge. Send both measurements and a representative packed set before approving a rigid portfolio box.",
+    "intro": "Knowing how deep should a box be for a sleeved print edition starts with measuring the fully packed stack, not multiplying single-sheet caliper by print count. Folded sleeve seams, backing boards, window mats, and the certificate packet add uneven bulk along one edge. Measure all four corners and the centre under natural weight, then verify lid closure on an unprinted white dummy before approving tooling.",
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-09",
     "faq": [
       [
-        "Can I size the box by multiplying paper thickness by print count?",
-        "Use that calculation for a first estimate. Folded sleeve edges, mounts and the certificate wallet contribute to the assembled depth, so measure a packed dummy before tooling."
+        "Can I size a portfolio box by multiplying paper thickness by print count?",
+        "Use sheet thickness only for a rough early estimate. Folded sleeve flaps, taped seams, interleaving tissue, and certificate folders build extra height at the edges, so measure a complete packed stack on a flat bench before cutting dies."
+      ],
+      [
+        "Should I order one shared box depth for both small and large print editions?",
+        "A single rigid shell with a removable false bottom or stepped board spacer can cover two edition counts while keeping one outer dieline. Compare the spacer cost and packing-line check against tooling two separate tray depths."
+      ],
+      [
+        "What happens if the interior cavity is too tight or too tall?",
+        "A shallow cavity rubs the top sleeve against the lid liner and crushes mat bevels. An oversized cavity lets the sleeved stack shift during parcel handling, which scuffs corners unless a spacer fills the void."
+      ],
+      [
+        "What is MTT Packaging's minimum order quantity for custom print portfolio boxes?",
+        "MTT Packaging manufactures custom rigid portfolio boxes from 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples, and custom tooling."
       ]
     ],
-    "cta": "Send the packed dimensions, edition size, quantity per design and delivery destination. Custom projects start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.",
+    "cta": "Share your packed stack height at all four corners, edition count, quantity per design, and destination. Custom portfolio boxes at MTT Packaging start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and tooling.",
     "sections": [
       [
-        "Measure the loaded corners",
-        "Lay the edition on a flat support in pack order. Measure the four corners and centre with the stack resting naturally. If one side rises where sleeve seams align, try alternating seam orientation only if the packing team can repeat it reliably. Record the orientation on the assembly sheet."
+        "Stack depth comparison by print enclosure build",
+        "<table class=\"comparison-table\"><thead><tr><th>Edition build</th><th>Primary height driver</th><th>Depth allowance approach</th><th>White-dummy inspection check</th></tr></thead><tbody><tr><td>Loose prints in folded polypropylene sleeves</td><td>Overlapping flap seams along one edge</td><td>Measure tallest seam edge, not stack centre</td><td>Confirm lid closes flat without bowing over the seam side</td></tr><tr><td>Matted prints with backing boards</td><td>Bevelled window mat and backing caliper</td><td>Stack complete mounted set in pack order</td><td>Check top mat bevel for lid liner rub after repeated opening</td></tr><tr><td>Mixed edition counts in one shell</td><td>Empty headspace in smaller sets</td><td>Add a fitted board spacer or false bottom</td><td>Verify packer cannot omit spacer during fulfilment</td></tr><tr><td>Prints plus numbered certificate folder</td><td>Card stock weight and folded pocket lip</td><td>Include full certificate packet during sizing</td><td>Confirm closure magnets or lid skirt engage cleanly</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging rigid portfolio engineering checks and <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress paper enclosure guidance</a>.</p>"
       ],
       [
-        "Quote the shortest and deepest editions",
-        "For an illustrative 12-print set, removing six prints can leave the top half of the cavity empty. Compare separate box depths with one common shell and a removable false bottom. The common shell simplifies artwork but adds a component that can be omitted at packing."
+        "Measure all four corners under resting weight",
+        "<p>Place the complete sleeved edition on a rigid bench in the exact order customers will open it. Measure each corner and the centre with a straightedge and calliper without compressing the stack by hand. Clear sleeves often stack thicker along the sealed or folded side. Alternating sleeve flap direction can level the profile, but only specify that layout if your packing team can repeat it consistently on every order.</p>"
       ],
       [
-        "Approve the closure with a dummy edition",
-        "Use sacrificial sheets in the production sleeves, then close and reopen the case. Look for a polished line where the lid rubbed the top sleeve, compressed mat corners or a lid sitting proud. Record the accepted stack height and revise the cavity if any contact persists."
+        "Compare dedicated depths against a false-bottom spacer",
+        "<p>Studios often release both a compact collector set and a fuller archive edition in the same artwork series. Ordering two separate box heights gives each set a tailored fit, whereas one shared shell paired with a wrapped board riser consolidates exterior print runs. Evaluate how greyboard caliper and wrap paper turn-ins affect usable inner depth using <a href=\"https://paperbox.org/pick-paperboard-like-a-pro/\" target=\"_blank\" rel=\"noopener noreferrer\">Paperboard Packaging Council board fundamentals</a> and <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen paperboard creasing guidance</a>.</p>"
       ],
       [
-        "What to send for a sample",
-        "<p>Include the stack measurements and sleeve seam layout. Review the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a> with the packing team. For background on protective enclosures and handling, see the <a href=\"https://www.loc.gov/preservation/care/paper.html\">Library of Congress collection care guidance</a>. The prototype checks above are proposed purchasing checks.</p><p>If each print travels with a numbered certificate, decide where it sits and how the packer matches numbers using our <a href=\"/insights/edition-certificate-pocket-number-matching\">certificate pocket and edition-number guide</a>.</p>"
+        "Validate closure on a loaded white dummy",
+        "<p>Load sacrificial sheets inside production sleeves before approving the structural sample from our Changzhou factory. Close and reopen the lid several times, then inspect the top sleeve under raking light for scuff streaks, compressed mat corners, or a lid edge sitting proud. Estimate preliminary outer carton dimensions with our <a href=\"/tools/box-size-calculator\">box size calculator</a>, review the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a>, and check <a href=\"/packaging/custom-rigid-boxes\">custom rigid box structures</a>. If your edition includes a numbered certificate, align cavity depth with our <a href=\"/insights/edition-certificate-pocket-number-matching\">edition certificate pocket guide</a> before locking final artwork.</p>"
       ]
     ]
   },
@@ -256,32 +268,44 @@
     "title": "Should a photographic print box use sleeves or folders?",
     "seoTitle": "Should a photographic print box use sleeves or",
     "summary": "Choose the primary enclosure from the photographic process and how often the buyer will view the print. Start with the printing studio before sample approval.",
-    "intro": "Choose the primary enclosure from the photographic process and how often the buyer will view the print. Then design the presentation box around that enclosure. Ask for documentation for the exact contact material before using photo-safe language in a purchase order or on a retail label.",
+    "intro": "Deciding should a photographic print box use sleeves or folders depends on the print emulsion, surface sheen, and how frequently collectors inspect each sheet. Transparent sleeves allow viewing without direct handling, while hinged paper folders eliminate sliding friction across delicate coatings. Select the contact enclosure with your print lab first, then engineer the rigid presentation box around its finished dimensions and material documentation.",
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-09",
     "faq": [
       [
-        "Does a photo-safe sleeve make the whole box archival?",
-        "A sleeve supplier can document its own material. Assess the intended storage conditions and every component relevant to the claim before printing it on the box."
+        "Does a photo-safe sleeve automatically make the whole presentation box archival?",
+        "No. A sleeve supplier can document only the film it manufactures. Box greyboard, wrap paper, lining adhesive, and printing inks must be reviewed separately before making archival or photo-safe claims on retail packaging."
+      ],
+      [
+        "When is a hinged paper folder safer than a clear plastic sleeve?",
+        "Hinged folders are generally safer for glossy inkjet coatings, baryta papers, and matte pigment prints that scratch easily when slid into a tight sleeve mouth."
+      ],
+      [
+        "How should I test sleeve versus folder loading before mass production?",
+        "Run a timed trial using spare prints from the actual print run. Have a second operator insert and remove each sheet using only your written packing note to catch awkward grip points."
+      ],
+      [
+        "Can MTT Packaging supply rigid boxes using FSC-certified paper stocks?",
+        "Yes. Specify FSC paperboard requirements in your initial brief so paper stock availability and chain-of-custody documentation are confirmed before white-dummy sampling."
       ]
     ],
-    "cta": "Send the packed dimensions, edition size, quantity per design and delivery destination. Custom projects start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.",
+    "cta": "Send your photographic print format, chosen sleeve or folder dimensions, order quantity per design, and destination via our quote form. Projects start at 1,000 pieces per design and US$2,000 product value per order, excluding freight and samples.",
     "sections": [
       [
-        "Start with the printing studio",
-        "Identify the image process, finish and storage conditions. A folder lets a print rest on a support while the buyer opens the cover. A transparent sleeve allows inspection through the material, but inserting a vulnerable surface can involve friction. Test the loading movement with a spare from the same print run."
+        "Sleeves vs. folders for photographic print boxes",
+        "<table class=\"comparison-table\"><thead><tr><th>Decision factor</th><th>Clear archival sleeve</th><th>Hinged paper folder</th><th>Procurement verification step</th></tr></thead><tbody><tr><td>Surface friction during loading</td><td>Higher sliding contact along print face</td><td>Minimal friction; print lays flat on base leaf</td><td>Test loading with spare print from same ink run</td></tr><tr><td>Viewing without touching image</td><td>Direct viewing through clear film</td><td>Buyer lifts cover flap to view print</td><td>Confirm collector handling habit with studio</td></tr><tr><td>Static and dust attraction</td><td>Film can attract dust onto dark tones</td><td>Low static on uncoated paper stock</td><td>Inspect dark shadow areas under studio lamp</td></tr><tr><td>Thickness added per print</td><td>Low film gauge plus seam edge</td><td>Higher caliper from two folded leaves</td><td>Re-check rigid box cavity depth on white dummy</td></tr></tbody></table><p class=\"table-source\">Sources: <a href=\"https://www.loc.gov/preservation/care/photo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress photograph care guidance</a> and MTT Packaging presentation box checklists.</p>"
       ],
       [
-        "Separate the two supplier decisions",
-        "Request a supplier reference and relevant photographic activity test documentation for the enclosure. Record paper, adhesive and lining separately. Evidence for a sleeve cannot establish the performance of a decorative box, and a description such as acid-free leaves other material questions open."
+        "Match the enclosure to the photographic process",
+        "<p>Consult the printing studio about ink set, paper coating, and drying time before ordering rigid box samples. Delicate pigment prints and glossy silver-gelatin surfaces can pick up micro-scratches when pushed past a narrow sleeve opening. A four-flap or book-style folder lets the sheet rest undisturbed while the cover opens like a portfolio. Review <a href=\"https://www.loc.gov/preservation/care/photo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress guidance on caring for photographs</a> to align storage conditions with the enclosure format.</p>"
       ],
       [
-        "Write a useful acceptance note",
-        "Ask the packer to identify the side that opens, the surface that can be touched and the orientation of the image. Have a second person pack and retrieve a dummy using only that note. If they must grip the printed face, change access before selecting decoration."
+        "Separate enclosure proof from decorative box specs",
+        "<p>Ask the enclosure vendor for material test documentation covering the exact layer touching the emulsion. Track outer greyboard, decorative wrap paper, and laminating glue as distinct line items in your specification sheet. Generic phrases like acid-free do not cover every chemical interaction. When sourcing paperboard for the rigid shell, verify mill specifications through <a href=\"https://fsc.org/en/chain-of-custody-certification\" target=\"_blank\" rel=\"noopener noreferrer\">FSC Chain of Custody certification</a> and industry testing frameworks published by <a href=\"https://www.tappi.org/\" target=\"_blank\" rel=\"noopener noreferrer\">TAPPI</a>.</p>"
       ],
       [
-        "What to send for a sample",
-        "<p>Include the identified print process and enclosure supplier reference. Review the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a> with the packing team. For background on protective enclosures and handling, see the <a href=\"https://www.loc.gov/preservation/care/photo.html\">Library of Congress collection care guidance</a>. The prototype checks above are proposed purchasing checks.</p>"
+        "Write an unmistakable packing and retrieval note",
+        "<p>Document which edge opens, where the packer may grip, and how the image faces inside the cavity. Ask someone unfamiliar with the project to pack and retrieve a test print using only that written SOP. If their thumb touches the printed border, adjust finger clearance or carrier geometry before approving decoration. Compare the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a>, review our <a href=\"/insights/sleeved-print-stack-portfolio-box-depth\">sleeved print stack depth guide</a>, and check <a href=\"/how-we-work\">our custom packaging sampling workflow</a>.</p>"
       ]
     ]
   },
@@ -294,32 +318,44 @@
     "title": "How do I keep print corners clear of a flat mailer closure?",
     "seoTitle": "How do I keep print corners clear of a flat mailer",
     "summary": "Build the flat art print mailer sample around the finished sleeve and backing board, and check the swept flap path to protect corners before approval.",
-    "intro": "Build the shipping sample around the finished sleeve and backing sheet. Position folded stops outside the artwork footprint, then trace where the locking tabs travel during closing. An empty mailer can shut cleanly while a loaded one drives a tab into the corner of an edition.",
+    "intro": "To answer how do i keep print corners clear of a flat mailer closure, engineer the mailer around the finished sleeve and backing board rather than the bare print size. Position crush-zone stops outside the artwork footprint, then trace the exact arc of every locking tab as the lid folds shut. An empty sample can close smoothly while a loaded mailer drives a dust flap directly into an edition corner.",
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-09",
     "faq": [
       [
-        "What should I photograph after a parcel trial?",
-        "Take the same corner and surface views before packing and after opening. Include the flap position and the stiffeners so that the packer can locate the source of any mark."
+        "What should I photograph before and after a flat mailer parcel trial?",
+        "Photograph all four print corners, the backing board edges, and the closed flap alignment before sealing, then shoot the same angles immediately upon opening so any dent is traced to its exact cause."
+      ],
+      [
+        "Why do art print corners bend even when a mailer has crush-zone bumpers?",
+        "Bending often happens during packing rather than transit when an inward-folding locking tab sweeps across the corner of a shifted backing board. Tracing the tab sweep on a white dummy prevents this."
+      ],
+      [
+        "Does adding a second backing board always improve flat mailer survival?",
+        "A second stiffener resists mid-panel bowing during sorting, but it also raises parcel thickness and weight. Weigh both configurations against carrier flat-rate thresholds before locking production."
+      ],
+      [
+        "What is the minimum order quantity for custom corrugated flat art mailers?",
+        "MTT Packaging produces custom litho-laminated and corrugated flat mailers starting at 1,000 pieces per design and US$2,000 in product value per order, excluding freight and samples."
       ]
     ],
-    "cta": "Send the packed dimensions, edition size, quantity per design and delivery destination. Custom projects start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.",
+    "cta": "Send your sleeved print dimensions, backing board caliper, target quantity per design, and shipping market. Custom flat mailers start at 1,000 pieces per design and US$2,000 product value per order, excluding freight and tooling.",
     "sections": [
       [
-        "Draw the swept path",
-        "Use a pencil on a dummy backing sheet to mark the area occupied by each tab as the lid turns. Check the tallest packed version. Move a stop, change flap depth or increase the panel margin if the path overlaps the sleeve. Increasing the entire mailer also changes parcel dimensions."
+        "Flat mailer corner-protection feature comparison",
+        "<table class=\"comparison-table\"><thead><tr><th>Protection feature</th><th>Failure mode prevented</th><th>Impact on parcel size &amp; weight</th><th>Sample bench check</th></tr></thead><tbody><tr><td>Extended roll-over corner bumpers</td><td>External edge crush on sorting belts</td><td>Adds outer length and width perimeter</td><td>Verify print sleeve cannot slide into crush cavity</td></tr><tr><td>Swept-path tab relief cut</td><td>Locking ear pinching print corner at closure</td><td>Zero added parcel weight</td><td>Pencil-trace tab arc on loaded dummy backing sheet</td></tr><tr><td>Dual corrugated stiffener boards</td><td>Centre creasing when stacked under parcels</td><td>Increases gross weight and mailer height</td><td>Flex loaded mailer across two bench supports</td></tr><tr><td>Internal die-cut corner retention frame</td><td>Print shifting inside oversized mailer</td><td>Adds die-cut insert cost</td><td>Invert and shake closed sample before opening</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging corrugated structural engineering standards and <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO International Fibreboard Case Code</a>.</p>"
       ],
       [
-        "Test two different failures",
-        "An edge stop can prevent sliding yet leave the middle free to bow. Compare a loaded prototype with one using a second stiffener. Support each as it will be handled and inspect the dummy for a crease or compressed edge. Extra board may increase packed weight; weigh both versions before choosing."
+        "Trace the swept path of every locking tab",
+        "<p>Place a sacrificial backing sheet inside the unprinted corrugated dummy and mark the arc each tuck tab travels as the lid swings shut. Run this test using your thickest packed stack, including bubble wrap or tissue if used. If any tab overlaps the sleeve perimeter, widen the bumper margin or adjust flap depth. Refer to standardized corrugated box styles in the <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO Code</a> when discussing flap geometry with engineers.</p>"
       ],
       [
-        "Agree what the receiver will inspect",
-        "Photograph the dummy corners before the trial. After a representative delivery, open the mailer in order and record external dents separately from shifted stiffeners, sleeve scuffs and bent corners. A single trial helps compare designs but does not establish a shipping damage rate."
+        "Test both edge impact and centre bowing",
+        "<p>Perimeter buffers stop corner dings, yet a wide flat mailer can still fold across its middle on conveyor rollers. Compare a single backing board against a cross-fluted dual stiffener on a loaded prototype. Weigh both builds and check dimensional mail tiers in the <a href=\"https://pe.usps.com/text/dmm300/101.htm\" target=\"_blank\" rel=\"noopener noreferrer\">USPS Domestic Mail Manual physical standards</a> so extra board does not trigger unexpected postage surcharges.</p>"
       ],
       [
-        "What to send for a sample",
-        "<p>Include the folded tab drawing and destination. Review the <a href=\"/products/sleeved-art-print-flat-mailer\">flat mailer for sleeved art prints</a> with the packing team. For background on protective enclosures and handling, see the <a href=\"https://www.loc.gov/preservation/care/paper.html\">Library of Congress collection care guidance</a>. The prototype checks above are proposed purchasing checks.</p>"
+        "Standardize receiver inspection notes",
+        "<p>Follow protective paper handling principles from the <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress paper care guide</a> when evaluating trial shipments. Log exterior carton dents separately from shifted stiffeners, sleeve abrasions, and bent artwork corners. Review our <a href=\"/products/sleeved-art-print-flat-mailer\">flat mailer for sleeved art prints</a>, explore <a href=\"/packaging/corrugated-boxes\">custom corrugated box structures</a>, and compare outer shipping options in our <a href=\"/products/custom-litho-laminated-corrugated-mailer\">litho-laminated corrugated mailer</a> before commissioning production dies.</p>"
       ]
     ]
   },
@@ -332,32 +368,44 @@
     "title": "How can a customer lift a matted print from a shallow box?",
     "seoTitle": "How can a customer lift a matted print from a shallow",
     "summary": "Give customers a safe way to lift a matted art print from a shallow rigid box using a ribbon or lift-out carrier, and test first and last lifts on samples.",
-    "intro": "Give the buyer a way to lift a support under the mat. Fingers reaching into a close cavity can press its bevel or touch the image. Compare edge access, a lift-out carrier and a tab on the carrier using the smallest and largest mounts in the edition.",
+    "intro": "Answering how can a customer lift a matted print from a shallow box comes down to supporting the backing board from underneath instead of pinching the mat edge. Reaching fingers into a tight rigid cavity risks denting the bevelled window or smudging the artwork. Prototype a ribbon pull, thumb notch, and rigid lift-out carrier with both the largest and smallest mats in your edition before locking tooling.",
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-09",
     "faq": [
       [
-        "Should the ribbon go directly under a loose print?",
-        "Prototype a pull attached to the backing carrier so the carrier takes the load. Check the final sheet as well as the full set."
+        "Should a lift ribbon sit directly underneath a loose matted print?",
+        "Attach the pull to a rigid backing carrier rather than looping it directly beneath a loose mat. A carrier distributes lifting force evenly so the ribbon does not crease the lower mat edge."
+      ],
+      [
+        "Why do finger notches fail on the last print in a stack?",
+        "A shallow side notch works when the stack sits near the box rim, but once only the bottom sheet remains, fingers often cannot reach beneath the final backing board without tilting the box."
+      ],
+      [
+        "Should wide matted editions use one central pull or two side grips?",
+        "Wide mounts tip sideways when lifted from a single centre ribbon. Two opposing side tabs or a full-width tray carrier keep the mount level, though the buyer needs two hands on a table."
+      ],
+      [
+        "How do I prevent a folded lift tab from pressing into the artwork when closed?",
+        "Recess the tab fold into a stepped wall allowance or anchor it outside the window opening, then inspect the closed white dummy under raking light for pressure marks."
       ]
     ],
-    "cta": "Send the packed dimensions, edition size, quantity per design and delivery destination. Custom projects start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.",
+    "cta": "Share your widest mat dimensions, total stack height, preferred lift mechanism, and quantity per design. Custom rigid boxes at MTT Packaging start at 1,000 pieces per design and US$2,000 product value per order, excluding freight and samples.",
     "sections": [
       [
-        "Follow the first and last lift",
-        "Load the full set and observe where the hand goes first. Repeat with only the last mat left. A shallow notch may work at the top of a full stack yet leave the final sheet beyond reach. A carrier spanning the base gives the final mat support during removal."
+        "Lift-out mechanism comparison for shallow print boxes",
+        "<table class=\"comparison-table\"><thead><tr><th>Retrieval mechanism</th><th>Best print format</th><th>Last-sheet access</th><th>Main prototype risk</th></tr></thead><tbody><tr><td>Anchored grosgrain ribbon under carrier</td><td>Small to medium matted sets</td><td>Good if carrier spans full base</td><td>Ribbon tail folding onto image face</td></tr><tr><td>Die-cut side thumb notches</td><td>Thick rigid mounts in shallow trays</td><td>Limited on final thin sheet</td><td>Notch weakens tray wall wrap if too wide</td></tr><tr><td>Full-base lift-out board carrier</td><td>Wide or fragile collector editions</td><td>Excellent; lifts entire stack level</td><td>Adds internal thickness and second die</td></tr><tr><td>Dual side pull tabs on tray</td><td>Oversized gallery portfolios</td><td>Excellent with two-hand table opening</td><td>Tabs catching lid skirt during re-closing</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging rigid box sampling checks and <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress works-on-paper handling guidance</a>.</p>"
       ],
       [
-        "Choose where to attach the tab",
-        "Attach a prototype pull to the backing carrier, away from the image and bevel. A central pull can tip a wide mat; two broad grip positions can keep it level but require two hands. Ask whether the intended user opens the box on a counter or holds it during presentation."
+        "Test both the first lift and the final sheet",
+        "<p>Load the complete edition into a white dummy and watch where a first-time tester naturally places their fingers. Repeat the check with only one matted print resting on the floor of the tray. A cavity that feels effortless when full can trap the bottom sheet. Align board stiffness for the lift-out tray with <a href=\"https://paperbox.org/pick-paperboard-like-a-pro/\" target=\"_blank\" rel=\"noopener noreferrer\">Paperboard Packaging Council paperboard selection advice</a> so the carrier does not sag when raised.</p>"
       ],
       [
-        "Check the return movement",
-        "Have a new tester put the mat back without instructions. Look for bent corners, a tab trapped under the backing or a lid that presses a folded tab against the image. Send the accepted grip location and packing sequence with the artwork files."
+        "Anchor pull tabs outside the bevel and image zone",
+        "<p>Fix the prototype pull to the backing carrier well clear of the window bevel. Decide whether buyers will open the portfolio flat on a gallery table or hold it in one arm during presentation, as that determines single-pull versus dual-grip ergonomics. Specify sustainable board sourcing through <a href=\"https://fsc.org/en/chain-of-custody-certification\" target=\"_blank\" rel=\"noopener noreferrer\">FSC Chain of Custody certification</a> when matching carrier paper to the outer box wrap.</p>"
       ],
       [
-        "What to send for a sample",
-        "<p>Include the widest mat and intended grip position. Review the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a> with the packing team. For background on protective enclosures and handling, see the <a href=\"https://www.loc.gov/preservation/care/paper.html\">Library of Congress collection care guidance</a>. The prototype checks above are proposed purchasing checks.</p><p>For a numbered edition, prototype the certificate position with the lift-out carrier; our <a href=\"/insights/edition-certificate-pocket-number-matching\">certificate pocket guide</a> compares a lid pocket with a separate wallet.</p>"
+        "Verify the return movement without instructions",
+        "<p>Ask an unbriefed colleague to place the matted print back into the box and shut the lid. Watch for bent corners, a ribbon trapped beneath the carrier, or a tab pressing against the print face. These handling hazards are highlighted in <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress handling recommendations</a>. Compare the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a>, review <a href=\"/packaging/custom-rigid-boxes\">custom rigid box options</a>, and pair your lift-out tray with our <a href=\"/insights/edition-certificate-pocket-number-matching\">edition certificate pocket guide</a> before signing off the structural sample.</p>"
       ]
     ]
   },
@@ -370,32 +418,44 @@
     "title": "Where should the certificate go in a numbered print box?",
     "seoTitle": "Where should the certificate go in a numbered print",
     "summary": "Specify how the packer matches each edition number before choosing a certificate pocket. Match numbers before closing the box before sample approval.",
-    "intro": "Specify how the packer matches each edition number before choosing a certificate pocket. A lid pocket makes the document easy to find, while a separate wallet can travel with a framed print. Prototype both with the actual certificate, signature position and loaded box.",
+    "intro": "Deciding where should the certificate go in a numbered print box starts with your packing-station number-matching workflow, not just interior aesthetics. A glued inner-lid pocket keeps the document visible the moment the box opens, whereas a separate paper wallet lets collectors file or mount the certificate behind a framed work. Prototype both layouts with the actual signed certificate and loaded print stack before locking dies.",
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-12-09",
     "faq": [
       [
-        "Can the same pocket hold different editions?",
-        "Try each certificate size and signature position. A common pocket works only if a receiver can read and remove every version without catching the corners."
+        "Can one standard certificate pocket fit multiple print editions?",
+        "Only if every edition shares the same card dimensions and signature placement. Test each card version in the white dummy to confirm the edition number stays legible and corners do not snag during removal."
+      ],
+      [
+        "What is the main advantage of an inner-lid pocket versus a loose certificate wallet?",
+        "An inner-lid pocket presents the certificate immediately on opening and reduces the chance of misplacing it, while a loose wallet avoids adhesive contact inside the lid and travels easily to a framer."
+      ],
+      [
+        "How do packing teams prevent mismatched print and certificate numbers?",
+        "Pair one print and one certificate at a dedicated station, verify both numbers against a log before inserting them, and test the SOP with a deliberate mismatch trial during sample review."
+      ],
+      [
+        "What is the minimum order quantity for custom numbered edition portfolio boxes?",
+        "MTT Packaging manufactures custom rigid portfolio boxes with integrated pockets or wallets from 1,000 pieces per design and US$2,000 in product value per order, excluding freight and samples."
       ]
     ],
-    "cta": "Send the packed dimensions, edition size, quantity per design and delivery destination. Custom projects start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.",
+    "cta": "Send your certificate card size, signature placement, print stack dimensions, and order quantity per design. Custom rigid boxes start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and tooling.",
     "sections": [
       [
-        "Match numbers before closing the box",
-        "Set one print and one certificate at the station. Compare identifiers, record the pair and move the complete pair together. If a sheet needs replacement, hold its partner with it until the studio resolves the number. Use dummy identifiers for the first packaging trial."
+        "Certificate placement options for numbered print editions",
+        "<table class=\"comparison-table\"><thead><tr><th>Placement style</th><th>Number visibility at packout</th><th>Risk to print surface</th><th>Best studio use case</th></tr></thead><tbody><tr><td>Die-cut inner-lid pocket</td><td>High; number stays visible until lid closes</td><td>Medium if pocket edges sit proud over stack</td><td>Direct-to-collector boxed presentation sets</td></tr><tr><td>Separate card wallet above stack</td><td>Requires opening wallet flap to verify</td><td>Low when wallet lies flat on protective board</td><td>Editions frequently sent straight to framers</td></tr><tr><td>Corner-slot retainer on inside lid</td><td>Full card face exposed for instant scan</td><td>Low if corner tabs stay outside image zone</td><td>Heavy cotton certificates with embossed seals</td></tr><tr><td>Recessed base well beneath carrier</td><td>Low; hidden once prints are loaded</td><td>Very low; separated by rigid carrier board</td><td>Multi-print archival monographs</td></tr></tbody></table><p class=\"table-source\">Sources: MTT Packaging rigid box pocket engineering guidelines and <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress paper preservation guidance</a>.</p>"
       ],
       [
-        "Place the pocket around the signature",
-        "Check whether a thumb cut exposes the signature, whether the card can escape when the lid opens and whether its corners project into the stack. A wallet costs an extra packing step but can accompany the buyer independently. Ask the studio which item the recipient will keep with the framed work."
+        "Lock the number-matching station before designing the pocket",
+        "<p>Place one numbered print and one certificate side by side at the packing bench. Cross-check the edition number, log the matched pair, and load both into the rigid box together. If a print is pulled for a printing blemish, quarantine its matching certificate until the studio issues a replacement. For multi-hundred edition runs, apply structured lot verification principles aligned with <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 inspection sampling</a> so random quality checks confirm number accuracy before sealing.</p>"
       ],
       [
-        "Run a deliberate mismatch",
-        "Give a trial packer two dummy sets with adjacent numbers and switch the certificates. Observe whether the written procedure catches the switch before sealing. Then reopen one completed box: the number should be legible without lifting the print or pulling against the signed face."
+        "Clear the artist signature and embossed seal",
+        "<p>Position any thumb notch or corner slit away from wet ink signatures, pencil numbering, and dry-embossed studio seals. Verify on the white dummy that gravity does not pull the card out of the lid pocket when the box swings open vertically. Review die-cut slot tolerances and paperboard tear resistance using <a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/die-cutting-complex-shapes-in-paperboard/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen die-cutting guidance</a>, and follow clean-handling practices from the <a href=\"https://www.loc.gov/preservation/care/paper.html\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress paper care guide</a>.</p>"
       ],
       [
-        "What to send for a sample",
-        "<p>Include the certificate dimensions and packing sequence. Review the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a> with the packing team. For background on protective enclosures and handling, see the <a href=\"https://www.loc.gov/preservation/care/paper.html\">Library of Congress collection care guidance</a>. The prototype checks above are proposed purchasing checks.</p>"
+        "Run a deliberate mismatch test on the prototype",
+        "<p>Hand a trial packer two dummy boxes with consecutive edition numbers and intentionally swap the certificates. Watch whether your written check catches the error before final tape or sleeve sealing. Reopen a finished box to verify the edition number is readable without lifting the artwork. Explore the <a href=\"/products/matted-print-edition-portfolio-box\">matted print edition portfolio box</a>, align total cavity height with our <a href=\"/insights/sleeved-print-stack-portfolio-box-depth\">sleeved print stack depth guide</a>, and pair lift access using our <a href=\"/insights/matted-print-box-lift-out-carrier\">lift-out carrier guide</a> and review <a href=\"/quality-control\">MTT Packaging's pre-shipment QC workflow</a>.</p>"
       ]
     ]
   }

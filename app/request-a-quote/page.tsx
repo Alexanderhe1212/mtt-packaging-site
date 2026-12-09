@@ -363,6 +363,46 @@ export default function RequestAQuotePage() {
         </aside>
       </section>
 
+      <section aria-labelledby="rfq-terms-summary" style={{ padding: "0 7vw 64px", maxWidth: "1200px" }}>
+        <h2 id="rfq-terms-summary" style={{ font: "600 26px/1.2 Arial,Helvetica,sans-serif", letterSpacing: "-.02em", margin: "0 0 12px" }}>
+          RFQ Response SLA, MOQ &amp; Sampling Summary
+        </h2>
+        <div className="knowledge-table" role="region" aria-label="RFQ response SLA, MOQ and sampling policy" tabIndex={0}>
+          <table>
+            <caption>MTT Packaging Changzhou factory RFQ terms, sampling workflow and required quote inputs</caption>
+            <thead>
+              <tr>
+                <th scope="col">Commercial item</th>
+                <th scope="col">MTT standard</th>
+                <th scope="col">What to prepare</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">RFQ response SLA</th>
+                <td>Direct review by Hugo with structure advice and itemized pricing within 24 hours.</td>
+                <td>Product type, rough dimensions, estimated quantity and delivery country.</td>
+              </tr>
+              <tr>
+                <th scope="row">Minimum order quantity (MOQ)</th>
+                <td>1,000 pieces per design and US$2,000 product value per order (excluding freight, samples and other fees).</td>
+                <td>Quantity per box size and artwork version; ask about shared dielines for multi-SKU lines.</td>
+              </tr>
+              <tr>
+                <th scope="row">White-dummy sampling</th>
+                <td>Physical white-dummy structural sample verified first before decorated proof and mass production.</td>
+                <td>Actual container measurements, filled weights and closure clearances for insert fit.</td>
+              </tr>
+              <tr>
+                <th scope="row">Quote inputs &amp; Incoterms</th>
+                <td>Itemized unit cost, tooling, insert and export freight quoted under EXW, FOB or DDP.</td>
+                <td>Internal dimensions (L × W × H), finish references, destination port or address and target date.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <SiteFooter />
     </main>
   );

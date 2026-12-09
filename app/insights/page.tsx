@@ -61,6 +61,35 @@ export default function InsightsPage() {
         <p>{articles.length} guides, organized by the decision you need to make.</p>
         <div>{knowledgeTopics.map((topic,index)=><a key={topic.id} href={'#'+topic.id}><span>0{index+1}</span><strong>{topic.title}</strong><small>{topic.slugs.length} guides ↓</small></a>)}</div>
       </nav>
+      <section className="guide-article-section" aria-labelledby="insights-hub-summary">
+        <div className="knowledge-topic-heading">
+          <p>Guide directory</p>
+          <h2 id="insights-hub-summary">Packaging guide hubs by buying decision</h2>
+        </div>
+        <div className="knowledge-table" role="region" aria-label="Packaging knowledge hubs overview" tabIndex={0}>
+          <table>
+            <caption>Summary of MTT Packaging buyer guide hubs and core decisions</caption>
+            <thead>
+              <tr>
+                <th scope="col">Topic hub</th>
+                <th scope="col">Buying decision covered</th>
+                <th scope="col">Guides</th>
+                <th scope="col">Jump to section</th>
+              </tr>
+            </thead>
+            <tbody>
+              {knowledgeTopics.map((topic) => (
+                <tr key={topic.id}>
+                  <th scope="row">{topic.title}</th>
+                  <td>{topic.description}</td>
+                  <td>{topic.slugs.length} guides</td>
+                  <td><a href={`#${topic.id}`}>Browse {topic.title} →</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
       {knowledgeTopics.map((topic,index)=><section className="guide-article-section knowledge-topic" id={topic.id} key={topic.id} aria-labelledby={topic.id+'-title'}>
         <div className="knowledge-topic-heading"><p>0{index+1} / Knowledge library</p><h2 id={topic.id+'-title'}>{topic.title}</h2><p>{topic.description}</p></div>
         <div className="guide-article-grid">

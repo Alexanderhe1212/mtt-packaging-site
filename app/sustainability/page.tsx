@@ -71,8 +71,13 @@ export default function SustainabilityPage() {
             <i>as considered as the box.</i>
           </h1>
           <p>
-            We help buyers reduce unnecessary material, compare paper-based
-            alternatives and request project-specific documentation.
+            MTT Packaging helps brands right-size rigid boxes and folding
+            cartons, specify FSC-documented paper stocks, compare molded pulp or
+            paperboard inserts against foam, and review recyclability per order.
+            Every material change is verified on a physical white-dummy sample
+            at our Changzhou factory, starting at 1,000 pieces per design and
+            US$2,000 product value per order (excluding freight, samples and
+            fees).
           </p>
         </div>
         <div className="sustainability-grid">
