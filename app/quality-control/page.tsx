@@ -65,9 +65,11 @@ export default function QualityControlPage() {
           <p>Quality Control</p>
           <h1>Packaging Quality Inspected at Every Stage</h1>
           <p>
-            Quality control is applied from material inspection through final
-            packing. Each checkpoint is designed to catch issues before they
-            reach the finished packaging.
+            MTT Packaging enforces three-stage quality control at our Changzhou
+            factory—Incoming Quality Control (IQC) on greyboard and wrap paper,
+            In-Process Quality Control (IPQC) on Pantone color and finishing,
+            and Pre-Shipment AQL inspection against your approved physical
+            white-dummy and printed golden sample before export packing.
           </p>
         </div>
         <img
@@ -82,6 +84,39 @@ export default function QualityControlPage() {
         <div>
           <p className="section-kicker">Quality checkpoints</p>
           <h2>Inspection from material to delivery.</h2>
+        </div>
+        <div className="knowledge-table" tabIndex={0} style={{ gridColumn: "1 / -1", marginBottom: 28 }}>
+          <table>
+            <caption>MTT Packaging Three-Stage Quality Control Inspection Summary</caption>
+            <thead>
+              <tr>
+                <th scope="col">QC Stage</th>
+                <th scope="col">Timing</th>
+                <th scope="col">Key Parameters Verified</th>
+                <th scope="col">Reference Standard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">IQC (Incoming Quality Control)</th>
+                <td>Before printing &amp; die-cutting</td>
+                <td>Greyboard caliper and rigidity, SBS/specialty paper GSM, surface cleanliness, foil roll and insert foam density.</td>
+                <td>Confirmed bill of materials &amp; approved physical white-dummy sample</td>
+              </tr>
+              <tr>
+                <th scope="row">IPQC (In-Process Quality Control)</th>
+                <td>During printing, finishing &amp; assembly</td>
+                <td>Pantone color delta, foil/emboss/spot-UV registration, crease fold alignment, corner wrap adhesion and magnet pull strength.</td>
+                <td>Signed press proof, Pantone reference &amp; golden production sample</td>
+              </tr>
+              <tr>
+                <th scope="row">Pre-Shipment AQL Inspection</th>
+                <td>After finished assembly &amp; export packing</td>
+                <td>Visual defects (Critical / Major / Minor), dimensional fit with product or mock-up, master carton count, shipping marks and transit protection.</td>
+                <td>Agreed AQL sampling plan (buyer-appointed third-party inspection supported)</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
         <div className="qc-grid">
           <article>

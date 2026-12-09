@@ -49,7 +49,7 @@ export default function ToolsPage() {
       <header className="page-hero">
         <p className="section-kicker">Free Packaging Tools</p>
         <h1>Free Packaging Tools</h1>
-        <p>Practical calculators and design tools for brands, packaging designers and purchasing teams.</p>
+        <p>Use MTT Packaging’s free online calculators to size custom rigid boxes and folding cartons from product measurements, estimate export master carton CBM and air volumetric chargeable weight, and preview box structures before requesting a physical white-dummy sample from our Changzhou factory (MOQ 1,000 pieces per design and US$2,000 product value per order).</p>
       </header>
 
       <section className="tools-grid-section">
@@ -62,6 +62,46 @@ export default function ToolsPage() {
               {tool.href ? <a className="button small" href={tool.href}>{'cta' in tool ? tool.cta : 'Use Calculator →'}</a> : null}
             </div>
           ))}
+        </div>
+
+        <div className="knowledge-table" tabIndex={0} style={{ marginTop: 36 }}>
+          <table>
+            <caption>Comparison of Free MTT Packaging Calculators &amp; Design Tools</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Primary Input</th>
+                <th scope="col">Engineering Output</th>
+                <th scope="col">Best For</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="/tools/gift-box-solution-builder">Design Your Box Studio</a></th>
+                <td>Product L × W × H, structure &amp; artwork</td>
+                <td>3D preview, folding animation &amp; ready-to-quote brief</td>
+                <td>Brand founders and designers aligning on rigid box or carton style before sampling.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/box-size-calculator">Box Size Calculator</a></th>
+                <td>Product dimensions, clearance &amp; board caliper</td>
+                <td>Recommended internal and external box dimensions</td>
+                <td>Confirming insert allowance and outer dimensions before dieline creation.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a></th>
+                <td>Outer box size, unit weight &amp; order quantity</td>
+                <td>Master cartons, sea CBM, air (/5000 &amp; /6000) chargeable weight &amp; flat-pack savings</td>
+                <td>Purchasing teams comparing sea LCL/FCL vs. air freight and collapsible rigid boxes.</td>
+              </tr>
+              <tr>
+                <th scope="row">Sheet Layout &amp; Dieline Tools</th>
+                <td>Flat blank size &amp; press sheet format</td>
+                <td>Sheet yield &amp; structural dieline planning (standalone tools coming soon; manual review available via <a href="/request-a-quote?source=tools">quote request</a>)</td>
+                <td>Print buyers optimizing paperboard utilization and confirming factory dielines.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

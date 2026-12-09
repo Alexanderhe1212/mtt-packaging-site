@@ -7,7 +7,7 @@ import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Custom Folding Cartons | Premium Paperboard Packaging | MTT Packaging",
+  title: "Custom Folding Cartons & Paperboard Boxes | MTT Packaging",
   description:
     "Custom paperboard cartons: tuck-end, crash-lock bottom, sleeve-and-tray and window styles. MOQ 1,000 pieces per design; request a tailored quote.",
   alternates: { canonical: "/packaging/folding-cartons" },

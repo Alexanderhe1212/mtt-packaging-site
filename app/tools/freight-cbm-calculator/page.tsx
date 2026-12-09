@@ -5,15 +5,15 @@ import FreightCbmCalculator from '../../../components/FreightCbmCalculator';
 import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Custom Packaging CBM & Chargeable Weight Calculator | MTT Packaging',
+  title: 'Packaging CBM & Freight Weight Calculator | MTT Packaging',
   description:
-    'Free packaging CBM calculator for custom rigid boxes and folding cartons. Estimate master cartons, air volumetric weight, sea container share and flat-pack savings.',
+    'Free packaging CBM calculator for custom boxes and cartons. Estimate master cartons, air volumetric weight, sea container load and flat-pack savings.',
   alternates: { canonical: '/tools/freight-cbm-calculator' },
   openGraph: {
     type: 'website' as const,
-    title: 'Custom Packaging CBM & Chargeable Weight Calculator | MTT Packaging',
+    title: 'Packaging CBM & Freight Weight Calculator | MTT Packaging',
     description:
-      'Calculate master carton packout, total CBM, air express and air freight chargeable weight, and collapsible flat-pack rigid box volume savings.',
+      'Free packaging CBM calculator for custom boxes and cartons. Estimate master cartons, air volumetric weight, sea container load and flat-pack savings.',
     url: '/tools/freight-cbm-calculator',
     images: ['/og.jpg'],
   },
@@ -108,6 +108,51 @@ export default function FreightCbmCalculatorPage() {
       </section>
 
       <section className="fcalc-formulas-section">
+        <div className="knowledge-table" tabIndex={0}>
+          <table>
+            <caption>Standard Sea Container CBM Capacities &amp; Air Volumetric Weight Divisors</caption>
+            <thead>
+              <tr>
+                <th scope="col">Freight Mode / Container</th>
+                <th scope="col">Usable Capacity / Divisor</th>
+                <th scope="col">Internal Dimensions / Formula</th>
+                <th scope="col">Typical Packaging Use Case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">20ft GP Sea Container (20GP)</th>
+                <td>~28 CBM usable (33.2 CBM max)</td>
+                <td>5.90 × 2.35 × 2.39 m</td>
+                <td>Full-container loads of 15–28 CBM of rigid boxes, cartons or gift sets.</td>
+              </tr>
+              <tr>
+                <th scope="row">40ft GP Sea Container (40GP)</th>
+                <td>~58 CBM usable (67.7 CBM max)</td>
+                <td>12.03 × 2.35 × 2.39 m</td>
+                <td>High-volume seasonal rollouts and multi-SKU retail packaging orders.</td>
+              </tr>
+              <tr>
+                <th scope="row">40ft High Cube (40HQ)</th>
+                <td>~68 CBM usable (76.3 CBM max)</td>
+                <td>12.03 × 2.35 × 2.69 m</td>
+                <td>Low-density assembled rigid boxes where cubic volume maxes out before weight.</td>
+              </tr>
+              <tr>
+                <th scope="row">IATA Air Freight</th>
+                <td>Divisor 6,000 (167 kg/CBM)</td>
+                <td>(L × W × H in cm) / 6,000</td>
+                <td>Urgent launch replenishment and airport-to-airport commercial shipments.</td>
+              </tr>
+              <tr>
+                <th scope="row">Air Express Courier (DHL / FedEx / UPS)</th>
+                <td>Divisor 5,000 (200 kg/CBM)</td>
+                <td>(L × W × H in cm) / 5,000</td>
+                <td>Pre-production samples, physical white dummies and small rush batches.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <div className="fcalc-formulas-grid">
           <article>
             <h2>Transparent Master Carton &amp; CBM Formulas</h2>

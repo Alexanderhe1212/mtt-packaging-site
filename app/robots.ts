@@ -1,3 +1,3 @@
 import type { MetadataRoute } from 'next';
 export const dynamic = 'force-static';
-export default function robots(): MetadataRoute.Robots { return { rules: { userAgent: '*', allow: '/' }, sitemap: ['https://mttpackaging.com/sitemap.xml','https://mttpackaging.com/sitemap-products.xml'] }; }
+export default function robots(): MetadataRoute.Robots { return { rules: { userAgent: '*', allow: '/', disallow: ['/request-a-quote?*', '/zh/request-a-quote?*'] }, sitemap: ['https://mttpackaging.com/sitemap.xml','https://mttpackaging.com/sitemap-products.xml'] }; }

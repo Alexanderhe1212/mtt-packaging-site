@@ -3,12 +3,12 @@ import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "PPWR Compliant Packaging Support for EU Brands | MTT Packaging",
+  title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
   description:
     "Custom packaging for EU brands with PPWR-ready material documentation and structural guidance across rigid boxes, cartons, paper bags and inserts.",
   alternates: { canonical: "/ppwr-compliant-packaging" },
   openGraph: { type: 'website' as const,
-    title: "PPWR Compliant Packaging Support for EU Brands | MTT Packaging",
+    title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
     description:
       "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
     url: "/ppwr-compliant-packaging",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PPWR Compliant Packaging Support for EU Brands | MTT Packaging",
+    title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
     description:
       "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
     images: ["/design/development-worktable.webp"],
