@@ -529,5 +529,33 @@
       "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
       "https://www.iso.org/standard/82662.html"
     ]
+  },
+  {
+    "slug": "slim-letterbox-postal-weight-jewellery-box-guide",
+    "primaryQuery": "slim letterbox jewellery box",
+    "searchEvidence": "Bottom-of-funnel D2C jewellery packaging engineering guide covering <=25-27 mm letterbox height stack-up and <=65 g tare weight across Royal Mail Large Letter, Deutsche Post Grossbrief/Maxibrief, and USPS First-Class/Ground Advantage brackets.",
+    "customerDecision": "Select greyboard gsm, structure (slim rigid drawer, hinged clamshell, or folding sleeve), and EVA/paperboard insert thickness before physical white-dummy sampling so D2C jewellery parcels clear postal height and weight brackets.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "Two semantic engineering comparison tables (official postal carrier brackets + structure/substrate/weight comparison), inline SVG vertical stack-up diagram, worked 22 mm / <=65 g budget, 5-point white-dummy checklist, and 4 buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.royalmail.com/size-and-weight-guide",
+      "https://www.deutschepost.de/de/b/brief_postkarte.html",
+      "https://pe.usps.com/text/dmm300/101.htm",
+      "https://www.usps.com/ship/ground-advantage.htm"
+    ]
   }
 ]

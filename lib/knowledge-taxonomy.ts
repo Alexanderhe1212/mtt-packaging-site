@@ -136,6 +136,7 @@ export const knowledgeTopics = [
     "title": "Industry applications",
     "description": "Plan complete sets for fragrance, skincare, jewelry, drinks and seasonal gifts.",
     "slugs": [
+      "slim-letterbox-postal-weight-jewellery-box-guide",
       "influencer-pr-gift-box-structure-mailing-guide",
       "custom-advent-calendar-packaging-drawer-grid-guide",
       "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide",
