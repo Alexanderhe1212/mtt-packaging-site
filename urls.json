@@ -454,7 +454,11 @@
   "remain": 7,
   "run": "47721964078"
  },
- "https://mttpackaging.com/insights/slim-letterbox-postal-weight-jewellery-box-guide": "pending",
+ "https://mttpackaging.com/insights/slim-letterbox-postal-weight-jewellery-box-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide": {
   "accepted": true,
   "remain": 6,
@@ -827,11 +831,19 @@
  "https://mttpackaging.com/products/skincare-pump-refill-pouch-book-box": "baseline",
  "https://mttpackaging.com/products/skincare-ritual-book": "baseline",
  "https://mttpackaging.com/products/skincare-ritual-collapsible-magnetic-rigid-box": "baseline",
- "https://mttpackaging.com/products/sleeved-art-print-flat-mailer": "pending",
+ "https://mttpackaging.com/products/sleeved-art-print-flat-mailer": {
+  "accepted": true,
+  "remain": 8,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/products/slit-lamp-eyepiece-pair-drum-box": "baseline",
  "https://mttpackaging.com/products/solid-perfume-keepsake-round": "baseline",
  "https://mttpackaging.com/products/spa-set-collapsible-magnetic-rigid-box": "baseline",
- "https://mttpackaging.com/products/spring-guitar-capo-lift-off-box": "pending",
+ "https://mttpackaging.com/products/spring-guitar-capo-lift-off-box": {
+  "accepted": true,
+  "remain": 7,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/products/statement-cuff-gift-shoulder": "baseline",
  "https://mttpackaging.com/products/tea-and-honey-pairing-stacked-drawers": "baseline",
  "https://mttpackaging.com/products/tea-ceremony-collection-double-door": "baseline",
@@ -904,7 +916,11 @@
  "https://mttpackaging.com/zh/products/christmas-client-gift-double-door": "baseline",
  "https://mttpackaging.com/zh/products/christmas-gift-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/zh/products/client-welcome-gift-drawer": "baseline",
- "https://mttpackaging.com/zh/products/clip-on-tuner-folded-saddle-mailer": "pending",
+ "https://mttpackaging.com/zh/products/clip-on-tuner-folded-saddle-mailer": {
+  "accepted": true,
+  "remain": 6,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/zh/products/coffee-and-chocolate-pairing-stacked-drawers": "baseline",
  "https://mttpackaging.com/zh/products/coffee-capsule-selection-drawer": "baseline",
  "https://mttpackaging.com/zh/products/coffee-drip-bag-wardrobe-stacked-drawers": "baseline",
@@ -918,8 +934,16 @@
  "https://mttpackaging.com/zh/products/cookie-gift-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/zh/products/corporate-gift-library-stacked-drawers": "baseline",
  "https://mttpackaging.com/zh/products/cufflink-collector-stacked-drawers": "baseline",
- "https://mttpackaging.com/zh/products/custom-advent-calendar-drawer-rigid-box": "pending",
- "https://mttpackaging.com/zh/products/custom-auto-bottom-retail-folding-carton": "pending",
+ "https://mttpackaging.com/zh/products/custom-advent-calendar-drawer-rigid-box": {
+  "accepted": true,
+  "remain": 5,
+  "run": "48345182334"
+ },
+ "https://mttpackaging.com/zh/products/custom-auto-bottom-retail-folding-carton": {
+  "accepted": true,
+  "remain": 4,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/zh/products/custom-bag-packaging-set": "baseline",
  "https://mttpackaging.com/zh/products/custom-beauty-discovery-set-cord-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-beauty-discovery-set-corr-sleeve": "baseline",
@@ -937,14 +961,30 @@
  "https://mttpackaging.com/zh/products/custom-coffee-pouches-flat-handle-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-coffee-pouches-sleeve-carton": "baseline",
  "https://mttpackaging.com/zh/products/custom-corrugated-packaging-set": "baseline",
- "https://mttpackaging.com/zh/products/custom-cotton-cord-luxury-retail-paper-bag": "pending",
+ "https://mttpackaging.com/zh/products/custom-cotton-cord-luxury-retail-paper-bag": {
+  "accepted": true,
+  "remain": 3,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/zh/products/custom-diffuser-packaging-set": "baseline",
- "https://mttpackaging.com/zh/products/custom-euro-tote-luxury-paper-bag": "pending",
- "https://mttpackaging.com/zh/products/custom-eva-foam-insert-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-euro-tote-luxury-paper-bag": {
+  "accepted": true,
+  "remain": 2,
+  "run": "48345182334"
+ },
+ "https://mttpackaging.com/zh/products/custom-eva-foam-insert-rigid-box": {
+  "accepted": true,
+  "remain": 1,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/zh/products/custom-festive-confectionery-pillow": "baseline",
  "https://mttpackaging.com/zh/products/custom-festive-confectionery-ribbon-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-festive-confectionery-rsc": "baseline",
- "https://mttpackaging.com/zh/products/custom-foil-stamped-folding-carton": "pending",
+ "https://mttpackaging.com/zh/products/custom-foil-stamped-folding-carton": {
+  "accepted": true,
+  "remain": 0,
+  "run": "48345182334"
+ },
  "https://mttpackaging.com/zh/products/custom-fold-flat-collapsible-rigid-gift-box": "pending",
  "https://mttpackaging.com/zh/products/custom-hand-cream-duo-corr-sleeve": "baseline",
  "https://mttpackaging.com/zh/products/custom-hand-cream-duo-flat-handle-bag": "baseline",
