@@ -102,8 +102,10 @@
   "run": "48199860713"
  },
  "https://mttpackaging.com/insights/custom-inserts-product-protection": "baseline",
+ "https://mttpackaging.com/insights/custom-metal-tin-packaging-tooling-moq-food-grade-guide": "pending",
  "https://mttpackaging.com/insights/custom-packaging-cost-guide": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-inspection-checklist": "baseline",
+ "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-and-balance-guide": "pending",
  "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-guide": {
   "accepted": true,
   "remain": 8,
@@ -119,6 +121,7 @@
   "remain": 6,
   "run": "47545837479"
  },
+ "https://mttpackaging.com/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide": "pending",
  "https://mttpackaging.com/insights/custom-packaging-sample-fee-white-dummy-vs-printed-guide": {
   "accepted": true,
   "remain": 5,
