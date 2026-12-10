@@ -225,46 +225,55 @@
     "angle": "Packaging sample and procurement",
     "image": "/products/mtt-r1310-0.webp",
     "imageAlt": "Illustrative premium custom packaging concept, colours and logo customizable",
-    "title": "Gift Box Sample Approval: Use Witness Marks to Find the Fit Problem",
+    "title": "Gift Box Sample Fit: Use Witness Marks to Approve Luxury Packaging",
     "seoTitle": "Gift Box Sample Fit: Find Witness Marks | MTT",
-    "summary": "Use witness marks and a repeatable sample review to locate tight spots in a gift box before revising the structure or approving production.",
-    "intro": "A buyer says a gift box is too tight. Before changing dimensions, identify whether the issue occurs at lid entry, final closure, drawer travel or product removal. Record the sample number, fully assembled components, orientation and the exact point where resistance begins. An empty shell and a loaded set can behave differently.",
+    "summary": "Check gift box sample fit with witness marks on a physical white dummy to locate tight clearances before revising dies or approving production.",
+    "intro": "Diagnosing gift box sample fit starts with witness marks on a loaded physical white dummy, not guesswork from CAD drawings. Before revising board dimensions at our Changzhou factory, locate whether binding happens at lid entry, final closure, drawer travel, or product removal. Inspecting both sides of every contact pair keeps tooling changes targeted and prevents costly mass-production rework.",
     "datePublished": "2026-11-22",
-    "dateModified": "2026-11-22",
-    "faq": [],
+    "dateModified": "2026-12-10",
+    "faq": [
+      [
+        "What are witness marks during gift box sample approval?",
+        "Witness marks are visible rub lines, compression dents, ink transfers, or paper creases left where two surfaces press together under load. Inspecting both halves of each contact pair pinpoints tight clearances on a physical white dummy before cutting production dies."
+      ],
+      [
+        "Why must gift box sample fit be tested with filled products?",
+        "Filled glass bottles, candle jars, and heavy accessories flex tray floors and shift insert walls. An empty rigid box can open smoothly while a loaded set jams during lid seating, drawer travel, or customer removal."
+      ],
+      [
+        "When does a packaging change require a new sample fit check?",
+        "Any switch in paper wrap thickness, lamination, glass mold, label height, or insert stock changes real clearance even when nominal box dimensions stay constant. Log component lots and test a fresh loaded sample before production."
+      ],
+      [
+        "What is MTT Packaging's minimum order quantity for custom rigid gift boxes?",
+        "MTT Packaging produces custom rigid gift boxes in Changzhou with a minimum order of 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples, and other fees. Every project starts with a physical sample."
+      ]
+    ],
     "cta": "Share your filled product dimensions, weight, quantity per design and destination. Minimum 1,000 pieces per design and US$2,000 in product value per order; freight, samples and other fees are excluded.",
     "sections": [
       [
-        "Turn a vague fault into a location",
-        "<p>A buyer says a gift box is too tight. Before changing dimensions, identify whether the issue occurs at lid entry, final closure, drawer travel or product removal. Record the sample number, fully assembled components, orientation and the exact point where resistance begins. An empty shell and a loaded set can behave differently.</p>"
+        "Turn a vague tightness complaint into an exact location",
+        "<p>When a buyer reports that a gift box feels tight, do not widen the whole structure right away. Test the fully loaded physical sample and note the exact moment resistance starts: lid entry, final closure, drawer travel, or product withdrawal. Record the sample revision, component orientation, and filled weight so the engineering team reproduces the same condition.</p>"
       ],
       [
-        "Inspect contact surfaces and sequence",
-        "<p>Look for fresh rub, compression or crease marks on the sleeve interior, insert edges, bottle decoration and closure surfaces. Compare both sides of the contact pair. If tissue, a card or a pouch is part of the set, place it in the approved sequence; the additional layer may control clearance even though each individual component fits separately.</p>"
+        "Witness-mark diagnostic matrix for sample fit reviews",
+        "<p>Use this four-column diagnostic table during white-dummy sign-off to map each visible contact mark to its mating surface and first corrective step.</p><table><thead><tr><th>Witness Mark Symptom</th><th>Contact Pair to Inspect</th><th>Controlled Diagnostic Check</th><th>First Structural Adjustment</th></tr></thead><tbody><tr><td>Burnished stripe along sleeve interior</td><td>Outer sleeve wall vs. loaded tray side</td><td>Measure loaded tray width at mid-span against the empty shell</td><td>Add sleeve clearance or step up tray greyboard caliper</td></tr><tr><td>Creased or scuffed bottle label</td><td>Insert cavity edge vs. decorated bottle face</td><td>Run repeated load and lift cycles along the natural finger grip</td><td>Add opposing thumb notches or drop cavity wall below label</td></tr><tr><td>Lid stops short before full seating</td><td>Lid underside vs. tallest capped component</td><td>Place transfer sheet on cap top and close lid straight down</td><td>Increase base wall height or deepen insert pocket</td></tr><tr><td>Frayed ribbon pull or abraded foil</td><td>Pull eyelet or flap edge vs. outer wrap</td><td>Inspect under raking light after repeated open-close handling</td><td>Switch to a recessed thumb notch or low-friction matte liner</td></tr></tbody></table>"
       ],
       [
-        "Change one part at a time",
-        "<p>Suppose a loaded drawer catches near the end. Confirm the sleeve opening, tray outside, insert height and load distribution independently before changing more than one. Trial one proposed change, mark the new revision and repeat opening and product removal. Keep the previous sample as a comparison where practical; photographs alone may not show the source of resistance.</p>"
+        "Inspect both sides of every contact pair",
+        "<p>Look under angled light for fresh rub lines, gloss shifts, or fiber compression on sleeve interiors, insert cutouts, and decorated bottles. Always examine both surfaces in the contact pair. Include every tissue wrap, booklet, or pouch in the approved pack-out sequence because one extra sheet often removes the final clearance.</p><p>When comparing printed surface durability against insert contact, align your rub checks with <a href=\"https://store.astm.org/d5264-98r19.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D5264 abrasion resistance principles</a> so cosmetic scuffing is separated from structural binding.</p>"
       ],
       [
-        "Separate a sample check from transport testing",
-        "<p>A passing fit observation documents only the agreed sample and handling condition. The shipping carton, closure, orientation and route may create different stresses. Select and document an appropriate evaluation with the parties responsible for the product and distribution; ISTA recommends matching test selection to the actual distribution environment: <a href=\"https://ista.org/getting_started_with_design.php\">ISTA test selection guidance</a>.</p>"
+        "Change one variable per sample revision",
+        "<p>Suppose a loaded drawer catches near full extension. Verify sleeve opening width, outer tray dimensions, insert height, and load balance independently before editing the dieline. Trial one adjustment at a time, label the revised white dummy clearly, and keep the previous sample side by side for direct tactile comparison.</p><p>Define clear acceptance thresholds before mass production by referencing <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 attribute sampling standards</a> across visual and fit defects.</p>"
       ],
       [
-        "Build an actionable approval record",
-        "<p>List component versions, dimensions and filled weights, acceptable surfaces, artwork, observations, photos and the decision owner. State what changed since the last sample and who will approve the new version. Send MTT the reference, intended distribution and quantity for a custom quote. Minimum order: 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample and other fees.</p>"
+        "Separate bench fit approval from transit testing",
+        "<p>A smooth bench opening confirms only the agreed sample and manual handling path. Master cartons, pallet stacking, and courier drops apply different compressive forces. Select transit verification with the distribution owner using <a href=\"https://ista.org/getting_started_with_design.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test selection guidance</a>. If a wrap paper, glass supplier, or insert stock changes later, review <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA retesting criteria</a> rather than assuming prior approval transfers automatically.</p>"
       ],
       [
-        "A three-column fault record",
-        "<p>Record the symptom, the two surfaces involved and the next controlled check. For a lid that stops early, compare the lid underside with the tallest loaded item. For a tray that catches near full opening, compare the tray walls and sleeve edge along the entire travel. For a scratched label, inspect the cavity edge and product withdrawal path. These are diagnostic starting points, not proof of a single cause.</p>"
-      ],
-      [
-        "When a revision changes the conclusion",
-        "<p>A different paper wrap, added lamination, new glass supplier or modified card can change contact even when a nominal outside dimension stays the same. Mark the old and new versions on the brief and ask which previous sample decisions remain valid. If the change could affect transport performance, agree with the test owner whether to repeat relevant checks rather than treating an earlier result as transferable.</p>"
-      ],
-      [
-        "Explore the related packaging",
-        "<p>See the <a href=\"/products/perfume-bottle-travel-spray-book-box\">illustrative custom packaging concept</a> and the related <a href=\"/insights/custom-packaging-sampling-process\">buyer guide</a>. Artwork, colours and logo are customised for the project; fit and materials require a physical sample.</p>"
+        "Build a traceable sign-off record and related structures",
+        "<p>Document component lot numbers, filled weights, lighting angle, contact photos, and the named sign-off owner in one approval sheet. Compare rigid structures on our <a href=\"/products/perfume-bottle-travel-spray-book-box\">perfume bottle and travel spray book box</a>, review the <a href=\"/insights/custom-packaging-sampling-process\">custom packaging sampling workflow</a>, explore <a href=\"/packaging/custom-inserts\">custom protective inserts</a>, and check <a href=\"/quality-control\">MTT Packaging's quality control stages</a>. Minimum order: 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.</p>"
       ]
     ]
   }

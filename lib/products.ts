@@ -38,6 +38,9 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'perfume-discovery-library-double-door': '2026-12-08',
   'lip-colour-wardrobe-drawer': '2026-12-08',
   'premium-supplement-tin-round': '2026-12-08',
+  'travel-fragrance-trio-drawer': '2026-12-10',
+  'makeup-artist-collection-stacked-drawers': '2026-12-10',
+  'botanical-scent-duo-hexagonal': '2026-12-10',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
