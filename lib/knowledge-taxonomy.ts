@@ -4,6 +4,7 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "custom-metal-tin-packaging-tooling-moq-food-grade-guide",
       "paper-bag-gsm-thickness-and-handle-load-guide",
       "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide",
       "belly-band-paper-sleeve-packaging-sizing-guide",
@@ -232,6 +233,8 @@ export const knowledgeTopics = [
     "title": "Procurement and delivery",
     "description": "Prepare the brief, compare costs, approve samples and keep repeat orders consistent.",
     "slugs": [
+      "custom-packaging-payment-terms-deposit-and-balance-guide",
+      "custom-packaging-rfq-specification-checklist-accurate-quote-guide",
       "packaging-incoterms-exw-fob-ddp-buyer-guide",
       "packaging-aql-sampling-plan-defect-classification-guide",
       "collapsible-fold-flat-rigid-box-cbm-freight-guide",

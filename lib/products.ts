@@ -28,7 +28,7 @@ export const productLastModifiedBySlug: Record<string, string> = {
     PRODUCT_BATCH_DATES.flatMap(([batch, date]) => batch.map((p) => [p.slug, date])),
   ),
   'double-door-upright-frame-gift-box': '2026-12-07',
-  'perfume-bottle-travel-spray-book-box': '2026-12-07',
+  'perfume-bottle-travel-spray-book-box': '2026-12-10',
   'skincare-ritual-book': '2026-12-07',
   'tea-tin-pairing-lift-off': '2026-12-07',
   'face-cream-presentation-shoulder': '2026-12-07',
@@ -44,6 +44,8 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'artisan-cookie-assortment-drawer': '2026-12-10',
   'custom-diffuser-packaging-set': '2026-12-10',
   'twin-wine-double-door-gift-box': '2026-12-10',
+  'two-tea-tins-scoop-book-gift-box': '2026-12-10',
+  'skincare-pump-refill-pouch-book-box': '2026-12-10',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);

@@ -643,5 +643,90 @@
       "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
       "https://www.cepi.org/cepi-recyclability-test-method-version-3/"
     ]
+  },
+  {
+    "slug": "custom-packaging-payment-terms-deposit-and-balance-guide",
+    "primaryQuery": "custom packaging payment terms",
+    "searchEvidence": "Driven by sga gaps #5 (paying upfront for boxes/bags/tissue), #7 (PayPal/online payment link), and #9 (waiting for engineering approval before transferring payment).",
+    "customerDecision": "Sequence white-dummy engineering approval before bulk deposit, use PayPal for small sample fees vs T/T wire for bulk orders, and tie final balance release to ISO 2859-1 AQL inspection.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "4x5 payment method and milestone comparison table, inline SVG 4-gate payment workflow diagram, worked US$3,600 order schedule with ISO 2859-1 code J, 5-point pre-transfer checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/2859-1",
+      "https://asq.org/quality-resources/z14-z19",
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+    ]
+  },
+  {
+    "slug": "custom-packaging-rfq-specification-checklist-accurate-quote-guide",
+    "primaryQuery": "custom packaging rfq checklist",
+    "searchEvidence": "Driven by sga gaps #12 (what to send for an accurate packaging quote / why no flat price list) and #8 (short opening-and-closing sample video verification).",
+    "customerDecision": "Send a complete 10-point B2B RFQ brief (L×W×H, board gsm/flute, CMYK/Pantone, inserts, finishes, MOQ, named Incoterms, and opening-video check) to receive an accurate 24h factory quote.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "10x4 B2B RFQ specification checklist table, inline SVG 24h RFQ-to-sample workflow diagram, opening-video vs physical white-dummy section, quote normalisation rules, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/77583.html",
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://www.iso.org/standard/57833.html",
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "custom-metal-tin-packaging-tooling-moq-food-grade-guide",
+    "primaryQuery": "custom metal tin packaging",
+    "searchEvidence": "Targets GSC high-impression unserved metal-container queries (manufacture of metal boxes with custom shapes for food, custom metal containers, customising metal containers).",
+    "customerDecision": "Select 0.23-0.28 mm electrolytic tinplate gauge, compare stock molds vs custom embossing vs custom-shape tooling, and specify EU 1935/2004 and FDA 21 CFR 175.300 food-grade lacquer documentation.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "4x5 stock vs custom metal tooling comparison table, inline SVG tinplate cross-section and outer-box fit diagram, EU/FDA food-contact compliance section, 5-point pre-sampling checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2004/1935/oj",
+      "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en",
+      "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-175/subpart-C/section-175.300",
+      "https://www.fda.gov/food/packaging-food-contact-substances-fcs/determining-regulatory-status-components-food-contact-material",
+      "https://ista.org/test_procedures.php"
+    ]
   }
 ]
