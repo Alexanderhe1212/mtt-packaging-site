@@ -557,5 +557,91 @@
       "https://pe.usps.com/text/dmm300/101.htm",
       "https://www.usps.com/ship/ground-advantage.htm"
     ]
+  },
+  {
+    "slug": "custom-rigid-box-sample-fee-and-tooling-breakdown-guide",
+    "primaryQuery": "custom rigid box sample fee",
+    "searchEvidence": "Bottom-of-funnel rigid box sampling and tooling cost breakdown driven by sga gaps #4 (sample fee objection) and #2 (similar box proof & export experience).",
+    "customerDecision": "Choose between reference photos, white-dummy structural sampling, and printed production-method sampling while separating one-off dies and brass plates from MTT's 1,000-piece / US$2,000 bulk order minimums.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "4x5 proof-stage comparison table, inline SVG cost-separation flow diagram, illustrative 1,000-piece sample & tooling worked example, 5-point pre-sampling checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/57833.html",
+      "https://www.iso.org/standard/82662.html",
+      "https://www.iso.org/standard/2859-1",
+      "https://www.fefco.org/technical-information/fefco-code"
+    ]
+  },
+  {
+    "slug": "paper-bag-gsm-thickness-and-handle-load-guide",
+    "primaryQuery": "paper bag thickness guide",
+    "searchEvidence": "GSC Quick Win for 'paper bag thickness guide' (17 impr, pos 13.1) and 'a5 paper bag size', paired with GA4 top-engagement paper bag handle guide.",
+    "customerDecision": "Select paper bag stock (210-300 gsm C1S art paper, uncoated kraft, or dyed specialty board), 450 gsm turnover/bottom reinforcement, handle type, and A5/boutique clearance around a rigid gift box.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "Two semantic engineering tables (substrate/reinforcement/recyclability comparison + illustrative retail/A5 bag sizes), inline SVG 450 gsm load-path anatomy diagram, worked A5 clearance arithmetic, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/77583.html",
+      "https://www.iso.org/standard/53060.html",
+      "https://connect.fsc.org/document-centre/documents/resource/302",
+      "https://www.cepi.org/cepi-recyclability-test-method-version-3/",
+      "https://www.nist.gov/pml/owm/si-units-length"
+    ]
+  },
+  {
+    "slug": "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide",
+    "primaryQuery": "alternatives to foam packaging inserts",
+    "searchEvidence": "GSC query 'alternatives to foam packaging inserts' (8 impr, pos 23.5) and GA4 top landing pages on EVA foam alternatives and paperboard inserts, aligned with EU PPWR Regulation (EU) 2025/40.",
+    "customerDecision": "Benchmark wet-press molded pulp, dry-press pulp, folded paperboard/E-flute cradles, and die-cut EVA foam across tooling amortisation, cavity tolerances, ISTA 3A / ASTM D4169 transit testing, and EU PPWR recyclability.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "4x6 insert engineering benchmark table, inline SVG tooling amortisation chart (1,000 vs 5,000 vs 10,000 pcs), worked amortisation math, 5-point pre-tooling validation checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://www.cepi.org/cepi-recyclability-test-method-version-3/"
+    ]
   }
 ]

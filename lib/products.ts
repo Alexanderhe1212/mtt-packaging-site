@@ -41,6 +41,9 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'travel-fragrance-trio-drawer': '2026-12-10',
   'makeup-artist-collection-stacked-drawers': '2026-12-10',
   'botanical-scent-duo-hexagonal': '2026-12-10',
+  'artisan-cookie-assortment-drawer': '2026-12-10',
+  'custom-diffuser-packaging-set': '2026-12-10',
+  'twin-wine-double-door-gift-box': '2026-12-10',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);

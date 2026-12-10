@@ -4,6 +4,8 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "paper-bag-gsm-thickness-and-handle-load-guide",
+      "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide",
       "belly-band-paper-sleeve-packaging-sizing-guide",
       "sleeved-print-stack-portfolio-box-depth",
       "photo-print-box-sleeve-or-folder",
@@ -69,6 +71,7 @@ export const knowledgeTopics = [
     "title": "Structure and protection",
     "description": "Resolve openings, support points, clearance and removal with the actual product.",
     "slugs": [
+      "custom-rigid-box-sample-fee-and-tooling-breakdown-guide",
       "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data",
       "greyboard-vs-mdf-rigid-gift-box-guide",
       "custom-packaging-tooling-die-plate-charges-guide",
