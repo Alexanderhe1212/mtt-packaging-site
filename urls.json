@@ -102,10 +102,18 @@
   "run": "48199860713"
  },
  "https://mttpackaging.com/insights/custom-inserts-product-protection": "baseline",
- "https://mttpackaging.com/insights/custom-metal-tin-packaging-tooling-moq-food-grade-guide": "pending",
+ "https://mttpackaging.com/insights/custom-metal-tin-packaging-tooling-moq-food-grade-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/custom-packaging-cost-guide": "baseline",
  "https://mttpackaging.com/insights/custom-packaging-inspection-checklist": "baseline",
- "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-and-balance-guide": "pending",
+ "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-and-balance-guide": {
+  "accepted": true,
+  "remain": 8,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/custom-packaging-payment-terms-deposit-guide": {
   "accepted": true,
   "remain": 8,
@@ -121,7 +129,11 @@
   "remain": 6,
   "run": "47545837479"
  },
- "https://mttpackaging.com/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide": "pending",
+ "https://mttpackaging.com/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide": {
+  "accepted": true,
+  "remain": 7,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/custom-packaging-sample-fee-white-dummy-vs-printed-guide": {
   "accepted": true,
   "remain": 5,
@@ -144,7 +156,11 @@
   "remain": 5,
   "run": "46727800836"
  },
- "https://mttpackaging.com/insights/custom-rigid-box-sample-fee-and-tooling-breakdown-guide": "pending",
+ "https://mttpackaging.com/insights/custom-rigid-box-sample-fee-and-tooling-breakdown-guide": {
+  "accepted": true,
+  "remain": 6,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/custom-tea-tins-buying-guide": "baseline",
  "https://mttpackaging.com/insights/dermatoscope-kit-removable-tray-load-support": "baseline",
  "https://mttpackaging.com/insights/dial-indicator-box-insert-rear-lug-clearance": "baseline",
@@ -308,7 +324,11 @@
  "https://mttpackaging.com/insights/microscope-objective-set-packaging-capped-well-sizing": "baseline",
  "https://mttpackaging.com/insights/modular-perfume-packaging-analysis": "baseline",
  "https://mttpackaging.com/insights/molded-pulp-inserts-cosmetic-packaging": "baseline",
- "https://mttpackaging.com/insights/molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide": "pending",
+ "https://mttpackaging.com/insights/molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide": {
+  "accepted": true,
+  "remain": 5,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/nail-wrap-carton-window-registration": "baseline",
  "https://mttpackaging.com/insights/necklace-packaging-chain-management": "baseline",
  "https://mttpackaging.com/insights/offset-vs-digital-vs-flexo-gravure-packaging-printing": {
@@ -350,7 +370,11 @@
  },
  "https://mttpackaging.com/insights/paired-airless-pumps-carton-variant-fit": "baseline",
  "https://mttpackaging.com/insights/paired-eyepiece-drum-box-insert-rotation": "baseline",
- "https://mttpackaging.com/insights/paper-bag-gsm-thickness-and-handle-load-guide": "pending",
+ "https://mttpackaging.com/insights/paper-bag-gsm-thickness-and-handle-load-guide": {
+  "accepted": true,
+  "remain": 4,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/insights/paper-bag-material-selection": "baseline",
  "https://mttpackaging.com/insights/paper-bag-size-handles-load-check": "baseline",
  "https://mttpackaging.com/insights/paper-gsm-vs-board-thickness": "baseline",
@@ -991,25 +1015,41 @@
   "remain": 0,
   "run": "48345182334"
  },
- "https://mttpackaging.com/zh/products/custom-fold-flat-collapsible-rigid-gift-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-fold-flat-collapsible-rigid-gift-box": {
+  "accepted": true,
+  "remain": 3,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/zh/products/custom-hand-cream-duo-corr-sleeve": "baseline",
  "https://mttpackaging.com/zh/products/custom-hand-cream-duo-flat-handle-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-hand-cream-duo-pillow": "baseline",
  "https://mttpackaging.com/zh/products/custom-honey-jar-rsc": "baseline",
  "https://mttpackaging.com/zh/products/custom-honey-jar-sleeve-carton": "baseline",
  "https://mttpackaging.com/zh/products/custom-honey-jar-twisted-bag": "baseline",
- "https://mttpackaging.com/zh/products/custom-influencer-pr-mailer-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-influencer-pr-mailer-rigid-box": {
+  "accepted": true,
+  "remain": 2,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/zh/products/custom-jewelry-pouch-corr-sleeve": "baseline",
  "https://mttpackaging.com/zh/products/custom-jewelry-pouch-ribbon-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-jewelry-pouch-sleeve-carton": "baseline",
  "https://mttpackaging.com/zh/products/custom-lipstick-trio-flat-handle-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-lipstick-trio-hex-carton": "baseline",
  "https://mttpackaging.com/zh/products/custom-lipstick-trio-rsc": "baseline",
- "https://mttpackaging.com/zh/products/custom-litho-laminated-corrugated-mailer": "pending",
+ "https://mttpackaging.com/zh/products/custom-litho-laminated-corrugated-mailer": {
+  "accepted": true,
+  "remain": 1,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/zh/products/custom-miniature-fragrance-hex-carton": "baseline",
  "https://mttpackaging.com/zh/products/custom-miniature-fragrance-mailer": "baseline",
  "https://mttpackaging.com/zh/products/custom-miniature-fragrance-ribbon-bag": "baseline",
- "https://mttpackaging.com/zh/products/custom-molded-pulp-insert-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-molded-pulp-insert-rigid-box": {
+  "accepted": true,
+  "remain": 0,
+  "run": "48599407830"
+ },
  "https://mttpackaging.com/zh/products/custom-perfume-bottle-mailer": "baseline",
  "https://mttpackaging.com/zh/products/custom-perfume-bottle-ribbon-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-perfume-bottle-tuck": "baseline",
