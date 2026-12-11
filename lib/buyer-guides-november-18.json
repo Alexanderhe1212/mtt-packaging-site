@@ -53,39 +53,48 @@
     "title": "Six-Vial Paperboard Sleeve and Tray: Fit and Pack-Out",
     "seoTitle": "Six-Vial Paperboard Sleeve and Tray: Fit Guide | MTT",
     "summary": "Design a folding paperboard sleeve, six-vial tray, and scent-card space around capped physical samples and your actual fulfilment packing sequence.",
-    "intro": "A six-vial discovery set needs more than six equal openings. Measure the capped samples, choose how the tray will be erected and loaded, and check that cards and vials clear the sleeve as it slides. Approve the printed, loaded sample rather than relying on an unassembled dieline.",
+    "intro": "Getting a six-vial paperboard sleeve and tray fit right requires testing the capped sample vials and the complete scent-card stack inside a physical white dummy built from production board. An empty folded tray can glide smoothly yet bow and bind inside its sleeve once six filled glass vials and leaflets are loaded. Verifying every crease and clearance at our Changzhou factory before cutting production dies prevents pack-out jams.",
     "datePublished": "2026-11-18",
-    "dateModified": "2026-11-18",
-    "faq": [],
-    "cta": "Share your product dimensions, artwork, packing location, quantity per design and destination. MTT can review a custom packaging brief from 1,000 pieces per design.",
+    "dateModified": "2026-12-11",
+    "faq": [
+      [
+        "Why does a six-vial paperboard tray slide smoothly empty yet jam once loaded?",
+        "Thin folding paperboard flexes under the combined weight of six glass sample vials, while folded sidewalls and stacked scent cards push outward against the outer sleeve. Always approve slide resistance on a fully loaded sample made from the final paperboard caliper."
+      ],
+      [
+        "Can one standard folding channel hold two different sample vial cap diameters?",
+        "Rarely without rattle or binding. Even when glass barrels share the same nominal fill volume, crimp collars, pump sprayers, and overcaps vary across glass molds. Measure every capped vial SKU and cut stepped or dedicated channel openings where diameters differ."
+      ],
+      [
+        "Should six-vial paperboard sleeves and trays ship flat or pre-assembled?",
+        "Pre-glued sleeves and flat die-cut trays cut export carton volume dramatically compared with pre-erected rigid sets, provided your filling partner times the manual tray-folding step first. Run our freight CBM calculator to compare flat-packed cartons against erected shipments."
+      ],
+      [
+        "What is the minimum order quantity for custom six-vial paperboard discovery sleeves at MTT?",
+        "MTT Packaging manufactures custom folding paperboard discovery sleeves and trays from our Changzhou factory starting at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples, and other fees."
+      ]
+    ],
+    "cta": "Share your capped vial dimensions, card-stack thickness, packing location, quantity per design, and destination. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.",
     "sections": [
       [
-        "Choose a realistic vial orientation",
-        "<p>Record the maximum capped length, body diameter and filled weight for every vial, including labels and seams. Draw the tray with the same orientation the packing team will use. A channel needs to locate the vial while allowing fingers to lift it without pulling the sprayer or cap.</p><p>A six-vial set with two cap sizes may need two channel shapes or a tested common support. A repeated graphic opening is not proof that both samples fit. The image illustrates a concept, not measured tolerances or a completed production run.</p>"
+        "Measure actual capped vials and folding orientation",
+        "<p>Record maximum capped length, glass barrel diameter, sprayer collar width, and filled weight for all six sample vials, including wrap-around labels. Draw the tray channels in the exact orientation your fulfilment crew will load them. Each channel must trap the vial shoulder against lateral shifting while leaving room for two fingers to lift the barrel without pulling off the atomizer cap.</p><p>When a discovery assortment mixes screw-cap splash vials with taller spray atomizers, test both profiles in a physical mock-up rather than repeating six identical graphic slots. Remember that specifying paperboard grammage fixes sheet mass rather than folded wall thickness, so verify actual board caliper on mill sheets in line with <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534 paper and board thickness determination</a>.</p>"
       ],
       [
-        "Plan tray folds and sleeve travel together",
-        "<p>The folded tray walls, glue tabs, print and the full card stack all occupy space. Erect the tray using the intended board, then slide it empty into the sleeve. Add the insert, vials and cards one stage at a time and identify where resistance begins. Inspect folding, edge contact and any rubbing at the opening after repeated handling appropriate to the project.</p><p>Holmen explains creasing and folding as linked operations in paperboard conversion; the board and crease design should be reviewed as a system rather than assigning a universal crease setting.<sup><a href=\"#source-1\">[1]</a></sup></p>"
+        "Six-vial paperboard sleeve and tray fit decision matrix",
+        "<p>Use this diagnostic table during white-dummy review to trace each pack-out symptom to its mechanical driver, bench check, and dieline adjustment before approving production tooling.</p><table><thead><tr><th>Observed Pack-Out Symptom</th><th>Mechanical Driver</th><th>White-Dummy Verification Step</th><th>Structural Adjustment</th></tr></thead><tbody><tr><td>Loaded tray bows and binds in sleeve</td><td>Single-wall tray floor flexes under six glass vials</td><td>Slide tray empty, with six filled vials, then with full card stack</td><td>Add double-wall rolled sidewalls or step up board caliper</td></tr><tr><td>Scent leaflet catches sleeve lip</td><td>Loose card stack springs above folded tray rail</td><td>Cycle sleeve opening ten times with full printed card stack</td><td>Tuck cards under inward retention ears or deepen card recess</td></tr><tr><td>Vial lifts by atomizer sprayer head</td><td>Channel grips cap collar instead of glass barrel</td><td>Test one-handed finger removal across all six channel slots</td><td>Add opposing finger cutouts along the mid-barrel zone</td></tr><tr><td>Crease line cracks on dark outer sleeve</td><td>Outer coating fractures across fibre grain on tight folds</td><td>Inspect glued sleeve spine and tray corners under raking light</td><td>Align primary sleeve creases with board grain and tune crease rule width</td></tr><tr><td>Mixed-cap vials rattle in outer slots</td><td>Uniform die-cut openings used across two vial molds</td><td>Shake closed pack gently and listen for glass-to-glass contact</td><td>Cut stepped channel widths matched to each capped vial drawing</td></tr></tbody></table>"
       ],
       [
-        "Agree the card and version handoff",
-        "<p>Measure the complete scent-card stack and decide whether it sits beside or above the vials. Check that it does not protrude into the sleeve opening or press on a cap. Use a position map linking vial, card and artwork version; the <a href=\"/insights/perfume-discovery-set-packout-scent-identification\">scent-identification guide</a> covers that operational control in more detail.</p>"
+        "Plan tray folds, grain direction, and sleeve travel together",
+        "<p>Folded double sidewalls, tuck locks, glue flaps, and laminated ink layers all consume internal clearance. Erect the tray from the intended folding carton stock, test baseline sliding inside the glued sleeve while empty, and then load the insert dividers, six vials, and scent cards stage by stage to pinpoint where friction rises.</p><p><a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen explains paperboard creasing and folding</a> as an interdependent system between board stiffness, grain direction, and crease matrix geometry. Never transfer a crease rule setup from one carton stock to another without checking spring-back on a physical sample. For general clearance calculation principles, see our <a href=\"/insights/paperboard-sleeve-tray-fit\">paperboard sleeve and tray clearance guide</a>.</p>"
       ],
       [
-        "Compare the loaded and empty pack",
-        "<p>An empty tray can slide well yet bind once the product or insert changes its shape. Check the loaded sample, safe removal and the intended outer shipping pack. Compare the <a href=\"/products/six-vial-paperboard-discovery-sleeve-tray\">folding paperboard concept</a> with the <a href=\"/products/four-vial-perfume-discovery-drawer-card-pocket\">four-vial rigid drawer concept</a>; their materials and illustrated contents differ, so sample the chosen specification.</p>"
+        "Lock scent-card sequence and co-packer assembly handoff",
+        "<p>Measure the complete scent-card stack under light compression and decide whether cards sit in a dedicated recessed pocket or beneath a retaining thumb tab. Confirm that the top card corner never projects into the sleeve throat during re-insertion. Pair the dieline with a numbered slot map linking each vial SKU to its matching card artwork, following our <a href=\"/insights/perfume-discovery-set-packout-scent-identification\">perfume discovery set scent-identification checklist</a>.</p><p>Decide early whether sleeves and trays ship flat-glued or pre-erected. Flat-packed <a href=\"/packaging/folding-cartons\">custom folding cartons</a> save substantial warehouse and ocean volume when your co-packer erects trays on the filling line; estimate carton volume trade-offs with our <a href=\"/tools/freight-cbm-calculator\">carton freight CBM calculator</a> and compare total landed cost in our <a href=\"/insights/six-vial-discovery-folding-vs-rigid-box\">six-vial folding paperboard versus rigid box comparison</a>.</p>"
       ],
       [
-        "What to include in the brief",
-        "<p>Send capped vial samples or supplier drawings, filled weights, set count, card stack dimensions, proposed assembly location, artwork, quantity by design and destination. MTT can review projects from 1,000 pieces per design, with paper, colours, logo and final fit confirmed on a sample.</p>"
-      ],
-      [
-        "Compare two packing layouts before tooling",
-        "<p><strong>Illustrative example:</strong> six vials lie in one row, and a folded leaflet is added beside them. On the first trial, the leaflet catches the sleeve edge. The team can move the leaflet into a shallower pocket or change its fold, then repeat the loading sequence with representative printed parts. This is a planning example, not a completed order.</p><p>Ask for the tray blank and sleeve to be reviewed together. Holmen describes crease formation as a material-dependent conversion process; request a physical sample on the proposed board instead of transferring a crease setting from a different substrate. Record which side is printed, where adhesive is applied and whether the assembly is supplied flat or erected. Keep the same vial and card versions when comparing revisions.</p>"
-      ],
-      [
-        "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/\">Holmen: paperboard creasing and folding</a>, accessed 18 November 2026.</li></ol>"
+        "Approve the loaded pre-production sample and transit pack",
+        "<p>Sign off on a printed, laminated pre-production sample loaded with all six filled vials and final scent cards. Compare the lightweight <a href=\"/products/six-vial-paperboard-discovery-sleeve-tray\">six-vial paperboard discovery sleeve and tray</a> against a heavier <a href=\"/products/four-vial-perfume-discovery-drawer-card-pocket\">four-vial rigid perfume drawer structure</a> if your retail channel requires stiffer gift-box walls, and review our sampling workflow on <a href=\"/how-we-work\">how MTT Packaging works</a>.</p><p>Establish clear lot-inspection criteria for glue-seam strength, crease cracking, and sliding force using <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 attribute sampling plans</a> before mass production begins. Because bench fit checks do not prove parcel durability for glass vials, define your outer shipper and dividers together and validate the complete packed unit through <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA parcel distribution test procedures</a> with a qualified laboratory.</p>"
       ]
     ]
   },
@@ -143,39 +152,48 @@
     "title": "Jewellery Box and Earring Card: Align a Custom Logo Before Print",
     "seoTitle": "Jewellery Box and Earring Card Logo Approval | MTT",
     "summary": "Coordinate artwork placement, paperboard stock, foil finishing, and physical proof approval for a custom jewellery gift box and its removable earring card.",
-    "intro": "The same logo file can appear different on a textured box wrap and a smooth earring card. Decide which surface carries the main brand mark, share production-ready artwork, and compare finished physical samples. Confirm placement relative to the earrings, card slot and box opening before approving the print run.",
+    "intro": "Completing jewellery box and earring card logo approval requires comparing physical proofs on both production stocks side by side before authorising mass print. Identical vector artwork shifts in tone, stroke crispness, and metallic sheen when stamped onto a textured rigid box wrap versus a smooth removable display card. Reviewing mounted earrings on both surfaces at our Changzhou factory prevents obscured logos and mismatched finishes.",
     "datePublished": "2026-11-18",
-    "dateModified": "2026-11-18",
-    "faq": [],
-    "cta": "Share your product dimensions, artwork, packing location, quantity per design and destination. MTT can review a custom packaging brief from 1,000 pieces per design.",
+    "dateModified": "2026-12-11",
+    "faq": [
+      [
+        "Why does the same foil or Pantone logo look different on a jewellery box and its earring card?",
+        "Box wraps often use textured specialty paper or matte lamination over greyboard, while removable earring cards use dense coated or cotton card stock. Different fibre porosity, surface gloss, and stamping pressure change how ink absorbs and how metallic foil reflects light."
+      ],
+      [
+        "Should the jewellery box lid and removable earring card carry the same logo size?",
+        "Usually no. The outer lid carries the primary brand mark at closed-box viewing distance, whereas the interior earring card must leave clean clearance around pierce holes, finger tabs, and the mounted jewellery silhouette so strokes never look crowded."
+      ],
+      [
+        "How do we prevent earring posts or removal tabs from cutting across the printed logo?",
+        "Overlay the widest finished earring outline, pierce holes, necklace slits, and finger-grip cutouts directly onto the card dieline, then load real production earrings into a printed proof before signing off on press plates or stamping dies."
+      ],
+      [
+        "What is the minimum order quantity for custom logo jewellery boxes with matching earring cards at MTT?",
+        "MTT Packaging manufactures custom rigid jewellery boxes and coordinated earring display cards from our Changzhou factory starting at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples, and other fees."
+      ]
+    ],
+    "cta": "Share your jewellery dimensions, card dieline, vector logo file, quantity per design, and destination. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.",
     "sections": [
       [
-        "Start with the viewing sequence",
-        "<p>Mark where the customer first sees the box, then where the card appears when the lid opens. A box lid can carry a larger mark while the card may need a smaller mark that remains visible beside the jewellery. Leave practical space for holes, tabs, product and any required retail information; the designer and converter should confirm the actual dieline.</p>"
+        "Map the two-stage unboxing and viewing hierarchy",
+        "<p>Mark where the buyer first sees the closed outer lid and where the interior card appears once the box opens. Let the outer <a href=\"/packaging/custom-rigid-boxes\">custom rigid box</a> carry the primary emblem while scaling the earring-card mark so it frames the jewellery without competing for visual focus. Reserve clean margins around post holes, clip notches, and lift tabs before locking artwork coordinates.</p><p>Mount the largest earring pair in the collection onto a physical card mock-up with its actual clutch backs attached. A logo that looks balanced on a flat PDF often disappears behind oversized stud fronts or drop hardware once assembled. Check rear post depth concurrently using our <a href=\"/insights/earring-card-post-clearance-gift-box\">earring card post clearance guide</a>, and verify packed parcel thickness in our <a href=\"/insights/slim-letterbox-postal-weight-jewellery-box-guide\">slim letterbox postal-weight jewellery box guide</a> if orders ship by flat-rate mail.</p>"
       ],
       [
-        "Describe the artwork and finish separately",
-        "<p>Provide vector artwork where available, the intended colour, approximate placement and reference sample. Identify whether the box and card use the same print process or different finishes such as ink and foil. Discuss fine lines, paper texture and edge proximity with the converter; a screen rendering cannot establish final registration or legibility.</p><p>The <a href=\"/insights/blind-debossed-logo-packaging-boxes\">blind-deboss guide</a> covers a particular finishing process; this guide deals with the two-component layout and approval.</p>"
+        "Jewellery box and earring card logo approval matrix",
+        "<p>Use this diagnostic table during physical sampling to resolve visual mismatches between the outer box wrap and the interior display card before releasing production tooling.</p><table><thead><tr><th>Observed Proof Mismatch</th><th>Substrate and Process Driver</th><th>Side-by-Side Sample Check</th><th>Pre-Production Adjustment</th></tr></thead><tbody><tr><td>Gold foil gleams on card, looks muted on box</td><td>Smooth card stock vs. ribbed or linen box wrap</td><td>Compare stamped box and card together under neutral daylight</td><td>Select substrate-matched foil grades or designate one hero finish</td></tr><tr><td>Fine monogram hairlines plug up on box lid</td><td>Textured wrap requires deeper stamping heat and dwell</td><td>Inspect small letter counters and serifs under magnification</td><td>Open stroke kerning on lid die or print card mark in offset spot ink</td></tr><tr><td>Mounted studs hide lower logo baseline</td><td>Flat artwork ignores physical earring front overhang</td><td>Seat widest finished earring pair onto die-cut proof card</td><td>Shift card logo zone clear of full jewellery silhouette envelope</td></tr><tr><td>Spot ink shifts warmer on uncoated card</td><td>Porous cotton fibre absorbs pigment differently from coated wrap</td><td>Review wet ink drawdowns on both exact production papers</td><td>Specify separate coated and uncoated Pantone targets per stock</td></tr><tr><td>Retail QR code fails scan on textured card</td><td>Foil glare, paper grain, or pierced hole encroaches on quiet zone</td><td>Scan finished die-cut card with standard retail optical readers</td><td>Print matte dark ink inside a smooth light reserve box with clean margins</td></tr></tbody></table>"
       ],
       [
-        "Check the card with the actual earrings",
-        "<p>Load the earring card with the real posts and backs. Check that the product does not obscure the logo, that a hole or tab does not cut into the artwork and that the logo remains upright when the card is seated. Try removal without touching the decorated face unnecessarily. Confirm the depth behind the card separately in the <a href=\"/insights/earring-card-post-clearance-gift-box\">earring clearance guide</a> and verify packed height limits in our <a href=\"/insights/slim-letterbox-postal-weight-jewellery-box-guide\">slim letterbox postal-weight jewellery box guide</a> for direct-to-consumer mailers.</p>"
+        "Separate finishing specs for textured wraps and smooth cards",
+        "<p>Supply vector logo artwork on a dedicated dieline layer and specify finishing method, foil shade, or spot ink target separately for the lid wrap and the insert card. Deep paper textures and cotton stocks can suit crisp uninked impressions; review die depth and stock pairing rules in our <a href=\"/insights/blind-debossed-logo-packaging-boxes\">blind debossed logo packaging guide</a> before combining debossing with small card typography.</p><p>When matching spot ink across two different paper coatings, digital screen previews cannot predict press gain or substrate warmth. Align press proofing with <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2 offset lithographic process control</a> and define instrumental colour tolerances using the <a href=\"https://www.iso.org/standard/82662.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO/CIE 11664-6 CIEDE2000 colour-difference formula</a>, as detailed in our <a href=\"/insights/packaging-color-tolerance-delta-e-pantone-proof-guide\">packaging Pantone and Delta E proof guide</a>.</p>"
       ],
       [
-        "Approve one reference for each surface",
-        "<p>Ask for the chosen box wrap and card material in the same proof review. Record the artwork revision, substrate, finish and agreed reference under consistent viewing conditions. If a material or finish changes, check the affected component again. A matching digital colour value alone is not evidence that two different surfaces will look identical.</p><p>If a barcode or QR code is required, reserve its quiet zone and check it on the finished print; GS1 notes that contrast, surface and surrounding graphics affect 2D symbol readability.<sup><a href=\"#source-1\">[1]</a></sup></p>"
+        "Protect scannable symbols and die-cut registration",
+        "<p>If the removable card or outer base carries a retail barcode or serialised QR code, keep pierce holes, ribbon slots, and metallic foil clear of the scan window. <a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 retail 2D symbol guidelines</a> emphasize that substrate reflectance, contrast, and uninterrupted quiet zones govern point-of-sale scan reliability. Always test scanning on the finished die-cut sample rather than an uncut press sheet.</p><p>Verify registration tolerance between the card perimeter cut, post punch holes, and printed logo centreline. Slight punch drift on narrow earring cards becomes immediately noticeable to the naked eye when a logo sits too close to the top edge or post holes.</p>"
       ],
       [
-        "Request an itemised quotation",
-        "<p>Send the <a href=\"/products/earring-display-card-book-gift-box\">box concept</a>, card size, jewellery dimensions, logo artwork, quantity per design and destination. Ask for box, card, print or foil tooling, sample and optional bag costs separately. MTT projects start at 1,000 boxes per design; colours, logos and materials remain customizable.</p>"
-      ],
-      [
-        "Compare physical proofs with a shared record",
-        "<p><strong>Illustrative example:</strong> the same gold artwork is applied to a textured navy box and a smooth ivory card. The team agrees which component is the visual reference, reviews both under the same light and records the approved foil and paper combinations. The process does not promise an identical appearance on different materials.</p><p>Mark the earring holes, card edge and any tab on the proof. When the card is seated, a hole position or product can cover a logo that looked centred in a flat file. Keep the physical approval sample and final file revision together; ask how a change in card supplier, finish or artwork will be communicated before reorder.</p>"
-      ],
-      [
-        "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\">GS1: 2D barcodes at retail point of sale</a>, accessed 18 November 2026.</li></ol>"
+        "Sign off paired golden samples and reorder controls",
+        "<p>Approve the <a href=\"/products/earring-display-card-book-gift-box\">earring display card book gift box</a> and its matching insert card as a paired physical golden-sample set, recording paper mill code, foil roll reference, stamping die revision, and viewing light. Explore related structures across our <a href=\"/industries/jewelry-watch-packaging\">jewellery and watch packaging</a> range and review physical proof stages on <a href=\"/how-we-work\">how MTT Packaging works</a>.</p><p>Lock quality acceptance rules for foil edge sharpness, logo centring, and ink rub resistance across production lots using <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 attribute sampling procedures</a>. Keeping matched master swatches at both our factory floor and your incoming QC desk prevents drift when cards or boxes are replenished on future reorders.</p>"
       ]
     ]
   },

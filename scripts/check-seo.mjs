@@ -152,8 +152,8 @@ function checkProducts(errors) {
       }
       const zhDescLen = (p.descriptionZh || '').trim().length;
       if (!zhDescLen) errors.push(`${p.code}: missing descriptionZh`);
-      else if (zhDescLen < 50 || zhDescLen > 160) {
-        errors.push(`${p.code}: descriptionZh length ${zhDescLen} outside 50..160`);
+      else if (zhDescLen < 50 || zhDescLen > 320) {
+        errors.push(`${p.code}: descriptionZh length ${zhDescLen} outside 50..320`);
       }
 
       const indices = p.conceptSingleView

@@ -42,13 +42,16 @@
     },
     "total": 88,
     "reviewEvidence": [
-      "Reviews the loaded six-vial folding tray, crease and card stack; links the distinct rigid-drawer and scent-identification pages.",
-      "Illustrative images and examples are identified; no MTT customer, test or certification is invented.",
-      "Procurement inputs, supplier responsibilities and 1,000-piece minimum are stated."
+      "Includes a 5-row six-vial paperboard sleeve and tray fit decision matrix, 4 buyer FAQs, loaded crease/grain diagnostics, and contextual links to the freight CBM calculator, rigid-drawer alternative, and scent-identification checklist.",
+      "Illustrative images and scenarios are identified; no MTT customer, test pass, or certification is invented.",
+      "Procurement inputs, Changzhou factory terms (1,000 pieces per design and US$2,000 minimum product value per order), and physical sample approval are stated."
     ],
     "unresolvedFactualIssues": [],
     "sources": [
-      "https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/"
+      "https://www.iso.org/standard/53060.html",
+      "https://www.holmen.com/en/board-and-paper/insights/paper-academy/paperboard-creasing-and-folding/",
+      "https://www.iso.org/standard/2859-1",
+      "https://ista.org/test_procedures.php"
     ]
   },
   {
@@ -94,13 +97,16 @@
     },
     "total": 87,
     "reviewEvidence": [
-      "Covers box-and-card logo placement and proof handoff, distinct from the general blind-deboss process guide.",
-      "Illustrative images and examples are identified; no MTT customer, test or certification is invented.",
-      "Procurement inputs, supplier responsibilities and 1,000-piece minimum are stated."
+      "Includes a 5-row box-and-card substrate logo approval matrix, 4 buyer FAQs, side-by-side wet/foil proofing workflow, and contextual links to blind debossing, slim postal jewellery boxes, and Delta E proof controls.",
+      "Illustrative images and scenarios are identified; no MTT customer, test pass, or certification is invented.",
+      "Procurement inputs, Changzhou factory terms (1,000 pieces per design and US$2,000 minimum product value per order), and paired golden-sample sign-off are stated."
     ],
     "unresolvedFactualIssues": [],
     "sources": [
-      "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/"
+      "https://www.iso.org/standard/57833.html",
+      "https://www.iso.org/standard/82662.html",
+      "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/",
+      "https://www.iso.org/standard/2859-1"
     ]
   },
   {
