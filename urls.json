@@ -220,7 +220,11 @@
   "remain": 5,
   "run": "46935013666"
  },
- "https://mttpackaging.com/insights/flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide": "pending",
+ "https://mttpackaging.com/insights/flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide": {
+  "accepted": true,
+  "remain": 9,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/insights/foam-inserts-eva-vs-epe-vs-pu-packaging-guide": {
   "accepted": true,
   "remain": 4,
@@ -1057,7 +1061,11 @@
  "https://mttpackaging.com/zh/products/custom-reed-diffuser-divided-mailer": "baseline",
  "https://mttpackaging.com/zh/products/custom-reed-diffuser-tuck": "baseline",
  "https://mttpackaging.com/zh/products/custom-reed-diffuser-twisted-bag": "baseline",
- "https://mttpackaging.com/zh/products/custom-round-cylinder-hat-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-round-cylinder-hat-rigid-box": {
+  "accepted": true,
+  "remain": 8,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/custom-sealed-granola-pouch-cord-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-sealed-granola-pouch-rsc": "baseline",
  "https://mttpackaging.com/zh/products/custom-sealed-granola-pouch-tuck": "baseline",
@@ -1082,7 +1090,11 @@
  "https://mttpackaging.com/zh/products/custom-stationery-set-corr-sleeve": "baseline",
  "https://mttpackaging.com/zh/products/custom-stationery-set-diecut-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-stationery-set-tuck": "baseline",
- "https://mttpackaging.com/zh/products/custom-tamper-evident-cosmetic-folding-carton": "pending",
+ "https://mttpackaging.com/zh/products/custom-tamper-evident-cosmetic-folding-carton": {
+  "accepted": true,
+  "remain": 7,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/custom-tea-sachets-corr-sleeve": "baseline",
  "https://mttpackaging.com/zh/products/custom-tea-sachets-twisted-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-tea-sachets-window-tuck": "baseline",
@@ -1095,7 +1107,11 @@
  "https://mttpackaging.com/zh/products/custom-tumbler-divided-mailer": "baseline",
  "https://mttpackaging.com/zh/products/custom-tumbler-flat-handle-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-tumbler-window-tuck": "baseline",
- "https://mttpackaging.com/zh/products/custom-v-groove-magnetic-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/custom-v-groove-magnetic-rigid-box": {
+  "accepted": true,
+  "remain": 6,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/custom-wine-packaging-set": "baseline",
  "https://mttpackaging.com/zh/products/custom-wrapped-chocolates-diecut-bag": "baseline",
  "https://mttpackaging.com/zh/products/custom-wrapped-chocolates-mailer": "baseline",
@@ -1113,7 +1129,11 @@
  "https://mttpackaging.com/zh/products/digital-caliper-hinged-presentation-box": "baseline",
  "https://mttpackaging.com/zh/products/double-door-upright-frame-gift-box": "baseline",
  "https://mttpackaging.com/zh/products/drip-coffee-sachet-divider-drawer-box": "baseline",
- "https://mttpackaging.com/zh/products/dropper-serum-and-refill-shoulder-rigid-box": "pending",
+ "https://mttpackaging.com/zh/products/dropper-serum-and-refill-shoulder-rigid-box": {
+  "accepted": true,
+  "remain": 5,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/earring-collection-library-stacked-drawers": "baseline",
  "https://mttpackaging.com/zh/products/earring-display-card-book-gift-box": "baseline",
  "https://mttpackaging.com/zh/products/employee-welcome-drawers-stacked-drawers": "baseline",
@@ -1138,10 +1158,18 @@
  "https://mttpackaging.com/zh/products/fragrance-layering-set-tiered": "baseline",
  "https://mttpackaging.com/zh/products/fruit-preserve-presentation-shoulder": "baseline",
  "https://mttpackaging.com/zh/products/gemstone-necklace-gift-hexagonal": "baseline",
- "https://mttpackaging.com/zh/products/glass-guitar-slide-trio-drawer-box": "pending",
+ "https://mttpackaging.com/zh/products/glass-guitar-slide-trio-drawer-box": {
+  "accepted": true,
+  "remain": 4,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/gourmet-condiment-trio-book": "baseline",
  "https://mttpackaging.com/zh/products/gourmet-pantry-gift-double-door": "baseline",
- "https://mttpackaging.com/zh/products/guitar-pick-assortment-presentation-tube": "pending",
+ "https://mttpackaging.com/zh/products/guitar-pick-assortment-presentation-tube": {
+  "accepted": true,
+  "remain": 3,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/haircare-gift-ritual-hexagonal": "baseline",
  "https://mttpackaging.com/zh/products/half-moon-two-piece-rigid-gift-box": "baseline",
  "https://mttpackaging.com/zh/products/handheld-pulse-oximeter-and-sensor-kit-box": "baseline",
@@ -1160,7 +1188,11 @@
  "https://mttpackaging.com/zh/products/makeup-launch-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/zh/products/matcha-kit-collapsible-magnetic-rigid-box": "baseline",
  "https://mttpackaging.com/zh/products/matcha-ritual-gift-lift-off": "baseline",
- "https://mttpackaging.com/zh/products/matted-print-edition-portfolio-box": "pending",
+ "https://mttpackaging.com/zh/products/matted-print-edition-portfolio-box": {
+  "accepted": true,
+  "remain": 2,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/milestone-anniversary-gift-double-door": "baseline",
  "https://mttpackaging.com/zh/products/mineral-sachet-collection-drawer": "baseline",
  "https://mttpackaging.com/zh/products/miniature-makeup-collection-stacked-drawers": "baseline",
@@ -1191,7 +1223,11 @@
  "https://mttpackaging.com/zh/products/professional-brush-set-stacked-drawers": "baseline",
  "https://mttpackaging.com/zh/products/protein-shaker-gift-book": "baseline",
  "https://mttpackaging.com/zh/products/recovery-routine-collection-hexagonal": "baseline",
- "https://mttpackaging.com/zh/products/reed-diffuser-and-room-spray-magnetic-book-box": "pending",
+ "https://mttpackaging.com/zh/products/reed-diffuser-and-room-spray-magnetic-book-box": {
+  "accepted": true,
+  "remain": 1,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/reference-thermometer-probe-and-readout-box": "baseline",
  "https://mttpackaging.com/zh/products/regional-delicacy-selection-hexagonal": "baseline",
  "https://mttpackaging.com/zh/products/roaster-reserve-tin-shoulder": "baseline",
@@ -1213,7 +1249,11 @@
  "https://mttpackaging.com/zh/products/skincare-pump-refill-pouch-book-box": "baseline",
  "https://mttpackaging.com/zh/products/skincare-ritual-book": "baseline",
  "https://mttpackaging.com/zh/products/skincare-ritual-collapsible-magnetic-rigid-box": "baseline",
- "https://mttpackaging.com/zh/products/sleeved-art-print-flat-mailer": "pending",
+ "https://mttpackaging.com/zh/products/sleeved-art-print-flat-mailer": {
+  "accepted": true,
+  "remain": 0,
+  "run": "48846637258"
+ },
  "https://mttpackaging.com/zh/products/slit-lamp-eyepiece-pair-drum-box": "baseline",
  "https://mttpackaging.com/zh/products/solid-perfume-keepsake-round": "baseline",
  "https://mttpackaging.com/zh/products/spa-set-collapsible-magnetic-rigid-box": "baseline",
