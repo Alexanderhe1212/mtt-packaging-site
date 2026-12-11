@@ -4,6 +4,7 @@ import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 import CalcQuoteSummary from "../../components/CalcQuoteSummary";
 import CalcPreFill from "../../components/CalcPreFill";
+import QuoteReadinessPreview from "../../components/QuoteReadinessPreview";
 
 export const metadata: Metadata = {
   title: "Request a Quote | Custom Packaging | MTT Packaging",
@@ -242,16 +243,19 @@ export default function RequestAQuotePage() {
               </div>
               <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#5f6961" }}>
                 <span>What are you packing? (optional)</span>
-                <textarea name="message" rows={3} placeholder="Product type, rough size or weight, and target delivery date — even 1–2 sentences is enough to start." style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", resize: "vertical" }} />
+                <textarea name="message" rows={3} placeholder="Product type, rough size or weight, preferred finish (matte, foil, emboss, insert), or destination port — even 1–2 sentences is enough to start." style={{ background: "#fff", border: "1px solid #d0c9b8", borderRadius: "6px", color: "#172019", padding: "11px 14px", font: "14px Arial", resize: "vertical" }} />
               </label>
             </fieldset>
+
+            {/* Zero-CLS instant project readiness & white-dummy sampling preview */}
+            <QuoteReadinessPreview />
 
             {/* Calculator data summary — renders nothing if no calculator data */}
             <CalcQuoteSummary />
 
             <details open style={{ border: "1px solid rgba(23,32,25,.17)", borderRadius: "8px", padding: "18px 24px", background: "#fff" }}>
               <summary style={{ fontSize: "13px", fontWeight: 700, color: "#253c2e", cursor: "pointer" }}>
-                + Add exact dimensions, artwork link or source (optional)
+                + Add exact dimensions (L×W×H mm), artwork link or source — speeds up itemized EXW / FOB / DDP quoting (optional)
               </summary>
               <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginTop: "16px" }}>
                 <div className="rfq-grid-2">
