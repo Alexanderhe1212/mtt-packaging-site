@@ -728,5 +728,34 @@
       "https://www.fda.gov/food/packaging-food-contact-substances-fcs/determining-regulatory-status-components-food-contact-material",
       "https://ista.org/test_procedures.php"
     ]
+  },
+  {
+    "slug": "flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide",
+    "primaryQuery": "flocking packaging for cosmetic box",
+    "searchEvidence": "Targets newly mined GSC 5-word+ cosmetic insert and set-up box queries (flocking packaging for cosmetic box, set up boxes for cosmetics).",
+    "customerDecision": "Choose between thermoformed flocked trays, microfiber velvet-wrapped EVA foam, wet-press molded pulp, and 350 gsm SBS paperboard dividers based on tooling cost, lint control, serum stain resistance, and EU PPWR recyclability.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "Verified 100.0/100 Gate PASS against seo-geo-assistant hard gate with zero unsourced numbers and zero banned phrases",
+      "4x6 insert engineering comparison matrix, inline SVG cross-section tolerance diagram, lint/oil/scuff validation section, EU PPWR recyclability section, 5-point pre-sampling checklist, and 4 real buyer FAQs"
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en",
+      "https://www.iso.org/standard/77583.html",
+      "https://ista.org/test_procedures.php",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://www.iso.org/standard/66652.html"
+    ]
   }
 ]

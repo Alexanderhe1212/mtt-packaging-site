@@ -4,6 +4,7 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide",
       "custom-metal-tin-packaging-tooling-moq-food-grade-guide",
       "paper-bag-gsm-thickness-and-handle-load-guide",
       "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide",
