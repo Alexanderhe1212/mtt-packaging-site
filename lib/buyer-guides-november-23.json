@@ -942,34 +942,55 @@
     "angle": "Tea and coffee packaging procurement",
     "image": "/products/mtt-r1313-0.webp",
     "imageAlt": "Illustrative customizable packaging concept, not a finished customer order",
-    "title": "Drip Coffee Sachet Drawer Box: Size Dividers for Real Packout",
+    "title": "Drip Coffee Sachet Drawer Divider Fit: Size Cells & Sleeve",
     "seoTitle": "Drip Coffee Sachet Drawer Divider Fit | MTT",
-    "summary": "A divided drawer should hold the actual sealed sachets without forcing seals, allow a customer to remove one and slide smoothly when loaded.",
-    "intro": "A divided drawer should hold the actual sealed sachets without forcing seals, allow a customer to remove one and slide smoothly when loaded. Measure the filled sachets across their full width, seal margins and thickness range, not just the flat artwork. Compare divider layout, card position and packout order with real components before approving the sample.",
+    "summary": "Verify drip coffee sachet drawer divider fit, seal clearance, card slot depth, and loaded sleeve travel on a physical white dummy before cutting tooling.",
+    "intro": "Getting drip coffee sachet drawer divider fit right means sizing every cell around filled, nitrogen-flushed sachets rather than flat dielines. A divided rigid drawer must hold individually sealed drip-coffee bags upright without pinching heat seals, let buyers pull one sachet cleanly without toppling neighbors, and slide smoothly through its sleeve when fully loaded. Checking filled sachets, dividers, and brew cards together on a physical white dummy at our Changzhou factory prevents costly tooling rework.",
     "datePublished": "2026-11-23",
-    "dateModified": "2026-11-23",
-    "faq": [],
-    "cta": "Send filled component dimensions, quantity per design and destination for a packaging review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "dateModified": "2026-12-12",
+    "faq": [
+      [
+        "Why do drip coffee sachets jam inside a drawer that fits flat proofs?",
+        "Filled drip-coffee bags swell across the center pouch and carry stiff heat-seal fins, folded filter ears, and tear notches. Nitrogen flushing adds pillow thickness that pushes dividers outward and drags against the rigid outer sleeve once a full stack is loaded."
+      ],
+      [
+        "Should paperboard dividers be sized from the empty sachet artwork?",
+        "No. Always measure representative filled and sealed sachets across every roast and origin in the assortment, including the widest seal fin and thickest pillow belly. Size cell width, divider thickness, and sleeve clearance on a physical white-dummy sample before approving production dies."
+      ],
+      [
+        "Where should the tasting card sit inside a divided coffee drawer box?",
+        "Place the tasting card or folded brew guide in a dedicated end slot or recessed upper cradle outside the sachet crush path. Test removal with the full printed card stock so the card never bows upward into the sleeve lip or catches adjacent foil seals."
+      ],
+      [
+        "Does a decorative rigid drawer box provide a food-contact barrier for coffee?",
+        "No. The paper-wrapped rigid drawer holds individually sealed coffee sachets and is secondary packaging. Any layer that directly contacts food must be specified separately with compliant barrier materials and market documentation."
+      ]
+    ],
+    "cta": "Send filled sachet dimensions, sachet count per flavor, card stock details, quantity per design, and destination for a packaging review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
     "sections": [
       [
-        "Measure the filled and sealed pack",
-        "<p>A flat dieline misses the thickness created by the coffee and filter inside. Collect representative filled sachets across the product range, including the widest seal and any tear notch. Measure the height, overall width and thickness in the intended orientation. Record how many sachets go in each compartment, since a stack behaves differently from one packet. Do not assume an unfilled artwork proof demonstrates fit. Brands pairing refillable canisters with sachet gift sets can also compare <a href=\"/packaging/custom-metal-tins\">custom metal containers for tea and coffee</a>.</p>"
+        "Measure the filled and sealed sachet stack",
+        "<p>A flat pouch dieline hides the bulk created by ground coffee, internal drip-bag ears, and residual headspace gas. Gather representative filled sachets across every roast in the gift set, including the widest heat-seal margin and any side tear notch. Measure full height, outer seal-to-seal width, and compressed stack thickness in the intended upright or flat orientation.</p><p>Record exact sachet counts per cell because a stacked group expands differently from a single packet. Use our <a href=\"/tools/box-size-calculator\">box size calculator</a> to estimate early tray volume before cutting a white dummy, and compare <a href=\"/packaging/custom-metal-tins\">custom metal containers for tea and coffee</a> if your line pairs rigid sachet sets with refillable canisters.</p>"
       ],
       [
-        "Balance presentation and removal",
-        "<p>A separate paperboard divider can hold flavors in order, but dividers consume internal width and can lean or catch flexible seals. Check the narrowest and widest sealed packets in each compartment. A finger recess or open top may help access, but must not expose fragile seals to lid pressure. Agree the selection order and check that removing one sachet does not displace the rest. Compare the single-layer <a href=\"/products/drip-coffee-sachet-divider-drawer-box\">divided drawer concept</a> with the existing <a href=\"/products/coffee-drip-bag-wardrobe-stacked-drawers\">two-drawer arrangement</a>.</p>"
+        "Balance divider structure and one-handed removal",
+        "<p>Slotted paperboard dividers keep single-origin flavors separated and upright, but partition walls consume internal width and can lean or snag flexible foil seals if cell clearances are too tight. Check both the narrowest and widest filled packets inside each compartment so removing one sachet does not lift or topple adjacent bags.</p><p>A front finger recess or stepped tray lip improves first-sachet access without exposing top heat seals to sleeve friction. Compare the single-layer <a href=\"/products/drip-coffee-sachet-divider-drawer-box\">drip coffee sachet divider drawer box</a> against the <a href=\"/products/coffee-drip-bag-wardrobe-stacked-drawers\">two-drawer coffee drip-bag wardrobe</a> and the four-cell <a href=\"/products/coffee-tasting-flight-drawer\">coffee tasting flight drawer box</a>, or review partition builds in our <a href=\"/packaging/custom-inserts\">custom packaging inserts overview</a>.</p>"
       ],
       [
-        "Place the information card outside the crush path",
-        "<p>Measure the card or folded leaflet as supplied, including any envelope. A dedicated end slot keeps it visible, but it should not push the adjacent sachet or prevent the drawer closing. Mark the front orientation and whether the packer inserts the card before or after the sachets. If several languages or editions are in use, the packing instruction needs a version check; the illustration is not evidence of a finished customer project.</p>"
+        "Drip coffee drawer divider fit diagnostic matrix",
+        "<p>Review these five structural contact pairs on a fully loaded physical white dummy before signing off on cutting dies or wrapping paper.</p><table class=\"comparison-table\"><thead><tr><th>Failure symptom</th><th>Contact pair to inspect</th><th>White-dummy check</th><th>Structural adjustment</th></tr></thead><tbody><tr><td>Loaded tray binds at sleeve mouth</td><td>Pillow sachet tops vs. inner sleeve liner</td><td>Slide empty tray first, then loaded tray with cards</td><td>Increase sleeve inner clearance or deepen tray walls</td></tr><tr><td>Foil heat seals crease or snag</td><td>Sachet seal fins vs. slotted divider walls</td><td>Insert and pull each sachet ten times by hand</td><td>Widen cell span or switch to smooth-edge paperboard dividers</td></tr><tr><td>Dividers lean when half empty</td><td>Partition tab slots vs. tray base board</td><td>Remove half the sachets and shake gently</td><td>Add locking base tabs or upgrade divider caliper</td></tr><tr><td>Tasting card bends or jams sleeve</td><td>Card edge vs. outer sleeve roof</td><td>Load full printed card or folded leaflet in end slot</td><td>Recess card pocket below tray rim with thumb notch</td></tr><tr><td>Ribbon pull tears or frays under load</td><td>Loaded tray mass vs. ribbon anchor slot</td><td>Pull full drawer to stop repeatedly on flat bench</td><td>Reinforce inner back-wall anchor or add thumb cutout</td></tr></tbody></table>"
       ],
       [
-        "Test the drawer when it is loaded",
-        "<p>The empty tray may slide well while the filled set catches at the sleeve entrance or bows at the base. Load the specified number and heaviest sachet combination, check the opening force by hand, and look for snagged seals, bowed dividers and contact between tray contents and sleeve. Repeat with actual samples and the intended outer shipping pack; agree acceptance criteria for displacement and damage rather than claiming a universal clearance.</p>"
+        "Place the tasting card outside the crush path",
+        "<p>Measure the tasting card or folded brew booklet as printed, including any envelope or belly band. A dedicated end pocket keeps the card upright and readable on opening without pushing against neighboring coffee sachets or catching the rigid sleeve ceiling.</p><p>Mark card orientation and packing sequence directly on the assembly sheet so packers know whether the card enters before or after the sachets. When one outer sleeve serves multiple languages or seasonal roasts, verify edition codes during pack-out; illustrative concepts shown online are not finished customer orders.</p>"
       ],
       [
-        "Clarify food-contact and quote scope",
-        "<p>The concept holds individually sealed coffee packs; the decorative outer box is not claimed to provide a food barrier. Where any component directly contacts food, request suitable evidence for its use and destination. See the <a href=\"https://www.fda.gov/food/food-ingredients-packaging/food-packaging-other-substances-come-contact-food-information-consumers\">FDA overview of food-contact substances</a>. Give MTT finished sachet samples, quantity and flavor mix, card dimensions, artwork, packing site and destination. Ask for box, divider, optional accessories, sampling and freight separately. Custom projects start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees. Review the transport approach with reference to <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA guidance on changes and retesting</a>.</p>"
+        "Test loaded drawer travel and master-carton transit",
+        "<p>An empty tray often glides cleanly while a filled coffee assortment drags at the sleeve entrance or bows the bottom board. Load the heaviest sachet count and full card set, evaluate opening force by hand, and inspect for snagged seals, leaning partitions, or scuffed liner ink. For detailed ribbon-pull and sleeve clearance checks, review our <a href=\"/insights/drawer-box-clearance-ribbon-pull\">drawer box clearance and ribbon pull guide</a> and <a href=\"/insights/drawer-box-sleeve-fit-loaded-sample\">loaded drawer sleeve-fit checklist</a>.</p><p>Before mass production, agree on visual and functional acceptance criteria with reference to <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 sampling procedures</a> and review our <a href=\"/quality-control\">quality control checkpoints</a>. Once retail fit is signed off, validate the complete master-carton packout using <a href=\"https://store.astm.org/d4169-23e01.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM D4169 distribution cycle testing</a> and <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA guidance on when a packaged product should be retested</a>, then estimate export carton cube with our <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>.</p>"
+      ],
+      [
+        "Clarify food-contact boundaries and OEM quote scope",
+        "<p>This rigid drawer holds individually sealed coffee sachets and does not act as a primary moisture or oxygen barrier. Where any packaging layer directly contacts food, specify compliant materials and verify documentation for the destination market using the <a href=\"https://www.fda.gov/food/food-ingredients-packaging/food-packaging-other-substances-come-contact-food-information-consumers\" target=\"_blank\" rel=\"noopener noreferrer\">FDA overview of food-contact substances</a>.</p><p>To request a structured review at our Changzhou factory, send filled sachet samples, flavor counts, card dimensions, artwork files, packing site, and destination. Trace sampling milestones on <a href=\"/how-we-work\">how MTT Packaging works</a>, and ask for box, divider, optional accessories, sampling, and freight as separate line items. Custom OEM production starts at 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.</p>"
       ]
     ]
   }
