@@ -5,12 +5,12 @@ import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
 import BoxSizeCalculator from '../../../components/BoxSizeCalculator';
 
 export const metadata: Metadata = {
-  title: 'Free Box Size Calculator | MTT Packaging',
-  description: 'Free box size calculator for estimated internal and external dimensions, sheet layout and shipping volume. Use your product measurements to plan a sample.',
+  title: 'Free Box Size & Packaging Dimension Calculator | MTT',
+  description: 'Free box size and packaging calculator: estimate internal-to-external rigid box dimensions, board thickness allowance, sheet layout, and shipping CBM.',
   alternates: { canonical: '/tools/box-size-calculator' },
   openGraph: { type: 'website' as const,
-    title: 'Free Box Size Calculator | MTT Packaging',
-    description: 'Estimate internal and external box dimensions, sheet layout and shipping volume with the free box size calculator.',
+    title: 'Free Box Size & Packaging Dimension Calculator | MTT',
+    description: 'Calculate internal-to-external rigid box dimensions, greyboard caliper allowance, press sheet layout, and export shipping CBM, free with no signup.',
     url: '/tools/box-size-calculator',
     images: ['/og.jpg'],
   },
