@@ -6,6 +6,7 @@ import { industries } from '../lib/industries';
 import { articles } from '../lib/articles';
 import { organization, siteUrl } from '../lib/seo';
 import { SiteNav, SiteFooter } from '../components/SiteNav';
+import MttShowcaseVideo, { mttShowcaseVideoSchema } from '../components/MttShowcaseVideo';
 
 export const metadata: Metadata = {
   openGraph: { siteName: 'MTT Packaging', type: 'website', url: '/', images: [{ url: '/og.jpg?v=gold-triangle', width: 1200, height: 630, alt: 'MTT Packaging custom packaging' }] },
@@ -65,6 +66,7 @@ const structuredData = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Person', '@id': `${siteUrl}/#hugo-he`, name: 'Hugo He', jobTitle: 'Custom Packaging Consultant', worksFor: { '@id': `${siteUrl}/#organization` }, email: 'info@mttpackaging.com', telephone: '+86 17207110964' },
   { '@type': 'Service', name: 'Custom Luxury Packaging Manufacturing', provider: { '@id': `${siteUrl}/#organization` }, areaServed: 'Worldwide', description: 'Custom rigid boxes, perfume packaging, cosmetic packaging, jewelry boxes and premium gift boxes for growing brands.', serviceType: ['Custom rigid boxes', 'Magnetic closure boxes', 'Drawer boxes', 'Perfume packaging', 'Cosmetic packaging', 'Jewelry packaging', 'Gift packaging', 'Custom inserts', 'Folding cartons', 'Paper bags'] },
   { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  mttShowcaseVideoSchema,
 ] };
 
 const processSteps = [
@@ -158,6 +160,8 @@ export default function Home() {
         <div className="hp-why-contact"><div><b>Hugo He</b><span>Custom packaging consultant · replies within 24 hours</span></div><a className="button" href="/request-a-quote">Send your brief →</a><a className="ed-text-link" href={whatsapp} target="_blank" rel="noreferrer">WhatsApp Hugo</a></div>
       </div>
     </section>
+
+    <MttShowcaseVideo />
 
     {/* SECTION 4 — CRAFTSMANSHIP */}
     <section className="hp-craft hp-craft-gallery hp-reveal" aria-labelledby="craft-heading">

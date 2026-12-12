@@ -4,6 +4,7 @@ import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies
 import BuyerPlanning from "../../../components/BuyerPlanning";
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../../components/SiteNav";
+import MttShowcaseVideo, { mttShowcaseVideoSchema } from "../../../components/MttShowcaseVideo";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 export const metadata: Metadata = {
@@ -49,6 +50,7 @@ const structuredData = {
       })),
     },
     organization,
+    mttShowcaseVideoSchema,
     breadcrumb([["Home", "/"], ["Packaging", "/packaging"], ["Custom Rigid Boxes", "/packaging/custom-rigid-boxes"]]),
   ],
 };
@@ -76,6 +78,8 @@ export default function CustomRigidBoxesPage() {
           height="900"
         />
       </header><section className="catalogue-shell"><a className="button" href="/products?family=rigid">View designs, materials &amp; details →</a></section>
+
+      <MttShowcaseVideo compact />
 
       <section className="industry-section">
         <div>
