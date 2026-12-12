@@ -1257,7 +1257,11 @@
  "https://mttpackaging.com/zh/products/slit-lamp-eyepiece-pair-drum-box": "baseline",
  "https://mttpackaging.com/zh/products/solid-perfume-keepsake-round": "baseline",
  "https://mttpackaging.com/zh/products/spa-set-collapsible-magnetic-rigid-box": "baseline",
- "https://mttpackaging.com/zh/products/spring-guitar-capo-lift-off-box": "pending",
+ "https://mttpackaging.com/zh/products/spring-guitar-capo-lift-off-box": {
+  "accepted": true,
+  "remain": 9,
+  "run": "49001018754"
+ },
  "https://mttpackaging.com/zh/products/statement-cuff-gift-shoulder": "baseline",
  "https://mttpackaging.com/zh/products/tea-and-honey-pairing-stacked-drawers": "baseline",
  "https://mttpackaging.com/zh/products/tea-ceremony-collection-double-door": "baseline",
