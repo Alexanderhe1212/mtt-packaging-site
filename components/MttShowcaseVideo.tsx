@@ -2,14 +2,16 @@ import { siteUrl } from "../lib/seo";
 
 export const mttShowcaseVideoSchema = {
   "@type": "VideoObject",
-  name: "MTT Packaging Official OEM Showcase — Custom Rigid Boxes & White-Dummy Sampling",
+  "@id": `${siteUrl}/#showcase-video`,
+  name: "MTT Packaging Official OEM Showcase: Custom Rigid Boxes & White-Dummy Sampling",
   description:
     "41-second factory showcase from MTT Packaging in Changzhou, China: V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, physical white-dummy sampling before tooling, MOQ 1,000 pcs per design and US$2,000 minimum order, and EU PPWR component BOM readiness.",
-  thumbnailUrl: `${siteUrl}/videos/mtt-rigid-showcase-poster.jpg`,
+  thumbnailUrl: [`${siteUrl}/videos/mtt-rigid-showcase-poster.jpg`],
   uploadDate: "2026-12-12",
   duration: "PT41S",
   contentUrl: `${siteUrl}/videos/mtt-rigid-showcase.mp4`,
-  embedUrl: `${siteUrl}/packaging/custom-rigid-boxes#official-showcase`,
+  width: 1280,
+  height: 720,
   publisher: { "@id": `${siteUrl}/#organization` },
   inLanguage: ["en", "zh-Hans"],
 };
@@ -77,7 +79,7 @@ export default function MttShowcaseVideo({
             }}
           >
             From V-grooved magnetic closures and shoulder-neck gift sets to
-            physical white-dummy fit testing around your real bottle or jar —
+            physical white-dummy fit testing around your real bottle or jar,
             direct from our Changzhou factory with MOQ 1,000 pieces per design
             and US$2,000 minimum product value per order.
           </p>

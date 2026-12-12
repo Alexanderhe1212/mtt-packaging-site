@@ -2,6 +2,7 @@
 
 import { useState, useCallback, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
+import CalculatorSpecCapture from './CalculatorSpecCapture';
 import {
   calculate,
   toMm,
@@ -739,6 +740,11 @@ export default function BoxSizeCalculator() {
                 </a>
               </div>
             </div>
+
+            <CalculatorSpecCapture
+              calculatorId="box_size_calculator"
+              specSummary={formatHandoffText(buildHandoffData())}
+            />
 
             <p className="calc-v2-disclaimer">
               Estimated dimensions for preliminary packaging planning. Final dimensions may vary

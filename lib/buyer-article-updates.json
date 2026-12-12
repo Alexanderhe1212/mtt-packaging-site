@@ -1204,10 +1204,10 @@
   },
   "jewelry-packaging-repeat-use-analysis": {
     "angle": "Design Analysis",
-    "title": "Jewelry Box Inserts: Design the Interior for Repeated Handling",
-    "summary": "Choose jewelry box inserts for each piece type, size the tray, test the smallest and largest piece and check lining wear after repeated opening.",
-    "intro": "Jewelry box inserts should be chosen around the way each piece is held and removed. Ring slots, pendant pads, necklace routing and earring cards are different tasks. Size the tray for the pieces you will actually pack, then test the smallest and largest item with the final lining fitted. Check edges and polished surfaces after repeated handling, because a luxurious fabric does not by itself prove retention, durability or tarnish protection.",
-    "dateModified": "2026-12-03",
+    "title": "Repeat-Use Jewelry Tray Linings: Design for Daily Handling",
+    "summary": "Specify repeat-use jewelry tray linings for each piece type, size the tray, test the smallest and largest item and inspect fabric wear after opening.",
+    "intro": "Repeat-use jewelry tray linings should be chosen around the way each piece is held and removed. Ring slots, pendant pads, necklace routing and earring cards perform different jobs. Size the tray for the pieces you actually pack, then test the smallest and largest item with the final lining fitted. Check edges and polished surfaces after repeated handling, because a luxurious fabric does not by itself prove retention, durability or tarnish protection.",
+    "dateModified": "2026-12-12",
     "sections": [
       [
         "Chippenhook: packaging designed for repeated handling",
@@ -1258,7 +1258,7 @@
       ]
     ],
     "append": false,
-    "seoTitle": "Jewelry Box Inserts: Design for Repeated Handling | MTT"
+    "seoTitle": "Repeat-Use Jewelry Tray Linings: Wear & Retention | MTT"
   },
   "tea-gift-box-drawer-analysis": {
     "angle": "Design Analysis",
@@ -1682,10 +1682,10 @@
   },
   "custom-inserts-product-protection": {
     "angle": "Insert & Protection",
-    "title": "Custom Packaging Inserts: An MTT Material Selection Case",
-    "summary": "Compare paperboard, molded pulp and EVA inserts through an MTT chocolate-box quotation: product fit, removal access and the checks needed before approval.",
-    "intro": "Compare custom packaging insert materials by the support geometry, usable space, contact surface and packing sequence your product needs. In this MTT quotation-stage case, a paperboard insert was specified for 24 truffles in a rigid drawer box. Its grade, cavity layout and liners still required approval. The record supports a paperboard design brief; it does not prove that paperboard outperformed molded pulp or EVA in testing.",
-    "dateModified": "2026-10-24",
+    "title": "Packaging Insert Material Selection: Pulp, EVA and Card Case",
+    "summary": "Compare paperboard, molded pulp and EVA through a 24-truffle packaging insert material selection case: product fit, removal access and sample checks.",
+    "intro": "Packaging insert material selection depends on the support geometry, usable cavity space, contact surface and packing sequence your product requires. In this MTT quotation-stage case, a paperboard insert was specified for 24 truffles in a rigid drawer box. Its grade, cavity layout and liners still required approval. The record supports a paperboard design brief; it does not prove that paperboard outperformed molded pulp or EVA in testing.",
+    "dateModified": "2026-12-12",
     "faq": [
       [
         "Was EVA or molded pulp rejected after testing in this MTT case?",
@@ -1730,7 +1730,7 @@
         "<p>Project facts were checked against the original MTT quotation dated 7 October 2026. Private customer details and pricing are excluded. Technical reference pages checked on 24 October 2026: <a href=\"https://www.zotefoams.com/our-materials/azote/\">[1] Zotefoams AZOTE material range</a>, <a href=\"https://www.huhtamaki.com/en-us/north-america/consumer-goods/product-catalog/custom-solutions/molded-fiber-custom/\">[2] Huhtamaki custom molded fiber</a>, and <a href=\"https://www.recyclenow.com/recycle-an-item\">[3] Recycle Now item lookup</a>. The comparisons and proposed sample checks are engineering guidance, distinct from completed project work.</p>"
       ]
     ],
-    "seoTitle": "Custom Packaging Inserts: Material Comparison | MTT",
+    "seoTitle": "Packaging Insert Material Selection: Pulp & EVA | MTT",
     "append": false,
     "cta": "Send your product and liner measurements, intended contact, quantity, box opening and current insert drawing or photos. MTT can review the support layout and identify the material and sample evidence needed for approval."
   },

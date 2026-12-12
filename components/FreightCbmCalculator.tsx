@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import CalculatorSpecCapture from './CalculatorSpecCapture';
 
 type BoxStyle = 'rigid' | 'collapsible' | 'folding';
 
@@ -806,6 +807,10 @@ export default function FreightCbmCalculator() {
                 Engineering estimate for preliminary freight planning only. Final export master carton dimensions, inner dividers, PE moisture liners and gross weight are confirmed on the approved physical sample.
               </p>
             </div>
+            <CalculatorSpecCapture
+              calculatorId="freight_cbm_calculator"
+              specSummary={buildSpecText()}
+            />
             <footer className="mtt-print-footer">
               MTT Packaging · Changzhou OEM Factory · MOQ 1,000 pcs/design &amp; US$2,000 min order · Physical White Dummy First · info@mttpackaging.com · mttpackaging.com
             </footer>

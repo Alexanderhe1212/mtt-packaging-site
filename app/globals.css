@@ -1050,6 +1050,7 @@ body.mtt-editorial .product-detail .product-specifications dd {
   .fcalc-cta-box,
   .studio-frame-bar,
   .studio-help,
+  .calc-spec-capture,
   .mtt-no-print {
     display: none !important;
   }

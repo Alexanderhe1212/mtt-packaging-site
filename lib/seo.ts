@@ -19,7 +19,11 @@ export const organization = {
     address: { '@type': 'PostalAddress', addressLocality: 'Changzhou', addressRegion: 'Jiangsu', addressCountry: 'CN' },
   },
   areaServed: 'Worldwide',
-  knowsAbout: ['Custom rigid boxes', 'Magnetic rigid gift boxes', 'Shoulder-neck rigid boxes', 'Drawer boxes', 'Folding cartons', 'Corrugated mailer boxes', 'Custom paper bags', 'Custom packaging inserts', 'Perfume packaging', 'Cosmetic packaging', 'Reed diffuser and home fragrance packaging', 'Jewelry and watch packaging', 'Gift set packaging', 'Packaging sampling and quality control'],
+  sameAs: [
+    'https://clutch.co/profile/mtt-packaging',
+    'https://www.trustpilot.com/review/mttpackaging.com',
+  ],
+  knowsAbout: ['Custom rigid boxes', 'Magnetic rigid gift boxes', 'Shoulder-neck rigid boxes', 'Drawer boxes', 'Folding cartons', 'Corrugated mailer boxes', 'Custom paper bags', 'Custom packaging inserts', 'Custom metal tins', 'Perfume packaging', 'Perfume discovery set boxes', 'Cosmetic packaging', 'Skincare gift set boxes', 'Paperboard sleeve and tray boxes', 'Reed diffuser and home fragrance packaging', 'Jewelry and watch packaging', 'Gift set packaging', 'Packaging sampling and quality control'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Custom packaging',
@@ -29,6 +33,10 @@ export const organization = {
       ['Corrugated boxes', '/packaging/corrugated-boxes'],
       ['Custom paper bags', '/packaging/custom-paper-bags'],
       ['Custom inserts', '/packaging/custom-inserts'],
+      ['Custom metal tins', '/packaging/custom-metal-tins'],
+      ['Perfume discovery set boxes', '/packaging/custom-perfume-discovery-set-boxes'],
+      ['Skincare gift set boxes', '/packaging/custom-skincare-gift-set-boxes'],
+      ['Paperboard sleeve and tray boxes', '/packaging/paperboard-sleeve-tray-boxes'],
     ].map(([name, path]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, url: `${siteUrl}${path}` } })),
   },
   contactPoint: {

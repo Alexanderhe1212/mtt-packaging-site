@@ -1,4 +1,5 @@
 import RelatedPackagingStudies from "../../components/RelatedPackagingStudies";
+import MttShowcaseVideo, { mttShowcaseVideoSchema } from "../../components/MttShowcaseVideo";
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl, businessSummary } from "../../lib/seo";
@@ -36,6 +37,7 @@ const structuredData = {
       about: {"@id": organization["@id"]},
     },
     organization,
+    mttShowcaseVideoSchema,
     breadcrumb([
       ["Home", "/"],
       ["About", "/about"],
@@ -117,6 +119,8 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      <MttShowcaseVideo compact />
 
       <section className="about-section about-capabilities">
         <div>

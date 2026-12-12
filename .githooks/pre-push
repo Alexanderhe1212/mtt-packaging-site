@@ -36,7 +36,7 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     # Uncommitted or untracked files would make a local pass meaningless, so check
     # a clean checkout of exactly the pushed commit instead.
     wt=$(mktemp -d /tmp/mtt-prepush-XXXXXX)
-    echo "pre-push: working tree differs from $local_sha; verifying a clean checkout in $wt…"
+    echo "pre-push: working tree differs from $local_sha; verifying a clean checkout in ${wt}..."
     git worktree add --detach --quiet "$wt" "$local_sha"
     cleanup() { git -C "$ROOT" worktree remove --force "$wt" >/dev/null 2>&1 || true; }
     trap cleanup EXIT
