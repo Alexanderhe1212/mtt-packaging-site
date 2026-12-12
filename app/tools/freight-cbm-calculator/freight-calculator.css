@@ -300,6 +300,41 @@
   cursor: not-allowed;
 }
 
+.fcalc-print-btn {
+  border-color: #253c2e;
+  background: #edf3ef;
+  color: #253c2e;
+}
+
+.fcalc-print-btn:hover:not(:disabled) {
+  background: #253c2e;
+  color: #ffffff;
+}
+
+.fcalc-result-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.fcalc-inline-print-btn {
+  min-height: 30px;
+  padding: 4px 12px;
+  border: 1px solid #253c2e;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #253c2e;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fcalc-inline-print-btn:hover {
+  background: #253c2e;
+  color: #ffffff;
+}
+
 /* Results Panel */
 .fcalc-result-hero {
   padding-bottom: 22px;

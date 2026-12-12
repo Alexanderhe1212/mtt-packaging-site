@@ -17,3 +17,21 @@
 
 /* Keep long preview controls reachable in short desktop windows. */
 @media(max-height:900px){.design-layout>.preview-card{position:static}}
+
+/* Print-only executive approval sheet formatting for Packaging Studio */
+.mtt-print-header,.mtt-print-footer{display:none}
+@media print{
+ @page{margin:14mm 12mm}
+ body{background:#fff!important;color:#172019!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .studio-header,.studio-steps,.studio-notice,.studio-footer,.studio-save-status,.export-actions,.quote-form,.quote-form-link,.quote-specs button,.preflight,.design-actions,.sizing-help,.gift-controls,.gift-preview-heading,.gift-note,.preview-toolbar,.studio-set{display:none!important}
+ .mtt-print-header{display:block!important;padding:0 0 12px;margin:0 0 16px;border-bottom:2px solid #253c2e}
+ .mtt-print-brand-row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+ .mtt-print-eyebrow{margin:0 0 4px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#253c2e}
+ .mtt-print-title{margin:0;font:600 20px/1.2 Georgia,serif;color:#172019}
+ .mtt-print-contact{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:11px;color:#4a524b}
+ .quote-workspace,.size-workspace{display:block!important;padding:0!important;min-height:0!important}
+ .quote-overview,.size-panel,.size-stage{background:#fff!important;color:#172019!important;padding:0!important}
+ .quote-overview h1{font-size:24px!important;margin-bottom:6px!important}
+ .quote-specs{border:1px solid #d5ddcf;border-radius:6px;padding:6px 14px;break-inside:avoid}
+ .mtt-print-footer{display:block!important;margin-top:20px;padding-top:10px;border-top:1px solid #253c2e;font-size:10.5px;line-height:1.5;color:#4a524b;text-align:center}
+}

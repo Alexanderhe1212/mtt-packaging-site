@@ -997,3 +997,155 @@ body.mtt-editorial .product-detail .product-specifications dd {
     min-height: 0;
   }
 }
+
+/* === Executive Print / PDF Export Sheet (Freight CBM Calculator & Gift Box Solution Builder) === */
+.mtt-print-header,
+.mtt-print-footer {
+  display: none;
+}
+.mtt-print-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid #253c2e;
+  border-radius: 999px;
+  background: #edf3ef;
+  color: #253c2e;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.mtt-print-btn:hover {
+  background: #253c2e;
+  color: #ffffff;
+}
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #172019 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .nav,
+  .ed-nav,
+  nav,
+  .site-footer,
+  footer:not(.mtt-print-footer),
+  .hugo-widget,
+  .wa-widget,
+  .skip-link,
+  .page-cta,
+  .fcalc-hero,
+  .fcalc-inputs-panel,
+  .fcalc-formulas-section,
+  .fcalc-faq-section,
+  .fcalc-related-section,
+  .fcalc-utility-row,
+  .fcalc-switch-btn,
+  .fcalc-cta-box,
+  .studio-frame-bar,
+  .studio-help,
+  .mtt-no-print {
+    display: none !important;
+  }
+  .fcalc-page {
+    background: #ffffff !important;
+  }
+  .fcalc-tool-section {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .fcalc-layout {
+    display: block !important;
+  }
+  .fcalc-panel,
+  .fcalc-results-panel {
+    border: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+  .mtt-print-header {
+    display: block !important;
+    margin: 0 0 16px;
+    padding: 0 0 12px;
+    border-bottom: 2px solid #253c2e;
+  }
+  .mtt-print-brand-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+  }
+  .mtt-print-eyebrow {
+    margin: 0 0 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #253c2e;
+  }
+  .mtt-print-title {
+    margin: 0;
+    font: 600 20px / 1.2 Georgia, serif;
+    color: #172019;
+  }
+  .mtt-print-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    font-size: 11px;
+    color: #4a524b;
+  }
+  .mtt-print-spec-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0 0;
+    padding: 10px 12px;
+    background: #f5f3ed;
+    border: 1px solid #d5ddcf;
+    border-radius: 6px;
+  }
+  .mtt-print-spec-grid dt {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #4a524b;
+    margin-bottom: 2px;
+  }
+  .mtt-print-spec-grid dd {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #172019;
+  }
+  .fcalc-result-hero,
+  .fcalc-block,
+  .fcalc-savings-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .fcalc-hero-metrics,
+  .fcalc-weight-grid,
+  .fcalc-compare-grid {
+    gap: 10px !important;
+  }
+  .mtt-print-footer {
+    display: block !important;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #253c2e;
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: #4a524b;
+    text-align: center;
+  }
+}

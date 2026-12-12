@@ -313,6 +313,10 @@ export default function FreightCbmCalculator() {
     ].join('\n');
   }
 
+  function handlePrint() {
+    window.print();
+  }
+
   async function handleCopy() {
     const text = buildSpecText();
     if (!text) return;
@@ -345,6 +349,40 @@ export default function FreightCbmCalculator() {
 
   return (
     <div className="fcalc-layout">
+      <div className="mtt-print-header">
+        <div className="mtt-print-brand-row">
+          <div>
+            <p className="mtt-print-eyebrow">MTT PACKAGING · CHANGZHOU OEM FACTORY</p>
+            <h2 className="mtt-print-title">Executive Packaging Spec &amp; Freight CBM Approval Sheet</h2>
+          </div>
+          <div className="mtt-print-contact">
+            <span>info@mttpackaging.com</span>
+            <span>WhatsApp +86 17207110964</span>
+            <span>mttpackaging.com</span>
+          </div>
+        </div>
+        {result ? (
+          <dl className="mtt-print-spec-grid">
+            <div>
+              <dt>Box Structure</dt>
+              <dd>{styleDisplayName(boxStyle)}</dd>
+            </div>
+            <div>
+              <dt>Outer Box Size</dt>
+              <dd>{parsed.l} × {parsed.w} × {parsed.h} mm</dd>
+            </div>
+            <div>
+              <dt>Empty Unit Weight</dt>
+              <dd>{parsed.g} g / box</dd>
+            </div>
+            <div>
+              <dt>Order Quantity</dt>
+              <dd>{formatNum(parsed.q)} pcs</dd>
+            </div>
+          </dl>
+        ) : null}
+      </div>
+
       {/* Left column: Inputs */}
       <div className="fcalc-panel fcalc-inputs-panel">
         <div className="fcalc-section-block">
@@ -548,6 +586,14 @@ export default function FreightCbmCalculator() {
             >
               {copied ? 'Spec Copied to Clipboard' : 'Copy CBM Spec Summary'}
             </button>
+            <button
+              type="button"
+              className="fcalc-secondary-btn fcalc-print-btn"
+              onClick={handlePrint}
+              disabled={!result}
+            >
+              Export Spec &amp; CBM Sheet (PDF)
+            </button>
           </div>
         </div>
       </div>
@@ -567,7 +613,16 @@ export default function FreightCbmCalculator() {
             <div className="fcalc-result-hero">
               <div className="fcalc-result-hero-top">
                 <p className="fcalc-kicker">Engineering Estimate · Planning Reference</p>
-                <span className="fcalc-style-pill">{styleDisplayName(boxStyle)}</span>
+                <div className="fcalc-result-hero-actions">
+                  <span className="fcalc-style-pill">{styleDisplayName(boxStyle)}</span>
+                  <button
+                    type="button"
+                    className="fcalc-inline-print-btn mtt-no-print"
+                    onClick={handlePrint}
+                  >
+                    Export Spec &amp; CBM Sheet (PDF)
+                  </button>
+                </div>
               </div>
 
               <div className="fcalc-hero-metrics">
@@ -751,6 +806,9 @@ export default function FreightCbmCalculator() {
                 Engineering estimate for preliminary freight planning only. Final export master carton dimensions, inner dividers, PE moisture liners and gross weight are confirmed on the approved physical sample.
               </p>
             </div>
+            <footer className="mtt-print-footer">
+              MTT Packaging · Changzhou OEM Factory · MOQ 1,000 pcs/design &amp; US$2,000 min order · Physical White Dummy First · info@mttpackaging.com · mttpackaging.com
+            </footer>
           </>
         )}
       </div>
