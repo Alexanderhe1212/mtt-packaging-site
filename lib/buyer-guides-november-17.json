@@ -113,38 +113,59 @@
     "angle": "Retail Pack Approval",
     "image": "/products/mtt-r0109-0.webp",
     "imageAlt": "Illustrative round perfume gift box; barcode placement needs review on the actual printed tube",
-    "title": "Barcode on a Round Gift Tube: Review Curvature Before Print",
+    "title": "Round Tube Barcode Curvature Check: Review Orientation Before Print",
     "seoTitle": "Round Tube Barcode Curvature Check | MTT",
-    "summary": "Choose a vertical or horizontal barcode position on a round paper gift tube and verify scan reliability on a finished curved sample before mass printing.",
-    "intro": "A barcode that looks clear on a flat artwork proof may wrap around a narrow tube after assembly. Before approving the printed sample, confirm the symbol type, required size, orientation and quiet zones with the barcode provider and retailer. Check the finished tube using the agreed verification method.",
+    "summary": "Run a round tube barcode curvature check under GS1 General Specifications to choose ladder orientation, protect quiet zones, and verify scan quality.",
+    "intro": "A round tube barcode curvature check before plate release stops linear and 2D codes from wrapping out of a scanner's view. Under GS1 General Specifications, narrow cylinders often need ladder orientation so bars run horizontally around the curve. Keep quiet zones clear of wrap seams and lid overlaps, and test the final wrapped surface. Our Changzhou factory checks placement on physical white-dummy and printed tube samples before mass production.",
     "datePublished": "2026-11-17",
-    "dateModified": "2026-11-27",
-    "faq": [],
-    "cta": "Send the actual product dimensions, quantity per design, destination and project details. MTT reviews custom packaging from 1,000 pieces per design.",
+    "dateModified": "2026-12-13",
+    "faq": [
+      [
+        "Should a linear barcode on a narrow round gift tube be printed vertically (ladder) or horizontally (picket fence)?",
+        "On narrow tubes, GS1 General Specifications recommend rotating linear barcodes into ladder orientation. The bars run horizontally around the circumference like ladder rungs. This prevents the outer bars of a horizontal picket fence symbol from curving out of scanner sight."
+      ],
+      [
+        "Where should the barcode sit relative to the paper wrap seam and telescoping lid overlap?",
+        "Place the barcode and its full quiet zones well clear of the outer wrap seam, rolled rim, and closed lid skirt. On telescoping round tubes, verify the seated lid depth on a physical sample. Confirm the lid never covers the code or its quiet margin."
+      ],
+      [
+        "Is scanning a curved tube barcode with a smartphone enough to approve production plates?",
+        "No. A smartphone camera scan is only an informal check. Retail point-of-sale compliance requires calibrated barcode verification against the applicable GS1 and ISO/IEC print quality criteria on the final laminated or coated tube surface."
+      ],
+      [
+        "What is MTT Packaging's minimum order and sampling process for custom round rigid gift tubes?",
+        "MTT Packaging makes custom round rigid gift boxes and tubes in Changzhou, Jiangsu, China. Minimum orders start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, and other fees. Physical white-dummy and printed samples are signed off before mass production."
+      ]
+    ],
+    "cta": "Send your tube diameter, height, lid style, barcode type, print finish, and quantity per design. MTT Packaging in Changzhou reviews custom round rigid tubes from 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, and other fees. Physical white-dummy sampling comes first.",
     "sections": [
       [
-        "Start with the use case",
-        "<p>Record the intended symbol, data, scanning environment and retailer requirements. A consumer-engagement QR code and a point-of-sale symbol can have different specifications. Ask the relevant barcode authority or retailer for the current application requirements rather than choosing a size from a photo.</p>"
+        "Start with the scanning environment and symbol type",
+        "<p>Record the symbology, encoded data, scanning setup, and retailer rules before placing artwork on a cylindrical dieline. A consumer QR code and a retail point-of-sale EAN or UPC symbol follow different rules. Confirm current requirements with your retailer or barcode provider rather than guessing size from a photo.</p><p>Review <a href=\"https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes\" target=\"_blank\" rel=\"noopener noreferrer\">GS1's barcode quality checklist</a> early in dieline planning.<sup><a href=\"#source-3\">[3]</a></sup> Build symbol size, contrast, and quiet margins into the layout from day one.</p>"
       ],
       [
-        "Check curvature on the finished tube",
-        "<p>GS1 explains that curvature can hide parts of a symbol from a scanner and describes orientation considerations for curved packaging.<sup><a href=\"#source-1\">[1]</a></sup> The result depends on the tube diameter, symbol dimensions and scanning arrangement. Show the printer the actual finished tube and intended orientation before finalising the dieline.</p><p>Do not assume a flat proof or a successful scan on one phone establishes compliance with a retailer specification.</p>"
+        "Check curvature and orientation on the finished tube",
+        "<p>The <a href=\"https://ref.gs1.org/standards/genspecs/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 General Specifications</a> explain that curved surfaces can hide the outer bars of a horizontal picket fence symbol.<sup><a href=\"#source-1\">[1]</a></sup> On tight tube diameters, rotate a linear barcode into ladder orientation so bars run parallel to the base. Curvature then affects only apparent bar height instead of hiding entire bars.</p><p>Orientation depends on the tube outer diameter, X-dimension, symbol width, and scanner geometry. Mount the printed wrap on the actual rigid cylinder before sign-off. Never assume a flat press proof or one phone scan guarantees retail compliance.</p>"
       ],
       [
-        "Reserve a clear area",
-        "<p>Keep the quiet zone free from text, graphics, seams, foil and cuts according to the applicable symbol specification. On a tube, consider the lid overlap and the position of any wrap joint. Agree whether a label or direct print will be used and ensure the printer can maintain placement across the assembled pack.</p><p><strong>Illustrative review:</strong> a paper wrap is designed flat and its barcode sits near the wrap seam. When assembled, the seam or lid overlap enters the reserved area. Move the symbol in the artwork and review a representative finished pack before releasing the final plate. Confirm all dimensions against the applicable symbol requirements; this example does not set a placement tolerance.</p>"
+        "Round tube barcode curvature review matrix",
+        "<p>Use this engineering matrix to verify cylindrical barcode placement, quiet zones, and contrast on your physical white-dummy and printed wrap sample before releasing plates.</p><div style=\"overflow-x:auto\"><table class=\"comparison-table\"><caption>Engineering review matrix for barcode curvature and print verification on custom round rigid tubes</caption><thead><tr><th scope=\"col\">Review checkpoint</th><th scope=\"col\">Curved-tube risk</th><th scope=\"col\">Artwork &amp; structural control</th><th scope=\"col\">Physical sample verification</th></tr></thead><tbody><tr><th scope=\"row\">Linear 1D orientation</th><td>Outer bars curve out of scanner sight in picket fence layout.</td><td>Rotate to ladder orientation on narrow cylinders per <a href=\"https://ref.gs1.org/standards/genspecs/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 General Specifications</a>.</td><td>Mount printed wrap on finished tube and check scan angle across full radius.</td></tr><tr><th scope=\"row\">Wrap seam &amp; quiet zone</th><td>Glue seam, stepped overlap, or foil encroaches on quiet margin.</td><td>Offset barcode panel away from the longitudinal wrap joint and decorative foil.</td><td>Inspect assembled tube seam alignment against artwork quiet-zone guides.</td></tr><tr><th scope=\"row\">Lid overlap &amp; rolled rim</th><td>Telescoping cap skirt or rolled edge clips top bars or 2D finder pattern.</td><td>Map maximum seated lid depth and rim curl directly on the tube dieline.</td><td>Seat the full lid onto the base and confirm uninterrupted clearance around symbol.</td></tr><tr><th scope=\"row\">Surface finish &amp; glare</th><td>Gloss laminate, pearlescent wrap, or dark uncoated stock lowers contrast.</td><td>Place dark bars on a clean light matte zone per <a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 2D retail guidelines</a>.</td><td>Test under retail lighting on the final coated or laminated wrap, not plain proof paper.</td></tr><tr><th scope=\"row\">Formal verification</th><td>Phone camera decodes a borderline code that fails POS scanners.</td><td>Specify calibrated verification per <a href=\"https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 measurement guidance</a>.</td><td>Record verifier grade alongside artwork revision, substrate, and finish before mass run.</td></tr></tbody></table></div>"
       ],
       [
-        "Check the actual surface",
-        "<p>Contrast, finish, curvature and glare can affect reading. GS1 identifies contrast and reflections as practical considerations for 2D symbols.<sup><a href=\"#source-2\">[2]</a></sup> Review the final substrate, ink and finish, and obtain verification to the specification required for the application where applicable.</p><p>Keep a record of the verified artwork revision, actual tube, substrate, finish and label position. If one of those changes, ask the printer or verification provider whether a new check is appropriate. Reading a code with a camera is a functional check; formal verification uses a calibrated process and the required quality criteria.</p>"
+        "Reserve a clear area away from seams and lid travel",
+        "<p>Keep the quiet zone clear of text, borders, wrap seams, hot foil, and die cuts. On a round rigid gift box, check both the vertical wrap joint and the closed lid skirt. Decide early between direct print on the wrap and an applied label. Confirm that assembly tolerances keep the code inside its safe area.</p><p><strong>Practical sample check:</strong> a barcode placed near the overlap edge on a flat wrap can drift into the seam after mounting. Move the symbol to the centre of the rear panel and inspect the assembled tube. Compare cylindrical layouts like our <a href=\"/products/solid-perfume-keepsake-round\">solid perfume keepsake round lift-off box</a> before releasing plates.</p>"
       ],
       [
-        "Prepare the artwork brief",
-        "<p>Send the tube diameter and height, dieline, barcode data and symbol requirements, retailer or scanning context, print finish and quantity per design. A <a href=\"/insights/retail-barcode-placement-gift-boxes\">general gift-box barcode checklist</a> covers flat panels; this review focuses on curvature. MTT can discuss packaging projects from 1,000 pieces per design.</p>"
+        "Verify contrast, finish, and glare on the actual surface",
+        "<p>Ink contrast, substrate tone, lamination glare, and curvature all interact on round packaging. <a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1's 2D barcodes in retail guideline</a> notes that contrast and surface reflections govern scan reliability.<sup><a href=\"#source-2\">[2]</a></sup> Always inspect the symbol on the final laminated or coated wrap, not on uncoated proof paper.</p><p>A phone camera checks basic decoding only. Formal retail compliance uses calibrated verification per <a href=\"https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-\" target=\"_blank\" rel=\"noopener noreferrer\">GS1's barcode quality measurement guide</a>.<sup><a href=\"#source-4\">[4]</a></sup> Keep the verified artwork file, paper reference, finish build, and mounted tube together. Re-verify before reorders if any wrap or coating changes.</p>"
+      ],
+      [
+        "Prepare the round tube artwork brief",
+        "<p>Share your tube outer diameter, height, lid style, barcode type, print finish, and quantity per design. Pair this review with our <a href=\"/insights/retail-barcode-placement-gift-boxes\">gift-box barcode placement checklist</a> for flat panels and browse <a href=\"/packaging/custom-rigid-boxes\">custom rigid tube and gift box formats</a>. Size outer cartons in our <a href=\"/tools/box-size-calculator\">box size calculator</a>, and see <a href=\"/how-we-work\">how MTT Packaging runs physical sampling</a> in Changzhou from 1,000 pieces per design and US$2,000 product value per order.</p>"
       ],
       [
         "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://ref.gs1.org/standards/genspecs/\">GS1 General Specifications: curved surfaces</a>, accessed 17 November 2026.</li><li id=\"source-2\"><a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\">GS1: 2D barcodes at retail point of sale</a>, accessed 17 November 2026.</li></ol> <p>Explore cylindrical <a href=\"/packaging/custom-rigid-boxes\">custom rigid tube and presentation options</a> or size your pack in the <a href=\"/tools/box-size-calculator\">box size calculator</a>.</p>"
+        "<ol><li id=\"source-1\"><a href=\"https://ref.gs1.org/standards/genspecs/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 General Specifications: Curved Surfaces and Symbol Orientation</a>, verified 13 December 2026.</li><li id=\"source-2\"><a href=\"https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">GS1: 2D Barcodes at Retail Point of Sale Guideline</a>, verified 13 December 2026.</li><li id=\"source-3\"><a href=\"https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 Support: What Should I Check to Ensure Good Quality Barcodes?</a>, verified 13 December 2026.</li><li id=\"source-4\"><a href=\"https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 Support: How Can I Measure the Quality of My Printed Barcodes?</a>, verified 13 December 2026.</li></ol>"
       ]
     ]
   },
