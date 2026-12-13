@@ -3,7 +3,7 @@ import puppeteer from 'puppeteer-core';
 import {Launcher} from 'chrome-launcher';
 const base=process.env.MTT_TEST_ORIGIN||'http://127.0.0.1:4217';
 assert(['localhost','127.0.0.1'].includes(new URL(base).hostname));
-const paths=['/insights/eva-vs-paperboard-inserts/','/insights/cmyk-vs-spot-colour-packaging/','/products/custom-diffuser-packaging-set/','/zh/products/custom-diffuser-packaging-set/','/','/request-a-quote/'];
+const paths=['/insights/eva-vs-paperboard-inserts/','/insights/cmyk-vs-spot-colour-packaging/','/products/custom-diffuser-packaging-set/','/','/request-a-quote/','/contact/'];
 const browser=await puppeteer.launch({executablePath:Launcher.getInstallations()[0],headless:true,args:['--no-sandbox']});
 const results=[];
 try{

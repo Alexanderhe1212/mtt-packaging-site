@@ -115,7 +115,12 @@ export default function AboutPage() {
           </p>
           <p>
             Our primary contact is Hugo He, who coordinates the commercial brief
-            and project details from first review through delivery.
+            and project details from first review through delivery. You can
+            reach our team directly on our{" "}
+            <a className="ed-text-link" href="/contact">
+              contact page
+            </a>
+            .
           </p>
         </div>
       </section>

@@ -20,10 +20,5 @@ try{
   await page.goto(href,{waitUntil:'networkidle0'});await page.waitForFunction(()=>document.querySelector('[name=selected_accessories]')?.value==='Greeting card');
   assert((await page.$eval('[name=selected_product]',e=>e.value)).includes(code));
  }
- await page.setViewport({width:390,height:844});await page.goto(base+'/zh/products/earring-display-card-book-gift-box/',{waitUntil:'networkidle0'});
- await page.waitForSelector('[data-testid=selected-set]');await page.$eval('.product-accessories label input',e=>e.click());
- assert((await page.$eval('[data-testid=selected-set]',e=>e.innerText)).includes('定制贺卡'));
- const zhHref=await page.$eval('.product-accessories a[href*="request-a-quote"]',e=>e.href);assert.equal(new URL(zhHref).searchParams.get('accessories'),'定制贺卡');
- await page.goto(zhHref,{waitUntil:'networkidle0'});await page.waitForFunction(()=>document.querySelector('[name=selected_accessories]')?.value==='定制贺卡');
- console.log('Six product galleries and selected-accessory previews, deselection and quote handoff pass at 390/1280; no enquiry sent.');
+ console.log('Product galleries and selected-accessory previews, deselection and quote handoff pass at 390/1280; no enquiry sent.');
 }finally{await browser.close()}

@@ -15,7 +15,7 @@ products=json.loads(Path('lib/products.json').read_text())+json.loads(Path('lib/
 guides={'rigid':'custom-rigid-boxes','carton':'folding-cartons','corrugated':'corrugated-boxes','bag':'custom-paper-bags'}
 root=Path('dist/client')
 for p in products:
-    for prefix in ('','/zh'):
+    for prefix in ('',):
         path=f"{prefix}/products/{p['slug']}";text=(root/(path.strip('/')+'.html')).read_text();page=Links(text)
         assert '/packaging/'+guides[p['family']] in page.links,path
         assert '/how-we-work' in page.links,path
@@ -25,4 +25,4 @@ for p in products:
         assert query['product_family']==[p['family']],path
         assert query['product']==[p['code']+' '+p['nameZh' if prefix else 'name']],path
         assert urlsplit(page.ctas[0]).path==prefix+'/request-a-quote',path
-print(f'{len(products)*2} EN/ZH products: correct family guides, sample-process links and three consistent crawlable enquiry links pass.')
+print(f'{len(products)} EN products: correct family guides, sample-process links and three consistent crawlable enquiry links pass.')

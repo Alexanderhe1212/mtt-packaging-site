@@ -27,7 +27,7 @@ await accepted.submit();assert.equal(accepted.requests.length,1,'accepted/pendin
 const ordinary=await scenario({attached:false});assert.equal(ordinary.removed.length,0,'unrelated enquiry must preserve calculator draft');
 const invalid=await scenario({valid:false});assert.equal(invalid.requests.length,0);assert.equal(invalid.removed.length,0);
 assert(!fs.readFileSync('components/CalcPreFill.tsx','utf8').includes('removeItem'),'prefill must not erase retry data');
-for(const [path,leadSource,expected] of [['/','','homepage_quote'],['/request-a-quote','','quote_page'],['/request-a-quote','packaging_calculator','packaging_calculator'],['/zh/request-a-quote','chinese_quote_page','chinese_quote_page']]){
+for(const [path,leadSource,expected] of [['/','','homepage_quote'],['/request-a-quote','','quote_page'],['/request-a-quote','packaging_calculator','packaging_calculator']]){
  const r=await scenario({path,leadSource,attached:false});const payload=r.requests[0][1].body;
  assert.equal(payload.get('lead_source'),expected,'accepted enquiries need an explicit source without replacing an existing one');
  assert.equal(payload.get('submission_page'),path,'submission page must be path-only');

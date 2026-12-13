@@ -19,7 +19,7 @@ try {
   await writeFile('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`);
   await copyFile('public/sitemap.xml', 'dist/client/sitemap.xml');
   const {products}=await server.ssrLoadModule('/lib/products.ts');
-  const productXml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+products.flatMap(p=>['/products/','/zh/products/'].map(prefix=>{const url='https://mttpackaging.com'+prefix+p.slug;const lastmod=lastmodByUrl.get(url);return '<url><loc>'+escape(url)+'</loc>'+(lastmod?'<lastmod>'+escape(lastmod)+'</lastmod>':'')+(p.conceptSingleView?[0]:[0,1,2,3,4]).map(i=>'<image:image><image:loc>https://mttpackaging.com'+p.image.replace('.webp','-'+i+'.webp')+'</image:loc></image:image>').join('')+'</url>';})).join('')+'</urlset>';
+  const productXml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+products.map(p=>{const url='https://mttpackaging.com/products/'+p.slug;const lastmod=lastmodByUrl.get(url);return '<url><loc>'+escape(url)+'</loc>'+(lastmod?'<lastmod>'+escape(lastmod)+'</lastmod>':'')+(p.conceptSingleView?[0]:[0,1,2,3,4]).map(i=>'<image:image><image:loc>https://mttpackaging.com'+p.image.replace('.webp','-'+i+'.webp')+'</image:loc></image:image>').join('')+'</url>';}).join('')+'</urlset>';
   await writeFile('public/sitemap-products.xml',productXml);
   await writeFile('dist/client/sitemap-products.xml',productXml);
 } finally { await server.close(); }
@@ -40,11 +40,7 @@ for (const file of await collect('dist/client')) {
 }
 console.log('Sitemap emitted from app/sitemap.ts; trailing-slash pages prepared with unchanged canonical URLs.');
 
-// Ensure the document language is correct before hydration on Chinese pages.
-async function setChineseLang(dir){for(const entry of await readdir(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())await setChineseLang(file);else if(entry.name.endsWith('.html'))await writeFile(file,(await readFile(file,'utf8')).replace('<html lang="en"','<html lang="zh-Hans"'));}}
 async function exists(file){try{await access(file);return true}catch{return false}}
-if(await exists('dist/client/zh')) await setChineseLang('dist/client/zh');
-if(await exists('dist/client/zh.html')) await writeFile('dist/client/zh.html',(await readFile('dist/client/zh.html','utf8')).replace('<html lang="en"','<html lang="zh-Hans"'));
 
 // GitHub Pages serves this exported document for missing URLs. Root metadata
 // describes the homepage and must not leak into the shared error document.

@@ -84,11 +84,9 @@ function discoverChangedUrlsFromManifest() {
         for (const item of Array.isArray(items) ? items : [items]) {
           if (item.slug) {
             inferred.add(`${ORIGIN}/products/${item.slug}`);
-            inferred.add(`${ORIGIN}/zh/products/${item.slug}`);
           }
         }
         inferred.add(`${ORIGIN}/products`);
-        inferred.add(`${ORIGIN}/zh/products`);
       }
     }
     return [...inferred];

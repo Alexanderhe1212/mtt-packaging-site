@@ -31,9 +31,6 @@ for url in urls:
     page.feed(html)
     links = [urljoin(url, href) for href in page.hrefs]
     graph[key(url)] = {key(href) for href in links if urlsplit(href).netloc == 'mttpackaging.com'}
-    if '/products/' in key(url):
-        counterpart = key(url)[3:] if key(url).startswith('/zh/') else '/zh' + key(url)
-        assert counterpart in graph[key(url)], ('missing language link', url)
 
 seen, pending = set(), deque(['/'])
 while pending:
@@ -44,4 +41,4 @@ while pending:
     pending.extend(graph.get(current, set()) - seen)
 missing = sorted(set(graph) - seen)
 assert not missing, ('Pages unreachable from homepage links', missing)
-print(f'All {len(urls)} sitemap pages reachable through rendered links; bilingual product links verified.')
+print(f'All {len(urls)} sitemap pages reachable through rendered links.')

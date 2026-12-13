@@ -5,7 +5,7 @@ const base=process.env.MTT_TEST_ORIGIN||'http://127.0.0.1:4217';
 assert(['localhost','127.0.0.1'].includes(new URL(base).hostname));
 const browser=await puppeteer.launch({executablePath:Launcher.getInstallations()[0],headless:true,args:['--no-sandbox']});
 try {
- for(const zh of [false,true]) for(const blocked of ['ProductAccessories-','ProductGallery-',null]) {
+ for(const zh of [false]) for(const blocked of ['ProductAccessories-','ProductGallery-',null]) {
  const context=await browser.createBrowserContext();const page=await context.newPage();let failures=0;
  await page.setViewport({width:390,height:844});await page.setRequestInterception(true);
  page.on('request',r=>{if(blocked&&r.url().includes('/chunks/'+blocked)){failures++;return r.abort('failed');}if(!r.url().startsWith(base)&&!r.url().startsWith('data:'))return r.abort();r.continue();});

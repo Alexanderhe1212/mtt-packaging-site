@@ -23,16 +23,15 @@ try {
  assert.deepEqual(familyLinks,[['Luxury Rigid Boxes','/packaging/custom-rigid-boxes'],['Premium Folding Cartons','/packaging/folding-cartons'],['Bespoke Paper Bags','/packaging/custom-paper-bags'],['Custom Inserts','/packaging/custom-inserts']]);
  assert(await page.$('.page-hero a[href="/request-a-quote"]'));
  assert(await page.$('.page-hero a[href="/products"]'));
- // Buyers can combine a model code with a specification, in either language.
+ // Buyers can combine a model code with a specification.
  for (const [route, query, slug] of [
   ['/products/', 'scoop MTT-R1312', 'two-tea-tins-scoop-book-gift-box'],
-  ['/zh/products/', 'MTT-R1313 咖啡', 'drip-coffee-sachet-divider-drawer-box'],
  ]) {
   await page.goto(base + route + '?q=' + encodeURIComponent(query), {waitUntil:'networkidle0'});
   assert.deepEqual(await page.$$eval('.product-card', cards => cards.map(card => new URL(card.href).pathname)), [route + slug]);
  }
  // Jar/tin collection keeps existing product URLs and composes with family filters.
- for(const prefix of ['', '/zh']){
+ for(const prefix of ['']){
   await page.goto(base+prefix+'/products/',{waitUntil:'networkidle0'});
   assert(await page.$('[data-testid="jar-tin-filter"]'),'Jar/tin discovery control is present');
   await page.locator('[data-testid="jar-tin-filter"]').click();
@@ -68,7 +67,7 @@ try {
  await page.type('input[type=search]','MTT-R0111');
  await page.waitForFunction(()=>document.querySelectorAll('.product-card').length===1);
  await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.product-card')]);
- for(const prefix of ['', '/zh']){
+ for(const prefix of ['']){
   if(prefix)await page.goto(base+prefix+'/products/perfume-and-refill-lift-off/',{waitUntil:'networkidle0'});
   assert.equal(await page.$$eval('h1',es=>es.length),1);
   const position=await page.evaluate(()=>({title:document.querySelector('h1').getBoundingClientRect().top,cta:document.querySelector('.product-summary .button').getBoundingClientRect().bottom,gallery:document.querySelector('.product-gallery').getBoundingClientRect().top}));
@@ -94,7 +93,7 @@ try {
   else assert(layout.summaryLeft>=layout.galleryRight);
  }
  // Industry links must preserve the buyer's application; filters survive reload and Back.
- for(const prefix of ['', '/zh']){
+ for(const prefix of ['']){
   await page.goto(base+prefix+'/products/?category=jewelry-watches&family=rigid',{waitUntil:'networkidle0'});
   const expected=all.filter(p=>p.category==='jewelry-watches'&&p.family==='rigid').length;
   await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},expected);
@@ -122,7 +121,7 @@ try {
  }
  for(const width of [390,1440]) {
   await page.setViewport({width,height:900});
-  for(const path of ['/products/','/zh/products/']) {
+  for(const path of ['/products/']) {
    await page.goto(base+path,{waitUntil:'networkidle0'});
    assert(await page.$eval('.product-card img',e=>e.srcset.includes('320w')&&e.srcset.includes('500w')));
    if(await page.$('.cookie-btn-reject'))await page.click('.cookie-btn-reject');
@@ -207,7 +206,7 @@ try {
  }
  // Adjacent related-product links must remain usable finger targets in both locales.
  await page.setViewport({width:390,height:900});
- for(const prefix of ['', '/zh']){
+ for(const prefix of ['']){
   await page.goto(base+prefix+'/products/perfume-and-refill-lift-off/',{waitUntil:'networkidle0'});
   const targets=await page.$$eval('.product-related-links a',es=>es.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width})));
   assert(targets.length>0 && targets.every(t=>t.height>=44 && t.width>=24),'Related product touch targets: '+prefix);
@@ -215,4 +214,4 @@ try {
  }
  assert.deepEqual(errors,[]);
 } finally {await browser.close();fs.mkdirSync('work/growth',{recursive:true});fs.writeFileSync('work/growth/v12-browser.json',JSON.stringify({results,errors},null,2));}
-console.log('Catalogue EN/ZH at 390/1440: comparison, all family filters, no-results/reset; four product galleries and quote links; axe checks passed.');
+console.log('Catalogue EN at 390/1440: comparison, all family filters, no-results/reset; four product galleries and quote links; axe checks passed.');

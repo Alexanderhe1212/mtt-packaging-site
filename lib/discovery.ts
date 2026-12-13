@@ -14,6 +14,7 @@ export function discoveryText(){
   ['Box size calculator','/tools/box-size-calculator','Plan size and handling clearance before a physical sample.'],
   ['Freight CBM and chargeable weight calculator','/tools/freight-cbm-calculator','Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.'],
   ['Request a quote','/request-a-quote','Send dimensions, quantity, destination and artwork or reference links.'],
+  ['Contact MTT Packaging','/contact','Changzhou factory location, direct email, WhatsApp and MOQ terms.'],
   ['How we work','/how-we-work','Specification review, sampling, production and delivery.'],
   ['Quality control','/quality-control','Fit, opening, surface and packing checks.'],
   ['About MTT','/about','Business background and contact details.'],

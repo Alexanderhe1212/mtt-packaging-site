@@ -145,7 +145,6 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
         <h2>{zh?'相关包装方案':'Related packaging options'}</h2>
         <ul className="product-related-links">{relatedProducts(p).map(q=><li key={q.code}><a href={`${zh?'/zh':''}/products/${q.slug}`}>{zh?q.nameZh:`${q.searchUse} — ${q.structureName}`}</a></li>)}</ul>
         <aside className="product-footer-meta">
-          <p className="product-language"><a href={`${zh?'':'/zh'}/products/${p.slug}`} hrefLang={zh?'en':'zh-Hans'} lang={zh?'en':'zh-Hans'}>{zh?'View this packaging in English →':'Chinese-language version →'}</a></p>
           <p className="product-note">{zh?'图片为定制展示，非现货；最终结构与工艺以实物打样确认。':'Custom design visualization, not stock; final construction and finishes require physical sample approval.'}</p>
         </aside>
       </section>

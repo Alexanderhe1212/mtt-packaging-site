@@ -13,14 +13,14 @@ for(const p of products){
   const meta=await sharp(thumb).metadata();assert(meta.width<=160&&meta.height<=160,name);
   originalBytes+=(await fs.stat(original)).size;thumbnailBytes+=(await fs.stat(thumb)).size;
  }
- for(const prefix of ['','zh/']){
+ for(const prefix of ['']){
   const html=await fs.readFile(`dist/client/${prefix}products/${p.slug}.html`,'utf8');
   for(let i=0;i<(p.conceptSingleView?1:p.structure==='fold-flat'?6:5);i++)assert(html.includes('/products/thumbs/'+path.basename(p.image.replace('.webp',`-${i}.webp`))),p.slug);
   assert(html.includes('fetchPriority="high"')||html.includes('fetchpriority="high"'),p.slug);
  }
 }
 assert(thumbnailBytes<originalBytes);
-console.log(`${products.reduce((n,p)=>n+(p.conceptSingleView?1:p.structure==='fold-flat'?6:5),0)} thumbnails and ${products.length*2} page references pass; ${Math.round(1000*(1-thumbnailBytes/originalBytes))/10}% smaller combined thumbnail payload.`);
+console.log(`${products.reduce((n,p)=>n+(p.conceptSingleView?1:p.structure==='fold-flat'?6:5),0)} thumbnails and ${products.length} page references pass; ${Math.round(1000*(1-thumbnailBytes/originalBytes))/10}% smaller combined thumbnail payload.`);
 
 for(const width of [54,108]){
  const file=`dist/client/brand/responsive/mtt-gold-triangle-${width}.webp`;
@@ -37,7 +37,7 @@ for(const name of ['bag','card','cloth','pouch','ribbon','sleeve','tag','tissue'
 }
 console.log('8 responsive accessory previews and originals validated.');
 
-for(const locale of ['', 'zh/']){
+for(const locale of ['']){
  const html=await fs.readFile(`dist/client/${locale}products.html`,'utf8');
  const grid=html.split('class="product-grid"')[1];
  assert(grid, `${locale}catalogue grid`);
@@ -45,13 +45,13 @@ for(const locale of ['', 'zh/']){
  assert(/loading="eager"/.test(first)&&/fetchpriority="high"/i.test(first), `${locale}first catalogue image must be eagerly prioritized`);
 }
 
-for(const locale of ['', 'zh/']){
+for(const locale of ['']){
  const html=await fs.readFile(`dist/client/${locale}products.html`,'utf8');
  const grid=html.split('class="product-grid"')[1];
  const first=grid.match(/<img\b[^>]*>/)?.[0]||'';
  assert(/width="500"/.test(first)&&/height="500"/.test(first), `${locale}catalogue card must provide its square image dimensions`);
 }
-for(const locale of ['', 'zh/']){
+for(const locale of ['']){
  const html=await fs.readFile(`dist/client/${locale}products.html`,'utf8');
  const grid=html.split('class="product-grid"')[1].split('class="catalogue-empty"')[0];
  const cards=[...grid.matchAll(/<span class="product-view"><img\b[^>]*>/g)].map(m=>m[0]);

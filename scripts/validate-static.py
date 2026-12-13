@@ -57,7 +57,7 @@ for e in errors: print(e)
 assert not errors
 
 # The owner confirmed the factory city. Verify the published entity as well as visible copy.
-for route in ('index.html', 'about/index.html', 'zh/index.html'):
+for route in ('index.html', 'about/index.html', 'contact/index.html'):
  html=(root/route).read_text()
  scripts=re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>',html,re.S)
  nodes=[node for script in scripts for data in [json.loads(script)] for node in data.get('@graph',[data])]
@@ -67,7 +67,7 @@ for route in ('index.html', 'about/index.html', 'zh/index.html'):
   address=entity.get('location',{}).get('address',{})
   assert (address.get('addressLocality'),address.get('addressRegion'),address.get('addressCountry')) == ('Changzhou','Jiangsu','CN'), ('Incorrect factory location',route)
  visible=re.sub(r'<script\b[^>]*>.*?</script>', '',html,flags=re.S)
- assert ('江苏常州' if route.startswith('zh/') else 'Changzhou') in visible, ('Missing visible factory city',route)
+ assert 'Changzhou' in visible, ('Missing visible factory city',route)
 
 # Missing URLs must not inherit the homepage canonical or conflicting index directives.
 error_page=Page();error_page.feed((root/'404.html').read_text())

@@ -47,8 +47,8 @@ print(f'{len(urls)} social metadata pages; {products} product share previews; {l
 for error in errors:print(error)
 assert not errors
 
-# Buyer comparison must remain available before JavaScript, in both languages.
-for path in ['products','zh/products']:
+# Buyer comparison must remain available before JavaScript.
+for path in ['products']:
  html=(root/path/'index.html').read_text()
  assert 'packaging-comparison' in html
  for family in ['custom-rigid-boxes','folding-cartons','corrugated-boxes','custom-paper-bags']:
@@ -56,7 +56,7 @@ for path in ['products','zh/products']:
 carton=(root/'packaging/folding-cartons/index.html').read_text()
 assert 'MOQ from 500' not in carton,'Carton minimum contradicts its visible buying guidance'
 assert 'minimum order quantity is 1,000 pieces per design' in carton.lower()
-print('Four-family comparison in EN/ZH static HTML; carton MOQ consistency passed')
+print('Four-family comparison in EN static HTML; carton MOQ consistency passed')
 
 # Product discovery maps must cover the catalogue and point to existing URLs.
 import csv
@@ -78,8 +78,8 @@ for row in keyword_json:
  assert row['keywords'] == by_code[row['code']]['searchTerms']
 print('Complete product keyword maps, distinct candidate primary terms and scenario fields passed')
 
-# Catalogue and Chinese home entities must describe the existing visible content.
-for route in ['products', 'zh/products']:
+# Catalogue entities must describe the existing visible content.
+for route in ['products']:
  html=(root/route/'index.html').read_text()
  graphs=[json.loads(s) for s in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',html,re.S)]
  lists=[n for g in graphs for n in g.get('@graph',[g]) if n.get('@type')=='ItemList']
@@ -88,6 +88,4 @@ for route in ['products', 'zh/products']:
  for item in lists[0]['itemListElement']:
   assert item['url'] in urls
   assert 'href="'+urlsplit(item['url']).path+'"' in html
-zh=(root/'zh/index.html').read_text()
-assert '"@type":"Organization"' in zh and '"name":"MTT Packaging"' in zh
-print('Catalogue ItemList targets match rendered product links; Chinese home organization present')
+print('Catalogue ItemList targets match rendered product links')
