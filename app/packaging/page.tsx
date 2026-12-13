@@ -73,7 +73,7 @@ export default function PackagingPage() {
           </p>
           <div className="ed-actions"><a className="button" href="/products">Browse packaging designs →</a><a className="button" href="/request-a-quote">Discuss your packaging →</a></div>
           <p style={{ marginTop: "14px", fontSize: "13px" }}>
-            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a> or <a href="/tools/gift-box-solution-builder">3D box builder</a>, compare <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, or explore <a href="/industries/cosmetics-skincare-packaging">cosmetic packaging</a>, <a href="/industries/wine-spirits-packaging">wine &amp; spirits boxes</a> and <a href="/industries/tea-coffee-chocolate-packaging">tea, coffee &amp; chocolate packaging</a>.
+            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a>, compare <a href="/materials">materials &amp; GSM converter</a> or <a href="/finishes">surface finishes</a>, review <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a> and <a href="/packaging/drawer-boxes">custom drawer boxes</a>, or explore <a href="/industries/bakery-food-packaging">bakery &amp; food packaging</a> and <a href="/industries/corporate-gift-packaging">corporate gift boxes</a>.
           </p>
         </div>
         <img
@@ -214,7 +214,7 @@ export default function PackagingPage() {
           {[
             ["Magnetic book style", "Launch kits and premium sets.", "/design/magnetic-editorial.webp", "/insights/book-style-magnetic-box-design", "Review magnetic book-box design"],
             ["Lid & base", "A clean lift-off reveal.", "/design/hero-editorial.webp", "/insights/two-piece-rigid-box-lid-fit", "Check lift-off lid fit"],
-            ["Drawer box", "A deliberate sliding reveal.", "/design/customization/ribbon-drawer.webp", "/products/travel-fragrance-trio-drawer", "See a fragrance drawer design"],
+            ["Drawer box", "A deliberate sliding reveal with calibrated friction fit.", "/design/customization/ribbon-drawer.webp", "/packaging/drawer-boxes", "Explore custom drawer boxes"],
             ["Shoulder-neck", "Precise fit and layered color.", "/design/shoulder-editorial.webp", "/products/boutique-accessory-gift-shoulder", "See a shoulder-neck design"],
             ["Fold-flat rigid", "Reduced storage volume when suitable.", "/design/fold-flat-editorial.webp", "/insights/collapsible-rigid-box-assembly-checklist", "Review fold-flat assembly"],
             ["Custom interior", "Retention, protection and reveal.", "/design/insert-editorial.webp", "/packaging/custom-inserts", "Compare custom inserts"],

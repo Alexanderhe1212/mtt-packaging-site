@@ -196,6 +196,112 @@ export default async function IndustryPage({
           </p>
         </section>
       )}
+      {item.slug === "bakery-food-packaging" && (
+        <section className="purchase-guide" aria-labelledby="bakery-barrier-specs">
+          <p className="section-kicker">Food-contact barrier &amp; board engineering</p>
+          <h2 id="bakery-barrier-specs">
+            Food-contact barrier vs. grease-resistant board specifications for bakery packaging
+          </h2>
+          <p>
+            Bakery items release butter fats, sugar glazes and moisture that quickly stain or soften standard uncoated paperboard. Separate the primary food-contact barrier from the outer retail or gift structure, then verify grease resistance, window-patch adhesion and nutrition-panel legibility on a physical white-dummy sample.
+          </p>
+          <div style={{ overflowX: "auto" }} role="region" aria-label="Bakery food-contact barrier and board specifications" tabIndex={0}>
+            <table>
+              <caption>Engineering matrix for bakery &amp; food box substrates, grease barriers and sampling checks</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Bakery application</th>
+                  <th scope="col">Recommended board &amp; weight</th>
+                  <th scope="col">Grease &amp; moisture barrier plan</th>
+                  <th scope="col">Critical white-dummy check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Window macaron &amp; pastry carton</th>
+                  <td>300–400 gsm virgin SBS (C1S) or food-grade kraft board</td>
+                  <td>Clear PET/PLA window patch + inner food-contact tray or sealed flow-wrap</td>
+                  <td>Panel stiffness around window cutout and corner lock stability under load</td>
+                </tr>
+                <tr>
+                  <th scope="row">Wrapped cookie &amp; biscuit drawer box</th>
+                  <td>1.5–2.0 mm greyboard core + wrapped exterior + 350 gsm SBS divider grid</td>
+                  <td>Individual flow-wrap or grease-resistant glassine/liner inside each cell</td>
+                  <td>Drawer slide clearance when loaded and partition slot fit around wrappers</td>
+                </tr>
+                <tr>
+                  <th scope="row">Festive mooncake &amp; hamper rigid box</th>
+                  <td>2.0–2.5 mm dense greyboard (or collapsible magnetic shell)</td>
+                  <td>Sealed individual primary blisters, tins or pillow pouches per cavity</td>
+                  <td>Loaded base sag, finger-lift notches and export master carton CBM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Honey jar &amp; gourmet food sleeve</th>
+                  <td>350–400 gsm SBS or E-flute corrugated outer sleeve with crash-lock base</td>
+                  <td>Primary glass jar seal; E-flute or double-wall cradle absorbs transit shock</td>
+                  <td>Jar neck retention, crash-lock base load and barcode/allergen print clarity</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Compare board calipers and GSM equivalents in our <a href="/materials">packaging materials library</a>, check print and lamination scuff behavior in the <a href="/finishes">surface finishes library</a>, or explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for multi-flavor pastry assortments.
+          </p>
+        </section>
+      )}
+      {item.slug === "corporate-gift-packaging" && (
+        <section className="purchase-guide" aria-labelledby="corporate-gift-engineering">
+          <p className="section-kicker">B2B corporate gifting specifications</p>
+          <h2 id="corporate-gift-engineering">
+            Executive branding, foam-free dividers and freight CBM for corporate gift programs
+          </h2>
+          <p>
+            Unlike influencer PR kits built for one-off social campaigns, B2B corporate gift boxes must protect mixed-weight merchandise (insulated tumblers, hardcover notebooks, metal pens, apparel), project understated brand authority and ship predictably to regional offices or directly to clients.
+          </p>
+          <div style={{ overflowX: "auto" }} role="region" aria-label="Corporate gift box engineering specifications" tabIndex={0}>
+            <table>
+              <caption>Engineering specification table for B2B executive, onboarding and annual corporate gift boxes</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Corporate program</th>
+                  <th scope="col">Recommended structure</th>
+                  <th scope="col">Foam-free divider &amp; branding spec</th>
+                  <th scope="col">Fulfillment &amp; freight check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Executive notebook &amp; pen set</th>
+                  <td>Lift-off lid or collapsible magnetic rigid box (2.0–2.5 mm greyboard)</td>
+                  <td>Die-cut 350–400 gsm dyed paperboard platform + blind debossed or matte foil crest</td>
+                  <td>Verify notebook corner clearance and pen clip retention on white dummy</td>
+                </tr>
+                <tr>
+                  <th scope="row">Employee onboarding welcome kit</th>
+                  <td>Collapsible magnetic book box or corrugated-core kit</td>
+                  <td>Folded paperboard or E-flute partitions separating heavy tumbler from apparel/tech</td>
+                  <td>Flat-pack export CBM savings vs. regional office assembly speed</td>
+                </tr>
+                <tr>
+                  <th scope="row">Client appreciation desk &amp; accessory set</th>
+                  <td>Single or two-drawer rigid box with ribbon pull</td>
+                  <td>Removable 350 gsm SBS or molded-pulp compartments + understated linen wrap</td>
+                  <td>Drawer slide tolerance with loaded items and optional outer courier mailer</td>
+                </tr>
+                <tr>
+                  <th scope="row">Annual milestone &amp; VIP hamper</th>
+                  <td>Double-door rigid box or heavy two-piece presentation case</td>
+                  <td>Reinforced double-wall paperboard or molded fiber cavities + satin hot foil</td>
+                  <td>Master carton gross weight limit and drop-test outer shipper sizing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Review board grades in our <a href="/materials">materials library</a>, compare blind debossing and satin foil in our <a href="/finishes">finishes library</a>, or estimate flat-pack vs. rigid freight volume in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
+          </p>
+        </section>
+      )}
       <IndustryProducts industry={item.slug} />
       <section className="industry-section">
         <div>

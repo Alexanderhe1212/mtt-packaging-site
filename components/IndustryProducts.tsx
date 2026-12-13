@@ -5,13 +5,15 @@ export default function IndustryProducts({industry}:{industry:string}) {
   const category =
     industry === 'jewelry-watch-packaging'
       ? 'jewelry-watches'
-      : industry === 'gift-set-pr-kit-packaging'
+      : industry === 'gift-set-pr-kit-packaging' || industry === 'corporate-gift-packaging'
         ? 'corporate-gifts'
         : industry === 'wine-spirits-packaging'
           ? 'wine'
           : industry === 'tea-coffee-chocolate-packaging'
             ? 'tea-coffee-chocolate'
-            : 'fragrance-beauty';
+            : industry === 'bakery-food-packaging'
+              ? 'bakery-food'
+              : 'fragrance-beauty';
   const candidates =
     industry === 'wine-spirits-packaging'
       ? products.filter((p) => p.category === 'wine' || p.slug === 'single-wine-cotton-handle-paper-bag')
@@ -24,7 +26,14 @@ export default function IndustryProducts({industry}:{industry:string}) {
                 ? !/perfume|fragrance|scent/i.test(p.name)
                 : true),
         );
-  const limit = industry === 'tea-coffee-chocolate-packaging' ? 6 : industry === 'wine-spirits-packaging' ? 4 : 3;
+  const limit =
+    industry === 'tea-coffee-chocolate-packaging' ||
+    industry === 'bakery-food-packaging' ||
+    industry === 'corporate-gift-packaging'
+      ? 6
+      : industry === 'wine-spirits-packaging'
+        ? 4
+        : 3;
   const selected = candidates
     .filter((p, i) => candidates.findIndex((q) => q.structure === p.structure) === i)
     .slice(0, limit);
@@ -53,6 +62,8 @@ export default function IndustryProducts({industry}:{industry:string}) {
     {industry==='gift-set-pr-kit-packaging' && <p>For a single boutique accessory, <a href="/products/boutique-accessory-gift-shoulder">compare a padded shoulder-neck gift box</a>. Review the raised rim, finger access and lid fit together before selecting the visible shoulder detail.</p>}
     {industry==='wine-spirits-packaging' && <p>Planning a twin-bottle presentation reveal? Explore our <a href="/packaging/double-door-rigid-boxes">custom double-door rigid boxes hub</a> or estimate closed bottle-box outer dimensions with the <a href="/tools/box-size-calculator">box size calculator</a>.</p>}
     {industry==='tea-coffee-chocolate-packaging' && <p>Pairing outer gift boxes with sealed inner canisters? Review our <a href="/packaging/custom-metal-tins">custom metal tins hub</a> or explore <a href="/packaging/double-door-rigid-boxes">double-door rigid gift boxes</a> for ceremonial tea collections ({candidates.length} catalog designs available in this category).</p>}
-    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':'fragrance & beauty'} packaging designs →</a>
+    {industry==='bakery-food-packaging' && <p>Compare paperboard and barrier board weights in our <a href="/materials">packaging materials library</a>, or explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for partitioned cookie and pastry assortments ({candidates.length} real bakery &amp; food catalog designs available).</p>}
+    {industry==='corporate-gift-packaging' && <p>Comparing understated executive branding options? Review our <a href="/finishes">surface finishes library</a> for blind debossing and satin foil tolerances, explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for multi-item sets, or estimate flat-pack savings in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a> ({candidates.length} corporate gift catalog designs available).</p>}
+    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':category==='bakery-food'?'bakery & food':'fragrance & beauty'} packaging designs →</a>
   </section>;
 }

@@ -11,8 +11,13 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Products](https://mttpackaging.com/products): Browse designs by industry and packaging family.
 - [Rigid boxes](https://mttpackaging.com/packaging/custom-rigid-boxes): Lift-off lids, magnetic closures, drawers and presentation structures.
 - [Double-door rigid boxes](https://mttpackaging.com/packaging/double-door-rigid-boxes): Symmetrical side-hinged rigid gift boxes, engineering tolerances and 16 catalog designs.
+- [Custom drawer boxes](https://mttpackaging.com/packaging/drawer-boxes): Single-drawer and multi-drawer rigid boxes with calibrated slide clearance, thumb-notch vs. ribbon-pull tolerances and 46 catalog designs.
 - [Wine & spirits packaging](https://mttpackaging.com/industries/wine-spirits-packaging): Double-bottle hinged wine boxes, heavy spirits presentation cases and load-tested inserts.
 - [Tea, coffee & chocolate packaging](https://mttpackaging.com/industries/tea-coffee-chocolate-packaging): Secondary gift boxes, tasting drawers and outer packs engineered around moisture-barrier tins and pouches.
+- [Bakery & food packaging](https://mttpackaging.com/industries/bakery-food-packaging): Window bakery cartons, pastry gift boxes and secondary packs engineered around food-contact and grease-resistant barriers.
+- [Corporate gift packaging](https://mttpackaging.com/industries/corporate-gift-packaging): B2B executive, client onboarding and annual corporate gift boxes with understated logo branding and foam-free dividers.
+- [Packaging materials library & GSM to mm converter](https://mttpackaging.com/materials): Greyboard (800–2,000 gsm), SBS C1S paperboard, E/B-flute corrugated, specialty wraps, tinplate and interactive GSM to mm caliper converter.
+- [Packaging surface finishes library](https://mttpackaging.com/finishes): Engineering guide to hot foil stamping, blind debossing, embossing, spot UV, matte/soft-touch/anti-scratch lamination and flocking wraps.
 - [Folding cartons](https://mttpackaging.com/packaging/folding-cartons): Printed folding paperboard packaging.
 - [Corrugated boxes](https://mttpackaging.com/packaging/corrugated-boxes): Mailers, dividers and shipping-pack review.
 - [Paper bags](https://mttpackaging.com/packaging/custom-paper-bags): Custom handles, printing and coordinated retail bags.

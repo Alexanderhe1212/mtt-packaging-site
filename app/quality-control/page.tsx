@@ -100,13 +100,13 @@ export default function QualityControlPage() {
               <tr>
                 <th scope="row">IQC (Incoming Quality Control)</th>
                 <td>Before printing &amp; die-cutting</td>
-                <td>Greyboard caliper and rigidity, SBS/specialty paper GSM, surface cleanliness, foil roll and insert foam density.</td>
+                <td>Greyboard caliper and rigidity, SBS/specialty paper GSM (see our <a href="/materials">materials library</a>), surface cleanliness, foil roll and insert foam density.</td>
                 <td>Confirmed bill of materials &amp; approved physical white-dummy sample</td>
               </tr>
               <tr>
                 <th scope="row">IPQC (In-Process Quality Control)</th>
                 <td>During printing, finishing &amp; assembly</td>
-                <td>Pantone color delta, foil/emboss/spot-UV registration, crease fold alignment, corner wrap adhesion and magnet pull strength.</td>
+                <td>Pantone color delta, foil/emboss/spot-UV registration (see our <a href="/finishes">surface finishes library</a>), crease fold alignment, corner wrap adhesion and magnet pull strength.</td>
                 <td>Signed press proof, Pantone reference &amp; golden production sample</td>
               </tr>
               <tr>

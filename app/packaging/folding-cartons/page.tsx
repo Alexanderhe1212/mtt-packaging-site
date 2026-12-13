@@ -89,7 +89,7 @@ export default function FoldingCartonsPage() {
           ))}
         </div>
       </section>
-      <section className="purchase-guide"><h2>When should a food gift carton have a window?</h2><p>The <a href="/products/custom-wrapped-mooncakes-window-tuck">window carton for individually wrapped mooncakes</a> shows how inner-pack alignment, sealed-edge clearance and film placement affect the sample brief. Compare a closed carton when the wrapper hides the product or a continuous printed panel is more useful.</p></section>
+      <section className="purchase-guide"><h2>When should a food gift carton have a window?</h2><p>The <a href="/products/custom-wrapped-mooncakes-window-tuck">window carton for individually wrapped mooncakes</a> shows how inner-pack alignment, sealed-edge clearance and film placement affect the sample brief. Compare a closed carton when the wrapper hides the product or a continuous printed panel is more useful. For grease-barrier specs and 39 real designs, visit our <a href="/industries/bakery-food-packaging">bakery &amp; food packaging hub</a>, or compare paperboard calipers and coatings in the <a href="/materials">materials library</a> and <a href="/finishes">surface finishes library</a>.</p></section>
       <FamilyProductDirectory family="carton"/><BuyerPlanning kind="carton" />
       <section className="brief-list">
         <div><p className="section-kicker">Request a quote</p><h2>Send these details for a focused review.</h2></div>
