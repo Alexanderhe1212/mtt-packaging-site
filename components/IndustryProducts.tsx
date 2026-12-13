@@ -13,7 +13,9 @@ export default function IndustryProducts({industry}:{industry:string}) {
             ? 'tea-coffee-chocolate'
             : industry === 'bakery-food-packaging'
               ? 'bakery-food'
-              : 'fragrance-beauty';
+              : industry === 'supplement-wellness-packaging'
+                ? 'nutrition-wellness'
+                : 'fragrance-beauty';
   const candidates =
     industry === 'wine-spirits-packaging'
       ? products.filter((p) => p.category === 'wine' || p.slug === 'single-wine-cotton-handle-paper-bag')
@@ -29,7 +31,8 @@ export default function IndustryProducts({industry}:{industry:string}) {
   const limit =
     industry === 'tea-coffee-chocolate-packaging' ||
     industry === 'bakery-food-packaging' ||
-    industry === 'corporate-gift-packaging'
+    industry === 'corporate-gift-packaging' ||
+    industry === 'supplement-wellness-packaging'
       ? 6
       : industry === 'wine-spirits-packaging'
         ? 4
@@ -64,6 +67,7 @@ export default function IndustryProducts({industry}:{industry:string}) {
     {industry==='tea-coffee-chocolate-packaging' && <p>Pairing outer gift boxes with sealed inner canisters? Review our <a href="/packaging/custom-metal-tins">custom metal tins hub</a> or explore <a href="/packaging/double-door-rigid-boxes">double-door rigid gift boxes</a> for ceremonial tea collections ({candidates.length} catalog designs available in this category).</p>}
     {industry==='bakery-food-packaging' && <p>Compare paperboard and barrier board weights in our <a href="/materials">packaging materials library</a>, or explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for partitioned cookie and pastry assortments ({candidates.length} real bakery &amp; food catalog designs available).</p>}
     {industry==='corporate-gift-packaging' && <p>Comparing understated executive branding options? Review our <a href="/finishes">surface finishes library</a> for blind debossing and satin foil tolerances, explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for multi-item sets, or estimate flat-pack savings in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a> ({candidates.length} corporate gift catalog designs available).</p>}
-    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':category==='bakery-food'?'bakery & food':'fragrance & beauty'} packaging designs →</a>
+    {industry==='supplement-wellness-packaging' && <p>Comparing bottle-ready rigid formats? Explore <a href="/packaging/lift-off-lid-boxes">two-piece lift-off lid boxes</a>, <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and <a href="/packaging/collapsible-rigid-boxes">fold-flat collapsible rigid boxes</a>, or review our <a href="/samples">white-dummy sampling service</a> ({candidates.length} nutrition &amp; wellness catalog designs available).</p>}
+    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':category==='bakery-food'?'bakery & food':category==='nutrition-wellness'?'supplement & wellness':'fragrance & beauty'} packaging designs →</a>
   </section>;
 }

@@ -79,8 +79,8 @@ const faqGroups: FaqGroup[] = [
       {
         q: "Why does MTT require a physical white-dummy sample before mass production?",
         a: "A structural white-dummy sample uses unprinted production-grade board to verify internal cavity clearance, lid friction, magnet pull balance, hinge flex and finger-lift product removal with your actual item before committing to printing plates and bulk tooling. A decorated sample then confirms artwork registration and finishes.",
-        linkHref: "/insights/custom-packaging-sampling-process",
-        linkLabel: "Read the custom sampling process guide →",
+        linkHref: "/samples",
+        linkLabel: "Explore our white-dummy & printed sampling service →",
       },
       {
         q: "How long do physical sampling and bulk production take?",
@@ -141,8 +141,8 @@ const faqGroups: FaqGroup[] = [
       {
         q: "Which shipping Incoterms do you support for international B2B orders?",
         a: "MTT coordinates EXW, FOB and DDP export deliveries worldwide depending on destination country, order volume and customs requirements. Final freight charges are confirmed once closed external dimensions, carton count and gross weight are locked.",
-        linkHref: "/insights/packaging-incoterms-exw-fob-ddp-buyer-guide",
-        linkLabel: "Compare EXW, FOB and DDP Incoterms →",
+        linkHref: "/terms",
+        linkLabel: "Review our B2B sales terms & EXW/FOB/CIF/DDP overview →",
       },
     ],
   },
@@ -309,6 +309,43 @@ export default function FaqPage() {
             </p>
             <span className="about-card-link">
               Explore tea, coffee &amp; chocolate →
+            </span>
+          </a>
+          <a className="about-card" href="/packaging/collapsible-rigid-boxes">
+            <h3>Collapsible Rigid Boxes</h3>
+            <p>
+              Compare fold-flat vs. set-up FEFCO 0201 freight CBM and 24
+              collapsible magnetic catalog designs.
+            </p>
+            <span className="about-card-link">Explore collapsible boxes →</span>
+          </a>
+          <a className="about-card" href="/packaging/magnetic-book-boxes">
+            <h3>Magnetic Book Boxes</h3>
+            <p>
+              Review magnet pull-force, board caliper specs and 28 hinged
+              book-style rigid box designs.
+            </p>
+            <span className="about-card-link">Explore magnetic book boxes →</span>
+          </a>
+          <a className="about-card" href="/packaging/lift-off-lid-boxes">
+            <h3>Lift-Off Lid Boxes</h3>
+            <p>
+              Compare friction-drop clearance, thumb cuts and 34 two-piece and
+              two-tier lift-off designs.
+            </p>
+            <span className="about-card-link">Explore lift-off lid boxes →</span>
+          </a>
+          <a
+            className="about-card"
+            href="/industries/supplement-wellness-packaging"
+          >
+            <h3>Supplement &amp; Wellness</h3>
+            <p>
+              Bottle-pocket inserts, sachet drawers and transit-ready secondary
+              boxes for wellness brands.
+            </p>
+            <span className="about-card-link">
+              Explore supplement packaging →
             </span>
           </a>
         </div>

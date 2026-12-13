@@ -206,7 +206,11 @@ export default function DoubleDoorRigidBoxesPage() {
           Need to estimate external box dimensions or export carton volume before
           sampling? Run your closed dimensions in the{" "}
           <a href="/tools/box-size-calculator">box size calculator</a> or the{" "}
-          <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
+          <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>, or
+          compare{" "}
+          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>,{" "}
+          <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>{" "}
+          and <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>.
         </p>
       </section>
 

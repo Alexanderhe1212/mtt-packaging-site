@@ -212,7 +212,9 @@ export default function DrawerBoxesPage() {
         <p>
           Compare greyboard weights and calipers in our{" "}
           <a href="/materials">packaging materials library</a>, review anti-scuff
-          coatings in the <a href="/finishes">surface finishes library</a>, or
+          coatings in the <a href="/finishes">surface finishes library</a>, compare{" "}
+          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
+          <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, or
           check flat-pack vs. set-up shipping volume in the{" "}
           <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
         </p>

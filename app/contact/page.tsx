@@ -149,11 +149,13 @@ export default function ContactPage() {
           <p>
             <strong>Minimum Order Quantity (MOQ):</strong> 1,000 pieces per
             design and US$2,000 product value per order (excluding freight,
-            sampling and third-party fees).
+            sampling and third-party fees). Review full commercial conditions on
+            our <a className="ed-text-link" href="/terms">sales &amp; order terms</a> page.
           </p>
           <p>
             <strong>Sample first:</strong> Structural and printed physical
-            samples are produced for approval before mass production. A typical
+            samples are produced for approval before mass production—see our{" "}
+            <a className="ed-text-link" href="/samples">white-dummy sampling service</a>. A typical
             custom production run takes 20–35 days after sample and artwork
             approval, depending on construction and schedule.
           </p>

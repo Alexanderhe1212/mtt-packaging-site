@@ -102,6 +102,7 @@ export default function IndustriesPage() {
             <tr><th scope="row"><a href="/industries/tea-coffee-chocolate-packaging">Tea, coffee and chocolate</a></th><td>Separate sealed primary moisture barriers (tins or foil pouches) from secondary gift boxes.</td><td>Actual tin or pouch dimensions, rolled-seam tolerances and label legibility needs.</td></tr>
             <tr><th scope="row"><a href="/industries/bakery-food-packaging">Bakery and food</a></th><td>Pair food-contact flow-wraps or grease-resistant liners with window cartons or partitioned gift boxes.</td><td>Wrapped pastry/cookie dimensions, grease barrier format and allergen/nutrition small-print copy.</td></tr>
             <tr><th scope="row"><a href="/industries/corporate-gift-packaging">Corporate gifts</a></th><td>Balance understated executive branding, foam-free multi-item dividers and fold-flat export freight CBM.</td><td>Full item list (tumbler, notebook, pen), branding finish preference and regional fulfillment plan.</td></tr>
+            <tr><th scope="row"><a href="/industries/supplement-wellness-packaging">Supplement and wellness</a></th><td>Separate sealed primary moisture barriers (glass/HDPE bottles or foil sachets) from fitted secondary gift boxes.</td><td>Capped bottle diameter and height, filled weight, supplement-facts small-print copy and parcel transit route.</td></tr>
           </tbody></table>
         </div>
         <div className="home-brief-checklist"><h3>Match presentation to the delivery route.</h3><ul>
@@ -109,7 +110,7 @@ export default function IndustriesPage() {
           <li>For gifting, check the reveal and whether the recipient can remove and replace each item.</li>
           <li>For parcel delivery, evaluate the presentation pack together with its outer carton and internal protection.</li>
         </ul></div>
-        <p>A decorative rigid box should not be assumed to provide sufficient shipping protection on its own. Compare <a href="/materials">packaging materials and board calipers</a>, <a href="/finishes">surface finishes</a>, <a href="/packaging/custom-inserts">fitted insert options</a> and <a href="/packaging/corrugated-boxes">corrugated transit packaging</a> when planning the complete pack.</p>
+        <p>A decorative rigid box should not be assumed to provide sufficient shipping protection on its own. Compare <a href="/materials">packaging materials and board calipers</a>, <a href="/finishes">surface finishes</a>, <a href="/packaging/custom-inserts">fitted insert options</a>, <a href="/packaging/corrugated-boxes">corrugated transit packaging</a> and our <a href="/samples">white-dummy sampling service</a> when planning the complete pack.</p>
         <p>Send product photos, dimensions, filled weights, quantity per design and destination. Include the full set if several items share one box; that information helps identify which structure to sample first.</p>
         <a className="ed-text-link" href="/request-a-quote">Send your industry packaging brief →</a>
       </section>

@@ -99,7 +99,7 @@ export default function CustomRigidBoxesPage() {
               <img src={`/design/rigid-structures/${image}.webp`} alt={`${title} packaging illustration`} width="720" height="720" loading="lazy" style={{display:"block",width:"100%",height:"auto",marginBottom:20}} />
               <b>0{i + 1}</b>
               <h3>{title}</h3>
-              <p>{desc}</p>{image==="drawer"&&<a href="/packaging/drawer-boxes">Explore custom drawer &amp; two-drawer boxes →</a>}{image==="fold-flat"&&<a href="/products?family=rigid&structure=fold-flat">Explore collapsible magnetic designs →</a>}{image==="shoulder-neck"&&<a href="/products/boutique-accessory-gift-shoulder">See a shoulder-neck box with a padded insert →</a>}
+              <p>{desc}</p>{image==="magnetic"&&<a href="/packaging/magnetic-book-boxes">Explore custom magnetic book boxes →</a>}{image==="lift-off"&&<a href="/packaging/lift-off-lid-boxes">Explore custom lift-off lid boxes →</a>}{image==="drawer"&&<a href="/packaging/drawer-boxes">Explore custom drawer &amp; two-drawer boxes →</a>}{image==="fold-flat"&&<a href="/packaging/collapsible-rigid-boxes">Explore collapsible rigid boxes &amp; CBM savings →</a>}{image==="shoulder-neck"&&<a href="/products/boutique-accessory-gift-shoulder">See a shoulder-neck box with a padded insert →</a>}
             </article>
           ))}
         </div>
@@ -110,7 +110,7 @@ export default function CustomRigidBoxesPage() {
           <p className="section-kicker light">Materials & finishes</p>
           <h2>Premium materials and controlled finishing.</h2>
           <p style={{ marginTop: "12px", fontSize: "14px" }}>
-            Compare board calipers in our <a href="/materials" style={{ color: "#fff", textDecoration: "underline" }}>materials library &amp; GSM converter</a>, review <a href="/finishes" style={{ color: "#fff", textDecoration: "underline" }}>surface finishes</a>, or explore <a href="/industries/corporate-gift-packaging" style={{ color: "#fff", textDecoration: "underline" }}>corporate gift boxes</a>.
+            Compare board calipers in our <a href="/materials" style={{ color: "#fff", textDecoration: "underline" }}>materials library &amp; GSM converter</a>, review <a href="/finishes" style={{ color: "#fff", textDecoration: "underline" }}>surface finishes</a>, check our <a href="/samples" style={{ color: "#fff", textDecoration: "underline" }}>white-dummy sampling service</a>, or explore <a href="/industries/supplement-wellness-packaging" style={{ color: "#fff", textDecoration: "underline" }}>supplement &amp; wellness packaging</a> and <a href="/industries/corporate-gift-packaging" style={{ color: "#fff", textDecoration: "underline" }}>corporate gift boxes</a>.
           </p>
         </div>
         <div>

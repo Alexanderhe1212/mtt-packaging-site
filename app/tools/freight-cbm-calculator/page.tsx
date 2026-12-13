@@ -222,14 +222,15 @@ export default function FreightCbmCalculatorPage() {
             <span>Read Guide →</span>
           </a>
           <a
-            href="/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide"
+            href="/packaging/collapsible-rigid-boxes"
             className="fcalc-related-card"
           >
-            <h3>Collapsible Fold-Flat Rigid Boxes</h3>
+            <h3>Collapsible Rigid Boxes Hub</h3>
             <p>
-              Review how fold-flat magnetic boxes cut sea CBM, plus corner tape and assembly checks before bulk production.
+              Compare worked FEFCO 0201 flat-pack vs. set-up CBM data and browse
+              24 fold-flat magnetic rigid box designs.
             </p>
-            <span>Read Guide →</span>
+            <span>Explore Hub →</span>
           </a>
           <a href="/tools/box-size-calculator" className="fcalc-related-card">
             <h3>Box Size Calculator</h3>
