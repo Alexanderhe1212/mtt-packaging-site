@@ -6,6 +6,9 @@ export function discoveryText(){
  const pages=[
   ['Products','/products','Browse designs by industry and packaging family.'],
   ['Rigid boxes','/packaging/custom-rigid-boxes','Lift-off lids, magnetic closures, drawers and presentation structures.'],
+  ['Double-door rigid boxes','/packaging/double-door-rigid-boxes','Symmetrical side-hinged rigid gift boxes, engineering tolerances and 16 catalog designs.'],
+  ['Wine & spirits packaging','/industries/wine-spirits-packaging','Double-bottle hinged wine boxes, heavy spirits presentation cases and load-tested inserts.'],
+  ['Tea, coffee & chocolate packaging','/industries/tea-coffee-chocolate-packaging','Secondary gift boxes, tasting drawers and outer packs engineered around moisture-barrier tins and pouches.'],
   ['Folding cartons','/packaging/folding-cartons','Printed folding paperboard packaging.'],
   ['Corrugated boxes','/packaging/corrugated-boxes','Mailers, dividers and shipping-pack review.'],
   ['Paper bags','/packaging/custom-paper-bags','Custom handles, printing and coordinated retail bags.'],
@@ -15,6 +18,7 @@ export function discoveryText(){
   ['Freight CBM and chargeable weight calculator','/tools/freight-cbm-calculator','Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.'],
   ['Request a quote','/request-a-quote','Send dimensions, quantity, destination and artwork or reference links.'],
   ['Contact MTT Packaging','/contact','Changzhou factory location, direct email, WhatsApp and MOQ terms.'],
+  ['B2B Packaging FAQ','/faq','Verified answers on MOQ (1,000 pcs / US$2,000), white-dummy sampling, greyboard vs. MDF, Pantone Delta E, lead times, EU PPWR and freight CBM.'],
   ['How we work','/how-we-work','Specification review, sampling, production and delivery.'],
   ['Quality control','/quality-control','Fit, opening, surface and packing checks.'],
   ['About MTT','/about','Business background and contact details.'],

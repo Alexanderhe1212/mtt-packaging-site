@@ -206,6 +206,17 @@ export default function ContactPage() {
             </span>
           </a>
 
+          <a className="about-card" href="/faq">
+            <h3>B2B Packaging FAQ</h3>
+            <p>
+              Quick answers on MOQ (1,000 pcs / US$2,000), white-dummy sampling,
+              greyboard vs. MDF, Delta E color control, lead times and EU PPWR.
+            </p>
+            <span className="about-card-link">
+              Read all FAQs <span aria-hidden="true">→</span>
+            </span>
+          </a>
+
           <a className="about-card" href="/tools/freight-cbm-calculator">
             <h3>Freight &amp; CBM Calculator</h3>
             <p>

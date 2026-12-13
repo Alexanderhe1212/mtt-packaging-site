@@ -11,7 +11,8 @@ const PAGE_LASTMOD: Record<string, string> = {
   '': '2026-12-06',
   about: '2026-11-25',
   contact: '2026-12-13',
-  'how-we-work': '2026-11-30',
+  faq: '2026-12-13',
+  'how-we-work': '2026-12-13',
   'quality-control': '2026-11-30',
   sustainability: '2026-11-23',
   'case-studies': '2026-11-23',
@@ -29,7 +30,8 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/custom-metal-tins': '2026-12-07',
   'packaging/custom-paper-bags': '2026-11-23',
   'packaging/custom-perfume-discovery-set-boxes': '2026-11-25',
-  'packaging/custom-rigid-boxes': '2026-11-25',
+  'packaging/custom-rigid-boxes': '2026-12-13',
+  'packaging/double-door-rigid-boxes': '2026-12-13',
   'packaging/custom-skincare-gift-set-boxes': '2026-11-26',
   'packaging/folding-cartons': '2026-11-25',
   'packaging/paperboard-sleeve-tray-boxes': '2026-11-23',
@@ -39,8 +41,10 @@ const PAGE_LASTMOD: Record<string, string> = {
 
 const INDUSTRY_LASTMOD = '2026-12-05';
 const INDUSTRY_LASTMOD_BY_SLUG: Record<string, string> = {
-  'cosmetics-skincare-packaging': '2026-12-07',
+  'cosmetics-skincare-packaging': '2026-12-13',
   'perfume-fragrance-packaging': '2026-12-07',
+  'wine-spirits-packaging': '2026-12-13',
+  'tea-coffee-chocolate-packaging': '2026-12-13',
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -59,6 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'insights',
     'request-a-quote',
     'contact',
+    'faq',
     'about',
     'quality-control',
     'ppwr-compliant-packaging',
@@ -73,6 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'paperboard-sleeve-tray-boxes',
       'custom-metal-tins',
       'custom-rigid-boxes',
+      'double-door-rigid-boxes',
       'corrugated-boxes',
       'folding-cartons',
       'custom-paper-bags',

@@ -10,6 +10,9 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 ## Buyer paths
 - [Products](https://mttpackaging.com/products): Browse designs by industry and packaging family.
 - [Rigid boxes](https://mttpackaging.com/packaging/custom-rigid-boxes): Lift-off lids, magnetic closures, drawers and presentation structures.
+- [Double-door rigid boxes](https://mttpackaging.com/packaging/double-door-rigid-boxes): Symmetrical side-hinged rigid gift boxes, engineering tolerances and 16 catalog designs.
+- [Wine & spirits packaging](https://mttpackaging.com/industries/wine-spirits-packaging): Double-bottle hinged wine boxes, heavy spirits presentation cases and load-tested inserts.
+- [Tea, coffee & chocolate packaging](https://mttpackaging.com/industries/tea-coffee-chocolate-packaging): Secondary gift boxes, tasting drawers and outer packs engineered around moisture-barrier tins and pouches.
 - [Folding cartons](https://mttpackaging.com/packaging/folding-cartons): Printed folding paperboard packaging.
 - [Corrugated boxes](https://mttpackaging.com/packaging/corrugated-boxes): Mailers, dividers and shipping-pack review.
 - [Paper bags](https://mttpackaging.com/packaging/custom-paper-bags): Custom handles, printing and coordinated retail bags.
@@ -19,6 +22,7 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Freight CBM and chargeable weight calculator](https://mttpackaging.com/tools/freight-cbm-calculator): Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.
 - [Request a quote](https://mttpackaging.com/request-a-quote): Send dimensions, quantity, destination and artwork or reference links.
 - [Contact MTT Packaging](https://mttpackaging.com/contact): Changzhou factory location, direct email, WhatsApp and MOQ terms.
+- [B2B Packaging FAQ](https://mttpackaging.com/faq): Verified answers on MOQ (1,000 pcs / US$2,000), white-dummy sampling, greyboard vs. MDF, Pantone Delta E, lead times, EU PPWR and freight CBM.
 - [How we work](https://mttpackaging.com/how-we-work): Specification review, sampling, production and delivery.
 - [Quality control](https://mttpackaging.com/quality-control): Fit, opening, surface and packing checks.
 - [About MTT](https://mttpackaging.com/about): Business background and contact details.

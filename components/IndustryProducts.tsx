@@ -2,9 +2,32 @@ import {products} from '../lib/products';
 import {ProductView} from './ProductGallery';
 
 export default function IndustryProducts({industry}:{industry:string}) {
-  const category=industry==='jewelry-watch-packaging'?'jewelry-watches':industry==='gift-set-pr-kit-packaging'?'corporate-gifts':'fragrance-beauty';
-  const candidates=products.filter(p=>p.category===category && (industry==='perfume-fragrance-packaging'?/perfume|fragrance|scent/i.test(p.name):industry==='cosmetics-skincare-packaging'?!/perfume|fragrance|scent/i.test(p.name):true));
-  const selected=candidates.filter((p,i)=>candidates.findIndex(q=>q.structure===p.structure)===i).slice(0,3);
+  const category =
+    industry === 'jewelry-watch-packaging'
+      ? 'jewelry-watches'
+      : industry === 'gift-set-pr-kit-packaging'
+        ? 'corporate-gifts'
+        : industry === 'wine-spirits-packaging'
+          ? 'wine'
+          : industry === 'tea-coffee-chocolate-packaging'
+            ? 'tea-coffee-chocolate'
+            : 'fragrance-beauty';
+  const candidates =
+    industry === 'wine-spirits-packaging'
+      ? products.filter((p) => p.category === 'wine' || p.slug === 'single-wine-cotton-handle-paper-bag')
+      : products.filter(
+          (p) =>
+            p.category === category &&
+            (industry === 'perfume-fragrance-packaging'
+              ? /perfume|fragrance|scent/i.test(p.name)
+              : industry === 'cosmetics-skincare-packaging'
+                ? !/perfume|fragrance|scent/i.test(p.name)
+                : true),
+        );
+  const limit = industry === 'tea-coffee-chocolate-packaging' ? 6 : industry === 'wine-spirits-packaging' ? 4 : 3;
+  const selected = candidates
+    .filter((p, i) => candidates.findIndex((q) => q.structure === p.structure) === i)
+    .slice(0, limit);
   return <section className="industry-catalogue">
     <p className="section-kicker">Explore the details</p>
     <h2>Compare packaging designs for your project.</h2>
@@ -28,6 +51,8 @@ export default function IndustryProducts({industry}:{industry:string}) {
     {industry==='perfume-fragrance-packaging' && <p>Including a scented card in a cosmetic launch kit? Use the <a href="/insights/scented-cards-cosmetic-gift-box-supplier-brief">scented insert supplier brief</a> to agree who supplies the finished card, where it sits and how the buyer will check scent transfer before approving the pack.</p>}
     {industry==='jewelry-watch-packaging' && <p>Presenting a matched pair? <a href="/products/anniversary-ring-pair-lift-off">Review a two-slot ring gift box</a> for independent removal, stone clearance and lining contact before setting the insert size.</p>}
     {industry==='gift-set-pr-kit-packaging' && <p>For a single boutique accessory, <a href="/products/boutique-accessory-gift-shoulder">compare a padded shoulder-neck gift box</a>. Review the raised rim, finger access and lid fit together before selecting the visible shoulder detail.</p>}
-    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':'fragrance & beauty'} packaging designs →</a>
+    {industry==='wine-spirits-packaging' && <p>Planning a twin-bottle presentation reveal? Explore our <a href="/packaging/double-door-rigid-boxes">custom double-door rigid boxes hub</a> or estimate closed bottle-box outer dimensions with the <a href="/tools/box-size-calculator">box size calculator</a>.</p>}
+    {industry==='tea-coffee-chocolate-packaging' && <p>Pairing outer gift boxes with sealed inner canisters? Review our <a href="/packaging/custom-metal-tins">custom metal tins hub</a> or explore <a href="/packaging/double-door-rigid-boxes">double-door rigid gift boxes</a> for ceremonial tea collections ({candidates.length} catalog designs available in this category).</p>}
+    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':'fragrance & beauty'} packaging designs →</a>
   </section>;
 }

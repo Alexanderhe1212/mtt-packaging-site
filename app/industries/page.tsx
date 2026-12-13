@@ -98,6 +98,8 @@ export default function IndustriesPage() {
             <tr><th scope="row"><a href="/industries/cosmetics-skincare-packaging">Cosmetics and skincare</a></th><td>Arrange jars, tubes and droppers so each item has suitable support and remains accessible.</td><td>All product formats, surface finishes and the intended packing order.</td></tr>
             <tr><th scope="row"><a href="/industries/jewelry-watch-packaging">Jewelry and watches</a></th><td>Choose the retention point and contact surface before fixing the small box footprint.</td><td>Bracelet or strap dimensions, clasp position and surfaces that must avoid rubbing.</td></tr>
             <tr><th scope="row"><a href="/industries/gift-set-pr-kit-packaging">Gift sets and PR kits</a></th><td>Plan the opening sequence alongside secure support for differently sized products.</td><td>The complete contents, cards, accessories, assembly sequence and shipping route.</td></tr>
+            <tr><th scope="row"><a href="/industries/wine-spirits-packaging">Wine and spirits</a></th><td>Match 2.5–3.0 mm board caliper and neck retention to heavy 750 ml glass bottle weight.</td><td>Exact bottle diameter, shoulder taper, filled weight and single vs. twin-bottle layout.</td></tr>
+            <tr><th scope="row"><a href="/industries/tea-coffee-chocolate-packaging">Tea, coffee and chocolate</a></th><td>Separate sealed primary moisture barriers (tins or foil pouches) from secondary gift boxes.</td><td>Actual tin or pouch dimensions, rolled-seam tolerances and label legibility needs.</td></tr>
           </tbody></table>
         </div>
         <div className="home-brief-checklist"><h3>Match presentation to the delivery route.</h3><ul>

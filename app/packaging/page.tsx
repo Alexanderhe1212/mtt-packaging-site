@@ -73,7 +73,7 @@ export default function PackagingPage() {
           </p>
           <div className="ed-actions"><a className="button" href="/products">Browse packaging designs →</a><a className="button" href="/request-a-quote">Discuss your packaging →</a></div>
           <p style={{ marginTop: "14px", fontSize: "13px" }}>
-            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a> or <a href="/tools/gift-box-solution-builder">3D box builder</a>, or explore <a href="/industries/cosmetics-skincare-packaging">cosmetic packaging</a> and <a href="/industries/perfume-fragrance-packaging">fragrance boxes</a>.
+            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a> or <a href="/tools/gift-box-solution-builder">3D box builder</a>, compare <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, or explore <a href="/industries/cosmetics-skincare-packaging">cosmetic packaging</a>, <a href="/industries/wine-spirits-packaging">wine &amp; spirits boxes</a> and <a href="/industries/tea-coffee-chocolate-packaging">tea, coffee &amp; chocolate packaging</a>.
           </p>
         </div>
         <img
@@ -243,6 +243,9 @@ export default function PackagingPage() {
           <h2 style={{ font: "400 clamp(42px,5.5vw,80px)/1 Georgia,serif", letterSpacing: "-.04em", margin: 0 }}>
             Before you request<br />a custom quote.
           </h2>
+          <p style={{ marginTop: "16px", fontSize: "14px" }}>
+            <a className="ed-text-link" href="/faq">View all B2B packaging FAQs (MOQ, sampling, Delta E, EU PPWR &amp; CBM) →</a>
+          </p>
         </div>
         <div>
           {faqs.map(([q, a], i) => (
