@@ -110,7 +110,7 @@ export default function Home() {
       <a href="/packaging/custom-metal-tins">Custom metal tins</a>
     </nav>
     <section className="ed-collection">
-      <header className="ed-section-heading"><h2>Custom packaging we develop.</h2><p>Four packaging families, each sized around your product and matched with inserts, finishes and bags.</p></header>
+      <header className="ed-section-heading"><h2>Custom packaging we develop.</h2><p>Four packaging families, each sized around your product and matched with inserts, finishes and bags. Compare dedicated hubs for <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a> and <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness packaging</a>, or start with our <a href="/samples">white-dummy sampling service</a>.</p></header>
       <div className="ed-product-grid">
         {[
           ['Rigid Boxes','/design/rigid-editorial.webp','custom-rigid-boxes','Wrapped rigid board, fitted interiors and controlled presentation for premium products.','Forest green rigid perfume box with a separate lift-off lid, gold foil mark and cream fitted insert holding the bottle'],
@@ -191,7 +191,7 @@ export default function Home() {
       </header>
       <div className="hp-process-grid">
         <div className="hp-process-left">
-          <h2 className="hp-process-h2 hp-reveal">From brief <br/>to delivery</h2><p className="hp-process-note">Most projects move from first brief to approved sample before any production commitment. <a href="/how-we-work">See how we work →</a></p>
+          <h2 className="hp-process-h2 hp-reveal">From brief <br/>to delivery</h2><p className="hp-process-note">Most projects move from first brief to approved sample before any production commitment. <a href="/how-we-work">See how we work →</a> · <a href="/samples">White-dummy sampling service →</a></p>
         </div>
         <div className="hp-process-right">
           {processSteps.map(([num, title, desc], i) => (

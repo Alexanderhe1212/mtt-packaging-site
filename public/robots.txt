@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /request-a-quote?*
-Disallow: /zh/request-a-quote?*
 
 Sitemap: https://mttpackaging.com/sitemap.xml
 
