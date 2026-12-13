@@ -302,6 +302,165 @@ export default async function IndustryPage({
           </p>
         </section>
       )}
+      {item.slug === "candle-home-fragrance-packaging" && (
+        <section className="purchase-guide" aria-labelledby="candle-jar-engineering">
+          <p className="section-kicker">Heavy glass-jar base &amp; divider protection</p>
+          <h2 id="candle-jar-engineering">
+            Glass-jar base support and divider drop-protection specs for candles &amp; diffusers
+          </h2>
+          <p>
+            Poured glass candle vessels and reed diffuser bottles concentrate heavy mass onto a narrow footprint. Engineer base load support, interlocking divider clearance and vessel rim protection together before cutting bulk dies.
+          </p>
+          <div style={{ overflowX: "auto" }} role="region" aria-label="Candle and home fragrance glass-jar packaging specifications" tabIndex={0}>
+            <table>
+              <caption>Engineering specification table for heavy glass candle jar and reed diffuser packaging</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Home fragrance format</th>
+                  <th scope="col">Recommended structure &amp; core</th>
+                  <th scope="col">Base support &amp; divider drop spec</th>
+                  <th scope="col">Critical white-dummy check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Single luxury candle jar (200–500 g)</th>
+                  <td><a href="/packaging/shoulder-neck-boxes">Shoulder-neck rigid box</a> (2.0–2.5 mm greyboard) or <a href="/packaging/round-hexagonal-boxes">round/hexagonal box</a></td>
+                  <td>Reinforced corrugated or 2.5 mm greyboard base pad + snug lower collar</td>
+                  <td>Verify jar does not punch through base or scuff neck wrap during lift-off</td>
+                </tr>
+                <tr>
+                  <th scope="row">Reed diffuser + reed sticks set</th>
+                  <td><a href="/packaging/drawer-boxes">Custom drawer box</a> or magnetic book box (2.0–2.5 mm greyboard)</td>
+                  <td>Dedicated side stick channel + stepped paperboard collar locking glass shoulder</td>
+                  <td>Confirm sticks do not bend at end stops and capped bottle cannot tip sideways</td>
+                </tr>
+                <tr>
+                  <th scope="row">Twin candle jar gift / DTC parcel</th>
+                  <td><a href="/packaging/mailer-boxes">Divided roll-end mailer</a> (B-flute or E-flute) or rigid box + outer shipper</td>
+                  <td>Double-wall corrugated center divider + 10–15 mm recessed perimeter bumper walls</td>
+                  <td>Check corner-drop buffer clearance and glass-to-glass separation under transit load</td>
+                </tr>
+                <tr>
+                  <th scope="row">Retail shelf candle carton</th>
+                  <td>350–400 gsm virgin SBS hexagonal or square crash-lock bottom carton</td>
+                  <td>Auto-lock bottom + corrugated E-flute inner liner or bottom cushion disk</td>
+                  <td>Test crash-lock bottom retention with filled jar held 30 cm above worktable</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Explore structure tolerances on <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a> and <a href="/packaging/mailer-boxes">DTC mailer boxes</a>, or check board weights in our <a href="/materials">materials library</a> and <a href="/glossary">packaging glossary</a>.
+          </p>
+        </section>
+      )}
+      {item.slug === "christmas-seasonal-gift-packaging" && (
+        <section className="purchase-guide" aria-labelledby="christmas-seasonal-planning">
+          <p className="section-kicker">Seasonal lead-time &amp; festive finish engineering</p>
+          <h2 id="christmas-seasonal-planning">
+            Advent calendar &amp; Christmas gift production lead-time planning and foil/emboss specs
+          </h2>
+          <p>
+            Holiday campaigns fail when sampling starts too late or multi-process festive finishes bridge on dark wraps. Align structural sign-off, foil/emboss tooling and ocean-freight schedules using the planning matrix below.
+          </p>
+          <div style={{ overflowX: "auto" }} role="region" aria-label="Christmas and seasonal gift packaging timeline and finish specifications" tabIndex={0}>
+            <table>
+              <caption>Production schedule and finish specification matrix for Christmas &amp; seasonal gift packaging</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Seasonal format</th>
+                  <th scope="col">Target sampling &amp; production window</th>
+                  <th scope="col">Foil, emboss &amp; wrap tolerances</th>
+                  <th scope="col">Freight &amp; assembly check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">12- or 24-drawer advent calendar</th>
+                  <td>Sample May–June; lock bulk production by July (30–40 days factory run)</td>
+                  <td>Anti-scratch matte lamination + ≥0.3 mm foil strokes on numbered drawer fronts</td>
+                  <td>Check cumulative drawer grid tolerance across all rows &amp; master carton CBM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Foil-stamped magnetic holiday gift set</th>
+                  <td>Sample June–July; bulk production 20–35 days after golden sample sign-off</td>
+                  <td>Deep red/forest/navy wrap + hot foil stamping + blind or registered embossing</td>
+                  <td>Consider <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a> to cut peak-season ocean freight CBM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Divided Christmas ornament mailer</th>
+                  <td>Sample July–Aug; bulk production 18–25 days</td>
+                  <td>Inside-lid festive flexo or litho print on E/B-flute <a href="/packaging/mailer-boxes">divided roll-end mailer</a></td>
+                  <td>Ships flat; verify cell wall height clears ornament hangers and finials</td>
+                </tr>
+                <tr>
+                  <th scope="row">Festive crash-lock &amp; pillow cartons</th>
+                  <td>Sample July–Aug; bulk production 15–25 days</td>
+                  <td>350–400 gsm C1S SBS with spot UV or metallic foil accents</td>
+                  <td>Verify fold-crease score cracking on dark full-bleed holiday prints</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Review foil and embossing rules in our <a href="/finishes">surface finishes library</a>, calculate Q4 container volume in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>, or confirm white-dummy lead times on our <a href="/samples">sampling service page</a>.
+          </p>
+        </section>
+      )}
+      {item.slug === "medical-precision-instrument-packaging" && (
+        <section className="purchase-guide" aria-labelledby="instrument-secondary-specs">
+          <p className="section-kicker">Secondary protective presentation &amp; transit specs</p>
+          <h2 id="instrument-secondary-specs">
+            Secondary protective box and custom-cut insert specifications for diagnostic &amp; metrology instruments
+          </h2>
+          <p>
+            MTT Packaging engineers <strong>non-sterile secondary protective presentation, storage and transit packaging</strong> for cleaned or primary-pouched diagnostic instruments and precision metrology tools. Sterile-barrier or regulatory primary medical device packaging is outside scope and must be validated separately by the device manufacturer.
+          </p>
+          <div style={{ overflowX: "auto" }} role="region" aria-label="Medical and precision instrument secondary packaging specifications" tabIndex={0}>
+            <table>
+              <caption>Secondary protective rigid/corrugated box and custom-cut insert matrix for instruments</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Instrument category</th>
+                  <th scope="col">Recommended secondary box structure</th>
+                  <th scope="col">Custom-cut insert &amp; retention spec</th>
+                  <th scope="col">Critical white-dummy check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Ultrasound probes, ECG recorders &amp; handhelds</th>
+                  <td><a href="/packaging/magnetic-book-boxes">Hinged book rigid case</a> or <a href="/packaging/drawer-boxes">drawer box</a> (2.5–3.0 mm greyboard)</td>
+                  <td>Multi-depth high-density EVA foam with separate coiled-cable well &amp; lid pad</td>
+                  <td>Verify cable bend radius, connector pin clearance and manual/certificate pocket</td>
+                </tr>
+                <tr>
+                  <th scope="row">Digital calipers, micrometers &amp; dial gauges</th>
+                  <td>Hinged rigid case or heavy <a href="/packaging/lift-off-lid-boxes">lift-off lid box</a> (2.5–3.0 mm greyboard)</td>
+                  <td>Precision-routed EVA foam or reinforced paperboard cradle with finger-lift notches</td>
+                  <td>Confirm zero jaw/spindle impact when box is inverted and secure setting-standard slot</td>
+                </tr>
+                <tr>
+                  <th scope="row">Microscope objectives &amp; trial lens sets</th>
+                  <td><a href="/packaging/round-hexagonal-boxes">Round drum or hexagonal rigid box</a></td>
+                  <td>Radial die-cut EVA or laminated paperboard ring separating capped optical barrels</td>
+                  <td>Check uniform radial slot spacing, lid drop clearance and zero barrel contact</td>
+                </tr>
+                <tr>
+                  <th scope="row">Machinist levels &amp; field-service gauges</th>
+                  <td><a href="/packaging/mailer-boxes">Roll-end corrugated mailer</a> (B-flute) with folded-saddle cradle</td>
+                  <td>Suspended double-wall corrugated saddle isolating spirit vials and machined faces</td>
+                  <td>Verify end-cap bumper clearance and closure tab retention under courier handling</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Compare EVA foam and paperboard insert trade-offs on our <a href="/packaging/custom-inserts">custom inserts hub</a>, review inspection tolerances in our <a href="/glossary">packaging glossary</a>, or start a dimensional review on our <a href="/samples">white-dummy sampling page</a>.
+          </p>
+        </section>
+      )}
       <IndustryProducts industry={item.slug} />
       <section className="industry-section">
         <div>

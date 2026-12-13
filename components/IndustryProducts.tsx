@@ -15,24 +15,35 @@ export default function IndustryProducts({industry}:{industry:string}) {
               ? 'bakery-food'
               : industry === 'supplement-wellness-packaging'
                 ? 'nutrition-wellness'
-                : 'fragrance-beauty';
+                : industry === 'candle-home-fragrance-packaging'
+                  ? 'home-fragrance'
+                  : industry === 'christmas-seasonal-gift-packaging'
+                    ? 'christmas'
+                    : industry === 'medical-precision-instrument-packaging'
+                      ? 'medical-instruments'
+                      : 'fragrance-beauty';
   const candidates =
     industry === 'wine-spirits-packaging'
       ? products.filter((p) => p.category === 'wine' || p.slug === 'single-wine-cotton-handle-paper-bag')
-      : products.filter(
-          (p) =>
-            p.category === category &&
-            (industry === 'perfume-fragrance-packaging'
-              ? /perfume|fragrance|scent/i.test(p.name)
-              : industry === 'cosmetics-skincare-packaging'
-                ? !/perfume|fragrance|scent/i.test(p.name)
-                : true),
-        );
+      : industry === 'medical-precision-instrument-packaging'
+        ? products.filter((p) => p.category === 'medical-instruments' || p.category === 'precision-instruments')
+        : products.filter(
+            (p) =>
+              p.category === category &&
+              (industry === 'perfume-fragrance-packaging'
+                ? /perfume|fragrance|scent/i.test(p.name)
+                : industry === 'cosmetics-skincare-packaging'
+                  ? !/perfume|fragrance|scent/i.test(p.name)
+                  : true),
+          );
   const limit =
     industry === 'tea-coffee-chocolate-packaging' ||
     industry === 'bakery-food-packaging' ||
     industry === 'corporate-gift-packaging' ||
-    industry === 'supplement-wellness-packaging'
+    industry === 'supplement-wellness-packaging' ||
+    industry === 'candle-home-fragrance-packaging' ||
+    industry === 'christmas-seasonal-gift-packaging' ||
+    industry === 'medical-precision-instrument-packaging'
       ? 6
       : industry === 'wine-spirits-packaging'
         ? 4
@@ -68,6 +79,9 @@ export default function IndustryProducts({industry}:{industry:string}) {
     {industry==='bakery-food-packaging' && <p>Compare paperboard and barrier board weights in our <a href="/materials">packaging materials library</a>, or explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for partitioned cookie and pastry assortments ({candidates.length} real bakery &amp; food catalog designs available).</p>}
     {industry==='corporate-gift-packaging' && <p>Comparing understated executive branding options? Review our <a href="/finishes">surface finishes library</a> for blind debossing and satin foil tolerances, explore <a href="/packaging/drawer-boxes">custom drawer boxes</a> for multi-item sets, or estimate flat-pack savings in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a> ({candidates.length} corporate gift catalog designs available).</p>}
     {industry==='supplement-wellness-packaging' && <p>Comparing bottle-ready rigid formats? Explore <a href="/packaging/lift-off-lid-boxes">two-piece lift-off lid boxes</a>, <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and <a href="/packaging/collapsible-rigid-boxes">fold-flat collapsible rigid boxes</a>, or review our <a href="/samples">white-dummy sampling service</a> ({candidates.length} nutrition &amp; wellness catalog designs available).</p>}
-    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':category==='bakery-food'?'bakery & food':category==='nutrition-wellness'?'supplement & wellness':'fragrance & beauty'} packaging designs →</a>
+    {industry==='candle-home-fragrance-packaging' && <p>Comparing heavy glass-jar structures? Explore <a href="/packaging/shoulder-neck-boxes">shoulder-neck rigid boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a> and <a href="/packaging/mailer-boxes">divided DTC mailer boxes</a> ({candidates.length} candle &amp; home fragrance catalog designs available).</p>}
+    {industry==='christmas-seasonal-gift-packaging' && <p>Planning Q4 holiday sets? Explore <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a> and <a href="/packaging/mailer-boxes">divided holiday mailers</a>, or check foil tolerances in our <a href="/finishes">surface finishes library</a> ({candidates.length} Christmas &amp; seasonal catalog designs available).</p>}
+    {industry==='medical-precision-instrument-packaging' && <p>Comparing non-sterile secondary instrument cases? Explore <a href="/packaging/magnetic-book-boxes">hinged book cases</a>, <a href="/packaging/drawer-boxes">precision drawer boxes</a>, <a href="/packaging/round-hexagonal-boxes">optical drum &amp; hexagonal boxes</a> and <a href="/packaging/custom-inserts">custom-cut inserts</a> ({candidates.length} medical &amp; precision instrument catalog designs available).</p>}
+    <a href={`/products?category=${category}`}>Browse all {category==='jewelry-watches'?'jewelry & watch':category==='corporate-gifts'?'corporate gift':category==='wine'?'wine & spirits':category==='tea-coffee-chocolate'?'tea, coffee & chocolate':category==='bakery-food'?'bakery & food':category==='nutrition-wellness'?'supplement & wellness':category==='home-fragrance'?'candle & home fragrance':category==='christmas'?'Christmas & seasonal':category==='medical-instruments'?'medical & precision instrument':'fragrance & beauty'} packaging designs →</a>
   </section>;
 }

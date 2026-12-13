@@ -216,9 +216,15 @@ export default function LiftOffLidBoxesPage() {
         <p>
           Compare board weights in our{" "}
           <a href="/materials">packaging materials library</a>, review scuff
-          protection in the <a href="/finishes">surface finishes library</a>, or
-          compare hinged structures on{" "}
-          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
+          protection in the <a href="/finishes">surface finishes library</a>,
+          check exact definitions in our{" "}
+          <a href="/glossary">packaging glossary</a>, or compare alternative
+          rigid structures on{" "}
+          <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>,{" "}
+          <a href="/packaging/round-hexagonal-boxes">
+            round &amp; hexagonal boxes
+          </a>
+          , <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
           <a href="/packaging/double-door-rigid-boxes">
             double-door rigid boxes
           </a>

@@ -73,7 +73,7 @@ export default function PackagingPage() {
           </p>
           <div className="ed-actions"><a className="button" href="/products">Browse packaging designs →</a><a className="button" href="/request-a-quote">Discuss your packaging →</a></div>
           <p style={{ marginTop: "14px", fontSize: "13px" }}>
-            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a>, compare <a href="/materials">materials &amp; GSM converter</a> or <a href="/finishes">surface finishes</a>, review <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a> and <a href="/packaging/drawer-boxes">custom drawer boxes</a>, explore <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness packaging</a>, <a href="/industries/bakery-food-packaging">bakery &amp; food packaging</a> and <a href="/industries/corporate-gift-packaging">corporate gift boxes</a>, or check our <a href="/samples">white-dummy sampling service</a> and <a href="/terms">sales &amp; order terms</a>.
+            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a>, compare <a href="/materials">materials &amp; GSM converter</a>, <a href="/finishes">surface finishes</a> or our <a href="/glossary">packaging glossary (A–Z)</a>, review <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a>, <a href="/packaging/mailer-boxes">DTC mailer boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a> and <a href="/packaging/drawer-boxes">custom drawer boxes</a>, explore <a href="/industries/candle-home-fragrance-packaging">candle &amp; home fragrance</a>, <a href="/industries/christmas-seasonal-gift-packaging">Christmas &amp; seasonal gifts</a>, <a href="/industries/medical-precision-instrument-packaging">medical &amp; precision instruments</a>, <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness</a>, <a href="/industries/bakery-food-packaging">bakery &amp; food</a> and <a href="/industries/corporate-gift-packaging">corporate gift boxes</a>, or check our <a href="/samples">white-dummy sampling service</a> and <a href="/terms">sales &amp; order terms</a>.
           </p>
         </div>
         <img
@@ -212,11 +212,11 @@ export default function PackagingPage() {
         </div>
         <div className="decision-grid">
           {[
-            ["Magnetic book style", "Launch kits and premium sets.", "/design/magnetic-editorial.webp", "/insights/book-style-magnetic-box-design", "Review magnetic book-box design"],
-            ["Lid & base", "A clean lift-off reveal.", "/design/hero-editorial.webp", "/insights/two-piece-rigid-box-lid-fit", "Check lift-off lid fit"],
+            ["Magnetic book style", "Launch kits and premium sets.", "/design/magnetic-editorial.webp", "/packaging/magnetic-book-boxes", "Explore custom magnetic book boxes"],
+            ["Lid & base", "A clean lift-off reveal.", "/design/hero-editorial.webp", "/packaging/lift-off-lid-boxes", "Explore custom lift-off lid boxes"],
             ["Drawer box", "A deliberate sliding reveal with calibrated friction fit.", "/design/customization/ribbon-drawer.webp", "/packaging/drawer-boxes", "Explore custom drawer boxes"],
-            ["Shoulder-neck", "Precise fit and layered color.", "/design/shoulder-editorial.webp", "/products/boutique-accessory-gift-shoulder", "See a shoulder-neck design"],
-            ["Fold-flat rigid", "Reduced storage volume when suitable.", "/design/fold-flat-editorial.webp", "/insights/collapsible-rigid-box-assembly-checklist", "Review fold-flat assembly"],
+            ["Shoulder-neck", "Precise fit and layered color.", "/design/shoulder-editorial.webp", "/packaging/shoulder-neck-boxes", "Explore shoulder-neck boxes"],
+            ["Fold-flat rigid", "Reduced storage volume when suitable.", "/design/fold-flat-editorial.webp", "/packaging/collapsible-rigid-boxes", "Explore collapsible rigid boxes"],
             ["Custom interior", "Retention, protection and reveal.", "/design/insert-editorial.webp", "/packaging/custom-inserts", "Compare custom inserts"],
           ].map(([t, c, img, href, label], i) => (
             <article key={t}>
