@@ -128,7 +128,7 @@ export default function RoundHexagonalBoxesPage() {
             fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid">
+            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
               Request a Round / Hex Box Quote →
             </a>
             <a
@@ -409,7 +409,7 @@ export default function RoundHexagonalBoxesPage() {
             justifyContent: "center",
           }}
         >
-          <a className="button" href="/request-a-quote?product_family=rigid">
+          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
             Request a Quote →
           </a>
           <a

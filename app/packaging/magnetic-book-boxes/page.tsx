@@ -125,7 +125,7 @@ export default function MagneticBookBoxesPage() {
             fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid">
+            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
               Request a Magnetic Box Quote →
             </a>
             <a
@@ -346,7 +346,7 @@ export default function MagneticBookBoxesPage() {
           Send your product dimensions and filled weight for a white-dummy sample plan.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote?product_family=rigid">
+          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
             Request a Quote →
           </a>
           <a

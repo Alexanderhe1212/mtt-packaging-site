@@ -167,7 +167,7 @@ export default function BoxSizeCalculatorPage() {
         <h2>Have Your Dimensions Ready?</h2>
         <p>Share your product dimensions, quantity and packaging requirements. Hugo can confirm board thickness, inserts, finishing and a 24h factory quote.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote?source=calculator">Get a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote?source=calculator" rel="nofollow">Get a 24h Factory Quote →</a>
           <a
             className="button-wa-inverse"
             href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20just%20estimated%20my%20box%20dimensions%20with%20the%20MTT%20Box%20Size%20Calculator%20and%20would%20like%20a%20quote."

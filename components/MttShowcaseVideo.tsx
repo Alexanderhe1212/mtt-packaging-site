@@ -116,6 +116,7 @@ export default function MttShowcaseVideo({
             <a
               className="button"
               href="/request-a-quote?product_family=rigid"
+                rel="nofollow"
               style={{ background: "#d6b470", color: "#132019", borderColor: "#d6b470" }}
             >
               Request White-Dummy Quote →

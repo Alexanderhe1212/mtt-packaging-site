@@ -249,7 +249,7 @@ export default function FreightCbmCalculatorPage() {
           Send your outer box dimensions, target quantity (starting at 1,000 pieces per design and US$2,000 product value per order) and destination postcode. Hugo replies within 24 hours via info@mttpackaging.com or WhatsApp +86 17207110964.
         </p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote?source=freight-cbm-calculator">
+          <a className="button inverse" href="/request-a-quote">
             Request Exact Factory + Freight Quote →
           </a>
           <a

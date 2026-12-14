@@ -56,7 +56,7 @@ export default function CustomPaperBagsPage() {
           <p>Choose branded shopping and gift bags with cotton, ribbon or paper handles. Compare paper, printing and reinforcement for your boxed products. MOQ: 1,000 pieces per design.</p>
         </div>
         <img src="/design/customization/handles.webp" alt="Concept: ivory paper bag with green woven ribbon handles" width="900" height="900" />
-      </header><section className="catalogue-shell"><a className="button" href="/products?family=bag">View designs, materials &amp; details →</a></section>
+      </header><section className="catalogue-shell"><a className="button" href="/products?family=bag" rel="nofollow">View designs, materials &amp; details →</a></section>
       <section className="industry-section">
         <div><p className="section-kicker">Options</p><h2>Paper bag options and construction.</h2></div>
         <div className="structure-list">
@@ -81,7 +81,7 @@ export default function CustomPaperBagsPage() {
         <div><p className="section-kicker">Buyer questions</p><h2 style={{ font: "400 clamp(38px,4.5vw,64px)/1 Georgia", margin: 0 }}>Common questions.</h2></div>
         <div>{faqs.map(([q, a], i) => (<details key={q} open={i === 0} style={{ borderTop: "1px solid rgba(23,32,25,.17)", padding: "24px 0" }}><summary style={{ cursor: "pointer", listStyle: "none", font: "600 19px/1 Arial,Helvetica,sans-serif", display: "flex", justifyContent: "space-between" }}>{q}<span style={{ fontSize: "24px" }}>+</span></summary><p style={{ maxWidth: "650px", lineHeight: 1.7, color: "#667168", fontSize: "14px", marginTop: "12px" }}>{a}</p></details>))}</div>
       </section>
-      <aside className="page-cta"><p>Have a packaging project?</p><h2>Send your product details for a bag recommendation.</h2><a className="button" href="/request-a-quote?product_family=bag">Request a Quote →</a></aside>
+      <aside className="page-cta"><p>Have a packaging project?</p><h2>Send your product details for a bag recommendation.</h2><a className="button" href="/request-a-quote?product_family=bag" rel="nofollow">Request a Quote →</a></aside>
       <PackagingDetailNotes kind="bags"/><RelatedPackagingStudies ids={["collector", "fragrance"]}/><SiteFooter />
     </main>
   );

@@ -77,7 +77,7 @@ export default function CustomRigidBoxesPage() {
           width="900"
           height="900"
         />
-      </header><section className="catalogue-shell"><a className="button" href="/products?family=rigid">View designs, materials &amp; details →</a></section>
+      </header><section className="catalogue-shell"><a className="button" href="/products?family=rigid" rel="nofollow">View designs, materials &amp; details →</a></section>
 
       <MttShowcaseVideo compact />
 
@@ -137,7 +137,7 @@ export default function CustomRigidBoxesPage() {
         <p><strong>Double-door rigid boxes:</strong> verify left-and-right door symmetry, center seam gap, dual-hinge allowance and upright balance before approving tooling. Explore our dedicated <a href="/packaging/double-door-rigid-boxes">custom double-door rigid boxes hub</a> or <a href="/industries/wine-spirits-packaging">wine and spirits presentation boxes</a> for twin-bottle and upright display examples.</p>
         <p><strong>Shaped rigid boxes:</strong> provide a drawing or reference with the internal dimensions and product weight. Angled corners, separate lids and inserts need a physical fit check before the shape and wrapping details are approved.</p>
         <p>When comparing rigid box manufacturers, give each the same contents list and use our <a href="/insights/compare-custom-packaging-supplier-quotes">supplier quotation audit checklist</a> to confirm whether board gsm, insert assembly, sample fees, tooling and Incoterms match. For example, the <a href="/products/facial-oil-and-stone-book">face oil bottle and stone gift box</a> needs two fitted wells. A quote for the outer box alone leaves that part of the cost open.</p>
-        <p>For wholesale orders and new brands alike, the minimum is 1,000 pieces per design. Send the quantity per design, product dimensions and destination for a <a href="/request-a-quote?product_family=rigid">project-specific quote</a>; sample, tooling and shipping terms are confirmed separately.</p>
+        <p>For wholesale orders and new brands alike, the minimum is 1,000 pieces per design. Send the quantity per design, product dimensions and destination for a <a href="/request-a-quote?product_family=rigid" rel="nofollow">project-specific quote</a>; sample, tooling and shipping terms are confirmed separately.</p>
       </section>
       <FamilyProductDirectory family="rigid" />
       <BuyerPlanning kind="rigid" />
@@ -229,7 +229,7 @@ export default function CustomRigidBoxesPage() {
       <aside className="page-cta">
         <p>Have a packaging project?</p>
         <h2>Send your product details for a rigid box recommendation.</h2>
-        <a className="button" href="/request-a-quote?product_family=rigid">Request a Quote →</a>
+        <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">Request a Quote →</a>
       </aside>
 
       <PackagingDetailNotes kind="rigid"/><RelatedPackagingStudies ids={["fragrance", "tea", "collector"]}/><SiteFooter />

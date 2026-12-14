@@ -132,7 +132,7 @@ export default function MailerBoxesPage() {
             <a
               className="button"
               href="/request-a-quote?product_family=corrugated"
-            >
+             rel="nofollow">
               Request a Mailer Box Quote →
             </a>
             <a
@@ -398,7 +398,7 @@ export default function MailerBoxesPage() {
           <a
             className="button"
             href="/request-a-quote?product_family=corrugated"
-          >
+           rel="nofollow">
             Request a Quote →
           </a>
           <a

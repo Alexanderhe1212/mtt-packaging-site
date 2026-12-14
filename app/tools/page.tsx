@@ -104,7 +104,7 @@ export default function ToolsPage() {
               <tr>
                 <th scope="row">Sheet Layout &amp; Dieline Tools</th>
                 <td>Flat blank size &amp; press sheet format</td>
-                <td>Sheet yield &amp; structural dieline planning (standalone tools coming soon; manual review available via <a href="/request-a-quote?source=tools">quote request</a>)</td>
+                <td>Sheet yield &amp; structural dieline planning (standalone tools coming soon; manual review available via <a href="/request-a-quote">quote request</a>)</td>
                 <td>Print buyers optimizing paperboard utilization and confirming factory dielines.</td>
               </tr>
             </tbody>
@@ -117,7 +117,7 @@ export default function ToolsPage() {
         <h2>Ready to Turn Your Spec into a Physical Sample?</h2>
         <p>Share your product dimensions, target quantity and delivery country. Hugo responds within 24 hours with a focused factory quote.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote?source=tools">Request a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote">Request a 24h Factory Quote →</a>
           <a
             className="button-wa-inverse"
             href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20am%20using%20MTT%20Packaging%20Tools%20and%20would%20like%20a%20custom%20packaging%20quote."

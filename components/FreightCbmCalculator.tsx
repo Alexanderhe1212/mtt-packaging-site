@@ -790,7 +790,7 @@ export default function FreightCbmCalculator() {
               <div className="fcalc-cta-actions">
                 <a
                   className="button fcalc-cta-primary"
-                  href="/request-a-quote?source=freight-cbm-calculator"
+                  href="/request-a-quote"
                 >
                   Request Exact Factory + Freight Quote →
                 </a>

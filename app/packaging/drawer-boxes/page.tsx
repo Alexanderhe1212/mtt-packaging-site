@@ -121,7 +121,7 @@ export default function DrawerBoxesPage() {
             third-party fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid">
+            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
               Request a Drawer Box Quote →
             </a>
             <a
@@ -341,7 +341,7 @@ export default function DrawerBoxesPage() {
           Share your product dimensions, compartment count and pull preference for a white-dummy plan.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote?product_family=rigid">
+          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
             Request a Quote →
           </a>
           <a

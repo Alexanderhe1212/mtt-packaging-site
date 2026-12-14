@@ -128,7 +128,7 @@ export default function CollapsibleRigidBoxesPage() {
                 color: "#253c2e",
                 border: "1.5px solid #253c2e",
               }}
-            >
+             rel="nofollow">
               Request a Collapsible Box Quote →
             </a>
           </div>
@@ -352,7 +352,7 @@ export default function CollapsibleRigidBoxesPage() {
               color: "#253c2e",
               border: "1.5px solid #253c2e",
             }}
-          >
+           rel="nofollow">
             Request a Quote →
           </a>
         </div>
