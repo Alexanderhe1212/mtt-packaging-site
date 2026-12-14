@@ -273,6 +273,11 @@
  "https://mttpackaging.com/insights/four-vial-drawer-card-pocket-fit": "baseline",
  "https://mttpackaging.com/insights/fragrance-packaging-brand-pattern-analysis": "baseline",
  "https://mttpackaging.com/insights/fsc-certified-custom-packaging-buyers-guide": "baseline",
+ "https://mttpackaging.com/insights/fsc-certified-spirits-liquor-packaging-guide": {
+  "accepted": true,
+  "remain": 2,
+  "run": "49278974852"
+ },
  "https://mttpackaging.com/insights/gift-box-transit-test-plan-acceptance-criteria": "baseline",
  "https://mttpackaging.com/insights/glass-guitar-slide-set-packaging-divider-fit": {
   "accepted": true,
