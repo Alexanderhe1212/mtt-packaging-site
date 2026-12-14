@@ -202,5 +202,35 @@
       "https://store.astm.org/d4169-23e01.html",
       "https://www.iso.org/standard/1141.html"
     ]
+  },
+  {
+    "slug": "fsc-certified-spirits-liquor-packaging-guide",
+    "primaryQuery": "FSC certified paper boxes for premium spirits",
+    "searchEvidence": "Planned #6 sequential / CSV Planned #9 leaf in MTT Tree Keyword-URL Architecture Map supporting /industries/wine-spirits-packaging and /sustainability (captures 19 imp p5.7 AI prompt on FSC spirits packaging); zero slug collision with existing sitemap.",
+    "customerDecision": "Specify FSC certified paper boxes for premium spirits accurately: verify chain-of-custody documentation via search.fsc.org (FSC-STD-40-004), pair 1,200 to 1,500 gsm greyboard with mono-material 350 gsm SBS cradles or molded pulp inserts, evaluate aqueous varnish vs BOPP for EU PPWR recyclability, and validate bottle fit on a Changzhou physical white-dummy sample before mass tooling.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 30 numeric claims KB-sourced, zero AI tells, and 11.2% shingle overlap.",
+      "Includes 4x4 spirits rigid box and mono-material insert matrix, 3-pillar CoC/structure/AQL SVG diagram, and 5-step pre-sample workflow.",
+      "Honest brand SSOT compliance: states no MTT-held FSC certificate is claimed by default and all FSC/PPWR claims require project-specific documentation; MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees)."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://fsc.org/en/document-centre/documents/resource/262",
+      "https://search.fsc.org/en/",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://ista.org/test_procedures.php",
+      "https://www.iso.org/standard/1141.html"
+    ]
   }
 ]
