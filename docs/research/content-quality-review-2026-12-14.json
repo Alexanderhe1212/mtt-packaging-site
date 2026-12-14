@@ -261,5 +261,34 @@
       "https://www.iso.org/standard/43234.html",
       "https://www.iso.org/standard/1141.html"
     ]
+  },
+  {
+    "slug": "us-custom-packaging-ddp-shipping-tariff-guide",
+    "primaryQuery": "US custom packaging DDP shipping and tariff guide",
+    "searchEvidence": "Planned #19 (Wave 8 #236) leaf in MTT Tree Keyword-URL Architecture Map supporting /packaging/custom-rigid-boxes, /packaging/folding-cartons, /tools/freight-cbm-calculator, and /materials; zero slug collision with existing sitemap.",
+    "customerDecision": "Compare EXW Changzhou, FOB Shanghai/Ningbo, and DDP air or sea landed costs for US custom packaging imports: verify Importer of Record duties under CBP guidance, confirm HTSUS Chapter 48 paperboard tariff codes via USITC with a broker, evaluate fold-flat rigid box CBM reductions, and enforce ISO 2859-1 Level II pre-shipment AQL inspection.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 15/15 numeric claims KB-sourced, zero AI tells, and 11.9% shingle overlap.",
+      "Includes 4-row EXW/FOB/DDP Air/DDP Sea US landed-cost decision matrix, 4-stage Changzhou-to-US warehouse SVG workflow diagram, and 5-step pre-shipment DDP quotation checklist.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "https://www.cbp.gov/trade/basic-import-export/importer-of-record",
+      "https://hts.usitc.gov/",
+      "https://www.iso.org/standard/1141.html"
+    ]
   }
 ]
