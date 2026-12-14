@@ -67,29 +67,29 @@
     "angle": "Packaging Buying Guide",
     "image": "/design/customization/offset.webp",
     "imageAlt": "Packaging design reference: offset printing for a packaging colour approval brief",
-    "title": "GMI Printing Certification: Packaging Colour Approval & Press Brief",
-    "seoTitle": "GMI Printing Certification: Packaging Colour Control",
-    "summary": "Verify GMI printing certification, press-site scope, physical colour masters, and Delta E tolerances across rigid boxes, folding cartons, and paper bags.",
-    "intro": "When a retailer brief requires GMI printing certification, verify the exact press facility and customer programme before approving production. Next, define the physical colour master, substrate, protective finish, and spectrophotometer measurement conditions for the job. A facility credential alone cannot replace an agreed artwork and colour approval. For a coordinated box-and-bag range, approve each paper stock separately and evaluate the finished components side by side.",
+    "title": "GMI Printing Certification: Packaging Color & Delta E Guide",
+    "seoTitle": "GMI Printing Certification: Packaging Color & Delta E Guide",
+    "summary": "How to verify a GMI-certified packaging printer: check press-site scope, retailer program requirements, physical color masters, and Delta E tolerances.",
+    "intro": "When a US retailer brief requires GMI printing certification, verify the exact press facility and retailer program scope before approving production, because certification applies to a specific press site and program rather than a generic company claim. Define the physical color master, target substrate, protective coating, and Delta E tolerance in your specification before press sign-off. Review color proofs on the actual production stock during physical sampling prior to bulk runs (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees).",
     "datePublished": "2026-10-08",
-    "dateModified": "2026-12-07",
-    "cta": "Send the retailer's print requirements, brand colour reference and the box-and-bag components you need. MTT can coordinate partner scope checks and a practical colour approval brief.",
+    "dateModified": "2026-12-14",
+    "cta": "Send the retailer's print requirements, brand color reference and the box-and-bag components you need. MTT can coordinate partner scope checks and a practical color approval brief.",
     "faq": [
       [
         "What does GMI printing certification mean for custom packaging?",
-        "GMI (Graphic Measures International) refers to retailer-linked print qualification programmes that evaluate press facilities and ongoing print consistency. Always confirm the proposed printer's current status and site address directly through the retailer or programme owner."
+        "GMI (Graphic Measures International) refers to retailer-linked print qualification programs that evaluate press facilities and ongoing print consistency. Always confirm the proposed printer's current status and site address directly through the retailer or program owner."
       ],
       [
-        "Does a GMI-certified facility guarantee exact colour match across boxes and bags?",
-        "No. A facility credential does not replace job-specific colour approval. Rigid box wraps, folding cartons, and paper bags use different substrates and protective coatings, so each component needs its own physical press proof and side-by-side comparison."
+        "Does a GMI-certified facility guarantee exact color match across boxes and bags?",
+        "No. A facility credential does not replace job-specific color approval. Rigid box wraps, folding cartons, and paper bags use different substrates and protective coatings, so each component needs its own physical press proof and side-by-side comparison."
       ],
       [
-        "What should a packaging colour tolerance brief specify?",
-        "Record the approved physical master, artwork revision, paper grade, coating or lamination, spectrophotometer setup, colour-difference formula, measurement locations, and whether colour is judged before or after finishing."
+        "What should a packaging color tolerance brief specify?",
+        "Record the approved physical master, artwork revision, paper grade, coating or lamination, spectrophotometer setup, color-difference formula, measurement locations, and whether color is judged before or after finishing."
       ],
       [
-        "How can I start a colour-controlled custom packaging order with MTT?",
-        "Send your retailer print brief, physical colour reference, and component list to info@mttpackaging.com. MTT Packaging coordinates physical sampling and production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight and sample charges)."
+        "How can I start a color-controlled custom packaging order with MTT?",
+        "Send your retailer print brief, physical color reference, and component list to info@mttpackaging.com. MTT Packaging coordinates physical sampling and production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees)."
       ]
     ],
     "sections": [
