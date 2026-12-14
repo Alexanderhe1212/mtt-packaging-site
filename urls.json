@@ -420,6 +420,11 @@
  "https://mttpackaging.com/insights/perfume-box-inserts": "baseline",
  "https://mttpackaging.com/insights/perfume-discovery-set-packaging": "baseline",
  "https://mttpackaging.com/insights/perfume-discovery-set-packout-scent-identification": "baseline",
+ "https://mttpackaging.com/insights/perfume-fragrance-hazmat-export-shipping-box-guide": {
+  "accepted": true,
+  "remain": 3,
+  "run": "49251278073"
+ },
  "https://mttpackaging.com/insights/perfume-gift-bag-handle-base-load-checks": "baseline",
  "https://mttpackaging.com/insights/perfume-gift-box-shipping-brief": "baseline",
  "https://mttpackaging.com/insights/perfume-refill-set-box-packaging-guide": "baseline",
