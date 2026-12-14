@@ -260,11 +260,11 @@
     "image": "/products/mtt-r0103-0.webp",
     "imageAlt": "Custom rigid presentation box showing internal cavity length, width, and height",
     "title": "Box Dimensions (L x W x H): How to Measure Internal vs. External Size",
-    "seoTitle": "Box Dimensions L x W x H: Internal vs External | MTT",
-    "summary": "Measure packaging box dimensions in standard Length x Width x Height order. Compare internal cavity size vs. external dimensions across rigid boxes and cartons.",
+    "seoTitle": "Box Dimensions (L x W x H): How to Measure Correctly | MTT",
+    "summary": "Measure box dimensions in Length x Width x Height (L x W x H) order with wall thickness allowances. Verify fit on a white-dummy sample; MOQ 1,000 pcs.",
     "intro": "Industry packaging standards always list box dimensions in Length × Width × Height (L × W × H) order using internal dimensions in millimeters. Length is the longer side at the opening, Width is the shorter side at the opening, and Height is the vertical depth from opening to base. Never quote external dimensions without specifying board thickness, because 2.0 mm greyboard or 3.0 mm B-flute corrugated walls significantly reduce usable interior space.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-14",
     "faq": [
       [
         "What order are box dimensions written in (L x W x H)?",
@@ -375,7 +375,7 @@
       ],
       [
         "Combine foil and spot UV cleanly on cartons",
-        "<p>When combining hot foil and spot UV on one panel, maintain at least 1.0 mm registration gap between foil edges and UV varnish unless using a single-pass inline tooling setup. See our <a href=\"/products/custom-foil-stamped-folding-carton\">custom foil-stamped folding carton</a> and <a href=\"/ppwr-compliant-packaging\">PPWR packaging compliance guide</a> for export material planning.</p>"
+        "<p>When combining hot foil and spot UV on one panel, maintain at least 1.0 mm registration gap between foil edges and UV varnish unless using a single-pass inline tooling setup. See our <a href=\"/products/custom-foil-stamped-folding-carton\">custom foil-stamped folding carton</a>, <a href=\"/ppwr-compliant-packaging\">PPWR packaging compliance guide</a>, and <a href=\"/insights/eu-ppwr-rigid-box-recyclability-design-checklist\">EU PPWR rigid box recyclability checklist</a> for export material planning.</p>"
       ]
     ]
   },

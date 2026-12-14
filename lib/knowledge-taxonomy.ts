@@ -4,6 +4,7 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "eu-ppwr-rigid-box-recyclability-design-checklist",
       "direct-rigid-box-factory-vs-packaging-broker-china",
       "corporate-gift-box-custom-kitting-multi-sku-insert-guide",
       "food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide",

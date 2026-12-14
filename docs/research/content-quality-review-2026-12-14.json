@@ -113,5 +113,35 @@
       "https://www.iso.org/standard/57833.html",
       "https://ista.org/test_procedures.php"
     ]
+  },
+  {
+    "slug": "eu-ppwr-rigid-box-recyclability-design-checklist",
+    "primaryQuery": "EU PPWR rigid box recyclability compliance checklist",
+    "searchEvidence": "Planned #3 engineering compliance leaf in MTT Tree Keyword-URL Architecture Map supporting /ppwr-compliant-packaging and /sustainability; zero slug collision with existing sitemap.",
+    "customerDecision": "Audit rigid gift box components (greyboard core, BOPP film vs aqueous varnish, concealed magnets vs friction-fit lids, glued EVA vs 350 gsm SBS or wet-press molded pulp inserts, and empty void ratio) against Regulation (EU) 2025/40, 4evergreen, and CEPI V3 before cutting dies.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 19/19 sourced numeric claims, zero AI tells, and 9.8% shingle overlap.",
+      "Includes 6-component EU PPWR recyclability audit matrix, legacy multi-material vs mono-material rigid box SVG diagram, and 6-step pre-sample compliance checklist.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://www.cepi.org/cepi-recyclability-test-method-version-3/",
+      "https://search.fsc.org/",
+      "https://ista.org/test_procedures.php"
+    ]
   }
 ]

@@ -184,11 +184,11 @@
     "image": "/design/customization/window-carton.webp",
     "imageAlt": "Packaging design reference: carton structure for checking artwork placement",
     "title": "CE Marking on Packaging: Rules, 5 mm Size and Artwork Approval",
-    "seoTitle": "CE Marking on Packaging: 5 mm Size Rule & OEM Print Spec",
-    "summary": "When does custom packaging need a CE mark? Verify EU 5 mm height rules & SKU artwork handoff on a physical white-dummy proof first. MOQ 1,000 pcs.",
+    "seoTitle": "CE Mark on Product Packaging: 5 mm Rule & Artwork Guide",
+    "summary": "Check when EU rules require a CE mark on product packaging, verify the 5 mm minimum height on a physical white-dummy proof & avoid SKU errors. MOQ 1,000.",
     "intro": "CE marking on packaging is not required for an ordinary empty paper box or shopping bag simply because it is packaging. CE marking applies only to products covered by specific EU legislation, and whether it also appears on the outer box depends on the applicable product rules. Obtain written compliance artwork instructions from the responsible manufacturer before printing, and tie them to the exact SKU revision.",
     "datePublished": "2026-10-08",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-14",
     "cta": "Share the product category, target market and compliance-approved artwork instructions. MTT can review how the required information fits the packaging structure before print approval.",
     "faq": [
       [
@@ -227,7 +227,7 @@
       ],
       [
         "Approve the physical proof and keep the record",
-        "<p>Review required text and marks on a representative assembled sample, not only on a flat screen. Check legibility, placement, correct identifiers and whether any added sleeve or sticker changes what the buyer sees. Preserve the approved file and instructions with the order.</p><p>The <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling process</a> provides the physical approval stage. Use <a href=\"/insights/packaging-reorder-specification-change-control\">artwork and specification change control</a> if product contents, market, language or responsible-party information changes.</p><p>Other packaging requirements still need their own assessment. CE is not a shortcut for material restrictions, environmental claims or packaging-waste obligations under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">EU Regulation (EU) 2025/40 (PPWR)</a>. The <a href=\"/insights/ppwr-packaging-requirements\">PPWR packaging guide</a> discusses that separate EU packaging framework. Ask the responsible compliance owner to confirm current requirements for the actual product and market before release.</p>"
+        "<p>Review required text and marks on a representative assembled sample, not only on a flat screen. Check legibility, placement, correct identifiers and whether any added sleeve or sticker changes what the buyer sees. Preserve the approved file and instructions with the order.</p><p>The <a href=\"/insights/custom-packaging-sampling-process\">packaging sampling process</a> provides the physical approval stage. Use <a href=\"/insights/packaging-reorder-specification-change-control\">artwork and specification change control</a> if product contents, market, language or responsible-party information changes.</p><p>Other packaging requirements still need their own assessment. CE is not a shortcut for material restrictions, environmental claims or packaging-waste obligations under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">EU Regulation (EU) 2025/40 (PPWR)</a>. The <a href=\"/insights/ppwr-packaging-requirements\">PPWR packaging guide</a> discusses that separate EU packaging framework, and our <a href=\"/insights/eu-ppwr-rigid-box-recyclability-design-checklist\">EU PPWR rigid box recyclability design checklist</a> details material-level checks for mono-material paperboard, lamination, and magnets. Ask the responsible compliance owner to confirm current requirements for the actual product and market before release.</p>"
       ],
       [
         "Sources and evidence boundaries",
