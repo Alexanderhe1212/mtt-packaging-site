@@ -173,5 +173,34 @@
       "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
       "https://www.iso.org/standard/1141.html"
     ]
+  },
+  {
+    "slug": "perfume-fragrance-hazmat-export-shipping-box-guide",
+    "primaryQuery": "how to ship cologne and perfume glass bottles",
+    "searchEvidence": "Planned #5 transit engineering leaf in MTT Tree Keyword-URL Architecture Map supporting /industries/perfume-fragrance-packaging and /packaging/corrugated-boxes; zero slug collision with existing sitemap.",
+    "customerDecision": "Engineer three-layer export shipping protection for cologne and perfume glass bottles: separate Class 3 flammable-liquid carrier compliance from empty rigid presentation packaging, size 38-45 kg/m3 EVA foam cavities (8-10 mm bridges, 10-12 mm walls, 2-3 mm headroom), select 32 ECT vs 44 ECT vs 5-layer BC double-wall master cartons (12-20 kg), and verify under ISTA 3A, ASTM D4169, and ISO 2859-1.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 45 numeric claims KB-sourced, zero AI tells, and 8.9% shingle overlap.",
+      "Includes 4x4 route-to-carton engineering comparison matrix, 3-layer flacon-to-master-carton SVG cross-section diagram, and 5-step pre-sample export checklist.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://unece.org/transport/dangerous-goods/un-model-regulations-rev-23",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://www.iso.org/standard/1141.html"
+    ]
   }
 ]

@@ -4,6 +4,7 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "perfume-fragrance-hazmat-export-shipping-box-guide",
       "flocking-tray-vs-eva-foam-cosmetic-packaging",
       "eu-ppwr-rigid-box-recyclability-design-checklist",
       "direct-rigid-box-factory-vs-packaging-broker-china",
