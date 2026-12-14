@@ -143,5 +143,35 @@
       "https://search.fsc.org/",
       "https://ista.org/test_procedures.php"
     ]
+  },
+  {
+    "slug": "flocking-tray-vs-eva-foam-cosmetic-packaging",
+    "primaryQuery": "flocking packaging for cosmetic box vs EVA foam",
+    "searchEvidence": "Planned #4 head-to-head comparison leaf in MTT Tree Keyword-URL Architecture Map supporting /industries/cosmetics-skincare-packaging and /packaging/custom-inserts; zero slug collision with existing sitemap.",
+    "customerDecision": "Compare thermoformed flocked plastic trays against 38-45 kg/m3 die-cut closed-cell EVA foam for cosmetic rigid boxes across vacuum mold vs steel-rule die tooling, glass jar shock protection, cavity bridge tolerances, freight nesting, label rub (ASTM D5264), ISTA 3A/ASTM D4169 transit testing, and EU PPWR exit paths.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with all numeric claims KB-sourced, zero AI tells, and <15% shingle overlap.",
+      "Includes 5x4 Flocked Tray vs EVA Foam engineering comparison matrix, nested flocked tray vs solid EVA cavity SVG diagram, and 5-step pre-sample checklist.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://store.astm.org/d5264-98r19.html",
+      "https://ista.org/test_procedures.php",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://www.iso.org/standard/1141.html"
+    ]
   }
 ]
