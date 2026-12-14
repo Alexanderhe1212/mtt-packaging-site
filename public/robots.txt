@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /request-a-quote?*
+Content-Signal: search=yes, ai-input=yes
 
 Sitemap: https://mttpackaging.com/sitemap.xml
 
