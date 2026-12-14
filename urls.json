@@ -567,6 +567,11 @@
  "https://mttpackaging.com/insights/ultrasound-probe-packaging-insert-cable-routing": "baseline",
  "https://mttpackaging.com/insights/unbranded-shipping-carton-premium-gift": "baseline",
  "https://mttpackaging.com/insights/upright-double-door-box-support-frame-design": "baseline",
+ "https://mttpackaging.com/insights/us-custom-packaging-ddp-shipping-tariff-guide": {
+  "accepted": true,
+  "remain": 0,
+  "run": "49289972969"
+ },
  "https://mttpackaging.com/insights/verify-custom-packaging-supplier-china": "baseline",
  "https://mttpackaging.com/insights/void-fill-vs-fitted-inserts": "baseline",
  "https://mttpackaging.com/insights/watch-box-cushion-sizing": "baseline",
