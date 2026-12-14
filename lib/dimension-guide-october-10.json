@@ -4,12 +4,12 @@
   "angle": "Measurement & Fit",
   "image": "/design/home-v4/hero-v5.webp",
   "imageAlt": "Rigid perfume presentation box, fitted bottles and matching paper bag showing separate packaging components",
-  "title": "Internal vs External Box Dimensions: How to Measure (L×W×H)",
-  "seoTitle": "Internal vs External Box Dimensions: L×W×H Formula & Spec",
-  "summary": "Measure internal vs external box dimensions in L×W×H order without insert clashes. Verify cavity clearance on a physical white dummy first; MOQ 1,000 pcs.",
-  "intro": "Internal vs external box dimensions measure two different envelopes: internal size is the usable space inside the assembled box, while external size is the closed outside envelope. Measure the complete product separately in L×W×H order, add insert and removal clearance, then confirm the closed outside size on a physical sample. Use the sealed shipping carton for freight volume.",
+  "title": "Internal vs. External Packaging Dimensions: How to Measure (L×W×H)",
+  "seoTitle": "Internal vs. External Packaging Dimensions: How to Measure",
+  "summary": "How to measure internal vs. external packaging dimensions in L×W×H order without insert clashes. Account for wall thickness and verify on a white dummy.",
+  "intro": "Internal packaging dimensions define the usable cavity space inside an assembled box, while external dimensions define the closed outer envelope used for master carton packing and freight CBM. Always specify dimensions in Length × Width × Height (L × W × H) order and separate board wall thickness from product clearance so inserts do not clash at closure. For custom rigid boxes (MOQ 1,000 pieces per design and US$2,000 product value per order), confirm both envelopes on a loaded physical white-dummy sample before production tooling.",
   "datePublished": "2026-10-10",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-14",
   "faq": [
     [
       "What is the standard L×W×H order for custom box dimensions?",
@@ -60,7 +60,7 @@
     ],
     [
       "Source notes and calculation boundaries",
-      "<p>The dimensional terminology above is grounded in the <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO Code technical description</a>, <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\" target=\"_blank\" rel=\"noopener noreferrer\">FedEx dimensional-weight guidance</a> and <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>. Sources were verified on 7 December 2026.</p><p>The worked cavity table is illustrative planning arithmetic and is not customer data, a tested packaging specification or evidence of freight savings. Final dimensional limits must come from the product requirements and the signed physical sample.</p>"
+      "<p>The dimensional terminology above is grounded in the <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO Code technical description</a>, <a href=\"https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html\" target=\"_blank\" rel=\"noopener noreferrer\">FedEx dimensional-weight guidance</a> and <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>. Sources were verified on 7 December 2026.</p><p>The worked cavity table is illustrative planning arithmetic and is not customer data, a tested packaging specification or evidence of freight savings. Final dimensional limits must come from the product requirements and the signed physical sample.</p><p>When sizing mixed-height items like tumblers and notebooks inside one cavity, see our <a href=\"/insights/corporate-gift-box-custom-kitting-multi-sku-insert-guide\">corporate gift box multi-SKU insert and kitting guide</a>.</p>"
     ]
   ]
 }

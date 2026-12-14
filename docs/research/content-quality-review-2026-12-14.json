@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "custom-wine-spirits-rigid-box-glass-weight-drop-testing-guide",
+    "primaryQuery": "custom wine spirits rigid gift box drop testing board caliper",
+    "searchEvidence": "Supports new /industries/wine-spirits-packaging hub and /products/custom-wine-packaging-set; zero prior spirits glass-weight drop-test guide on site.",
+    "customerDecision": "Match 750 ml and heavy-base decanter gross weights to greyboard caliper (1,200 to 1,800 gsm), neck-to-punt retention inserts, and separate 5-ply corrugated transit overboxes under ISTA 3A and ASTM D4169 DC 13.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with zero unsourced numeric claims and zero AI tells.",
+      "Includes 4-row bottle weight vs greyboard caliper and ISTA 3A drop-height matrix plus load-path SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/51506.html",
+      "https://ista.org/test_procedures.php",
+      "https://www.astm.org/d4169-23e01.html"
+    ]
+  },
+  {
+    "slug": "food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide",
+    "primaryQuery": "food contact bakery chocolate gift box fda eu 1935 grease barrier",
+    "searchEvidence": "Supports new /industries/bakery-food-packaging and /industries/tea-coffee-chocolate-packaging hubs; zero prior FDA 21 CFR 176 / EU 1935/2004 food-contact guide on site.",
+    "customerDecision": "Separate direct unwrapped food-contact cartons (FDA 21 CFR 176.170/180, EU (EC) 1935/2004, PFAS-free grease barriers, low-migration inks) from secondary rigid gift boxes holding sealed tins or pouches.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with zero unsourced numeric claims and zero AI tells.",
+      "Includes 4-row US FDA vs EU 1935/2004 regulatory and barrier matrix plus cross-section barrier stack SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with physical sample oil-stain and odour check first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-176",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R1935",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+    ]
+  },
+  {
+    "slug": "corporate-gift-box-custom-kitting-multi-sku-insert-guide",
+    "primaryQuery": "corporate gift box multi sku insert tolerances kitting",
+    "searchEvidence": "Supports new /industries/corporate-gift-packaging and /packaging/shoulder-neck-boxes hubs; zero prior multi-SKU corporate kitting insert guide on site.",
+    "customerDecision": "Specify weight-zoned multi-SKU inserts, stepped depth trays, bridge clearances, and flat-pack vs assembled fulfillment trade-offs for onboarding and executive corporate gift boxes.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with zero unsourced numeric claims and zero AI tells.",
+      "Includes 4-row corporate kit weight vs box structure and insert matrix plus stepped-depth cross-section SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with loaded white-dummy sign-off first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/77583.html",
+      "https://ista.org/test_procedures.php",
+      "https://www.iso.org/standard/66652.html"
+    ]
+  }
+]

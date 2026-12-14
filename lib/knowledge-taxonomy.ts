@@ -4,6 +4,9 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "corporate-gift-box-custom-kitting-multi-sku-insert-guide",
+      "food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide",
+      "custom-wine-spirits-rigid-box-glass-weight-drop-testing-guide",
       "flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide",
       "custom-metal-tin-packaging-tooling-moq-food-grade-guide",
       "paper-bag-gsm-thickness-and-handle-load-guide",
