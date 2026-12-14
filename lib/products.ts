@@ -58,6 +58,9 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'solid-perfume-keepsake-round': '2026-12-13',
   'bridal-fragrance-double-door': '2026-12-13',
   'fragrance-layering-set-tiered': '2026-12-13',
+  'custom-skincare-duo-auto-bottom': '2026-12-14',
+  'custom-reed-diffuser-tuck': '2026-12-14',
+  'custom-corrugated-packaging-set': '2026-12-14',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
