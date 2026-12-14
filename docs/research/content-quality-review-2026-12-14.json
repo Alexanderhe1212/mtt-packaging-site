@@ -82,5 +82,36 @@
       "https://ista.org/test_procedures.php",
       "https://www.iso.org/standard/66652.html"
     ]
+  },
+  {
+    "slug": "direct-rigid-box-factory-vs-packaging-broker-china",
+    "primaryQuery": "direct rigid box factory vs packaging broker China",
+    "searchEvidence": "Planned #2 bottom-funnel commercial comparison leaf in MTT Tree Keyword-URL Architecture Map supporting /packaging/custom-rigid-boxes and /about; zero slug collision with existing sitemap.",
+    "customerDecision": "Audit whether a China rigid box supplier is an accountable OEM partner or a reselling broker via IAF CertSearch ISO 9001, FSC Chain-of-Custody, physical white-dummy sampling, itemised tooling/Incoterms, and ISO 2859-1 AQL 2.5 lot inspection.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 21/21 sourced numeric claims, zero AI tells, and 8.7% shingle overlap.",
+      "Includes 6-point engineering audit matrix, direct OEM vs broker relay SVG workflow diagram, and 6-step pre-sample verification checklist.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iafcertsearch.org/",
+      "https://search.fsc.org/",
+      "https://www.iso.org/standard/62085.html",
+      "https://www.iso.org/standard/1141.html",
+      "https://www.iso.org/standard/57833.html",
+      "https://ista.org/test_procedures.php"
+    ]
   }
 ]

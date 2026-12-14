@@ -131,6 +131,7 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
           <h2>{zh?'选材与结构指南':'Compare materials and construction'}</h2>
           <ul>
             <li><a href={'/packaging/'+({rigid:'custom-rigid-boxes',carton:'folding-cartons',corrugated:'corrugated-boxes',bag:'custom-paper-bags'}[p.family]||'custom-rigid-boxes')}>{zh?p.familyZh+'：材料、开合与打样':p.familyName+' — materials, closures and sampling'}</a></li>
+            {p.structure==='double-door'&&<li><a href="/packaging/double-door-rigid-boxes">{zh?'双开门硬盒定制方案：对开门结构、磁铁与打样规范':'Custom double-door rigid gift boxes: full OEM specifications and structure hub'}</a></li>}
             {p.family!=='bag'&&<li><a href="/packaging/custom-inserts">{zh?'内托选型：贴合、取放与展示':'Custom inserts — product fit, removal and presentation'}</a></li>}
             {!zh&&matchedGuide&&<li><a href={matchedGuide[0]}>{matchedGuide[1]}</a></li>}
             {!zh&&p.slug==='custom-influencer-pr-mailer-rigid-box'&&<li><a href="/insights/influencer-pr-gift-box-structure-mailing-guide">Influencer PR gift box guide — camera reveal, inserts and courier protection</a></li>}
