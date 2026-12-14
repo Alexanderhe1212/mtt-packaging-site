@@ -264,6 +264,11 @@
  "https://mttpackaging.com/insights/folded-photography-grey-target-mailer-depth": "baseline",
  "https://mttpackaging.com/insights/folding-carton-closure-selection": "baseline",
  "https://mttpackaging.com/insights/folding-carton-crease-cracking-sample-review": "baseline",
+ "https://mttpackaging.com/insights/folding-carton-pantone-delta-e-color-matching": {
+  "accepted": true,
+  "remain": 1,
+  "run": "49285783788"
+ },
  "https://mttpackaging.com/insights/food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide": {
   "accepted": true,
   "remain": 7,
