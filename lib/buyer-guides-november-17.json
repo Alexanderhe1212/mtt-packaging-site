@@ -175,12 +175,12 @@
     "angle": "Distribution Testing",
     "image": "/products/mtt-r0101-0.webp",
     "imageAlt": "Illustrative fragrance box; test specimens must match the project configuration",
-    "title": "Gift Box Screening vs Distribution Simulation: Choose the Right ISTA Plan",
-    "seoTitle": "Gift Box Screening vs Distribution Simulation | MTT",
-    "summary": "Compare gift box screening vs distribution simulation under ISTA 1-Series, 2-Series, 3-Series, and ASTM D4169 before approving a custom rigid box transit plan.",
-    "intro": "Choosing between gift box screening vs distribution simulation depends on whether you need a fast early integrity check or a route-representative parcel validation. A non-simulation screen such as ISTA 1A tests basic structural robustness during prototyping, while a general simulation such as ISTA 3A or ASTM D4169 models multi-axis hazards across real parcel and freight channels. Confirm the physical white-dummy sample, packed contents, and outer shipper at our Changzhou factory before booking laboratory testing.",
+    "title": "Distribution Simulation Testing vs. ISTA Box Screening",
+    "seoTitle": "Distribution Simulation Testing vs. ISTA Box Screening",
+    "summary": "Compare distribution simulation testing (ISTA 3-Series, ASTM D4169) vs. ISTA 1-Series screening for custom rigid gift boxes before transit approval.",
+    "intro": "Distribution simulation testing (such as ISTA 3A or ASTM D4169) replicates real parcel-delivery hazards including random vibration, compression, and multi-face drops, whereas non-simulation screening (ISTA 1-Series) runs faster baseline integrity checks for early packaging iterations. Choose screening to compare prototype inserts quickly, then run full distribution simulation on the packed outer shipper before mass production. For custom rigid gift boxes (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees), approve the fitted white-dummy sample and outer carton together before testing.",
     "datePublished": "2026-11-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-14",
     "faq": [
       [
         "What is the main difference between ISTA 1A screening and ISTA 3A distribution simulation?",
