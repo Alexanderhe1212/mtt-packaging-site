@@ -232,5 +232,34 @@
       "https://ista.org/test_procedures.php",
       "https://www.iso.org/standard/1141.html"
     ]
+  },
+  {
+    "slug": "folding-carton-pantone-delta-e-color-matching",
+    "primaryQuery": "color matching for folding cartons Delta E",
+    "searchEvidence": "Planned #14 (Wave 7 #235) leaf in MTT Tree Keyword-URL Architecture Map supporting /packaging/folding-cartons and /materials (captures 5 imp p4.4 folding carton color matching query); zero slug collision with existing sitemap.",
+    "customerDecision": "Specify Delta E2000 color tolerances and Pantone C/U targets across 300 to 400 gsm virgin SBS, CCNB grey-back, and unbleached kraft folding cartons under ISO/CIE 11664-6, ISO 12647-2, and ISO 3664 D50 viewing conditions, validate matte BOPP vs aqueous varnish color shift on laminated wet proofs, and lock twin signed golden samples with ISO 2859-1 Level II AQL control.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 27/27 numeric claims KB-sourced, zero AI tells, and 11.9% shingle overlap.",
+      "Includes 4x4 folding carton substrate Delta E2000 engineering matrix, 3-stage color control SVG workflow diagram, and 4-step sampling and golden-sample sign-off workflow.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with Changzhou physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/82662.html",
+      "https://www.iso.org/standard/57833.html",
+      "https://www.iso.org/standard/43234.html",
+      "https://www.iso.org/standard/1141.html"
+    ]
   }
 ]
