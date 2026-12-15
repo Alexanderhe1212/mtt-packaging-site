@@ -38,6 +38,16 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": `${siteUrl}/ppwr-compliant-packaging#webpage`,
+      name: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
+      description:
+        "Custom packaging for EU brands with PPWR-ready material documentation and structural guidance across rigid boxes, cartons, paper bags and inserts.",
+      url: `${siteUrl}/ppwr-compliant-packaging`,
+      dateModified: "2026-12-15",
+      isPartOf: { "@id": `${siteUrl}/#website` },
+    },
+    {
       "@type": "Service",
       name: "PPWR-Ready Custom Packaging Support",
       description: "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
@@ -116,7 +126,7 @@ export default function PPWRPage() {
             </a>
           </div>
           <p style={{ fontSize: "11px", color: "#6b746d", marginTop: "12px", textTransform: "uppercase", letterSpacing: ".1em" }}>
-            Custom Structures · Material Documentation · Sampling · Production Support
+            Custom Structures · Material Documentation · Sampling · Production Support · Updated 2026-12-15
           </p>
         </div>
         <img
@@ -128,6 +138,183 @@ export default function PPWRPage() {
           height="900"
         />
       </header>
+
+      {/* GEOLab Extractable Engineering Evidence Block */}
+      <section className="catalogue-shell" aria-labelledby="ppwr-engineering-evidence">
+        <div className="purchase-guide">
+          <p className="section-kicker">
+            Engineering Specification &amp; Evidence Summary · Last Updated 2026-12-15
+          </p>
+          <h2 id="ppwr-engineering-evidence">
+            EU PPWR Engineering Limits, Recyclability Specs &amp; Factory Workflow
+          </h2>
+          <p>
+            <strong>Quick Answer:</strong> EU PPWR (Regulation (EU) 2025/40, live across the European Union since August 12, 2026) is the binding European packaging law that requires every custom rigid box, folding carton, paper bag, and insert placed on the EU market to meet strict substance limits (including food-contact PFAS ceilings and heavy metals under 100 ppm), carry component-level technical documentation for an EU Declaration of Conformity (DoC), and transition toward high-yield mono-material recyclability.
+          </p>
+          <ul>
+            <li>
+              <strong>Commercial MOQ &amp; factory scope:</strong> All PPWR-ready custom rigid boxes, folding cartons, and fitted inserts are manufactured at our Changzhou, Jiangsu factory starting at 1,000 pcs per design and US$2,000 product value per order (excluding freight, sampling, and third-party lab fees).
+            </li>
+            <li>
+              <strong>Physical white-dummy first:</strong> Every EU compliance redesign starts with an unprinted CAD-cut physical white-dummy sample in 5 to 7 days to validate loaded product fit, crease durability, and empty-space ratio before bulk cutting dies are opened.
+            </li>
+            <li>
+              <strong>Zero stock-exhaustion grace period:</strong> Packaging placed on the EU market on or after 12 August 2026 must satisfy applicable Regulation (EU) 2025/40 substance and documentation controls immediately, with no sell-through exemption for newly placed non-compliant inventory.
+            </li>
+          </ul>
+
+          <h3>1. EU PPWR Substance &amp; Documentation Limits (Regulation (EU) 2025/40)</h3>
+          <p>
+            The thresholds below summarize statutory limits and conformity controls cited from Regulation (EU) 2025/40 and European Commission implementation guidance for brands exporting paperboard packaging into the EU.
+          </p>
+          <div style={{ overflowX: "auto", margin: "20px 0" }}>
+            <table className="comparison-table">
+              <caption>
+                EU PPWR Substance Ceilings, Screening Protocol &amp; Conformity Documentation (Source: Regulation (EU) 2025/40 &amp; European Commission Guidance)
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Compliance Control</th>
+                  <th scope="col">Statutory Threshold / Requirement</th>
+                  <th scope="col">Effective Date &amp; Transition Rule</th>
+                  <th scope="col">Changzhou Factory Verification Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">General Applicability &amp; Stock Rule</th>
+                  <td>Binding EU-wide Regulation (EU) 2025/40; zero stock-exhaustion grace period for non-compliant packaging placed on the market after applicability</td>
+                  <td>12 August 2026 (live)</td>
+                  <td>Lock compliant board, coating, and insert BOMs before mass production (15 to 25 days lead time)</td>
+                </tr>
+                <tr>
+                  <th scope="row">EU Declaration of Conformity (DoC) &amp; Technical File</th>
+                  <td>Component-level Technical File (Annex VII) + EU Declaration of Conformity (Annex VIII) retained for 5 years (single-use) or 10 years (reusable)</td>
+                  <td>12 August 2026 (live)</td>
+                  <td>Deliver gram-level component BOM, dielines, material specs, and batch traceability IDs per PO</td>
+                </tr>
+                <tr>
+                  <th scope="row">Food-Contact PFAS Substance Limits</th>
+                  <td>25 ppb for any single target PFAS; 250 ppb for the sum of non-polymeric PFAS; 50 ppm for total PFAS (including polymeric PFAS)</td>
+                  <td>12 August 2026 (live)</td>
+                  <td>Specify PFAS-free virgin FBB, SBS, and water-based barrier coatings with mill declarations</td>
+                </tr>
+                <tr>
+                  <th scope="row">EC 3-Step PFAS Screening Protocol</th>
+                  <td>Step 1: &lt;50 mg/kg total fluorine screening; Step 2: pyrolysis-GC/MS confirmation; Step 3: TOP (Total Oxidizable Precursor) assay if fluorine triggers</td>
+                  <td>European Commission guidance (2026)</td>
+                  <td>Coordinate accredited third-party lab screening on paperboard, greaseproof liners, and coatings when required</td>
+                </tr>
+                <tr>
+                  <th scope="row">Heavy Metals Ceiling</th>
+                  <td>&lt;100 ppm combined concentration of lead, cadmium, mercury, and hexavalent chromium by weight across inks, foils, and substrates</td>
+                  <td>12 August 2026 (continuous)</td>
+                  <td>Supply soy or vegetable-based offset inks and verified foil/board supplier compliance records</td>
+                </tr>
+                <tr>
+                  <th scope="row">Recyclability Grades &amp; Empty-Space Ratio</th>
+                  <td>&gt;=70% recyclability (Grade A, B, or C) and &lt;=50% maximum empty-space ratio for grouped, transport, and e-commerce packaging</td>
+                  <td>1 January 2030</td>
+                  <td>Engineer tight-clearance mono-material paperboard structures verified on a physical white-dummy</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2. Recyclability &amp; Material Spec Comparison (4evergreen v4 / Cepi v3 Alignment)</h3>
+          <p>
+            Comparing traditional BOPP film lamination against water-based matte or velvet dispersion varnish and uncoated cotton or FBB clarifies the structural and repulping trade-offs for luxury EU packaging aligned with 4evergreen v4 and Cepi v3 design-for-recycling guidelines.
+          </p>
+          <div style={{ overflowX: "auto", margin: "20px 0" }}>
+            <table className="comparison-table">
+              <caption>
+                BOPP Laminated Cartons &amp; Rigid Boxes vs. Water-Based Varnish + Uncoated Cotton/FBB (4evergreen v4 / Cepi v3 Alignment)
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Engineering Parameter</th>
+                  <th scope="col">BOPP Laminated Rigid &amp; Folding Cartons (Legacy)</th>
+                  <th scope="col">Water-Based Matte/Velvet Varnish + Uncoated Cotton/FBB (PPWR-Aligned)</th>
+                  <th scope="col">Buyer Trade-Off &amp; Spec Guidance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Standard Folding Carton Board</th>
+                  <td>300 to 400 gsm FBB or SBS (0.35 to 0.55 mm caliper) plus 15 to 25 micron BOPP film</td>
+                  <td>300 to 400 gsm FBB (0.35 to 0.55 mm caliper) with aqueous matte or velvet dispersion varnish</td>
+                  <td>Aqueous varnish removes 100% of plastic film while maintaining retail rub protection on 300 to 400 gsm cartons</td>
+                </tr>
+                <tr>
+                  <th scope="row">High-Caliper Flat-Pack Carton</th>
+                  <td>600 to 800 gsm duplex-laminated FBB (0.85 to 1.15 mm caliper) with matte BOPP film</td>
+                  <td>600 to 800 gsm laminated FBB (0.85 to 1.15 mm caliper) with water-based velvet varnish or uncoated tactile stock</td>
+                  <td>Delivers near-rigid wall stiffness with 100% flat-pack freight efficiency and clean curbside repulping</td>
+                </tr>
+                <tr>
+                  <th scope="row">Rigid Box Greyboard Core</th>
+                  <td>1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in BOPP-laminated art paper</td>
+                  <td>1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in uncoated dyed cotton or FSC specialty paper</td>
+                  <td>Uncoated dyed cotton stock avoids film peel-off issues and supports crisp blind deboss and foil stamping</td>
+                </tr>
+                <tr>
+                  <th scope="row">4evergreen v4 / Cepi v3 Repulping</th>
+                  <td>Plastic film layer increases mill screen rejects and can downgrade fiber recovery below 80%</td>
+                  <td>Mono-material fiber stream keeps non-fiber content under 5% and supports high-yield standard paper mill repulping</td>
+                  <td>Run a rub test on dark solid inks during physical sampling when switching from BOPP to aqueous matte varnish</td>
+                </tr>
+                <tr>
+                  <th scope="row">Inserts &amp; Closure Hardware</th>
+                  <td>Glued EVA foam trays and concealed neodymium magnets complicate material separation</td>
+                  <td>Folded 350 gsm SBS paperboard cradles or wet-press molded pulp trays with friction-fit shoulder-neck closures</td>
+                  <td>Eliminating glued EVA foam and permanent magnets simplifies Annex VII BOM reporting and EU sorting</td>
+                </tr>
+                <tr>
+                  <th scope="row">Factory MOQ &amp; Sampling Terms</th>
+                  <td>1,000 pcs per design / US$2,000 minimum product value per order; 5 to 7 days white-dummy</td>
+                  <td>1,000 pcs per design / US$2,000 minimum product value per order; 5 to 7 days white-dummy</td>
+                  <td>Same Changzhou factory MOQ and tooling timeline; verify finish durability on a physical sample before mass run</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>3. 5-Step Changzhou Factory Compliance Workflow</h3>
+          <p>
+            To keep EU-bound packaging projects audit-ready without delaying launch schedules, our Changzhou engineering team executes a 5-step workflow from initial BOM intake to final AQL inspection:
+          </p>
+          <ol>
+            <li>
+              <strong>Step 1: Component BOM Weight Breakdown.</strong> Separate the packaging into every physical part (greyboard, FBB or SBS shell, wrap paper, ink, varnish, adhesive, insert, and closure hardware) and log each component in grams and percentage of total unit weight for your Annex VII technical file.
+            </li>
+            <li>
+              <strong>Step 2: PFAS-Free Material &amp; Water-Based Coating Selection.</strong> Replace BOPP plastic film and fluorochemical barriers with PFAS-free paperboard (300 to 400 gsm FBB, 600 to 800 gsm laminated FBB, or 1,000 to 1,500 gsm greyboard), uncoated cotton specialty paper, and water-based matte or velvet dispersion varnish aligned with 4evergreen v4 and Cepi v3 guidelines.
+            </li>
+            <li>
+              <strong>Step 3: Physical White-Dummy Structural Test.</strong> Plot an unprinted CAD-cut physical white-dummy sample in 5 to 7 days at our Changzhou factory using the exact target board caliper to verify loaded product fit, score-line crack resistance, and empty-space ratio (&lt;=50% target) before cutting bulk dies.
+            </li>
+            <li>
+              <strong>Step 4: Pre-Production DoC &amp; Technical File Package.</strong> Assemble approved structural dielines, material composition sheets, heavy-metal (&lt;100 ppm) and PFAS (&lt;50 mg/kg total fluorine screening) supplier declarations, and revision-controlled batch IDs so your EU importer or legal manufacturer can issue the EU Declaration of Conformity (DoC).
+            </li>
+            <li>
+              <strong>Step 5: AQL 2.5 Mass-Production QC.</strong> Release bulk production starting at 1,000 pcs per design and US$2,000 product value per order (15 to 25 days production lead time), with AQL 2.5 major-defect sampling, varnish rub-resistance checks, and carton-level traceability labels applied before export.
+            </li>
+          </ol>
+
+          <div style={{ display: "flex", gap: "16px", marginTop: "24px", flexWrap: "wrap", alignItems: "center" }}>
+            <a className="button" href="/tools/eu-ppwr-compliance-checklist">
+              Run the Interactive EU PPWR Compliance Checklist →
+            </a>
+            <a
+              className="button"
+              href="/request-a-quote"
+              style={{ background: "#fff", border: "1px solid rgba(23,32,25,.17)" }}
+            >
+              Request PPWR BOM &amp; White-Dummy Quote →
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* What PPWR Means */}
       <section className="industry-section">
