@@ -20,10 +20,10 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  ["What is a folding carton?", "A folding carton is a printed, die-cut box made from a single sheet of paperboard (typically 0.3–0.6mm). It ships flat and is erected during packing. Folding cartons are the standard choice for retail packaging, cosmetics, skincare and e-commerce."],
-  ["How does a folding carton differ from a rigid box?", "A folding carton is lighter, ships flat and is more space-efficient for storage and freight. A rigid box is thicker, holds its shape and feels more premium. Folding cartons suit high-volume retail; rigid boxes suit gifting and presentation."],
-  ["What finishes are available for folding cartons?", "Foil stamping, embossing, debossing, spot UV, matte and gloss lamination, textured papers and controlled Pantone color matching. The clay-coated surface of SBS paperboard supports sharp offset printing."],
-  ["What is the MOQ for custom folding cartons?", "The minimum order quantity for custom folding cartons is 1,000 pieces per design. The final specification and quotation depend on the die, printing and finishing requirements."],
+  ["When should a brand choose 600 to 800 gsm laminated FBB instead of a wrapped rigid box?", "Choose 600 to 800 gsm duplex-laminated FBB (0.85 to 1.15 mm caliper) when you need heavy wall stiffness for 50 to 100 ml bottles or cosmetics while keeping 100% flat-pack export freight efficiency. Choose a 1,000 to 1,500 gsm wrapped greyboard rigid box when V-grooved 90-degree corners, concealed magnetic flaps or keepsake presentation are required."],
+  ["What GSM and caliper options are standard for custom folding cartons at MTT Packaging?", "Standard retail cartons run 300 to 400 gsm SBS or FBB (0.35 to 0.55 mm caliper). Heavy-duty retail and luxury flat-pack cartons use 600 to 800 gsm laminated FBB (0.85 to 1.15 mm caliper) with auto-bottom crash-lock bases to support heavier glass or ceramic SKUs."],
+  ["What is the MOQ and minimum order value for custom folding cartons?", "Custom folding cartons start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees), manufactured at our Changzhou factory. Every order begins with a physical white-dummy structural sample before bulk cutting dies."],
+  ["How do you prevent ink cracking on score lines with dark matte finishes?", "Heavy ink coverage and matte lamination on 350 to 800 gsm board are verified on a physical folded sample before mass production. We align board grain direction perpendicular to primary load folds, calibrate creasing-rule channel width and test matte film adhesion across every score line."],
 ];
 
 const structuredData = {
@@ -61,6 +61,85 @@ export default function FoldingCartonsPage() {
         </div>
         <img src="/design/carton-editorial.webp" srcSet="/design/carton-editorial-480.webp 480w, /design/carton-editorial-800.webp 800w, /design/carton-editorial.webp 1440w" sizes="(max-width: 850px) 91vw, 46vw" alt="Concept: ivory folding cartons" width="900" height="900" />
       </header><section className="catalogue-shell"><a className="button" href="/products?family=carton" rel="nofollow">View designs, materials &amp; details →</a></section>
+
+      <section className="catalogue-shell" aria-labelledby="folding-carton-evidence-block">
+        <div className="purchase-guide">
+          <p className="section-kicker">Engineering Specification &amp; Evidence Summary</p>
+          <h2 id="folding-carton-evidence-block">
+            Custom Folding Carton Engineering Specs: High-Caliper FBB (600 to 800 gsm) vs. Wrapped Rigid Boxes
+          </h2>
+          <p>
+            A custom folding carton is a single-sheet die-cut, creased and side-seamed paperboard box (300 to 400 gsm standard SBS/FBB, or 600 to 800 gsm duplex-laminated high-caliper FBB) engineered at our Changzhou factory to ship 100% flat for minimal export freight CBM while supporting offset printing, foil stamping and embossing.
+          </p>
+          <ul>
+            <li><strong>Standard retail paperboard:</strong> 300 to 400 gsm SBS or FBB (0.35 to 0.55 mm caliper) for cosmetics, serums, fragrance cartons and retail sleeves.</li>
+            <li><strong>High-caliper laminated FBB:</strong> 600 to 800 gsm duplex-laminated folding boxboard (0.85 to 1.15 mm caliper) for heavier bottles and rigid-feel flat-pack cartons.</li>
+            <li><strong>Rigid box greyboard reference:</strong> 1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in 120 to 157 gsm art or specialty paper.</li>
+            <li><strong>Structural die-cut tolerance:</strong> +/-0.5 mm cut-to-crease registration verified on a physical white-dummy first before bulk cutting dies.</li>
+            <li><strong>Locked commercial terms:</strong> MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).</li>
+          </ul>
+          <div
+            className="knowledge-table"
+            role="region"
+            aria-label="Rigid box versus high-caliper laminated FBB 600 to 800 gsm comparison"
+            tabIndex={0}
+          >
+            <table>
+              <caption>
+                Rigid Box vs. High-Caliper Laminated FBB (600 to 800 gsm) Engineering Comparison
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Specification</th>
+                  <th scope="col">High-Caliper Laminated FBB (600 to 800 gsm)</th>
+                  <th scope="col">Wrapped Rigid Box (1,000 to 1,500 gsm Greyboard)</th>
+                  <th scope="col">Buyer selection guidance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Board caliper &amp; wall rigidity</th>
+                  <td>0.85 to 1.15 mm laminated boxboard with scored and folded corners</td>
+                  <td>1.5 to 2.4 mm rigid greyboard with V-grooved 90-degree corners</td>
+                  <td>Choose 600 to 800 gsm FBB for stiff flat-pack retail cartons; choose rigid for keepsake presentation</td>
+                </tr>
+                <tr>
+                  <th scope="row">Export freight &amp; CBM</th>
+                  <td>Ships 100% flat in compact master cartons (~90% lower shell volume vs. set-up rigid)</td>
+                  <td>Ships erected (set-up) or folded flat (collapsible magnetic rigid shell)</td>
+                  <td>Compare landed ocean/air volume in our <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Print &amp; specialty finishes</th>
+                  <td>Direct offset CMYK/Pantone on clay-coated surface, foil stamping, emboss/deboss, spot UV</td>
+                  <td>Printed art or textured specialty paper wrapped onto greyboard; deep blind deboss and magnetic flaps</td>
+                  <td>Check dark matte lamination on 600 to 800 gsm score lines on a physical sample to prevent cracking</td>
+                </tr>
+                <tr>
+                  <th scope="row">Production &amp; MOQ</th>
+                  <td>Single cutting die + automated folder-gluer run; MOQ 1,000 pieces per design (US$2,000 min. order)</td>
+                  <td>Rigid shell wrapping + separate lid/base or magnet tooling; MOQ 1,000 pieces per design (US$2,000 min. order)</td>
+                  <td>Review both structures on our <a href="/packaging/custom-rigid-boxes">custom rigid boxes</a> hub before locking tooling</td>
+                </tr>
+                <tr>
+                  <th scope="row">Best-fit applications</th>
+                  <td>50 to 100 ml perfume bottles, glass serums, wellness supplements, DTC retail packs</td>
+                  <td>Prestige fragrance coffrets, jewelry and watch boxes, luxury gift sets, PR kits</td>
+                  <td>Validate loaded bottom strength (auto-bottom crash-lock vs. tuck flap) with your actual SKU</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>4-Step Physical White-Dummy Workflow (Changzhou Factory)</h3>
+          <ol>
+            <li><strong>Step 01: Dieline &amp; Board Spec Review.</strong> Confirm finished internal L x W x H (mm), packed product weight, closure style (STE, RTE or auto-bottom crash-lock) and board weight (300 to 400 gsm SBS vs. 600 to 800 gsm laminated FBB).</li>
+            <li><strong>Step 02: CAD-Cut Physical White-Dummy.</strong> Our Changzhou engineering team plots an unprinted physical sample on the exact target board caliper to verify wall stiffness, flap tuck friction and +/-0.5 mm crease alignment.</li>
+            <li><strong>Step 03: Loaded Fit &amp; Score-Line Check.</strong> Insert the actual bottle, jar or paperboard partition into the white-dummy to verify clearance, crash-lock base support and zero score-line cracking before cutting dies are made.</li>
+            <li><strong>Step 04: Decorated Pre-Production Proof &amp; Mass Run.</strong> Approve printed color, foil stamping and lamination on a physical proof, then release bulk production at MOQ 1,000 pieces per design (US$2,000 minimum product value per order). See our <a href="/samples">sampling process</a>.</li>
+          </ol>
+        </div>
+      </section>
+
       <section className="catalogue-shell" aria-label="Sleeve and tray planning"><h2>Need a sliding paperboard pack?</h2><p>Compare coffee-pouch, jewelry-pouch and tea-tin layouts before choosing the tray support or finish.</p><p><a className="button" href="/packaging/paperboard-sleeve-tray-boxes">Plan a sleeve and tray box →</a></p><a href="/insights/paperboard-sleeve-tray-fit">Check loaded fit before sample approval →</a></section>
       <section className="industry-section">
         <div>
