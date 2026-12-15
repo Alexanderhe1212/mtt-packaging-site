@@ -21,6 +21,7 @@ const tools = [
   { title: 'Pallet Loading & Container Calculator', status: 'Available' as const, href: '/tools/pallet-loading-calculator', desc: 'Calculate cartons per layer, stack height, gross pallet weight and 20GP, 40GP and 40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.', cta: 'Calculate Pallet Load →' },
   { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
   { title: 'Rigid Box Cost & Tooling Estimator', status: 'Available' as const, href: '/tools/rigid-box-cost-estimator', desc: 'Check MOQ eligibility (1,000 pcs / US$2,000 min), map cutting/foil/insert tooling items, and compare volume tier cost drivers before quoting.', cta: 'Estimate Tooling →' },
+  { title: 'EU PPWR 2026-2030 Compliance Self-Check', status: 'Available' as const, href: '/tools/eu-ppwr-compliance-checklist', desc: 'Score 8 Regulation (EU) 2025/40 engineering controls (mono-material inserts, magnet separation, PFAS-free barriers, <=50% empty space) and export a PDF spec sheet.', cta: 'Run PPWR Check →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
   { title: 'Dieline Generator', status: 'Coming Soon' as const },
 ];
@@ -114,6 +115,12 @@ export default function ToolsPage() {
                 <td>Structure, board caliper, insert, finishes &amp; quantity</td>
                 <td>MOQ check, one-off tooling breakdown, relative unit-cost index &amp; freight signal</td>
                 <td>Procurement teams comparing lift-off, magnetic, and collapsible rigid boxes before requesting a 24-hour factory quote.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/eu-ppwr-compliance-checklist">EU PPWR 2026-2030 Compliance Self-Check</a></th>
+                <td>8 Regulation (EU) 2025/40 structural &amp; BOM controls</td>
+                <td>0-100 readiness score, risk tier, prioritized engineering fixes &amp; printable PDF spec sheet</td>
+                <td>EU-bound beauty, food, and luxury brands auditing mono-material inserts, PFAS-free barriers, and empty-space limits before tooling.</td>
               </tr>
               <tr>
                 <th scope="row">Sheet Layout &amp; Dieline Tools</th>

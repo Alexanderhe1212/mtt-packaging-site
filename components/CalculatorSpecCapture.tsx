@@ -4,7 +4,11 @@ import { useId, useRef, useState } from 'react';
 import { trackEvent } from '../lib/analytics';
 
 export interface CalculatorSpecCaptureProps {
-  calculatorId: 'box_size_calculator' | 'freight_cbm_calculator' | 'pallet_loading_calculator';
+  calculatorId:
+    | 'box_size_calculator'
+    | 'freight_cbm_calculator'
+    | 'pallet_loading_calculator'
+    | 'eu_ppwr_checklist';
   specSummary: string;
 }
 

@@ -32,6 +32,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'tools/pallet-loading-calculator': '2026-12-15',
   'tools/paper-gsm-thickness-converter': '2026-12-15',
   'tools/rigid-box-cost-estimator': '2026-12-15',
+  'tools/eu-ppwr-compliance-checklist': '2026-12-15',
   packaging: '2026-12-13',
   'packaging/corrugated-boxes': '2026-11-25',
   'packaging/custom-inserts': '2026-11-23',
@@ -102,6 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'tools/pallet-loading-calculator',
     'tools/paper-gsm-thickness-converter',
     'tools/rigid-box-cost-estimator',
+    'tools/eu-ppwr-compliance-checklist',
     'products',
     ...[
       'paperboard-sleeve-tray-boxes',

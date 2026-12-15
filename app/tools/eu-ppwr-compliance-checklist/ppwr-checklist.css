@@ -1,0 +1,304 @@
+/* Scoped additions for /tools/eu-ppwr-compliance-checklist (extends freight-calculator.css) */
+.ppwr-answer-box {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border-left: 3px solid #253c2e;
+  border-top: 1px solid rgba(23, 32, 25, 0.12);
+  border-right: 1px solid rgba(23, 32, 25, 0.12);
+  border-bottom: 1px solid rgba(23, 32, 25, 0.12);
+  border-radius: 0 8px 8px 0;
+  max-width: 920px;
+}
+
+.ppwr-answer-box p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #172019;
+}
+
+.ppwr-project-field {
+  margin-top: 16px;
+}
+
+.ppwr-text-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #8a9389;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 15px;
+  color: #172019;
+  box-sizing: border-box;
+}
+
+.ppwr-check-list {
+  display: grid;
+  gap: 10px;
+}
+
+.ppwr-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid rgba(23, 32, 25, 0.18);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.ppwr-check-item:hover {
+  border-color: #253c2e;
+  background: #faf8f3;
+}
+
+.ppwr-check-item.is-checked {
+  border-color: #253c2e;
+  background: #edf3ef;
+  box-shadow: inset 0 0 0 1px #253c2e;
+}
+
+.ppwr-check-item input {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  accent-color: #253c2e;
+  flex-shrink: 0;
+}
+
+.ppwr-check-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.ppwr-check-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.ppwr-check-top strong {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #172019;
+}
+
+.ppwr-weight-badge {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #253c2e;
+  background: rgba(37, 60, 46, 0.1);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ppwr-check-body p {
+  margin: 4px 0 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #4a524b;
+}
+
+.ppwr-milestone-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #3a4f41;
+  letter-spacing: 0.02em;
+}
+
+.ppwr-tier-pill {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.ppwr-tier-ready {
+  color: #164e2e;
+  background: #dff2e6;
+  border-color: rgba(22, 78, 46, 0.25);
+}
+
+.ppwr-tier-redesign {
+  color: #7c4a03;
+  background: #fef3d6;
+  border-color: rgba(124, 74, 3, 0.28);
+}
+
+.ppwr-tier-risk {
+  color: #8f1d1d;
+  background: #fde8e8;
+  border-color: rgba(143, 29, 29, 0.28);
+}
+
+.ppwr-bar-ready {
+  background: #253c2e;
+}
+
+.ppwr-bar-redesign {
+  background: #b7791f;
+}
+
+.ppwr-bar-high-risk {
+  background: #b83232;
+}
+
+.ppwr-all-pass-box {
+  padding: 16px;
+  border-radius: 8px;
+  background: #edf3ef;
+  border: 1px solid rgba(37, 60, 46, 0.26);
+}
+
+.ppwr-all-pass-box strong {
+  display: block;
+  font-size: 15px;
+  color: #172019;
+  margin-bottom: 6px;
+}
+
+.ppwr-all-pass-box p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #344038;
+}
+
+.ppwr-fix-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.ppwr-fix-card {
+  padding: 14px;
+  border-radius: 8px;
+  background: #faf8f3;
+  border: 1px solid rgba(23, 32, 25, 0.14);
+}
+
+.ppwr-fix-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ppwr-priority-badge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.ppwr-prio-critical {
+  background: #fde8e8;
+  color: #8f1d1d;
+}
+
+.ppwr-prio-high {
+  background: #fef3d6;
+  color: #7c4a03;
+}
+
+.ppwr-prio-recommended {
+  background: #e6ece7;
+  color: #253c2e;
+}
+
+.ppwr-fix-pts {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a524b;
+}
+
+.ppwr-fix-card strong {
+  display: block;
+  font-size: 14.5px;
+  color: #172019;
+  margin-bottom: 4px;
+}
+
+.ppwr-fix-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #4a524b;
+}
+
+.ppwr-passed-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ppwr-passed-list li {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #faf8f3;
+  border: 1px solid rgba(37, 60, 46, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ppwr-passed-list strong {
+  font-size: 13px;
+  color: #172019;
+}
+
+.ppwr-passed-list span {
+  font-size: 11.5px;
+  color: #4a524b;
+}
+
+@media (max-width: 680px) {
+  .ppwr-passed-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ppwr-check-item {
+    padding: 11px 12px;
+  }
+
+  .fcalc-panel {
+    padding: 18px;
+  }
+}
+
+@media print {
+  .ppwr-answer-box {
+    display: none !important;
+  }
+
+  .ppwr-fix-card,
+  .ppwr-all-pass-box,
+  .ppwr-passed-list li {
+    break-inside: avoid;
+    background: #ffffff !important;
+  }
+
+  .ppwr-passed-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}

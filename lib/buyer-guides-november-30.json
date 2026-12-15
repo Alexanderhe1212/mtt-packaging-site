@@ -131,39 +131,43 @@
     "angle": "Modular SKU versioning & MOQ control",
     "image": "/products/mtt-r0103-0.webp",
     "imageAlt": "Custom rigid gift box fitted with a crisp wrapped paper band showing clean edge registration and modular branding",
-    "title": "Custom Belly Bands & Paper Sleeves: GSM, Glue & Slide Fit",
+    "title": "Custom Belly Band & Paper Sleeve Sizing Guide (GSM & Slide Fit)",
     "seoTitle": "Custom Belly Band & Paper Sleeve Sizing Guide | MTT",
-    "summary": "Specify custom belly bands and paper sleeves for rigid boxes and cartons: 200–350 gsm stock, 0.5–1.5 mm slide clearance, overlap glue, and SKU flexibility.",
-    "intro": "Use custom printed belly bands or full paperboard sleeves to version one shared rigid box or folding carton across multiple scents, shades, or seasonal editions without paying separate box tooling for every SKU. Specify 200–250 gsm art or specialty paper for decorative wrap-around belly bands and 300–350 gsm SBS or kraft board for structural sleeves that hold two-piece boxes shut; size internal sleeve perimeter with 0.5–1.5 mm slide clearance over the finished wrapped box (not the raw greyboard) and place the 15–20 mm glue overlap cleanly underneath the base panel.",
+    "summary": "Specify custom belly bands and paper sleeves for rigid boxes and cartons: 200-350 gsm stock, slide clearance, grain direction, glue lap, and SKU versioning.",
+    "intro": "This custom belly band & paper sleeve sizing guide helps brands version one shared rigid box across multiple scents, shades, or seasonal editions. Specify 200 to 250 gsm art paper for decorative bands and 300 to 350 gsm SBS board for structural sleeves. Size the sleeve over a finished laminated box rather than raw greyboard, and hide the glue overlap underneath the base. At MTT Packaging in Changzhou, Jiangsu, China, bulk orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight and fees), beginning with a physical white-dummy sample.",
     "datePublished": "2026-11-30",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-15",
     "faq": [
       [
-        "How much clearance should a paper belly band or sleeve have around a rigid box?",
-        "Allow roughly 0.5–1.0 mm on light 200–250 gsm paper bands and 1.0–1.5 mm across total width and height on rigid 350 gsm sleeves, measured over an actual laminated production box sample rather than theoretical CAD dimensions."
+        "How should you measure a rigid box before sizing a paper belly band or sleeve?",
+        "Measure an actual wrapped and laminated production box sample across width, depth, and height. Raw greyboard CAD drawings exclude wrap paper, PVA adhesive, and lamination film caliper, so measuring the finished box prevents tight corner binding."
       ],
       [
         "Can belly bands help a multi-SKU brand meet a 1,000-piece packaging MOQ?",
-        "Yes. Brands with 3–5 fragrance scents or skincare variants frequently order 1,000+ unbranded or logo-only base boxes and print distinct variant belly bands carrying ingredient lists, barcodes, and shade names."
+        "Yes. Brands with several fragrance scents or skincare variants can order 1,000 or more neutral base boxes and version them with distinct printed belly bands carrying ingredient panels, shade names, and GS1 barcodes."
       ],
       [
-        "Why do belly bands sometimes slip off boxes during retail shelving or transit?",
-        "Bands slide off when the outer box has slick gloss or soft-touch lamination with oversized sleeve clearance; tightening score-to-score girth on a physical sample or adding a removable low-tack glue dot on the underside prevents slipping."
+        "Why do paper belly bands slip off rigid boxes during retail shelving or transit?",
+        "Bands slide off when slick gloss or soft-touch lamination pairs with loose girth tolerance. Tightening score-to-score girth on a physical sample or adding a small removable low-tack adhesive dot on the underside holds the sleeve in place."
+      ],
+      [
+        "What are MTT Packaging minimum order terms for custom boxes with paper sleeves?",
+        "MTT Packaging in Changzhou, Jiangsu, China requires both 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees). Every box-and-sleeve assembly starts with a physical white-dummy fit check."
       ]
     ],
-    "cta": "Share your base box dimensions, number of SKU variants, label/ingredient panel requirements, and target order quantity to plan a shared-box plus belly-band system. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "cta": "Share your base box dimensions, number of SKU variants, barcode panel requirements, and target order quantity to plan a shared-box plus belly-band system. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, tooling, and other fees.",
     "sections": [
       [
-        "Compare belly bands, full structural sleeves, and printed outer boxes",
-        "<p>Choosing between a narrow decorative band and a full structural sleeve depends on whether the wrap holds the lid closed or simply carries seasonal graphics. Compare these options alongside our <a href=\"/packaging/paperboard-sleeve-tray-boxes\">paperboard sleeve and tray boxes</a> and <a href=\"/packaging/custom-rigid-boxes\">custom rigid gift boxes</a>.</p><table class=\"comparison-table\"><thead><tr><th>Wrap format</th><th>Recommended paper stock</th><th>Primary function</th><th>Ideal use case</th></tr></thead><tbody><tr><td>Narrow Paper Belly Band</td><td>180–250 gsm C1S / textured paper</td><td>Branding, seasonal ribbon alternative, SKU ID</td><td>Gift boxes, candle boxes, PR kits, soap cartons</td></tr><tr><td>Full Structural Paperboard Sleeve</td><td>300–350 gsm virgin SBS or kraft</td><td>Holds drawer/tray closed; full regulatory back panel</td><td>Cosmetics, multi-vial discovery sets, food tins</td></tr><tr><td>Direct-Printed Rigid Shell</td><td>157 gsm wrap on 1,200 gsm board</td><td>Permanent integrated brand graphic</td><td>Single-hero flagship SKUs at 1,000+ pcs each</td></tr></tbody></table>"
+        "Compare belly bands, full structural sleeves, and direct-printed rigid shells",
+        "<p>Choosing between a narrow decorative band and a full structural sleeve depends on whether the wrap holds the lid closed or carries variant graphics. Compare these formats alongside our <a href=\"/packaging/paperboard-sleeve-tray-boxes\">paperboard sleeve and tray boxes</a> and <a href=\"/packaging/custom-rigid-boxes\">custom rigid gift boxes</a>.</p><p>Paperboard caliper and basis weight should follow <a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534 thickness measurement methods</a> so die-cut crease rules match the actual board bulk <!-- kb:MTT-F-0100 -->.</p><table class=\"comparison-table\"><thead><tr><th>Wrap format</th><th>Recommended paper stock</th><th>Primary function</th><th>Ideal use case</th></tr></thead><tbody><tr><td>Narrow Paper Belly Band</td><td>200-250 gsm C1S or textured paper</td><td>Branding, seasonal trim, variant ID</td><td>Gift boxes, candle boxes, PR kits, soap cartons</td></tr><tr><td>Full Structural Paperboard Sleeve</td><td>300-350 gsm virgin SBS or kraft <!-- kb:MTT-F-0100 --></td><td>Holds tray closed; full regulatory back panel</td><td>Cosmetics, multi-vial discovery sets, food tins</td></tr><tr><td>Direct-Printed Rigid Shell</td><td>157 gsm wrap on 1,200 gsm greyboard <!-- kb:MTT-F-0082 --></td><td>Permanent integrated brand graphic</td><td>Single-hero flagship SKUs at 1,000+ pcs each</td></tr></tbody></table>"
       ],
       [
         "Sizing tolerances, grain direction, and glue-overlap placement",
-        "<p>Never calculate belly-band length strictly from the inner box CAD drawing. Rigid greyboard wraps add 0.4–0.8 mm of paper and adhesive thickness on each face, and a 350 gsm sleeve itself bends around four radiused corners. Run paper grain parallel to the four fold creases so dark flood-printed bands do not crack white along the box edges, keep the 15–20 mm glue lap centered or aligned to one edge on the underside panel (never across a visible sidewall), and leave a 2 mm unvarnished glue knockout strip for permanent adhesion. Compare sleeve fit mechanics in our <a href=\"/insights/paperboard-sleeve-tray-fit\">paperboard sleeve and tray fit guide</a> and <a href=\"/insights/folding-carton-crease-cracking-sample-review\">crease-cracking sample review</a>.</p>"
+        "<p>Never calculate sleeve girth strictly from an inner greyboard CAD drawing. Wrapped rigid boxes add paper and adhesive caliper on every face, and thick SBS sleeves bend around four radiused corners <!-- kb:MTT-F-0082 --> <!-- kb:MTT-F-0100 -->.</p><p>Run paper grain parallel to the four fold creases so dark flood-printed bands resist white cracking along box edges. Place the glue overlap cleanly on the underside base panel rather than across a visible sidewall. Leave an unvarnished glue knockout strip so cold PVA or hot-melt adhesive bonds permanently.</p><p>When printing retail SKU barcodes on variant sleeves, follow <a href=\"https://www.gs1.org/standards/barcodes\" target=\"_blank\" rel=\"noopener noreferrer\">GS1 barcode quiet-zone and contrast specifications</a> so checkout scanners read cleanly away from fold creases. Compare fit tolerances in our <a href=\"/insights/paperboard-sleeve-tray-fit\">paperboard sleeve and tray fit guide</a> and <a href=\"/insights/folding-carton-crease-cracking-sample-review\">crease-cracking sample review</a>.</p>"
       ],
       [
-        "Shipping flat vs. pre-sleeved assembly",
-        "<p>Decide during quoting whether our factory should pre-glue and ship sleeves flat (saving 70%+ carton volume when your co-packer fills boxes locally) or slide bands onto finished empty boxes before export. Always approve a physical wrapped box + band fit test together, checking slide effort, corner registration, and scuffing on dark matte box wraps.</p>"
+        "Flat-pack shipping, pre-sleeving, and physical sample QC",
+        "<p>Decide during quoting whether our Changzhou factory should pre-glue and ship sleeves flat or slide bands onto finished empty boxes before export. Shipping pre-glued sleeves flat reduces carton cube when your co-packer fills boxes locally. Estimate master carton volume using our <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>.</p><p>Always approve a physical wrapped box and sleeve together before cutting bulk dies <!-- kb:MTT-F-0008 -->. Check slide effort, corner registration, and dark matte scuffing during sampling, then define lot acceptance under <a href=\"https://www.iso.org/standard/2859-1\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 AQL inspection rules</a> <!-- kb:MTT-F-0293 -->. Minimum bulk production at MTT Packaging is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) <!-- kb:MTT-F-0006 --> <!-- kb:MTT-F-0007 -->.</p>"
       ]
     ]
   },
