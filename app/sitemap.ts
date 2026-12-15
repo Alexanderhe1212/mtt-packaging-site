@@ -51,6 +51,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/custom-skincare-gift-set-boxes': '2026-11-26',
   'packaging/folding-cartons': '2026-12-13',
   'packaging/paperboard-sleeve-tray-boxes': '2026-12-13',
+  'packaging/anti-tarnish-jewelry-gift-boxes': '2026-12-15',
   industries: '2026-12-13',
   products: '2026-12-06',
 };
@@ -123,6 +124,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'custom-inserts',
       'custom-skincare-gift-set-boxes',
       'custom-perfume-discovery-set-boxes',
+      'anti-tarnish-jewelry-gift-boxes',
     ].map((s) => `packaging/${s}`),
   ];
 

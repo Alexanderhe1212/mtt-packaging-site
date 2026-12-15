@@ -14,6 +14,7 @@ export function discoveryText(){
   ['Shoulder-neck rigid boxes','/packaging/shoulder-neck-boxes','Three-piece shoulder-neck rigid boxes with calibrated neck-reveal clearance and friction-fit lid tolerances across 14 catalog designs.'],
   ['Round & hexagonal rigid boxes','/packaging/round-hexagonal-boxes','Spiral-wound round cylinder boxes and mitered-wall hexagonal rigid boxes with precision lid tolerances across 31 catalog designs.'],
   ['DTC mailer boxes','/packaging/mailer-boxes','Branded E-flute and B-flute roll-end tuck-front (FEFCO 0427) DTC mailers and divided mailers with inside-print unboxing across 22 catalog designs.'],
+  ['Anti-tarnish jewelry gift boxes','/packaging/anti-tarnish-jewelry-gift-boxes','Changzhou OEM suede-lined and velvet-lined anti-tarnish jewelry rigid boxes with sulfur-free adhesives, ISO 18916 screening and EU PPWR removable trays.'],
   ['Wine & spirits packaging','/industries/wine-spirits-packaging','Double-bottle hinged wine boxes, heavy spirits presentation cases and load-tested inserts.'],
   ['Tea, coffee & chocolate packaging','/industries/tea-coffee-chocolate-packaging','Secondary gift boxes, tasting drawers and outer packs engineered around moisture-barrier tins and pouches.'],
   ['Bakery & food packaging','/industries/bakery-food-packaging','Window bakery cartons, pastry gift boxes and secondary packs engineered around food-contact and grease-resistant barriers.'],
