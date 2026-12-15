@@ -79,6 +79,8 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'custom-fold-flat-collapsible-rigid-gift-box': '2026-12-15',
   'matcha-kit-collapsible-magnetic-rigid-box': '2026-12-15',
   'chocolate-gift-collapsible-magnetic-rigid-box': '2026-12-15',
+  'custom-round-cylinder-hat-rigid-box': '2026-12-15',
+  'custom-auto-bottom-retail-folding-carton': '2026-12-15',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);

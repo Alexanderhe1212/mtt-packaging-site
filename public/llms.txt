@@ -19,6 +19,7 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Round & hexagonal rigid boxes](https://mttpackaging.com/packaging/round-hexagonal-boxes): Spiral-wound round cylinder boxes and mitered-wall hexagonal rigid boxes with precision lid tolerances across 31 catalog designs.
 - [DTC mailer boxes](https://mttpackaging.com/packaging/mailer-boxes): Branded E-flute and B-flute roll-end tuck-front (FEFCO 0427) DTC mailers and divided mailers with inside-print unboxing across 22 catalog designs.
 - [Anti-tarnish jewelry gift boxes](https://mttpackaging.com/packaging/anti-tarnish-jewelry-gift-boxes): Changzhou OEM suede-lined and velvet-lined anti-tarnish jewelry rigid boxes with sulfur-free adhesives, ISO 18916 screening and EU PPWR removable trays.
+- [Custom luxury watch boxes](https://mttpackaging.com/packaging/custom-watch-boxes): Changzhou OEM custom luxury watch packaging boxes wholesale with fitted watch cushions, spare-strap channels, sulfur-free suede lining and physical white-dummy sampling.
 - [Wine & spirits packaging](https://mttpackaging.com/industries/wine-spirits-packaging): Double-bottle hinged wine boxes, heavy spirits presentation cases and load-tested inserts.
 - [Tea, coffee & chocolate packaging](https://mttpackaging.com/industries/tea-coffee-chocolate-packaging): Secondary gift boxes, tasting drawers and outer packs engineered around moisture-barrier tins and pouches.
 - [Bakery & food packaging](https://mttpackaging.com/industries/bakery-food-packaging): Window bakery cartons, pastry gift boxes and secondary packs engineered around food-contact and grease-resistant barriers.
@@ -144,7 +145,7 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Packing a Camera L-Bracket Without Losing the Mounting Screw](https://mttpackaging.com/insights/camera-l-bracket-packaging-screw-retention)
 - [Three Filter Cases in One Drawer: Which Dimension Sets the Slot?](https://mttpackaging.com/insights/camera-filter-kit-drawer-box-slot-sizing)
 - [Sizing a Lens Hood Insert Around the Bayonet Tabs](https://mttpackaging.com/insights/bayonet-lens-hood-packaging-insert-clearance)
-- [Quoting a Machinist Level Mailer Without Loading the Vial](https://mttpackaging.com/insights/machinist-level-mailer-vial-clearance)
+- [Machinist Level Mailer: Vial Clearance & Saddle Fit Guide](https://mttpackaging.com/insights/machinist-level-mailer-vial-clearance)
 - [Sizing Three Wells for a Capped Microscope Objective Set](https://mttpackaging.com/insights/microscope-objective-set-packaging-capped-well-sizing)
 - [Dial Indicator Boxes: A Rear Lug Can Change the Whole Insert](https://mttpackaging.com/insights/dial-indicator-box-insert-rear-lug-clearance)
 - [A Micrometer Drawer That Keeps the Setting Standard in Its Place](https://mttpackaging.com/insights/micrometer-drawer-box-setting-standard-retention)
