@@ -19,6 +19,7 @@ const tools = [
   { title: 'Box Size Calculator', status: 'Available' as const, href: '/tools/box-size-calculator', desc: 'Estimate recommended internal and external box dimensions from product size, clearance and board thickness.' },
   { title: 'Freight CBM & Chargeable Weight Calculator', status: 'Available' as const, href: '/tools/freight-cbm-calculator', desc: 'Estimate export master cartons, total CBM, air express (/5000) and air freight (/6000) chargeable weight, sea container share and collapsible flat-pack volume savings.', cta: 'Calculate CBM →' },
   { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
+  { title: 'Rigid Box Cost & Tooling Estimator', status: 'Available' as const, href: '/tools/rigid-box-cost-estimator', desc: 'Check MOQ eligibility (1,000 pcs / US$2,000 min), map cutting/foil/insert tooling items, and compare volume tier cost drivers before quoting.', cta: 'Estimate Tooling →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
   { title: 'Dieline Generator', status: 'Coming Soon' as const },
 ];
@@ -100,6 +101,12 @@ export default function ToolsPage() {
                 <td>Board type (greyboard, SBS, kraft) &amp; mm or gsm</td>
                 <td>Estimated basis weight (gsm), caliper (mm &amp; US pt) and production ratio</td>
                 <td>Buyers and designers translating 1 mm to gsm or sizing rigid &amp; folding board specs alongside our <a href="/finishes">surface finishes library</a>.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/rigid-box-cost-estimator">Rigid Box Cost &amp; Tooling Estimator</a></th>
+                <td>Structure, board caliper, insert, finishes &amp; quantity</td>
+                <td>MOQ check, one-off tooling breakdown, relative unit-cost index &amp; freight signal</td>
+                <td>Procurement teams comparing lift-off, magnetic, and collapsible rigid boxes before requesting a 24-hour factory quote.</td>
               </tr>
               <tr>
                 <th scope="row">Sheet Layout &amp; Dieline Tools</th>
