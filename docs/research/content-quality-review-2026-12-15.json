@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "china-custom-packaging-rfq-logistics-shipping-guide",
+    "primaryQuery": "logistics packaging supplier inquiry China RFQ guide",
+    "searchEvidence": "Planned #20 leaf in MTT Tree Keyword-URL Map capturing 'logistics packaging supplier inquiry China' and supporting /packaging/custom-rigid-boxes.",
+    "customerDecision": "Bundle internal dimensions, board caliper, ICC Incoterms 2020, ISO 3394 master carton footprint, and ISO 2859-1 AQL 2.5 gates into one comparable China packaging RFQ.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score PASS with verified ICC Incoterms 2020, ISO 3394, ISO 6780, and ISO 2859-1 standards.",
+      "Includes 4-row Incoterms 2020 responsibility matrix and 4-stage export RFQ SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with physical white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.iso.org/standard/30524.html",
+      "https://www.iso.org/standard/1141.html"
+    ]
+  },
+  {
+    "slug": "custom-supplement-wellness-packaging-carton-tamper-evidence-guide",
+    "primaryQuery": "custom supplement packaging boxes tamper evident FDA EU guide",
+    "searchEvidence": "Supports /industries/supplement-wellness-packaging hub; zero prior supplement carton compliance and tamper-evidence guide on site.",
+    "customerDecision": "Match amber-glass or HDPE bottle weight to 350-400 gsm crash-lock SBS cartons, ISO 21976 tamper-verification features, and FDA 21 CFR 101.36 / EU 1169/2011 1.2 mm x-height panel layouts.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score PASS with verified FDA 21 CFR 101.36, EU Regulation 1169/2011, and ISO 21976 standards.",
+      "Includes 4-row container-to-carton specification matrix and structural compliance SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with filled-bottle white-dummy verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-C/section-101.36",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+      "https://www.iso.org/standard/72285.html"
+    ]
+  },
+  {
+    "slug": "custom-medical-device-diagnostic-protective-rigid-box-guide",
+    "primaryQuery": "medical device protective rigid box ISO 11607 ASTM D4169 UDI",
+    "searchEvidence": "Supports /industries/medical-precision-instrument-packaging hub; zero prior medical device secondary protective rigid box guide on site.",
+    "customerDecision": "Separate ISO 11607-1 primary sterile barrier systems from secondary protective rigid boxes (1,500-1,800 gsm), closed-cell EVA/ESD foam cavities, GS1 DataMatrix UDI zones, and ASTM D4169 validation.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score PASS with verified ISO 11607-1, ASTM D4169, and GS1 UDI standards.",
+      "Includes 4-row device-to-insert engineering matrix and secondary protective box cross-section SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with loaded sample verification first."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/70799.html",
+      "https://store.astm.org/d4169-23e01.html",
+      "https://www.gs1.org/standards/id-keys/udi"
+    ]
+  }
+]

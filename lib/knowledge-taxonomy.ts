@@ -4,6 +4,9 @@ export const knowledgeTopics = [
     "title": "Product families",
     "description": "Start with the packaging system: compare boxes, bags and inserts before specifying individual components.",
     "slugs": [
+      "custom-medical-device-diagnostic-protective-rigid-box-guide",
+      "custom-supplement-wellness-packaging-carton-tamper-evidence-guide",
+      "china-custom-packaging-rfq-logistics-shipping-guide",
       "us-custom-packaging-ddp-shipping-tariff-guide",
       "folding-carton-pantone-delta-e-color-matching",
       "fsc-certified-spirits-liquor-packaging-guide",
