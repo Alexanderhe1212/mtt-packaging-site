@@ -42,6 +42,9 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/custom-perfume-discovery-set-boxes': '2026-11-25',
   'packaging/custom-rigid-boxes': '2026-12-13',
   'packaging/double-door-rigid-boxes': '2026-12-13',
+  'packaging/double-bottle-wine-gift-boxes': '2026-12-15',
+  'packaging/custom-food-grade-metal-tins': '2026-12-15',
+  'packaging/eco-friendly-packaging-inserts': '2026-12-15',
   'packaging/drawer-boxes': '2026-12-13',
   'packaging/magnetic-book-boxes': '2026-12-13',
   'packaging/collapsible-rigid-boxes': '2026-12-13',
@@ -129,6 +132,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'custom-perfume-discovery-set-boxes',
       'anti-tarnish-jewelry-gift-boxes',
       'custom-watch-boxes',
+      'double-bottle-wine-gift-boxes',
+      'custom-food-grade-metal-tins',
+      'eco-friendly-packaging-inserts',
     ].map((s) => `packaging/${s}`),
   ];
 
