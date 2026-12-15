@@ -109,6 +109,46 @@ export default function EuPpwrComplianceChecklistPage() {
         <EuPpwrChecklist />
       </section>
 
+      <section
+        className="ppwr-live-mandate-section"
+        aria-labelledby="ppwr-live-mandate-heading"
+      >
+        <div className="ppwr-live-mandate-card">
+          <p className="ppwr-live-mandate-kicker">
+            Aug 12, 2026 Live Mandate · Engineering Reference Card
+          </p>
+          <h2 id="ppwr-live-mandate-heading">
+            EU PPWR Component-Level BOM &amp; PFAS 3-Step Screening Protocol
+          </h2>
+          <p className="ppwr-live-mandate-lead">
+            As Regulation (EU) 2025/40 enters general application on 12 August 2026, EU importers and brand owners need verifiable material files and non-fluorinated surface barriers before production dies are locked.
+          </p>
+          <div className="ppwr-live-mandate-grid">
+            <article className="ppwr-live-mandate-item">
+              <span className="ppwr-live-mandate-tag">1. Live Requirement (Aug 12, 2026)</span>
+              <h3>EU Declaration of Conformity &amp; Component-Level Technical File</h3>
+              <p>
+                Every export SKU requires an EU Declaration of Conformity (DoC) backed by a component-level technical file breaking down exact weights for greyboard core, wrap paper, adhesive, and ink or coating layers.
+              </p>
+            </article>
+            <article className="ppwr-live-mandate-item">
+              <span className="ppwr-live-mandate-tag">2. PFAS 3-Step Screening Protocol</span>
+              <h3>Total Fluorine → Pyrolysis-GC/MS → TOP Assay</h3>
+              <p>
+                Screen food-contact paperboard and barrier coatings in three stages: total fluorine screen (&lt;50 mg/kg) → pyrolysis-GC/MS → Total Oxidizable Precursor (TOP) assay against statutory thresholds (25 ppb single PFAS, 250 ppb sum of PFAS, 50 ppm total PFAS) with zero stock-exhaustion grace period.
+              </p>
+            </article>
+            <article className="ppwr-live-mandate-item">
+              <span className="ppwr-live-mandate-tag">3. 4evergreen v4 Recyclability Alignment</span>
+              <h3>Water-Based Varnish Replacing BOPP Film</h3>
+              <p>
+                Specify water-based matte or soft-touch dispersion varnish instead of BOPP plastic film lamination so rigid boxes and folding cartons stay aligned with 4evergreen v4 standard paper-mill repulping guidelines.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section className="fcalc-formulas-section">
         <div className="knowledge-table" tabIndex={0}>
           <table>

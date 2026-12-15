@@ -270,6 +270,93 @@
   color: #4a524b;
 }
 
+/* === Aug 12, 2026 Live Mandate Engineering Reference Card === */
+.ppwr-live-mandate-section {
+  max-width: 1120px;
+  margin: 0 auto 36px;
+  padding: 0 24px;
+}
+
+.ppwr-live-mandate-card {
+  background: #ffffff;
+  border: 1px solid rgba(37, 60, 46, 0.24);
+  border-top: 4px solid #253c2e;
+  border-radius: 10px;
+  padding: 26px 28px;
+}
+
+.ppwr-live-mandate-kicker {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #253c2e;
+}
+
+.ppwr-live-mandate-card h2 {
+  margin: 0 0 10px;
+  font: 600 24px/1.22 Arial, Helvetica, sans-serif;
+  letter-spacing: -0.02em;
+  color: #172019;
+}
+
+.ppwr-live-mandate-lead {
+  margin: 0 0 20px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #4a524b;
+  max-width: 780px;
+}
+
+.ppwr-live-mandate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ppwr-live-mandate-item {
+  background: #f8f6f0;
+  border: 1px solid rgba(23, 32, 25, 0.14);
+  border-radius: 8px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ppwr-live-mandate-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #253c2e;
+}
+
+.ppwr-live-mandate-item h3 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #172019;
+}
+
+.ppwr-live-mandate-item p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #3f4841;
+}
+
+@media (max-width: 860px) {
+  .ppwr-live-mandate-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ppwr-live-mandate-card {
+    padding: 20px;
+  }
+}
+
 @media (max-width: 680px) {
   .ppwr-passed-list {
     grid-template-columns: 1fr;
