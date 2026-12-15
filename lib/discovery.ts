@@ -32,6 +32,7 @@ export function discoveryText(){
   ['Design Your Box','/tools/gift-box-solution-builder','Choose a structure and prepare a design brief; engineering review is required.'],
   ['Box size calculator','/tools/box-size-calculator','Plan size and handling clearance before a physical sample.'],
   ['Freight CBM and chargeable weight calculator','/tools/freight-cbm-calculator','Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.'],
+  ['Pallet loading and container calculator','/tools/pallet-loading-calculator','Calculate cartons per layer, stack height, gross pallet weight and 20GP/40GP/40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.'],
   ['Request a quote','/request-a-quote','Send dimensions, quantity, destination and artwork or reference links.'],
   ['Contact MTT Packaging','/contact','Changzhou factory location, direct email, WhatsApp and MOQ terms.'],
   ['B2B Packaging FAQ','/faq','Verified answers on MOQ (1,000 pcs / US$2,000), white-dummy sampling, greyboard vs. MDF, Pantone Delta E, lead times, EU PPWR and freight CBM.'],

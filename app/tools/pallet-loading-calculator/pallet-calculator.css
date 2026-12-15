@@ -1,0 +1,152 @@
+/* Scoped additions for /tools/pallet-loading-calculator (extends freight-calculator.css) */
+.pcalc-answer-box {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border-left: 3px solid #253c2e;
+  border-top: 1px solid rgba(23, 32, 25, 0.12);
+  border-right: 1px solid rgba(23, 32, 25, 0.12);
+  border-bottom: 1px solid rgba(23, 32, 25, 0.12);
+  border-radius: 0 8px 8px 0;
+  max-width: 920px;
+}
+
+.pcalc-answer-box p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #172019;
+}
+
+.pcalc-checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(23, 32, 25, 0.16);
+  border-radius: 8px;
+  background: #faf8f3;
+  cursor: pointer;
+}
+
+.pcalc-checkbox-row input {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: #253c2e;
+  flex-shrink: 0;
+}
+
+.pcalc-checkbox-row strong {
+  display: block;
+  font-size: 13.5px;
+  color: #172019;
+}
+
+.pcalc-checkbox-row span {
+  display: block;
+  font-size: 12.5px;
+  color: #4a524b;
+  margin-top: 2px;
+  line-height: 1.45;
+}
+
+.pcalc-svg-wrap {
+  background: #faf8f3;
+  border: 1px solid rgba(23, 32, 25, 0.14);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.pcalc-svg-wrap svg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+
+.pcalc-svg-caption {
+  font-size: 12px;
+  color: #4a524b;
+  text-align: center;
+  margin: 0;
+}
+
+.pcalc-container-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pcalc-container-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px;
+  border: 1px solid rgba(23, 32, 25, 0.14);
+  border-radius: 8px;
+  background: #faf8f3;
+}
+
+.pcalc-container-card span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #253c2e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pcalc-container-card strong {
+  font: 600 20px / 1.15 system-ui, -apple-system, sans-serif;
+  color: #172019;
+}
+
+.pcalc-container-card small {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #4a524b;
+}
+
+.pcalc-warn-note {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #fef8eb;
+  border: 1px solid #d9b25f;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #5c4310;
+}
+
+@media (max-width: 680px) {
+  .pcalc-container-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .fcalc-dims-grid,
+  .fcalc-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .pcalc-answer-box {
+    display: none !important;
+  }
+
+  .pcalc-svg-wrap {
+    break-inside: avoid;
+    background: #ffffff !important;
+  }
+
+  .pcalc-container-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}

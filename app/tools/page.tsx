@@ -18,6 +18,7 @@ const tools = [
   { title: 'Design Your Box', status: 'Available' as const, href: '/tools/gift-box-solution-builder', desc: 'Plan your box structure, materials, finishes and artwork, then send the completed packaging brief to MTT.', cta: 'Start designing' },
   { title: 'Box Size Calculator', status: 'Available' as const, href: '/tools/box-size-calculator', desc: 'Estimate recommended internal and external box dimensions from product size, clearance and board thickness.' },
   { title: 'Freight CBM & Chargeable Weight Calculator', status: 'Available' as const, href: '/tools/freight-cbm-calculator', desc: 'Estimate export master cartons, total CBM, air express (/5000) and air freight (/6000) chargeable weight, sea container share and collapsible flat-pack volume savings.', cta: 'Calculate CBM →' },
+  { title: 'Pallet Loading & Container Calculator', status: 'Available' as const, href: '/tools/pallet-loading-calculator', desc: 'Calculate cartons per layer, stack height, gross pallet weight and 20GP, 40GP and 40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.', cta: 'Calculate Pallet Load →' },
   { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
   { title: 'Rigid Box Cost & Tooling Estimator', status: 'Available' as const, href: '/tools/rigid-box-cost-estimator', desc: 'Check MOQ eligibility (1,000 pcs / US$2,000 min), map cutting/foil/insert tooling items, and compare volume tier cost drivers before quoting.', cta: 'Estimate Tooling →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
@@ -95,6 +96,12 @@ export default function ToolsPage() {
                 <td>Outer box size, unit weight &amp; order quantity</td>
                 <td>Master cartons, sea CBM, air (/5000 &amp; /6000) chargeable weight &amp; flat-pack savings</td>
                 <td>Purchasing teams comparing sea LCL/FCL vs. air freight and collapsible rigid boxes.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/pallet-loading-calculator">Pallet Loading Calculator</a></th>
+                <td>Master carton L × W × H, weight &amp; US/EU pallet base</td>
+                <td>Cartons per layer, stack height, gross pallet weight &amp; 20GP/40GP/40HQ pallet counts</td>
+                <td>US &amp; EU packaging buyers planning zero-overhang ISO 6780 export palletization.</td>
               </tr>
               <tr>
                 <th scope="row"><a href="/tools/paper-gsm-thickness-converter">Paper GSM to mm Thickness Converter</a></th>
