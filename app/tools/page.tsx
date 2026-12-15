@@ -18,7 +18,7 @@ const tools = [
   { title: 'Design Your Box', status: 'Available' as const, href: '/tools/gift-box-solution-builder', desc: 'Plan your box structure, materials, finishes and artwork, then send the completed packaging brief to MTT.', cta: 'Start designing' },
   { title: 'Box Size Calculator', status: 'Available' as const, href: '/tools/box-size-calculator', desc: 'Estimate recommended internal and external box dimensions from product size, clearance and board thickness.' },
   { title: 'Freight CBM & Chargeable Weight Calculator', status: 'Available' as const, href: '/tools/freight-cbm-calculator', desc: 'Estimate export master cartons, total CBM, air express (/5000) and air freight (/6000) chargeable weight, sea container share and collapsible flat-pack volume savings.', cta: 'Calculate CBM →' },
-  { title: 'GSM ↔ mm Caliper Converter & Materials Library', status: 'Available' as const, href: '/materials#gsm-caliper-converter', desc: 'Convert 1 mm to gsm or paperboard weight to thickness across rigid greyboard, C1S SBS and kraft board, plus full substrate specs.', cta: 'Open Converter →' },
+  { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
   { title: 'Dieline Generator', status: 'Coming Soon' as const },
 ];
@@ -96,7 +96,7 @@ export default function ToolsPage() {
                 <td>Purchasing teams comparing sea LCL/FCL vs. air freight and collapsible rigid boxes.</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/materials#gsm-caliper-converter">GSM ↔ mm Caliper Converter</a></th>
+                <th scope="row"><a href="/tools/paper-gsm-thickness-converter">Paper GSM to mm Thickness Converter</a></th>
                 <td>Board type (greyboard, SBS, kraft) &amp; mm or gsm</td>
                 <td>Estimated basis weight (gsm), caliper (mm &amp; US pt) and production ratio</td>
                 <td>Buyers and designers translating 1 mm to gsm or sizing rigid &amp; folding board specs alongside our <a href="/finishes">surface finishes library</a>.</td>

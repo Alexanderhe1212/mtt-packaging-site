@@ -77,7 +77,7 @@ export default function BoxSizeCalculatorPage() {
           <article>
             <h2>Internal vs External Box Dimensions</h2>
             <p><strong>Internal dimensions</strong> describe the usable space inside the box: the area available for your product, inserts and any protective materials. When specifying packaging requirements to a manufacturer, internal dimensions are typically the primary reference.</p>
-            <p><strong>External dimensions</strong> include the material thickness of the box walls. These matter for shipping calculations, carton packing and pallet planning, since carriers and freight forwarders work with the outer envelope of the package.</p>
+            <p><strong>External dimensions</strong> include the material thickness of the box walls. These matter for shipping calculations, carton packing and pallet planning, since carriers and freight forwarders work with the outer envelope of the package. Need to translate board gsm into millimeter wall caliper first? Use our <a href="/tools/paper-gsm-thickness-converter">paper GSM to mm thickness converter</a>.</p>
           </article>
 
           <article>

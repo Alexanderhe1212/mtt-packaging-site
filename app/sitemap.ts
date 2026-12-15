@@ -29,6 +29,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'tools/box-size-calculator': '2026-12-06',
   'tools/freight-cbm-calculator': '2026-12-06',
   'tools/gift-box-solution-builder': '2026-12-06',
+  'tools/paper-gsm-thickness-converter': '2026-12-15',
   packaging: '2026-12-13',
   'packaging/corrugated-boxes': '2026-11-25',
   'packaging/custom-inserts': '2026-11-23',
@@ -96,6 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'tools/box-size-calculator',
     'tools/freight-cbm-calculator',
     'tools/gift-box-solution-builder',
+    'tools/paper-gsm-thickness-converter',
     'products',
     ...[
       'paperboard-sleeve-tray-boxes',
