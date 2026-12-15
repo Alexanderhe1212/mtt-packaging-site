@@ -159,6 +159,69 @@ export default function RequestAQuotePage() {
               ))}
             </div>
           </div>
+          <div
+            aria-label="What Happens After You Submit"
+            style={{
+              marginTop: "16px",
+              padding: "18px 24px",
+              background: "#f8f6ef",
+              border: "1px solid rgba(23,32,25,.17)",
+              borderRadius: "8px",
+            }}
+          >
+            <p
+              style={{
+                margin: "0 0 12px",
+                fontSize: "11px",
+                fontWeight: 700,
+                textTransform: "uppercase",
+                letterSpacing: ".14em",
+                color: "#253c2e",
+              }}
+            >
+              What Happens After You Submit
+            </p>
+            <ol
+              style={{
+                listStyle: "none",
+                margin: 0,
+                padding: 0,
+                display: "grid",
+                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+                gap: "14px 24px",
+              }}
+            >
+              {[
+                [
+                  "Step 1",
+                  "Within 1 business day",
+                  "Changzhou structural engineer reviews dimensions, board caliper and insert fit.",
+                ],
+                [
+                  "Step 2",
+                  "Physical white-dummy sample",
+                  "Verify box structure, closure clearance and product fit on a physical sample before mass tooling.",
+                ],
+                [
+                  "Step 3",
+                  "Mass production & QC",
+                  "Production starts at MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples and other fees).",
+                ],
+              ].map(([step, heading, detail]) => (
+                <li key={step} style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".08em", textTransform: "uppercase", color: "#253c2e" }}>
+                    {step}
+                  </span>
+                  <strong style={{ fontSize: "13px", fontWeight: 700, color: "#172019", lineHeight: 1.35 }}>
+                    {heading}
+                  </strong>
+                  <span style={{ fontSize: "12.5px", color: "#4a524b", lineHeight: 1.55 }}>
+                    {detail}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </header>
 

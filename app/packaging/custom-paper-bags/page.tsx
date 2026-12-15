@@ -7,13 +7,13 @@ import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Custom Luxury Paper Bags with Logo | MTT Packaging",
+  title: "Custom Luxury Paper Bags: Logo, Handles & MOQ 1,000",
   description:
-    "Custom luxury paper bags for retail and gifting. Compare paper, handles, printing and reinforcement. Send dimensions for a quote. MOQ: 1,000 per design.",
+    "Factory-direct custom luxury printed paper bags with cotton rope, ribbon or twisted handles. Reinforced bases, foil logo, MOQ 1,000 pcs per design.",
   alternates: { canonical: "/packaging/custom-paper-bags" },
   openGraph: { type: 'website' as const,
-    title: "Custom Luxury Paper Bags with Logo | MTT Packaging",
-    description: "Luxury branded paper bags with custom handles and finishes. MOQ from 1,000 pcs.",
+    title: "Custom Luxury Paper Bags: Logo, Handles & MOQ 1,000",
+    description: "Factory-direct custom luxury printed paper bags with cotton rope, ribbon or twisted handles. MOQ 1,000 pcs per design.",
     url: "/packaging/custom-paper-bags",
     images: ["/design/customization/handles.webp"],
   },
