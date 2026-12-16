@@ -186,6 +186,15 @@ export default function CustomRigidBoxesPage() {
         </div>
         <p>Use the <a href="/tools/box-size-calculator">box size &amp; shipping CBM calculator</a> to estimate packed carton volume, or review the <a href="/insights/compare-custom-packaging-supplier-quotes">supplier quote comparison checklist</a> before sending your brief.</p>
       </section>
+
+      <section className="purchase-guide" aria-labelledby="us-ad-tariff-callout">
+        <p className="section-kicker">U.S. Buyer Tariff &amp; Landed Cost Note · Updated 2026-12-16</p>
+        <h2 id="us-ad-tariff-callout">Why U.S. brands compare 1,200 to 1,500 gsm rigid boxes against corrugated die-cut mailers</h2>
+        <p>
+          Following the <strong>October 20, 2026 U.S. Department of Commerce (DOC) antidumping initiation</strong> on corrugated die-cut cardboard boxes from China (alleged dumping margins of <strong>97.71% to 297.26%</strong>, source: <a href="https://www.trade.gov" target="_blank" rel="noopener noreferrer">trade.gov</a>) and the <strong>December 1, 2026 USTR Section 301 review</strong> (<strong>15% to 35%</strong> proposed paper and plastic duties), U.S. packaging buyers are auditing Total Landed Cost (TLC) early in structural design. Solid <strong>1,200 to 1,500 gsm greyboard rigid boxes</strong> (including <a href="/packaging/collapsible-rigid-boxes">collapsible flat-pack rigid boxes</a>) and <strong>600 to 800 gsm high-caliper SBS/FBB folding cartons</strong> are non-corrugated constructions outside the corrugated die-cut AD scope. Confirm exact board caliper, export CBM, and HS classification with your customs broker alongside a physical white-dummy sample from our Changzhou factory (MOQ 1,000 pieces per design and US$2,000 product value per order). See our <a href="/packaging/corrugated-boxes">corrugated box tariff comparison</a> for full details.
+        </p>
+      </section>
+
       <section className="brief-list">
         <div>
           <p className="section-kicker">Request a quote</p>

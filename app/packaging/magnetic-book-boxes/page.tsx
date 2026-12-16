@@ -82,6 +82,7 @@ const structuredData = {
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "Worldwide",
       serviceType: "Custom Magnetic Book Rigid Box Manufacturing",
+      dateModified: "2026-12-16",
     },
     {
       "@type": "FAQPage",
@@ -119,7 +120,7 @@ export default function MagneticBookBoxesPage() {
             collections, chocolate assortments, wellness kits and corporate
             presentations. Every structure matches board caliper, concealed
             neodymium magnet pull force and rear spine flex to your filled
-            product weight—verified on a physical white-dummy sample before mass
+            product weight, verified on a physical white-dummy sample before mass
             production. Minimum order is 1,000 pieces per design and US$2,000
             product value per order (excluding freight, sampling and third-party
             fees).
@@ -149,6 +150,113 @@ export default function MagneticBookBoxesPage() {
           height="900"
         />
       </header>
+
+      <section className="purchase-guide" aria-labelledby="magnetic-book-evidence">
+        <p className="section-kicker">
+          Engineering specification brief · Updated 2026-12-16 · Changzhou Factory
+        </p>
+        <h2 id="magnetic-book-evidence">
+          Key takeaways: tolerances, flat-pack vs. rigid CBM trade-offs, and white-dummy workflow
+        </h2>
+        <p>
+          <strong>Definition:</strong> A custom magnetic book box is a V-grooved rigid presentation
+          carton built from <strong>1,200 to 1,500 gsm greyboard</strong> (2.0 to 2.5 mm core) with
+          recessed <strong>N35 or N52 neodymium magnet pairs</strong> seated flush beneath wrapped
+          paper, engineered for crisp front-flap closure and verified on a physical white-dummy
+          sample before mass tooling.
+        </p>
+        <h3>At a glance: Changzhou factory production tolerances</h3>
+        <ul>
+          <li>
+            <strong>Board &amp; V-groove precision:</strong> 1,200 to 1,500 gsm solid greyboard
+            cut to <strong>+/-0.5 mm</strong> V-groove corner tolerance for 90-degree wall squareness.
+          </li>
+          <li>
+            <strong>Concealed magnet recess:</strong> N35/N52 neodymium discs (8 to 15 mm diameter)
+            milled flush at 2.0 to 2.5 mm recess depth so magnets do not telegraph through 128 to 157
+            gsm wrap paper.
+          </li>
+          <li>
+            <strong>Commercial governance:</strong> Locked MOQ of <strong>1,000 pieces per design</strong>{' '}
+            and <strong>US$2,000 product value per order</strong> (excluding freight, sampling, and
+            third-party fees).
+          </li>
+        </ul>
+        <div
+          style={{ overflowX: "auto" }}
+          role="region"
+          aria-label="Set-up magnetic book box vs collapsible flat-pack rigid box comparison"
+          tabIndex={0}
+        >
+          <table>
+            <caption>
+              Set-up magnetic book box vs. collapsible flat-pack magnetic rigid box: engineering and
+              freight comparison
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Engineering factor</th>
+                <th scope="col">Set-up magnetic book box</th>
+                <th scope="col">Collapsible flat-pack magnetic rigid box</th>
+                <th scope="col">Buyer selection guidance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Greyboard &amp; V-groove tolerance</th>
+                <td>1,200 to 1,500 gsm greyboard, +/-0.5 mm V-groove</td>
+                <td>1,200 to 1,500 gsm greyboard with scored fold walls, +/-0.5 mm</td>
+                <td>Both deliver sharp retail corners; set-up gives maximum corner rigidity</td>
+              </tr>
+              <tr>
+                <th scope="row">Magnet spec &amp; recess depth</th>
+                <td>2x N35/N52 discs recessed flush (2.0 to 2.5 mm)</td>
+                <td>2x N35/N52 flap magnets + 4 corner adhesive strips or corner magnets</td>
+                <td>Confirm snap force through final textured or laminated wrap on sample</td>
+              </tr>
+              <tr>
+                <th scope="row">Export freight CBM</th>
+                <td>Ships fully assembled (100% carton volume)</td>
+                <td>Ships flat (50% to 70% lower export CBM vs. set-up)</td>
+                <td>Choose collapsible for long-haul sea/air freight on boxes &gt;220 mm wide</td>
+              </tr>
+              <tr>
+                <th scope="row">MOQ &amp; kitting labor</th>
+                <td>1,000 pcs / US$2,000 min; zero destination assembly</td>
+                <td>1,000 pcs / US$2,000 min; ~10 to 15 sec pop-up at pack-out</td>
+                <td>Compare ocean freight savings against destination fulfillment labor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Step-by-step Changzhou white-dummy workflow</h3>
+        <ol>
+          <li>
+            <strong>Step 1 (Brief &amp; CAD spec):</strong> Send internal L x W x H (mm), filled
+            product weight, wrap stock, and target quantity (1,000+ pcs per design).
+          </li>
+          <li>
+            <strong>Step 2 (Physical white-dummy build):</strong> Our Changzhou engineering team
+            CAD-cuts an unprinted white dummy in 1,200 to 1,500 gsm board with recessed N35/N52
+            magnet pockets (+/-0.5 mm tolerance).
+          </li>
+          <li>
+            <strong>Step 3 (Loaded closure &amp; CBM sign-off):</strong> Test product fit, 20-cycle
+            spine flex, magnet snap through wrap caliper, and export carton CBM.
+          </li>
+          <li>
+            <strong>Step 4 (Mass tooling &amp; QA release):</strong> Cut production dies, run offset
+            print and finishing, and complete pre-shipment AQL inspection.
+          </li>
+        </ol>
+        <h3>Pre-production QA checklist</h3>
+        <ul>
+          <li>Verify magnet polarity alignment and flush seating with zero surface bump on dark wraps.</li>
+          <li>Check +/-0.5 mm lid-to-base flush alignment and clean glue-free inner spine creases.</li>
+          <li>Confirm lid headroom over pumps, droppers, or glass stoppers with the insert seated.</li>
+          <li>Validate closed outer dimensions inside an E-flute or B-flute corrugated export shipper.</li>
+        </ul>
+      </section>
 
       <section className="purchase-guide" aria-labelledby="magnet-caliper-table">
         <p className="section-kicker">Magnet &amp; board engineering</p>

@@ -268,6 +268,124 @@ export default function FinishesLibraryPage() {
         </p>
       </section>
 
+      <section className="purchase-guide" aria-labelledby="eu-print-recyclable-finishes">
+        <p className="section-kicker">
+          2026-2027 European Print &amp; Recyclable Finish Engineering · Updated 2026-12-16
+        </p>
+        <h2 id="eu-print-recyclable-finishes">
+          ISO 12647-2:2027 Offset Revision &amp; PPWR De-Inkable Metallic Coatings (EU Foil-Free
+          Pathway)
+        </h2>
+        <p>
+          European packaging buyers preparing for 2026 to 2027 compliance face two converging
+          engineering shifts: the upcoming <strong>ISO 12647-2:2027</strong> offset print standard
+          revision (ISO TC130 WG3 agreement) and <strong>EU PPWR</strong> recyclability gates that
+          penalize heavy plastic film lamination and excessive non-de-inkable metallic coverage.
+          ISO 12647-2:2027 consolidates offset color control into{" "}
+          <strong>3 standardized print conditions</strong> paired with{" "}
+          <strong>12 native substrate profiles</strong>, allowing repeatable color targeting across
+          coated art papers, uncoated cotton stocks, and recycled greyboard wraps without forcing
+          unrealistic white-point assumptions. On the decoration side,{" "}
+          <strong>PPWR-compliant de-inkable metallic coatings</strong> (such as Stahl Senoprint UV
+          and water-based metallic coating routes) give EU brands a foil-free metallic effect that
+          preserves fiber recovery under 4evergreen v4 and Cepi v3 recyclability protocols.
+        </p>
+        <div
+          style={{ overflowX: "auto" }}
+          role="region"
+          aria-label="De-inkable metallic coatings vs traditional hot foil stamping under 4evergreen v4 and Cepi v3"
+          tabIndex={0}
+        >
+          <table>
+            <caption>
+              EU recyclability and de-inking comparison: de-inkable metallic coatings vs.
+              traditional hot foil stamping (4evergreen v4 / Cepi v3 reference)
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Metallic decoration route</th>
+                <th scope="col">4evergreen v4 / Cepi v3 de-inking &amp; fiber recovery</th>
+                <th scope="col">EU PPWR &amp; plastic-film impact</th>
+                <th scope="col">Best-fit European packaging use case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">De-inkable metallic coating (e.g., Stahl Senoprint UV / water-based)</th>
+                <td>
+                  Engineered for standard mill pulping and de-inking; avoids large metallic flake
+                  contamination in screening
+                </td>
+                <td>
+                  Foil-free and BOPP-film-free; supports high-grade mono-material paperboard
+                  recyclability targets
+                </td>
+                <td>
+                  Large-area metallic panels, EU beauty folding cartons, and high-volume luxury
+                  sleeves
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Localized accent hot foil stamping (&lt;5% surface coverage)</th>
+                <td>
+                  Typically tolerable in standard recycling streams when carrier film is separated
+                  and coverage stays minimal
+                </td>
+                <td>
+                  No full-sheet plastic lamination required when stamped directly onto dyed-through
+                  uncoated paper
+                </td>
+                <td>
+                  Crisp brand crests and minimalist logos on rigid gift boxes paired with blind
+                  debossing
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Traditional large-area hot foil or metallized PET lamination</th>
+                <td>
+                  High risk of pulper screening rejects and lower Cepi v3 recyclability scores on
+                  heavy coverage
+                </td>
+                <td>
+                  Triggers eco-modulation fee penalties under EU PPWR recyclability performance
+                  grades
+                </td>
+                <td>
+                  Legacy non-EU collector editions where archival presentation outweighs municipal
+                  pulping
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>4-step EU sample approval checklist (Changzhou factory)</h3>
+        <ol>
+          <li>
+            <strong>Step 1 (Substrate &amp; ISO 12647-2:2027 profile):</strong> Match your target
+            coated, uncoated, or recycled board to the nearest native substrate profile and agree on{" "}
+            <a href="/insights/packaging-color-tolerance-delta-e-pantone-proof-guide">
+              Delta E2000 color tolerances
+            </a>
+            .
+          </li>
+          <li>
+            <strong>Step 2 (Finish &amp; PPWR BOM selection):</strong> Choose between de-inkable
+            metallic coatings, aqueous varnish, or localized accent foil (&lt;5% coverage) to align
+            with <a href="/ppwr-compliant-packaging">EU PPWR recyclability guidelines</a>.
+          </li>
+          <li>
+            <strong>Step 3 (Physical white-dummy &amp; wet-proof review):</strong> Approve structural
+            fit on a physical white-dummy and inspect decorated rub resistance and metallic sheen
+            under D50 viewing light from our Changzhou facility.
+          </li>
+          <li>
+            <strong>Step 4 (Production release &amp; MOQ):</strong> Lock plates, coating screens,
+            and material declarations before bulk production (MOQ 1,000 pieces per design and US$2,000
+            product value per order, excluding freight, sampling, and third-party fees).
+          </li>
+        </ol>
+      </section>
+
       <section className="industry-section" aria-labelledby="finish-cards">
         <div>
           <p className="section-kicker">Finish categories</p>

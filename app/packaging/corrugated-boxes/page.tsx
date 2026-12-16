@@ -230,6 +230,112 @@ export default function Page() {
         </div>
       </section>
 
+      <section
+        className="catalogue-shell"
+        aria-labelledby="corrugated-us-ad-firewall"
+      >
+        <div className="purchase-guide">
+          <p className="section-kicker">
+            US Trade Policy &amp; Total Landed Cost (TLC) Firewall · Updated 2026-12-16
+          </p>
+          <h2 id="corrugated-us-ad-firewall">
+            Navigating the Oct 20, 2026 U.S. DOC Corrugated Die-Cut Antidumping Investigation
+            (97.71% to 297.26%) and Dec 1, 2026 USTR Section 301 Review
+          </h2>
+          <p>
+            On <strong>October 20, 2026</strong>, the U.S. Department of Commerce (DOC) initiated an
+            antidumping (AD) duty investigation into corrugated die-cut cardboard boxes imported
+            from China, citing alleged dumping margins of <strong>97.71% to 297.26%</strong> (source:{' '}
+            <a
+              href="https://www.trade.gov"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              trade.gov
+            </a>
+            ). In parallel, the <strong>December 1, 2026 USTR Section 301 review</strong> evaluates
+            proposed <strong>15% to 35%</strong> duties across selected paper and plastic packaging
+            categories. For U.S. importers whose primary retail or gift packaging does not require
+            corrugated fluting, evaluating out-of-scope board constructions at the{' '}
+            <strong>physical white-dummy stage</strong> at our Changzhou factory protects Total
+            Landed Cost (TLC) before tooling is released (MOQ 1,000 pieces per design and US$2,000
+            product value per order, excluding freight, sampling and third-party fees).
+          </p>
+          <div
+            className="knowledge-table"
+            role="region"
+            aria-label="US corrugated die-cut antidumping scope vs out-of-scope rigid and folding carton comparison"
+            tabIndex={0}
+          >
+            <table>
+              <caption>
+                In-scope U.S. corrugated die-cut cardboard boxes vs. out-of-scope rigid greyboard
+                and high-caliper SBS/FBB folding carton alternatives
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Packaging structure</th>
+                  <th scope="col">Board specification</th>
+                  <th scope="col">Oct 20, 2026 U.S. DOC AD scope status</th>
+                  <th scope="col">TLC &amp; white-dummy strategy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Corrugated die-cut cardboard boxes</th>
+                  <td>E-flute, B-flute, or BC-flute corrugated fiberboard</td>
+                  <td>
+                    <strong>In-scope</strong> of Oct 20, 2026 U.S. DOC AD initiation (alleged
+                    margins 97.71% to 297.26%) plus Dec 1, 2026 USTR 301 review (15% to 35%
+                    proposed)
+                  </td>
+                  <td>
+                    Reserve for non-U.S. destinations or confirm HS classification and landed duty
+                    exposure with your customs broker before ordering dies.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a href="/packaging/custom-rigid-boxes">Luxury rigid boxes</a> &amp;{' '}
+                    <a href="/packaging/collapsible-rigid-boxes">collapsible flat-pack rigid</a>
+                  </th>
+                  <td>1,200 to 1,500 gsm solid greyboard core wrapped in specialty or art paper</td>
+                  <td>
+                    <strong>Out-of-scope</strong> of corrugated die-cut cardboard box AD scope
+                    (solid rigid greyboard construction, non-corrugated)
+                  </td>
+                  <td>
+                    Use collapsible flat-pack rigid structures to cut export CBM while upgrading
+                    retail presentation; validate fit on a physical white-dummy first.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a href="/packaging/folding-cartons">High-caliper SBS/FBB folding cartons</a>
+                  </th>
+                  <td>600 to 800 gsm multi-ply virgin SBS or FBB solid paperboard</td>
+                  <td>
+                    <strong>Out-of-scope</strong> of corrugated die-cut cardboard box AD scope
+                    (solid folding boxboard, non-corrugated)
+                  </td>
+                  <td>
+                    Ideal for U.S. retail kits and lightweight DTC inner packs; ships 100% flat at
+                    low ocean CBM and confirms stiffness on a CAD-cut white dummy.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Disclaimer: Tariff classification and antidumping scope applicability depend on final
+            product construction and formal U.S. Customs and Border Protection (CBP) rulings. Pair
+            our <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a> with a{' '}
+            <a href="/samples">Changzhou white-dummy sample</a> to compare landed box cost across
+            corrugated, rigid, and solid paperboard structures.
+          </p>
+        </div>
+      </section>
+
       <FamilyProductDirectory family="corrugated" />
       <BuyerPlanning kind="corrugated" />
       <SiteFooter />
