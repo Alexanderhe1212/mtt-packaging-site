@@ -110,7 +110,7 @@ export default function Home() {
       <a href="/packaging/custom-metal-tins">Custom metal tins</a>
     </nav>
     <section className="ed-collection">
-      <header className="ed-section-heading"><h2>Custom packaging we develop.</h2><p>Four packaging families, each sized around your product and matched with inserts, finishes and bags. Compare dedicated hubs for <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a> and <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness packaging</a>, or start with our <a href="/samples">white-dummy sampling service</a>.</p></header>
+      <header className="ed-section-heading"><h2>Custom packaging we develop.</h2><p>Four packaging families, each sized around your product and matched with inserts, finishes and bags. Compare dedicated hubs for <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, <a href="/packaging/anti-tarnish-jewelry-gift-boxes">anti-tarnish jewelry gift boxes</a>, <a href="/packaging/custom-watch-boxes">custom luxury watch boxes</a>, <a href="/packaging/double-bottle-wine-gift-boxes">double-bottle wine gift boxes</a>, <a href="/packaging/custom-chocolate-confectionery-boxes">custom chocolate &amp; confectionery boxes</a> and <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness packaging</a>, or start with our <a href="/samples">white-dummy sampling service</a>.</p></header>
       <div className="ed-product-grid">
         {[
           ['Rigid Boxes','/design/rigid-editorial.webp','custom-rigid-boxes','Wrapped rigid board, fitted interiors and controlled presentation for premium products.','Forest green rigid perfume box with a separate lift-off lid, gold foil mark and cream fitted insert holding the bottle'],
@@ -150,12 +150,12 @@ export default function Home() {
       <div className="hp-why-copy">
         <p className="hp-kicker">Why MTT Packaging</p>
         <h2 id="why-mtt-title">One accountable contact, from brief to delivery.</h2>
-        <p>Our packaging factory is in Changzhou, Jiangsu, China. One direct contact coordinates specification, sampling, production and delivery details, so structure, print, insert and packing decisions stay in one place.</p>
+        <p>Our <a href="/about/changzhou-rigid-box-factory">Changzhou rigid box OEM factory</a> is in Jiangsu, China. One direct contact coordinates specification, sampling, production and delivery details, so structure, print, insert and packing decisions stay in one place.</p>
         <ul>
           <li><b>Structure and insert engineering</b><span>Magnetic, lift-off, drawer, shoulder-neck and carton structures in custom dimensions, with paper, molded pulp, EVA or fabric-covered inserts.</span></li>
           <li><b>Materials and finishes</b><span>Board, wrapping paper, foil, embossing, spot UV and lamination specified per component and confirmed on a physical sample.</span></li>
           <li><b>Quality checks at each stage</b><span>Material, printing, finishing, assembly and packing checks; print colours compared against Pantone references and approved proofs.</span></li>
-          <li><b>Export packing and delivery</b><span>Carton count, CBM, labelling and shipping terms confirmed for your destination.</span></li>
+          <li><b>Export packing and delivery</b><span>Carton count, CBM, labelling, <a href="/tools/eu-ppwr-compliance-checklist">EU PPWR 2026-2030 compliance checklist</a> and shipping terms confirmed for your destination.</span></li>
         </ul>
         <div className="hp-why-contact"><div><b>Hugo He</b><span>Custom packaging consultant · replies within 24 hours</span></div><a className="button" href="/request-a-quote">Send your brief →</a><a className="ed-text-link" href={whatsapp} target="_blank" rel="noreferrer">WhatsApp Hugo</a></div>
       </div>

@@ -53,7 +53,7 @@ export default function ToolsPage() {
       <header className="page-hero">
         <p className="section-kicker">Free Packaging Tools</p>
         <h1>Free Packaging Tools</h1>
-        <p>Use MTT Packaging’s free online calculators to size custom rigid boxes and folding cartons from product measurements, estimate export master carton CBM and air volumetric chargeable weight, and preview box structures before requesting a physical white-dummy sample from our Changzhou factory (MOQ 1,000 pieces per design and US$2,000 product value per order).</p>
+        <p>Use MTT Packaging’s free online calculators to size custom rigid boxes and folding cartons from product measurements, estimate export master carton CBM and air volumetric chargeable weight, and preview box structures before requesting a physical white-dummy sample from our <a href="/about/changzhou-rigid-box-factory">Changzhou rigid box OEM factory</a> (MOQ 1,000 pieces per design and US$2,000 product value per order).</p>
       </header>
 
       <section className="tools-grid-section">
