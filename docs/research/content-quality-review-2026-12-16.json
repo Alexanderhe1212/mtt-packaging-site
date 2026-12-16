@@ -82,5 +82,38 @@
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R1935",
       "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
     ]
+  },
+  {
+    "slug": "collapsible-rigid-vs-corrugated-die-cut-us-tariff-landed-cost-guide",
+    "primaryQuery": "collapsible rigid boxes vs corrugated die cut boxes 2026 US tariff landed cost",
+    "searchEvidence": "Targets 2026 US trade-remedy BOFU comparison between in-scope corrugated die-cut boxes (Oct 20, 2026 DOC AD) and out-of-scope flat-pack collapsible rigid greyboard boxes; zero cannibalization with general DDP guide.",
+    "customerDecision": "Evaluate Total Landed Cost across HTSUS 4819 scope, flat-pack ISO 3394/6780 CBM, and Changzhou physical white-dummy verification before releasing cutting dies.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 30/30 numeric claims sourced or KB-verified and 4.6% 5-gram site overlap.",
+      "Includes 2 source-attributed comparison tables (US DOC AD / USTR 301 / HTSUS 4819 scope + engineering/logistics matrix), custom Total Landed Cost SVG diagram, 5-step Changzhou white-dummy <ol> workflow, and 4 FAQs.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and third-party fees) with zero /request-a-quote links in body HTML and zero em-dashes."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.trade.gov",
+      "https://ustr.gov",
+      "https://hts.usitc.gov",
+      "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.iso.org/standard/30524.html",
+      "https://www.iso.org/standard/1141.html",
+      "https://ista.org"
+    ]
   }
 ]

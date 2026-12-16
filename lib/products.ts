@@ -61,7 +61,7 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'custom-skincare-duo-auto-bottom': '2026-12-14',
   'custom-reed-diffuser-tuck': '2026-12-14',
   'custom-corrugated-packaging-set': '2026-12-14',
-  'custom-wine-packaging-set': '2026-12-14',
+  'custom-wine-packaging-set': '2026-12-16',
   'tea-pair-collapsible-magnetic-rigid-box': '2026-12-16',
   'coffee-kit-collapsible-magnetic-rigid-box': '2026-12-16',
   'custom-candle-packaging-set': '2026-12-14',
@@ -78,7 +78,7 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'custom-v-groove-magnetic-rigid-box': '2026-12-15',
   'custom-fold-flat-collapsible-rigid-gift-box': '2026-12-15',
   'matcha-kit-collapsible-magnetic-rigid-box': '2026-12-16',
-  'chocolate-gift-collapsible-magnetic-rigid-box': '2026-12-15',
+  'chocolate-gift-collapsible-magnetic-rigid-box': '2026-12-16',
   'custom-round-cylinder-hat-rigid-box': '2026-12-15',
   'custom-auto-bottom-retail-folding-carton': '2026-12-15',
 };
