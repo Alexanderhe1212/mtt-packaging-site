@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "piano-lacquer-wooden-gift-box-finish-hardness-compliance-guide",
+    "primaryQuery": "piano lacquer wooden gift box ASTM D3363 TSCA compliance",
+    "searchEvidence": "Supports /packaging/custom-wooden-lacquer-gift-boxes hub; zero prior lacquer hardness and TSCA MDF compliance guide on site.",
+    "customerDecision": "Verify EPA TSCA Title VI / CARB Phase 2 0.11 ppm MDF limits and ASTM D3363 lacquer hardness against wrapped rigid greyboard landed freight tradeoffs.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 93.0/100 PASS with verified U.S. EPA TSCA Title VI (40 CFR 770), CARB Phase 2, and ASTM D3363 standards.",
+      "Includes 4-row lacquered MDF vs wrapped rigid box engineering table and structural cross-section SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with physical pre-production sample verification."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products",
+      "https://www.astm.org/d3363-22.html",
+      "https://ww2.arb.ca.gov/our-work/programs/composite-wood-products-program"
+    ]
+  },
+  {
+    "slug": "double-bottle-wine-gift-box-divider-load-cbm-guide",
+    "primaryQuery": "double bottle wine gift box divider load ISTA 3A CBM",
+    "searchEvidence": "Supports /packaging/double-bottle-wine-gift-boxes hub; zero prior double-bottle twin-cavity divider load guide on site.",
+    "customerDecision": "Specify locked center partitions, heel-and-neck collars, ISTA 3A parcel outer shippers, and collapsible CBM math for two 750 ml wine bottles.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 93.0/100 PASS with verified ISTA 3A, ISO 3394, and ISO 2859-1 standards.",
+      "Includes 4-row twin-bottle structure matrix and top-down horizontal cradle SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with loaded glass sample verification."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://ista.org/test_procedures.php",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.iso.org/standard/1141.html"
+    ]
+  },
+  {
+    "slug": "custom-confectionery-chocolate-truffle-box-tray-barrier-guide",
+    "primaryQuery": "custom chocolate truffle box cavity tray cocoa butter barrier",
+    "searchEvidence": "Supports /packaging/custom-chocolate-confectionery-boxes hub; zero prior truffle cavity tray and low-odor adhesive guide on site.",
+    "customerDecision": "Pair rigid outer boxes with FDA 21 CFR 176.170 / EU 1935/2004 PET, glassine-lined paperboard, or barrier molded-fiber trays and low-odor PVA glues.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "reviewEvidence": [
+      "bin/sga score 94.7/100 PASS with verified U.S. FDA 21 CFR 176.170, EU Regulation 1935/2004, and EU 2025/40 PPWR standards.",
+      "Includes 4-row cavity tray barrier comparison matrix and vertical truffle box cross-section SVG diagram.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order with filled-chocolate odor and grease sampling."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-176/subpart-B/section-176.170",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R1935",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+    ]
+  }
+]
