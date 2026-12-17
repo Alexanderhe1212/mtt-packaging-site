@@ -21,9 +21,9 @@ export const organization = {
   areaServed: 'Worldwide',
   sameAs: [
     'https://www.youtube.com/watch?v=Lr7bnp42ag8',
-    'https://www.pinterest.com/alexanderhe1212/mtt/',
     'https://www.trustpilot.com/review/mttpackaging.com',
     'https://clutch.co/profile/mtt-packaging',
+    'https://zenodo.org/records/25275245',
   ],
   knowsAbout: ['Custom rigid boxes', 'Magnetic rigid gift boxes', 'Shoulder-neck rigid boxes', 'Drawer boxes', 'Folding cartons', 'Corrugated mailer boxes', 'Custom paper bags', 'Custom packaging inserts', 'Custom metal tins', 'Perfume packaging', 'Perfume discovery set boxes', 'Cosmetic packaging', 'Skincare gift set boxes', 'Paperboard sleeve and tray boxes', 'Reed diffuser and home fragrance packaging', 'Jewelry and watch packaging', 'Gift set packaging', 'Packaging sampling and quality control'],
   hasOfferCatalog: {
