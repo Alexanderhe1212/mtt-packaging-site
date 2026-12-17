@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "mtt-pre-shipment-aql-qc-inspection-checklist-guide",
+    "primaryQuery": "pre-shipment AQL QC inspection checklist",
+    "searchEvidence": "Flagship zero-fabrication trust-backer guide addressing Proof Map P2 gap with public ISO 2859-1 AQL 2.5 Major / 4.0 Minor rigid and corrugated box pre-shipment QC protocol.",
+    "customerDecision": "Attach a verifiable ISO 2859-1 AQL 2.5 / 4.0 defect classification table, 5-stage Changzhou QC workflow, and buyer photo/video sign-off gate directly to the purchase order.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS on both JSON record and built static HTML (24/24 numeric claims sourced or KB-verified, 9.4% 5-gram site overlap, 56-word standalone Direct Answer).",
+      "Honest zero-fabrication certification disclosure: explicitly states MTT does not claim ISO 9001, FSC, or BSCI certificates, instead enforcing ISO 2859-1 AQL 2.5 Major / 4.0 Minor inspection with timestamped photo/video sign-off and verified Changzhou factory video (https://www.youtube.com/watch?v=Lr7bnp42ag8).",
+      "Includes complete Critical/Major/Minor/Functional defect classification table (ISO 2859-1, ISTA 3A, ISO 534, ISO 536, MTT-F-0029, MTT-F-0082, MTT-F-0293, MTT-F-0294), custom inline SVG 5-stage Changzhou QC workflow diagram with accessible aria-label and <desc>, 5-step <ol> buyer sign-off procedure, 4 FAQs, and 3 contextual inbound links from unlocked MTT guides.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees) with zero /request-a-quote links and zero em-dashes."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/1141.html",
+      "https://www.iso.org/standard/53060.html",
+      "https://www.iso.org/standard/77583.html",
+      "https://ista.org/test_procedures.php",
+      "https://www.youtube.com/watch?v=Lr7bnp42ag8"
+    ]
+  }
+]
