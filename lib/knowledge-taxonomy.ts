@@ -93,6 +93,7 @@ export const knowledgeTopics = [
       "double-bottle-wine-gift-box-divider-load-cbm-guide",
       "custom-confectionery-chocolate-truffle-box-tray-barrier-guide",
       "collapsible-rigid-vs-corrugated-die-cut-us-tariff-landed-cost-guide",
+      "two-tier-rigid-sample-box-board-spec-guide",
       "custom-packaging-tooling-die-plate-charges-guide",
       "custom-packaging-reorder-moq-guide",
       "cheapest-vs-premium-custom-packaging-box",

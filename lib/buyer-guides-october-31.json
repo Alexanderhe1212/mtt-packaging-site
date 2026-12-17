@@ -86,12 +86,33 @@
         "<p>The catalogue specification describes a coated shopping-bag paper with gloss lamination and colour printing. Review the assembled top fold, panel edges and bottom after finishing. Ask how the chosen coating or film affects the adhesive area and whether reinforcement changes the feel at the handle.</p><p><a href=\"https://next.henkel-adhesives.com/us/en/industries/packaging-and-converting/paper-solutions.html\">Henkel describes coatings, substrates and converting conditions as interacting variables</a>. The practical purchasing step is to sample the actual paper, finish and bonding method together. Do not approve an unprinted paper swatch as though it were the completed bag.</p><p>Where end-of-life requirements matter, specify the whole construction, including film, ribbon and reinforcement. Ask the intended collection or processing route how that combination is handled; the word “paper” alone does not establish recyclability.</p>"
       ],
       [
+        "Paper bag thickness guide and paper bag grade comparison",
+        "<p>Buyers searching for a paper bag thickness guide or paper bag grade spec often compare grammage alone, yet basis weight (<a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536</a>) and sheet caliper (<a href=\"https://www.iso.org/standard/53060.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 534</a>) behave differently across coated and kraft mills. At MTT Packaging in Changzhou, Jiangsu, China, reinforced Euro totes and retail gift bags typically pair 210 to 300 gsm body paper with a 450 gsm top turnover card and a 450 gsm bottom reinforcement board <!-- kb:MTT-F-0275 --> <!-- kb:MTT-F-0002 -->. For reference on how caliper scales with density rather than weight alone, <a href=\"https://www.iggesund.com/insights/paperboard-know-how/general-technical-information/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen technical data</a> lists 350 gsm virgin board at 465 um nominal thickness with +/-4% tolerance under ISO 536 and ISO 534 <!-- kb:MTT-F-0104 -->.</p><table class=\"comparison-table\"><caption>Paper bag grade and thickness specification guide for retail carry bags</caption><thead><tr><th>Paper bag grade</th><th>Typical grammage range</th><th>Surface and fold properties</th><th>Reinforcement and sample check</th></tr></thead><tbody><tr><td>Coated art paper (C1S/C2S)</td><td>210 to 300 gsm <!-- kb:MTT-F-0275 --></td><td>Smooth ink holdout for Pantone solids; usually laminated to prevent gusset crease cracking</td><td>Pair with 450 gsm turnover top and base card; check lamination scuffing on dark ink folds <!-- kb:MTT-F-0275 --></td></tr><tr><td>Bleached white kraft</td><td>210 to 250 gsm <!-- kb:MTT-F-0275 --></td><td>Higher unlaminated tear resistance and clean white print base with natural matte fibre feel</td><td>Confirm handle punch-hole tear resistance under loaded hang check <!-- kb:MTT-F-0051 --></td></tr><tr><td>Unbleached brown kraft</td><td>210 to 250 gsm <!-- kb:MTT-F-0275 --></td><td>Strong virgin kraft fibre stretch; base brown shade shifts ink colours unless white ink under-printed</td><td>Verify ink contrast on actual mill grade and test bottom-fold glue bond <!-- kb:MTT-F-0051 --></td></tr><tr><td>Top turnover and bottom card</td><td>450 gsm reinforcement board <!-- kb:MTT-F-0275 --></td><td>Distributes handle lift force across the top fold and stops boxed perfume corners from sagging the base</td><td>Verify full Width x Gusset x Height fit with the actual boxed product on a physical sample <!-- kb:MTT-F-0051 --></td></tr></tbody></table><p>Before approving mass production, inspect the complete converted bag (body paper grade, lamination, 450 gsm top and base cards, and handle knots) under <a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1</a> General Inspection Level II (for lots of 501 to 1,200 units, sample code J draws 80 units with AQL 2.5 accept 5, reject 6) <!-- kb:MTT-F-0293 -->. Orders at MTT Packaging start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, and other fees <!-- kb:MTT-F-0005 --> <!-- kb:MTT-F-0007 -->.</p>"
+      ],
+      [
         "Approve one complete bag specification",
         "<p>Keep the approved print reference, paper grade, finish, handle attachment, reinforcement and finished dimensions under one revision. Confirm whether tissue or a pouch is supplied with the bag or packed separately. Record the loaded sample used for approval.</p><p>When comparing quotations, ask each supplier to price the same construction. Otherwise a lower number may reflect a different finish or reinforcement arrangement. If a substitution is proposed, review the affected print, bond and loaded checks before accepting it.</p><p>The <a href=\"/insights/custom-packaging-sampling-process\">sampling guide</a> explains how to keep the physical reference and written specification aligned. Choose the bag by the finished retail use, then retain the evidence for reorders.</p>"
       ]
     ],
     "datePublished": "2026-10-31",
-    "dateModified": "2026-10-31",
-    "faq": []
+    "dateModified": "2026-12-17",
+    "faq": [
+      [
+        "What paper thickness (gsm) is recommended in a retail paper bag thickness guide?",
+        "For reinforced Euro totes and perfume retail gift bags, MTT Packaging typically uses 210 to 300 gsm body paper (coated art paper or kraft) paired with 450 gsm top turnover and bottom reinforcement cards. Exact sheet caliper (ISO 534) and fold durability are confirmed on a loaded physical sample before mass production."
+      ],
+      [
+        "How do I choose the right paper bag grade between coated art paper and kraft?",
+        "Choose coated art paper (210 to 300 gsm with matte or gloss lamination) when your artwork uses rich Pantone solids, fine typography, or foil stamping. Choose bleached white kraft or unbleached brown kraft when you want natural matte fibre texture and higher unlaminated tear strength."
+      ],
+      [
+        "What properties determine whether a paper bag holds a heavy rigid perfume box safely?",
+        "Load security depends on four combined properties: fibre furnish and tear strength of the body paper grade, 450 gsm turnover top and bottom reinforcement cards, knotted handle anchoring (cotton cord, PP cord, or grosgrain ribbon), and clean gusset-to-base glue bonding tested with the actual filled box."
+      ],
+      [
+        "What is the MOQ and sampling workflow for custom paper bags at MTT Packaging?",
+        "Custom paper bag production at our Changzhou, Jiangsu, China factory starts at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, and other fees. Every order begins with a physical sample sign-off to verify dimensions, paper grade, finish, and loaded handle strength."
+      ]
+    ]
   }
 ]

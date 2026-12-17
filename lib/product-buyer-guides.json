@@ -2206,5 +2206,62 @@
       "测量装好滴管肩套与胶头后的总高，确认磨砂瓶身可接触区域，并在实装样品上核对围边摩擦阻尼与盒盖落位。"
     ],
     "guide": "dropper-serum-shoulder-neck-box-fit"
+  },
+  "MTT-E0199": {
+    "answer": [
+      "A custom litho-laminated corrugated mailer (FEFCO 0427 roll-end front tuck) built by offset-printing a 250 to 300 gsm coated top sheet, applying protective matte or anti-scuff BOPP film lamination, and mounting it onto E-flute or B-flute corrugated board. Compared with direct flexo mailers, laminated mailers deliver sharp Pantone color accuracy, clean fine typography, and reduced washboarding while shipping flat.",
+      "定制彩印裱瓦楞飞机盒（FEFCO 0427 结构），先在 250 至 300 gsm 涂布面纸上进行胶印并覆防刮哑膜，再裱贴至 E 楞或 B 楞瓦楞芯纸。相比普通水印瓦楞盒，彩印覆膜飞机盒兼顾专色精度、防刮耐磨与平板运输优势。"
+    ],
+    "selection": [
+      "Choose laminated mailers when your e-commerce subscription box, skincare kit, or retail gift mailer requires crisp photographic artwork, dense Pantone solids, or hot foil stamping without flute-peak striping. Compare direct flexo corrugated mailers for simple 1 to 2 color logos, or a collapsible rigid box when luxury rigid greyboard walls are required.",
+      "当电商订阅盒、护肤套装或礼盒飞机盒需要高精度胶印、大面积专色或烫金且不想出现瓦楞楞痕时，优先选择彩印裱瓦楞飞机盒；若仅为简单单双色标识可对比柔印瓦楞盒，若需硬质灰板礼盒质感可对比折叠磁吸礼盒。"
+    ],
+    "review": [
+      "Share internal usable dimensions, filled product weight, and whether the mailer ships bare by courier or inside an outer master carton. On the Changzhou factory physical white dummy, check side-wing lock tension, flute direction, flat-cured sheet warp, outer BOPP crease durability, and internal divider clearance before releasing cutting dies. Remember that switching between E-flute and B-flute requires a new cutting die and fresh clearance check.",
+      "请提供内径可用尺寸、满装重量以及是否直接快递单发或装入外箱运输。在常州工厂实物白样上实测侧翼锁扣松紧、瓦楞方向、裱合压平后的防翘曲表现、折痕覆膜抗裂性及内衬间隙；注意 E 楞与 B 楞切换不能共用同一套刀模。"
+    ],
+    "guide": "litho-laminated-vs-direct-flexo-corrugated-boxes",
+    "faqs": [
+      {
+        "q": [
+          "What makes laminated mailers different from direct flexo printed corrugated mailers?",
+          "彩印覆膜瓦楞飞机盒与直接柔印瓦楞盒有什么区别？"
+        ],
+        "a": [
+          "Laminated mailers print offset CMYK or Pantone graphics onto a smooth 250 to 300 gsm coated top sheet, protect the ink with matte or anti-scuff BOPP film lamination, and mount that sheet onto E-flute or B-flute corrugated board. This eliminates coarse flexo dot gain and minimizes flute washboarding across solid color panels.",
+          "彩印覆膜飞机盒先在 250 至 300 gsm 平滑涂布面纸上胶印四色或专色并覆防刮 BOPP 膜，再裱贴到 E 楞或 B 楞瓦楞板上，可避免柔印网点粗大并显著减少大面积满版色块的瓦楞楞痕。"
+        ]
+      },
+      {
+        "q": [
+          "Should I choose E-flute or B-flute for custom litho-laminated corrugated mailers?",
+          "定制彩印裱瓦楞飞机盒应该选 E 楞还是 B 楞？"
+        ],
+        "a": [
+          "Choose E-flute for crisp folds, compact flat-pack volume, and retail kits up to around 2 kg (such as 300 gsm grey-back coated board mounted to 120 g + 150 g E-flute). Choose B-flute when heavier glass bottles or multi-item kits need deeper cushioning. Switching flutes requires a separate cutting die and physical white-dummy re-check.",
+          "一般 2 kg 左右以内的零售套装且追求紧凑折痕与省体积时优先选 E 楞（约 1.5 至 1.8 mm）；较重玻璃瓶或多件重物需要更厚缓冲时选 B 楞（约 2.5 至 3.0 mm）。E 楞与 B 楞切换需重新开刀模并做实物白样确认。"
+        ]
+      },
+      {
+        "q": [
+          "How do you prevent board warping and lamination cracking on dark laminated mailers?",
+          "深色满版覆膜瓦楞飞机盒如何防止翘曲和折痕爆膜？"
+        ],
+        "a": [
+          "We control adhesive moisture and flat-press mounted sheets during curing to prevent concave warp, pair dark ink floods with anti-scuff matte BOPP lamination, and verify crease channel depth on a physical sample before mass die-cutting. Pre-shipment batches are inspected under ISO 2859-1 General Inspection Level II (AQL 2.5 Major).",
+          "我们通过控制裱合胶水含水率与压平定型减少翘曲，深色满版搭配防刮哑膜，并在大货模切前于实物样上实测压痕槽深与折痕抗爆膜性能，出货按 ISO 2859-1 一般检验水平 II（Major AQL 2.5）抽检。"
+        ]
+      },
+      {
+        "q": [
+          "What is the MOQ and sampling process for custom laminated mailers at MTT Packaging?",
+          "MTT Packaging 定制彩印覆膜飞机盒的起订量和打样流程是什么？"
+        ],
+        "a": [
+          "Our Changzhou, Jiangsu, China factory starts custom litho-laminated mailer orders at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees). Every project begins with a physical white-dummy structural sample to verify fit, side-wing locking, and insert clearance before mass production.",
+          "我们位于江苏常州的工厂起订量为每款 1,000 件，且每订单最低产品货值 2,000 美元（不含运费、样品费及其他费用）。所有项目均先制作实物白样确认尺寸贴合、侧翼锁扣与内托间隙后再安排大货生产。"
+        ]
+      }
+    ]
   }
 }

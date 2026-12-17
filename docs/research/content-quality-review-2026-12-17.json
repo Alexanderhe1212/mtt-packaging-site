@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "two-tier-rigid-sample-box-board-spec-guide",
+    "primaryQuery": "two-tier rigid sample box board spec",
+    "searchEvidence": "Zero-cannibalization engineering guide targeting heavy-load two-tier rigid sample box greyboard spec, internal shoulder ledge load paths, cavity span formulas, and ISO 2859-1 QC (closest existing page coverage 0.62).",
+    "customerDecision": "Lock greyboard gsm/caliper, 4-sided shoulder ledge vs divider support, cavity span, and ISO 3394 export carton CBM on a physical white dummy before mass tooling.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS with 24/24 numeric claims sourced or KB-verified and 8.6% 5-gram site overlap.",
+      "Includes source-attributed 5x4 board/standards table, custom inline SVG cross-section load-path diagram with <title>, worked cavity span & CBM formulas, 5-step Changzhou white-dummy <ol> workflow, 4 FAQs, and 3 contextual inbound internal links.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees) with zero /request-a-quote links in body HTML and zero em-dashes."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/53060.html",
+      "https://www.iso.org/standard/77583.html",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.iso.org/standard/30524.html",
+      "https://www.iso.org/standard/1141.html",
+      "https://ista.org/test_procedures.php"
+    ]
+  },
+  {
+    "slug": "paper-bag-material-selection",
+    "primaryQuery": "paper bag thickness guide",
+    "searchEvidence": "Page-2 GSC opportunity (paper bag thickness guide pos 13.46 / 24 impr, paper bag grade pos 13 / 1 impr); reinforced with paper bag grade & thickness H2/table (210-300 gsm body + 450 gsm turnover/base card, ISO 536/534) and 4 FAQs without altering locked Title/H1/slug.",
+    "customerDecision": "Compare coated art paper, bleached white kraft, and unbleached brown kraft alongside 450 gsm top turnover and base cards before loaded sample sign-off.",
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 98,
+    "reviewEvidence": [
+      "Added engineering H2 'Paper bag thickness guide and paper bag grade comparison' with 4x4 table grounded in MTT-F-0275, MTT-F-0104, ISO 536, ISO 534, and ISO 2859-1.",
+      "Added 4 buyer FAQs directly answering paper bag thickness, grade selection, load properties, and Changzhou MOQ/sampling."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/77583.html",
+      "https://www.iso.org/standard/53060.html",
+      "https://www.iso.org/standard/1141.html",
+      "https://www.iggesund.com/insights/paperboard-know-how/general-technical-information/"
+    ]
+  }
+]
