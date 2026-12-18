@@ -11,8 +11,8 @@ import MttShowcaseVideo, { mttShowcaseVideoSchema } from '../components/MttShowc
 export const metadata: Metadata = {
   openGraph: { siteName: 'MTT Packaging', type: 'website', url: '/', images: [{ url: '/og.jpg?v=gold-triangle', width: 1200, height: 630, alt: 'MTT Packaging custom packaging' }] },
   alternates: { canonical: '/' },
-  title: 'Custom Luxury Packaging Boxes China | MTT Packaging',
-  description: 'Custom rigid boxes, cartons, mailers, bags and inserts for perfume, cosmetics, jewelry and gift brands. MOQ 1,000 per design, sample first, worldwide.',
+  title: 'Custom Rigid Box Manufacturer China | MOQ 1,000 | MTT',
+  description: 'Changzhou OEM factory for custom rigid boxes, cartons, paper bags & inserts. MOQ 1,000 pcs ($2,000), white sample first, ISO 2859-1 AQL QC, 24h RFQ.',
 };
 
 const packagingChoices = [
@@ -30,7 +30,7 @@ const faqs = [
   ['Can MTT Packaging arrange international shipping?', 'Yes. Export packing and shipping terms can be planned for the destination. Freight is confirmed from the final carton count, CBM, weight and agreed trade terms.'],
   ['What is the usual lead time?', 'A typical custom order takes about 20–35 days after sample and artwork approval. Complex handmade structures and peak-season schedules may require longer.'],
   ['What information do you need for a quote?', 'Send product length × width × height, weight, quantity per design, delivery country and your required date. Add a product photo and artwork or reference links if available, and mark undecided materials or finishes so they can be reviewed.'],
-  ['How are print colours and quality checked?', 'Print colours are compared against Pantone references and approved proofs, and finished units are inspected for visual defects, dimensions, function and specification compliance. For projects requiring third-party inspection, MTT Packaging can coordinate with inspection services selected by the buyer.'],
+  ['How are print colors and quality checked?', 'Print colors are compared against Pantone references and approved proofs, and finished units are inspected for visual defects, dimensions, function and specification compliance. For projects requiring third-party inspection, MTT Packaging can coordinate with inspection services selected by the buyer.'],
   ['Which payment methods are available?', 'Bank transfer is available for confirmed production orders and PayPal for eligible payments. Available methods may depend on order value, project stage and the arrangements confirmed with MTT Packaging.'],
 ];
 const keyFacts = [
@@ -43,7 +43,7 @@ const keyFacts = [
 const buyerPaths = [
   ['By packaging type', 'Rigid boxes, folding cartons, mailers, paper bags and inserts.', '/packaging'],
   ['By industry', 'Perfume, cosmetics, jewelry & watches, gift sets and PR kits.', '/industries'],
-  ['Browse packaging designs', 'Filter ready-to-customise structures by product and family.', '/products'],
+  ['Browse packaging designs', 'Filter ready-to-customize structures by product and family.', '/products'],
   ['Plan your box size', 'Start with your product measurements to estimate the inside dimensions of your box.', '/tools/box-size-calculator'],
 ];
 const latestBuyerGuides = [...articles]
@@ -61,7 +61,7 @@ const buyerGuides = [
 const structuredData = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'MTT Packaging', url: siteUrl, inLanguage: 'en' },
   organization,
-  { '@type': 'WebPage', '@id': `${siteUrl}/#webpage`, url: `${siteUrl}/`, name: 'Custom Luxury Packaging Boxes China | MTT Packaging', inLanguage: 'en', isPartOf: { '@id': `${siteUrl}/#website` }, about: { '@id': `${siteUrl}/#organization` }, mainEntity: { '@id': `${siteUrl}/#packaging-families` } },
+  { '@type': 'WebPage', '@id': `${siteUrl}/#webpage`, url: `${siteUrl}/`, name: 'Custom Rigid Box Manufacturer China | MOQ 1,000 | MTT', inLanguage: 'en', isPartOf: { '@id': `${siteUrl}/#website` }, about: { '@id': `${siteUrl}/#organization` }, mainEntity: { '@id': `${siteUrl}/#packaging-families` } },
   { '@type': 'ItemList', '@id': `${siteUrl}/#packaging-families`, name: 'Custom packaging families', itemListElement: packagingChoices.map((item, index) => ({ '@type': 'ListItem', position: index + 1, item: { '@type': 'WebPage', name: item.name, url: `${siteUrl}${item.path}` } })) },
   { '@type': 'Person', '@id': `${siteUrl}/#hugo-he`, name: 'Hugo He', jobTitle: 'Custom Packaging Consultant', worksFor: { '@id': `${siteUrl}/#organization` }, email: 'info@mttpackaging.com', telephone: '+86 17207110964' },
   { '@type': 'Service', name: 'Custom Luxury Packaging Manufacturing', provider: { '@id': `${siteUrl}/#organization` }, areaServed: 'Worldwide', description: 'Custom rigid boxes, perfume packaging, cosmetic packaging, jewelry boxes and premium gift boxes for growing brands.', serviceType: ['Custom rigid boxes', 'Magnetic closure boxes', 'Drawer boxes', 'Perfume packaging', 'Cosmetic packaging', 'Jewelry packaging', 'Gift packaging', 'Custom inserts', 'Folding cartons', 'Paper bags'] },
@@ -74,7 +74,7 @@ const processSteps = [
   ['02', 'Sampling', 'Physical structural and printed samples confirm the design before any production commitment.'],
   ['03', 'Materials & Finishes', 'Board, wrap paper, foil, embossing, spot UV and insert surfaces are selected and tested.'],
   ['04', 'Production', 'Die-cutting, printing, hand assembly and finishing coordinated through suitable manufacturing capabilities.'],
-  ['05', 'Quality Control', 'Dimensional checks, colour verification, fit testing and packaging inspection.'],
+  ['05', 'Quality Control', 'Dimensional checks, color verification, fit testing and packaging inspection.'],
   ['06', 'Export & Delivery', 'Carton count, CBM, export packing and shipping terms coordinated to destination.'],
 ];
 
