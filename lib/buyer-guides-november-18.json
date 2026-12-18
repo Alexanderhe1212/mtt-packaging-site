@@ -425,8 +425,21 @@
     "summary": "Review hinged-lid and bottom-drawer gift boxes as one loaded structure: check insert support, tray divider and drawer travel with contents.",
     "intro": "The top compartment and the bottom drawer must work as one loaded structure. Decide how the contents are supported, then check the hinged lid, separation panel and drawer together. A box that opens smoothly while empty may behave differently once the intended items and packing materials are added.",
     "datePublished": "2026-11-19",
-    "dateModified": "2026-11-27",
-    "faq": [],
+    "dateModified": "2026-12-18",
+    "faq": [
+      [
+        "Why does a hinged-lid bottom-drawer gift box slide smoothly empty but bind when loaded?",
+        "Weight in the upper compartment deflects the intermediate divider panel downward onto the sliding drawer top. Verify wall stiffness, divider support shoulders, and drawer clearance on a physical white-dummy sample loaded with the actual products."
+      ],
+      [
+        "How should I check ribbon lid stays and drawer pulls during sample approval?",
+        "Test opening angle, ribbon attachment tension, and drawer pull grip with the full upper and lower contents installed. Confirm the ribbon clears fragile items when closing and the drawer pull sits flush for outer-carton packout."
+      ],
+      [
+        "What is MTT Packaging's MOQ for custom two-tier hinged-lid drawer boxes?",
+        "MTT Packaging in Changzhou, Jiangsu, China produces custom rigid gift boxes starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), with a physical white-dummy sample verified before bulk tooling."
+      ]
+    ],
     "cta": "Share product dimensions, quantities by design, artwork, destination and packing plan. MTT can review custom packaging projects from 1,000 pieces per design.",
     "sections": [
       [
@@ -443,7 +456,7 @@
       ],
       [
         "Ask for a comparable quotation",
-        "<p>Request separate lines for box shell, upper support, drawer insert, example and production artwork, sampling, tooling and outer shipping pack. State the quantity for each artwork version and destination. Compare like-for-like components before deciding whether a lower unit price really reflects the same set.</p><p>Review the <a href=\"/products/hinged-lid-drawer-two-tier-gift-box\">two-tier concept</a> with your product samples. MTT can review structural options and coordinate samples for custom projects from 1,000 pieces per design; the pictured logo, colours and finish are examples.</p>"
+        "<p>Request separate lines for box shell, upper support, drawer insert, example and production artwork, sampling, tooling and outer shipping pack. State the quantity for each artwork version and destination. Compare like-for-like components before deciding whether a lower unit price really reflects the same set.</p><p>Review the <a href=\"/products/hinged-lid-drawer-two-tier-gift-box\">two-tier concept</a> with your product samples. MTT can review structural options and coordinate samples for custom projects from 1,000 pieces per design; the pictured logo, colors and finish are examples.</p>"
       ],
       [
         "Decision table: record the next action",
@@ -451,7 +464,7 @@
       ],
       [
         "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://www.iggesund.com/insights/paperboard-know-how/paperboard-manual/paperboard-manual-publication/printing-and-converting-performance/the-packaging-operation/\">Primary technical reference</a>, accessed 19 November 2026.</li></ol>"
+        "<ol><li id=\"source-1\"><a href=\"https://www.iggesund.com/insights/paperboard-know-how/paperboard-manual/paperboard-manual-publication/printing-and-converting-performance/the-packaging-operation/\" target=\"_blank\" rel=\"noopener noreferrer\">Holmen / Iggesund Paperboard Manual: The Packaging Operation</a>, accessed 19 November 2026.</li><li><a href=\"https://www.iso.org/standard/1141.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 2859-1 Sampling procedures for inspection by attributes</a> (lot acceptance criteria).</li><li><a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA Transit Test Procedures</a> (complete packaged-product distribution screening).</li></ol>"
       ]
     ]
   },

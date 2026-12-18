@@ -306,7 +306,7 @@
     "summary": "Compare offset, digital, flexographic, and gravure printing for custom boxes: MOQ breakpoints, plate tooling, ISO 12647 color accuracy, and substrates.",
     "intro": "Offset lithography is the standard print method for 1,000+ custom folding cartons and rigid box wraps because it delivers sharp 300+ dpi halftones, tight ISO 12647 CMYK tolerances, and true Pantone spot inks at low plate cost. Digital printing suits short runs or multi-SKU versioning under ~500 units per design, while flexography serves direct-print corrugated shippers and gravure is reserved for ultra-high-volume flexible films.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "Which printing method is best for custom rigid boxes and folding cartons at 1,000+ units?",
@@ -325,7 +325,7 @@
     "sections": [
       [
         "Compare the four packaging print processes",
-        "<table class=\"comparison-table\"><thead><tr><th>Print method</th><th>Typical MOQ &amp; tooling</th><th>Color &amp; detail</th><th>Best packaging application</th></tr></thead><tbody><tr><td>Sheetfed Offset</td><td>1,000+ pcs; low aluminum plate cost</td><td>Highest sharpness, true Pantone spot ink, ISO 12647 control</td><td>Folding cartons, rigid box wraps, Euro totes, inserts</td></tr><tr><td>Digital Press</td><td>50–500 pcs; zero plate tooling</td><td>Good CMYK, no true metallic/spot Pantone ink</td><td>Pre-launch prototypes, variable QR/lot runs, small multi-SKU</td></tr><tr><td>Flexographic</td><td>1,000–5,000+ pcs; polymer plate per color</td><td>Lower screen ruling on rough kraft; water-based inks</td><td>Direct-print corrugated shippers, kraft tape, poly mailers</td></tr><tr><td>Rotogravure</td><td>50,000+ pcs; expensive engraved cylinders</td><td>Very consistent heavy ink laydown at high speed</td><td>Long-run flexible pouches, shrink sleeves, roll labels</td></tr></tbody></table>"
+        "<table class=\"comparison-table\"><thead><tr><th>Print method</th><th>Typical MOQ &amp; tooling</th><th>Color &amp; detail</th><th>Best packaging application</th></tr></thead><tbody><tr><td>Sheetfed Offset</td><td>1,000+ pcs; low aluminum plate cost</td><td>Highest sharpness, true Pantone spot ink, <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2</a> control</td><td>Folding cartons, rigid box wraps, Euro totes, inserts</td></tr><tr><td>Digital Press</td><td>50–500 pcs; zero plate tooling</td><td>Good CMYK, no true metallic/spot Pantone ink</td><td>Pre-launch prototypes, variable QR/lot runs, small multi-SKU</td></tr><tr><td>Flexographic</td><td>1,000–5,000+ pcs; polymer plate per color</td><td>Lower screen ruling on rough kraft; water-based inks (<a href=\"https://www.iso.org/standard/74298.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-6</a>)</td><td>Direct-print <a href=\"https://www.fefco.org/technical-information/fefco-code\" target=\"_blank\" rel=\"noopener noreferrer\">FEFCO</a> corrugated shippers, kraft tape, poly mailers</td></tr><tr><td>Rotogravure</td><td>High-volume runs; engraved steel cylinders</td><td>Very consistent heavy ink laydown at high speed</td><td>Long-run flexible pouches, shrink sleeves, roll labels</td></tr></tbody></table>"
       ],
       [
         "Control color consistency across runs",
