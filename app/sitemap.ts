@@ -11,6 +11,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   '': '2026-12-18',
   about: '2026-11-25',
   author: '2026-12-18',
+  reviews: '2026-12-18',
   contact: '2026-12-13',
   faq: '2026-12-13',
   glossary: '2026-12-13',
