@@ -353,8 +353,8 @@ export default function FreightCbmCalculator() {
       <div className="mtt-print-header">
         <div className="mtt-print-brand-row">
           <div>
-            <p className="mtt-print-eyebrow">MTT PACKAGING · CHANGZHOU OEM FACTORY</p>
-            <h2 className="mtt-print-title">Executive Packaging Spec &amp; Freight CBM Approval Sheet</h2>
+            <p className="mtt-print-eyebrow">MTT Packaging · Changzhou OEM Factory</p>
+            <h2 className="mtt-print-title">Packaging Spec &amp; Freight CBM Sample Calculation Sheet</h2>
           </div>
           <div className="mtt-print-contact">
             <span>info@mttpackaging.com</span>
@@ -613,7 +613,7 @@ export default function FreightCbmCalculator() {
           <>
             <div className="fcalc-result-hero">
               <div className="fcalc-result-hero-top">
-                <p className="fcalc-kicker">Engineering Estimate · Planning Reference</p>
+                <h2 className="fcalc-kicker">Sample Calculation · Planning Reference</h2>
                 <div className="fcalc-result-hero-actions">
                   <span className="fcalc-style-pill">{styleDisplayName(boxStyle)}</span>
                   <button
@@ -653,7 +653,7 @@ export default function FreightCbmCalculator() {
 
             {/* Weight & Chargeable Weight */}
             <div className="fcalc-block">
-              <h3 className="fcalc-block-title">Gross Weight vs. Air Chargeable Weight</h3>
+              <p className="fcalc-block-title">Gross Weight vs. Air Chargeable Weight</p>
               <div className="fcalc-weight-grid">
                 <div className="fcalc-metric-card">
                   <span>Actual Gross Weight</span>
@@ -693,7 +693,7 @@ export default function FreightCbmCalculator() {
 
             {/* Sea Freight Container Context */}
             <div className="fcalc-block">
-              <h3 className="fcalc-block-title">Sea Freight Context (LCL vs. Container Load)</h3>
+              <p className="fcalc-block-title">Sea Freight Context (LCL vs. Container Load)</p>
               <p className="fcalc-sea-note">
                 LCL sea freight estimate: <strong>{formatNum(result.current.totalCbm, 2)} CBM</strong>
                 {result.current.totalCbm < 1
@@ -735,7 +735,7 @@ export default function FreightCbmCalculator() {
               <div className="fcalc-savings-head">
                 <div>
                   <p className="fcalc-kicker">Flat-Pack Engineering Comparison</p>
-                  <h3>Assembled Rigid vs. Collapsible Flat-Pack Rigid</h3>
+                  <p className="fcalc-block-title" style={{ margin: '4px 0 0' }}>Assembled Rigid vs. Collapsible Flat-Pack Rigid</p>
                 </div>
                 {result.savingsPct > 0 ? (
                   <span className="fcalc-savings-pill">
