@@ -7,13 +7,13 @@ import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Custom Folding Cartons & Paperboard Boxes | MTT Packaging",
+  title: "Premium Folding Cartons & Paperboard Boxes | MOQ 1,000 | MTT",
   description:
-    "Custom paperboard cartons: tuck-end, crash-lock bottom, sleeve-and-tray and window styles. MOQ 1,000 pieces per design; request a tailored quote.",
+    "Changzhou factory for premium folding cartons (300-400 gsm SBS & 600-800 gsm FBB). Tuck-end, crash-lock & window boxes. MOQ 1,000 pcs, white sample first.",
   alternates: { canonical: "/packaging/folding-cartons" },
   openGraph: { type: 'website' as const,
-    title: "Custom Folding Cartons | MTT Packaging",
-    description: "Premium paperboard folding cartons with specialty finishes. Minimum order quantity is 1,000 pieces per design; final specifications affect the quotation.",
+    title: "Premium Folding Cartons & Paperboard Boxes | MTT Packaging",
+    description: "Changzhou OEM factory for premium paperboard folding cartons (300-800 gsm SBS/FBB) with foil, emboss & matte finishes. MOQ 1,000 pcs, white sample first.",
     url: "/packaging/folding-cartons",
     images: ["/design/carton-editorial.webp"],
   },

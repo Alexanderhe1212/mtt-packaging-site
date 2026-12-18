@@ -8,8 +8,9 @@ export const dynamic = 'force-static';
 
 // Real content/git last-modified dates per static route (never build date for unchanged pages).
 const PAGE_LASTMOD: Record<string, string> = {
-  '': '2026-12-06',
+  '': '2026-12-18',
   about: '2026-11-25',
+  author: '2026-12-18',
   contact: '2026-12-13',
   faq: '2026-12-13',
   glossary: '2026-12-13',
@@ -57,7 +58,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/round-hexagonal-boxes': '2026-12-13',
   'packaging/mailer-boxes': '2026-12-13',
   'packaging/custom-skincare-gift-set-boxes': '2026-11-26',
-  'packaging/folding-cartons': '2026-12-13',
+  'packaging/folding-cartons': '2026-12-18',
   'packaging/paperboard-sleeve-tray-boxes': '2026-12-13',
   'packaging/anti-tarnish-jewelry-gift-boxes': '2026-12-15',
   'packaging/custom-watch-boxes': '2026-12-15',
