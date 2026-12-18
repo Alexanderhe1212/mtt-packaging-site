@@ -242,6 +242,7 @@ export const knowledgeTopics = [
       "plastic-lamination-free-packaging-boxes",
       "sustainable-luxury-packaging-boxes-approval",
       "ppwr-packaging-requirements",
+      "eu-ppwr-empty-space-water-based-coating-rigid-box-guide",
       "fsc-certified-custom-packaging-buyers-guide",
       "gmi-printing-certification-packaging-colour-control",
       "paper-gsm-vs-board-thickness"

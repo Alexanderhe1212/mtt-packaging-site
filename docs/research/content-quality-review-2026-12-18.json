@@ -29,5 +29,37 @@
       "https://ista.org/test_procedures.php",
       "https://www.youtube.com/watch?v=Lr7bnp42ag8"
     ]
+  },
+  {
+    "slug": "eu-ppwr-empty-space-water-based-coating-rigid-box-guide",
+    "primaryQuery": "EU PPWR empty space",
+    "searchEvidence": "Applies 2026-12-18 01:00 Radar Insight #2 combining EU Regulation (EU) 2025/40 empty-space cap (50%) and Article 10 false-bottom limits with water-based dispersion coating vs BOPP lamination and assembled vs collapsible export CBM engineering.",
+    "customerDecision": "Right-size rigid box geometry to eliminate false bottoms, swap matte BOPP plastic film for water-based dispersion coating or dyed specialty wrap, and model collapsible fold-flat CBM under ISO 3394 before Changzhou white-dummy sampling.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS (29/29 numeric claims sourced or KB-verified, 10.1% 5-gram site overlap, 59-word standalone Direct Answer).",
+      "Includes EU Regulation (EU) 2025/40 Article 10 & Article 24 citations, Water-Based Dispersion Coating vs BOPP Lamination comparison table (ISO 534/536, 4evergreen, CEPI, MTT-F-0029, MTT-F-0082, MTT-F-0147), Worked Example Assembled vs Collapsible CBM table (ISO 3394, MTT-F-0065, MTT-F-0209), custom inline SVG diagram with <desc>/aria-label, 5-step <ol> Changzhou compliance & ISO 2859-1 AQL 2.5 workflow (MTT-F-0293), 4 FAQs, and 3 contextual inbound links from unlocked MTT guides.",
+      "Zero-fabrication compliance disclosure (no unverified ISO 9001/FSC/BSCI claims), locked MOQ (1,000 pieces per design + US$2,000 product value per order), zero /request-a-quote links, and zero em-dashes."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://www.iso.org/standard/53060.html",
+      "https://www.iso.org/standard/77583.html",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.iso.org/standard/1141.html",
+      "https://4evergreenforum.eu/about/circularity-by-design-guideline/",
+      "https://www.cepi.org/cepi-recyclability-test-method-version-3/"
+    ]
   }
 ]
