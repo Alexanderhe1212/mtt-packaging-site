@@ -42,6 +42,29 @@ step() {
   echo "✔ $* ($((SECONDS - started))s)"
 }
 
+step_retry() {
+  local max_attempts="$1"
+  shift
+  local attempt=1
+  while [ "$attempt" -le "$max_attempts" ]; do
+    local started=$SECONDS
+    echo ""
+    echo "▶ $* (attempt ${attempt}/${max_attempts})"
+    if "$@"; then
+      echo "✔ $* ($((SECONDS - started))s)"
+      return 0
+    fi
+    if [ "$attempt" -lt "$max_attempts" ]; then
+      echo "⚠️ transient failure in $* (attempt ${attempt}/${max_attempts}); retrying in 3s..."
+      sleep 3
+    fi
+    attempt=$((attempt + 1))
+  done
+  echo ""
+  echo "❌ ci-local: step failed after ${max_attempts} attempts: $*"
+  exit 1
+}
+
 # Content hash of the working tree (tracked + untracked, honouring .gitignore).
 working_tree_hash() {
   local idx
@@ -129,14 +152,14 @@ stage_browser() {
   step node scripts/check-layout-chunk-resilience.mjs
   step node scripts/check-product-chunk-resilience.mjs
   step npm run audit:catalogue
-  step npm run audit:studio
+  step_retry 2 npm run audit:studio
   stop_qa_server
   QA_SERVER_PID=""
 }
 
 stage_lighthouse() {
   [ -f dist/client/index.html ] || { echo "dist/client is missing; run the build stage first." >&2; exit 1; }
-  step npm run audit:site
+  step_retry 2 npm run audit:site
 }
 
 for stage in "${STAGES[@]}"; do

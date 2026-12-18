@@ -1,12 +1,8 @@
 name: Baidu URL submission
+# L0 Policy: MTT Packaging targets overseas B2B buyers only (mtt.baidu_push = forbidden).
+# Automatic workflow_run and daily schedule triggers are disabled to prevent unwanted pushes & error emails.
 on:
-  workflow_run:
-    workflows: ["Deploy MTT Packaging"]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '23 2 * * *'
 permissions:
   contents: write
 concurrency:

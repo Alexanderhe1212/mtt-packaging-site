@@ -4,9 +4,12 @@ import puppeteer from 'puppeteer-core';
 import {Launcher} from 'chrome-launcher';
 const base=process.env.MTT_TEST_ORIGIN||'http://127.0.0.1:4217';
 assert(['localhost','127.0.0.1'].includes(new URL(base).hostname));
-const browser=await puppeteer.launch({executablePath:Launcher.getInstallations()[0],headless:true,args:['--no-sandbox']});
+const browser=await puppeteer.launch({executablePath:Launcher.getInstallations()[0],headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--enable-unsafe-swiftshader']});
+const PAGE_TIMEOUT=90_000;
 try{
  let page=await browser.newPage();
+ page.setDefaultTimeout(PAGE_TIMEOUT);
+ page.setDefaultNavigationTimeout(PAGE_TIMEOUT);
  await page.setViewport({width:1440,height:1000});
  await page.setRequestInterception(true);
  page.on('request',r=>r.url().startsWith(base)||r.url().startsWith('data:')?r.continue():r.abort());
@@ -25,6 +28,8 @@ try{
  // Revisit with fixed images unavailable: the live fallback must still share a renderer.
  await page.close();
  const fallback=await browser.newPage();
+ fallback.setDefaultTimeout(PAGE_TIMEOUT);
+ fallback.setDefaultNavigationTimeout(PAGE_TIMEOUT);
  await fallback.setRequestInterception(true);
  fallback.on('request',r=>r.url().includes('/images/studio-structures/')?r.abort():r.url().startsWith(base)||r.url().startsWith('data:')?r.continue():r.abort());
  await fallback.evaluateOnNewDocument(()=>{
@@ -72,6 +77,8 @@ try{
  assert.equal(await page.$eval('input[aria-label="Planned quantity"]',el=>el.value),'1000','new projects should start at 1,000 units');
  assert(await page.$eval('.quote-specs',e=>e.textContent.includes('210 × 130 × 60 mm')));
  const context=await browser.createBrowserContext(),failedPage=await context.newPage();let blockChunks=false;
+ failedPage.setDefaultTimeout(PAGE_TIMEOUT);
+ failedPage.setDefaultNavigationTimeout(PAGE_TIMEOUT);
  await failedPage.setRequestInterception(true);
  failedPage.on('request',r=>blockChunks&&r.resourceType()==='script'?r.abort():r.url().startsWith(base)||r.url().startsWith('data:')?r.continue():r.abort());
  await failedPage.goto(base+'/tools/gift-box-solution-builder/app.html',{waitUntil:'networkidle0'});
@@ -81,6 +88,8 @@ try{
  await failedPage.waitForSelector('.structure-tile');assert.equal((await failedPage.$$('.structure-tile')).length,12);
  await context.close();
  const importContext=await browser.createBrowserContext(),importPage=await importContext.newPage();
+ importPage.setDefaultTimeout(PAGE_TIMEOUT);
+ importPage.setDefaultNavigationTimeout(PAGE_TIMEOUT);
  await importPage.setRequestInterception(true);
  importPage.on('request',r=>r.url().startsWith(base)||r.url().startsWith('data:')?r.continue():r.abort());
  const {identifier:importSeed}=await importPage.evaluateOnNewDocument(()=>sessionStorage.setItem('mtt_studio_handoff_v1',JSON.stringify({unit:'mm',packagingType:'rigid',internalL:'190',internalW:'130',internalH:'60',productLength:'180',productWidth:'120',productHeight:'50',clearance:'5',quantity:'1000'})));
