@@ -3,9 +3,9 @@ import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import RelatedPackagingStudies from "../../components/RelatedPackagingStudies";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
-const pageTitle = "Packaging Finishes Library: Foil, Deboss, UV & Wraps | MTT";
+const pageTitle = "Packaging Finishes Library: Box Wrap Tolerances | MTT";
 const pageDescription =
-  "Engineering guide to hot foil stamping, blind debossing, embossing, spot UV, soft-touch & anti-scratch lamination, and flocking wraps. Sample first. MOQ 1,000 pcs.";
+  "Compare surface tolerances on box wrap materials: water-based dispersion coating, hot foil, blind debossing, spot UV, and soft-touch film. MOQ 1,000 pcs.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -42,7 +42,7 @@ const finishFamilies = [
     summary:
       "Transfers metallic or matte pigment foil onto coated, laminated or textured specialty wraps using heat and pressure via a custom metal die. Produces sharp, opaque brand marks on dark or dyed-through boards where standard ink cannot stay bright.",
     check:
-      "Keep fine strokes ≥0.25–0.30 mm on smooth stock (wider on coarse linen or textured papers) to prevent foil bridging or broken hairlines.",
+      "Keep fine strokes ≥0.30 mm on smooth stock (≥0.40 mm on coarse linen or textured papers) to prevent foil bridging or broken hairlines.",
     guide: "/insights/hot-foil-stamping-vs-cold-foil-packaging-guide",
     guideLabel: "Hot foil vs. cold foil guide →",
   },
@@ -51,7 +51,7 @@ const finishFamilies = [
     spec: "Ink-free tactile impression · Brass/magnesium die tooling",
     image: "/design/craft-gallery/deboss.webp",
     summary:
-      "Blind debossing presses a recessed mark into thick uncoated or dyed-through wrap paper without ink or foil, creating an understated executive finish. Embossing raises artwork upward using matched male/female dies—most commonly applied on folding cartons or rigid box wraps before mounting.",
+      "Blind debossing presses a recessed mark into thick uncoated or dyed-through wrap paper without ink or foil, creating an understated executive finish. Embossing raises artwork upward using matched male/female dies, most commonly applied on folding cartons or rigid box wraps before mounting.",
     check:
       "Coarse or very thin (<120 gsm) wraps can crack or show shallow impression; approve die depth and paper fiber behavior on a decorated physical sample.",
     guide: "/insights/blind-debossed-logo-packaging-boxes",
@@ -75,7 +75,7 @@ const finishFamilies = [
     summary:
       "Protects printed ink coverage against rub marks during kitting and export transit. Dark navy, black and deep forest wraps benefit from anti-scratch matte film to reduce white scuff lines. Where plastic-free recyclability is required, compare uncoated dyed-through papers or aqueous varnish instead.",
     check:
-      "Soft-touch film increases sliding friction on rigid drawer boxes and tight lift-off lids—factor film drag into white-dummy clearance.",
+      "Soft-touch film increases sliding friction on rigid drawer boxes and tight lift-off lids; factor film drag into white-dummy clearance.",
     guide: "/insights/soft-touch-lamination-vs-matte-uncoated-paper-guide",
     guideLabel: "Soft-touch vs. uncoated matte paper →",
   },
@@ -94,8 +94,12 @@ const finishFamilies = [
 
 const faqs: Array<[string, string]> = [
   [
+    "How do luxury box wrap materials tolerate water-based dispersion coating versus soft-touch lamination?",
+    "Water-based dispersion coating protects coated or uncoated wrap papers against light rub while preserving mono-material fiber recyclability under EU PPWR rules, though dark flood-coated folds still require grain alignment and rub testing. Soft-touch or anti-scratch BOPP lamination delivers higher scuff resistance on dark luxury wraps but adds a plastic film layer that can trigger eco-modulation fees in Europe.",
+  ],
+  [
     "What is the minimum line weight for hot foil stamping and blind debossing?",
-    "On smooth laminated or coated art paper, keep positive hot-foil strokes at least 0.25 to 0.30 mm wide (and reversed knockouts at least 0.40 mm). On textured linen, cotton or kraft wraps, widen strokes to 0.40–0.50 mm so foil transfers cleanly without filling in tight counters. Always verify micro-type on a physical decorated sample.",
+    "On smooth laminated or coated art paper, keep positive hot-foil strokes at least 0.30 mm wide (and reversed knockouts at least 0.40 mm). On textured linen, cotton or kraft wraps, widen strokes to 0.40-0.50 mm so foil transfers cleanly without filling in tight counters. Always verify micro-type on a physical decorated sample.",
   ],
   [
     "How do you prevent scuffing on black or dark-colored custom rigid boxes?",
@@ -111,7 +115,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "What is the minimum order quantity for custom finished packaging?",
-    "Custom finished rigid boxes, folding cartons and coordinated paper bags start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees), with physical sample approval before bulk production.",
+    "Custom finished rigid boxes, folding cartons and coordinated paper bags from our Changzhou, Jiangsu, China factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees), with physical sample approval before bulk production via info@mttpackaging.com.",
   ],
 ];
 
@@ -125,6 +129,22 @@ const structuredData = {
       description: pageDescription,
       url: `${siteUrl}/finishes`,
       about: { "@id": `${siteUrl}/#organization` },
+    },
+    {
+      "@type": "Article",
+      "@id": `${siteUrl}/finishes#article`,
+      headline: pageTitle,
+      description: pageDescription,
+      image: `${siteUrl}/design/craft-gallery/foil.webp`,
+      datePublished: "2026-12-13T00:00:00+08:00",
+      dateModified: "2026-12-18T00:00:00+08:00",
+      author: {
+        "@type": "Person",
+        name: "Hugo Chen",
+        url: `${siteUrl}/about`,
+      },
+      publisher: { "@id": `${siteUrl}/#organization` },
+      mainEntityOfPage: { "@id": `${siteUrl}/finishes#page` },
     },
     {
       "@type": "FAQPage",
@@ -154,17 +174,18 @@ export default function FinishesLibraryPage() {
       <header className="page-hero">
         <div>
           <p>Packaging finishes library</p>
-          <h1>Surface Finishes, Minimum Line Weights &amp; Substrate Compatibility</h1>
+          <h1>Packaging Finishes Library: Box Wrap Surface Tolerances</h1>
           <p>
-            Every packaging finish behaves differently across coated art paper,
-            uncoated cotton stock, dyed-through linen wraps and kraft board. MTT
-            Packaging engineers hot foil stamping, blind debossing, embossing,
-            spot UV, matte/soft-touch/anti-scratch lamination and tactile
-            flocking or fabric wraps at our Changzhou factory—confirming die
-            crispness, color tolerance and scuff behavior on a physical sample
-            before mass production. Minimum order is 1,000 pieces per design and
-            US$2,000 product value per order (excluding freight, sampling and
-            third-party fees).
+            This packaging finishes library explains how surface finishes
+            tolerate luxury box wrap materials based on coating porosity, fiber
+            stiffness, and fold stress. Water-based dispersion coatings, hot
+            foil stamping, blind debossing, spot UV, and soft-touch lamination
+            each balance scuff resistance against EU PPWR recyclability. Our
+            Changzhou, Jiangsu, China factory confirms every finish on physical
+            samples first (MOQ 1,000 pcs &amp; US$2,000/order).
+          </p>
+          <p style={{ fontSize: "13px", color: "#556158", marginTop: "8px" }}>
+            By <a href="/about">Hugo Chen</a> · Updated 2026-12-18
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
             <a className="button" href="/request-a-quote">
@@ -183,14 +204,89 @@ export default function FinishesLibraryPage() {
             </a>
           </div>
         </div>
-        <img
-          src="/design/craft-gallery/foil.webp"
-          fetchPriority="high"
-          alt="Hot foil stamping and blind debossing on custom rigid packaging"
-          width="900"
-          height="900"
-        />
+        <figure style={{ margin: 0 }}>
+          <img
+            src="/design/craft-gallery/foil.webp"
+            fetchPriority="high"
+            alt="Hot foil stamping and blind debossing on custom rigid packaging"
+            width="900"
+            height="900"
+          />
+          <figcaption style={{ fontSize: "13px", color: "#556158", marginTop: "8px" }}>
+            Hot foil stamping, blind debossing, and matte wrap finish samples engineered at MTT Packaging Changzhou.
+          </figcaption>
+        </figure>
       </header>
+
+      <section className="purchase-guide" aria-labelledby="wrap-durability-ppwr-table">
+        <p className="section-kicker">Wrap surface tolerance &amp; EU PPWR matrix · Updated 2026-12-18</p>
+        <h2 id="wrap-durability-ppwr-table">
+          How do luxury box wrap materials tolerate water-based coating, foil, debossing, spot UV, and soft-touch film?
+        </h2>
+        <p>
+          Selecting a surface finish for rigid gift boxes or folding cartons
+          means balancing abrasion resistance on 90-degree V-groove corners
+          against mono-material fiber recovery under EU PPWR rules. Review the
+          durability and recyclability trade-offs below before ordering your{" "}
+          <a href="/samples">Changzhou physical sample</a>, or read our full{" "}
+          <a href="/insights/eu-ppwr-empty-space-water-based-coating-rigid-box-guide">
+            EU PPWR water-based dispersion coating and rigid box guide
+          </a>
+          .
+        </p>
+        <div
+          style={{ overflowX: "auto" }}
+          role="region"
+          aria-label="Luxury box wrap finish durability and EU PPWR recyclability decision table"
+          tabIndex={0}
+        >
+          <table>
+            <caption>
+              Verifiable finish durability and EU PPWR recyclability comparison for luxury box wrap materials
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Finish process</th>
+                <th scope="col">Wrap material tolerance &amp; scuff behavior</th>
+                <th scope="col">EU PPWR recyclability trade-off</th>
+                <th scope="col">Changzhou physical sample check</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Water-based dispersion coating</th>
+                <td>Good rub protection on 157 gsm C1S/art paper; requires grain alignment on dark folds</td>
+                <td>Plastic-film-free; preserves mono-material paper fiber pulping under EU PPWR</td>
+                <td>Rub-test dark flood coats and inspect 90-degree corner crease cracking</td>
+              </tr>
+              <tr>
+                <th scope="row">Hot foil stamping (&lt;5% accent)</th>
+                <td>Sharp metallic opacity on smooth laminated or dyed uncoated wraps (≥0.30-0.40 mm stroke)</td>
+                <td>Localized accent foil stays tolerable when carrier film is separated from board</td>
+                <td>Verify fine serif bridging and ≥3-5 mm clearance from V-groove seams</td>
+              </tr>
+              <tr>
+                <th scope="row">Blind debossing &amp; embossing</th>
+                <td>High fiber tolerance on 120-157 gsm uncoated cotton or dyed specialty wraps</td>
+                <td>Zero ink, zero foil, zero film; highest mono-material recyclability profile</td>
+                <td>Confirm die depth avoids fiber tearing or rigid board edge distortion</td>
+              </tr>
+              <tr>
+                <th scope="row">Spot UV coating</th>
+                <td>Crisp gloss contrast on matte-coated wraps; avoid crossing folding score lines</td>
+                <td>Small-area UV accents over dispersion-coated stock beat full-sheet BOPP film</td>
+                <td>Inspect 0.2-0.3 mm registration alignment against base offset artwork</td>
+              </tr>
+              <tr>
+                <th scope="row">Soft-touch &amp; anti-scratch lamination</th>
+                <td>Highest scuff protection on matte black or dark navy luxury rigid boxes</td>
+                <td>Adds BOPP plastic film layer; weigh against EU PPWR eco-modulation fees</td>
+                <td>Measure added lid/drawer friction drag on loaded physical white dummy</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section className="purchase-guide" aria-labelledby="finishes-tolerance-table">
         <p className="section-kicker">Engineering tolerances &amp; clearances</p>
@@ -222,7 +318,7 @@ export default function FinishesLibraryPage() {
             <tbody>
               <tr>
                 <th scope="row">Hot Foil Stamping</th>
-                <td>≥0.25–0.30 mm stroke (≥0.40 mm on coarse texture); ≥0.40 mm reverse gap</td>
+                <td>≥0.30 mm stroke (≥0.40 mm on coarse texture); ≥0.40 mm reverse gap</td>
                 <td>Matte/soft-touch laminated art paper, dyed specialty paper, linen wrap</td>
                 <td>Keep ≥3–5 mm clear of V-groove corners, hinges and double-door center seams</td>
               </tr>
@@ -278,17 +374,27 @@ export default function FinishesLibraryPage() {
         </h2>
         <p>
           European packaging buyers preparing for 2026 to 2027 compliance face two converging
-          engineering shifts: the upcoming <strong>ISO 12647-2:2027</strong> offset print standard
-          revision (ISO TC130 WG3 agreement) and <strong>EU PPWR</strong> recyclability gates that
-          penalize heavy plastic film lamination and excessive non-de-inkable metallic coverage.
-          ISO 12647-2:2027 consolidates offset color control into{" "}
+          engineering shifts: the upcoming{" "}
+          <a href="https://www.iso.org/standard/57833.html" target="_blank" rel="noopener noreferrer">
+            <strong>ISO 12647-2</strong>
+          </a>{" "}
+          offset print standard revision (ISO TC130 WG3 agreement) and{" "}
+          <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">
+            <strong>EU PPWR (Regulation (EU) 2025/40)</strong>
+          </a>{" "}
+          recyclability gates that penalize heavy plastic film lamination and excessive
+          non-de-inkable metallic coverage. ISO 12647-2:2027 consolidates offset color control into{" "}
           <strong>3 standardized print conditions</strong> paired with{" "}
           <strong>12 native substrate profiles</strong>, allowing repeatable color targeting across
           coated art papers, uncoated cotton stocks, and recycled greyboard wraps without forcing
           unrealistic white-point assumptions. On the decoration side,{" "}
           <strong>PPWR-compliant de-inkable metallic coatings</strong> (such as Stahl Senoprint UV
           and water-based metallic coating routes) give EU brands a foil-free metallic effect that
-          preserves fiber recovery under 4evergreen v4 and Cepi v3 recyclability protocols.
+          preserves fiber recovery under{" "}
+          <a href="https://4evergreenforum.eu/about/circularity-by-design-guideline/" target="_blank" rel="noopener noreferrer">
+            4evergreen Circularity by Design
+          </a>{" "}
+          and Cepi v3 recyclability protocols.
         </p>
         <div
           style={{ overflowX: "auto" }}
@@ -469,6 +575,17 @@ export default function FinishesLibraryPage() {
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
           <a className="button" href="/request-a-quote">
             Request a Quote →
+          </a>
+          <a
+            className="button"
+            href="/samples"
+            style={{
+              background: "#fff",
+              color: "#253c2e",
+              border: "1.5px solid #253c2e",
+            }}
+          >
+            Physical Sample Process →
           </a>
           <a
             className="button"
