@@ -4,13 +4,30 @@
   "angle": "Packaging Artwork",
   "image": "/design/rigid-structures/drawer.webp",
   "imageAlt": "Illustrative rigid drawer box; not a photograph of the MTT quotation case or an approved artwork proof",
-  "title": "Packaging Artwork Checklist: Dielines, Foil and Proofs",
-  "seoTitle": "Packaging Artwork File Checklist: An MTT Box Case",
-  "summary": "Use this packaging artwork file checklist to separate print, foil and emboss instructions, check the exported PDF and approve the right proof.",
-  "intro": "A packaging artwork file checklist should confirm the drawing revision, print separations, finishing artwork and approval evidence before files reach production. For a rigid box, the finished outside size is not a wrap template. In our 24-truffle quotation, four-plus-one-colour printing, gloss lamination and a gold-foil embossed logo were specified, but the artwork and finishing details still needed approval.",
+  "title": "Packaging Artwork File Checklist: Dielines, Foil and Proofs",
+  "seoTitle": "Packaging Artwork File Checklist: Dielines & Proofs | MTT",
+  "summary": "Use this packaging artwork file checklist to verify vector formats (AI/PDF), separate print, foil and emboss layers, and approve the right proof.",
+  "intro": "A packaging artwork file checklist should confirm the drawing revision, print separations, finishing artwork and approval evidence before files reach production. For a rigid box, the finished outside size is not a wrap template. In our 24-truffle quotation, four-plus-one-color printing, gloss lamination and a gold-foil embossed logo were specified, but the artwork and finishing details still needed approval.",
   "datePublished": "2026-10-27",
-  "dateModified": "2026-10-27",
-  "faq": [],
+  "dateModified": "2026-12-18",
+  "faq": [
+    [
+      "What file formats should I include in a packaging artwork checklist?",
+      "Send both the editable vector source file (Adobe Illustrator AI or packaged InDesign) and a press-ready PDF exported to the converter's agreed profile, with fonts outlined, images embedded at final size, and separate named spot-color layers for dielines, foil, and embossing."
+    ],
+    [
+      "How should hot foil stamping and embossing be set up in the artwork file?",
+      "Place hot foil stamping and blind or registered embossing on separate non-printing spot-color vector layers above the CMYK print layer, and provide a flattened composite preview showing exact registration so the converter can build separate brass dies."
+    ],
+    [
+      "Can a digital PDF proof approve ink color and foil finish for mass production?",
+      "No. A PDF proof checks text, layout, and plate separations only. Verify structural fit on a physical white-dummy sample first, and approve final print color (per ISO 12647-2), foil shade, and lamination interaction on a decorated physical proof."
+    ],
+    [
+      "What is MTT Packaging's MOQ and sampling workflow for custom printed boxes?",
+      "MTT Packaging in Changzhou, Jiangsu, China starts custom OEM production at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), verifying a physical white-dummy sample before mass cutting dies and print plates."
+    ]
+  ],
   "sections": [
     [
       "The MTT brief: several processes behind one gold logo",
@@ -34,7 +51,7 @@
     ],
     [
       "Sources and case scope",
-      "<p>Case figures come from the MTT quotation dated 7 October 2026. The source record was rechecked on 27 October 2026; it supports quoted materials, dimensions, decoration and pending approvals, not measured manufacturing results.</p><p>Technical references, checked 27 October 2026: <a href=\"https://helpx.adobe.com/acrobat/using/previewing-output-acrobat-pro.html\">Adobe: Previewing output in Acrobat Pro</a>; <a href=\"https://www.kurz-graphics.com/hot-stamping/faq-hot-stamping/\">KURZ: Hot stamping FAQ</a>. Software checks and material guidance are applied here as proposed review steps, not proof that this project's files passed them.</p>"
+      "<p>Case figures come from the MTT quotation dated 7 October 2026. The source record was rechecked on 27 October 2026; it supports quoted materials, dimensions, decoration and pending approvals, not measured manufacturing results.</p><p>Technical references: <a href=\"https://helpx.adobe.com/acrobat/using/previewing-output-acrobat-pro.html\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe: Previewing output in Acrobat Pro</a>; <a href=\"https://www.kurz-graphics.com/hot-stamping/faq-hot-stamping/\" target=\"_blank\" rel=\"noopener noreferrer\">KURZ: Hot stamping FAQ</a>; <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2 offset lithographic process control</a>. Software checks and material guidance are applied here as proposed review steps, not proof that this project's files passed them.</p>"
     ]
   ],
   "cta": "Send MTT the current converter-issued drawing, editable artwork, delivery PDF, quantity and intended print/foil/emboss finish. We can review the handoff for missing specifications and identify which proof or sample is needed before production approval."

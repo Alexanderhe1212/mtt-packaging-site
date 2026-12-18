@@ -9,8 +9,21 @@
   "summary": "An MTT chocolate-box quotation shows why paper GSM cannot establish board thickness, divider fit or usable space. See what to confirm before sampling.",
   "intro": "Paper GSM measures mass per area; thickness measures the distance between the sheet surfaces. They answer different buying questions. In an MTT chocolate-box quotation, three components had separate GSM specifications, while their thicknesses and final product fit still needed confirmation. For a rigid box, request the grade and measured caliper of each component, then check the assembled sample with the actual contents. A GSM-to-millimetre conversion alone cannot approve the fit.",
   "datePublished": "2026-10-25",
-  "dateModified": "2026-10-25",
-  "faq": [],
+  "dateModified": "2026-12-18",
+  "faq": [
+    [
+      "Why can you not convert paper GSM directly into board thickness in millimeters?",
+      "GSM (ISO 536) measures mass per square meter, whereas thickness or caliper (ISO 534) measures physical distance between sheet faces. Because paperboards vary in fiber bulk and coating density, two 350 gsm boards from different mills can have different calipers."
+    ],
+    [
+      "What paperboard thickness options are common for custom folding cartons and rigid boxes?",
+      "Standard folding cartons typically use 300 to 400 gsm SBS or FBB paperboard, while luxury rigid boxes pair 1,000 to 1,500 gsm structural greyboard with 120 to 157 gsm art or specialty wrap paper. Always confirm the exact mill grade and measured caliper on a physical sample."
+    ],
+    [
+      "How does MTT Packaging confirm board thickness before mass production?",
+      "At MTT Packaging in Changzhou, Jiangsu, China, every custom project (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees) starts with a physical white-dummy sample so buyers can verify actual caliper, cavity clearance, and loaded fit before tooling."
+    ]
+  ],
   "sections": [
     [
       "The MTT case: three materials, three separate specifications",
@@ -22,7 +35,7 @@
     ],
     [
       "Use a named grade data sheet, not a universal conversion chart",
-      "<p>Holmen's published <a href=\"https://www.holmen.com/en/board-and-paper/products/paperboard/invercote/invercote-g/\">Invercote G technical data sheet</a> lists 350 g/m² at a nominal thickness of 465 µm, or 0.465 mm. It gives separate grammage and thickness tolerances of ±4%, with ISO 536 and ISO 534 as the respective methods. These are supplier specifications, checked on 25 October 2026.</p><p>That figure belongs to Invercote G. The MTT quotation says only “350 gsm white paperboard” for the lattice; it does not identify Invercote G. We cannot assign 0.465 mm to the quoted insert or claim that this paper grade was used. The useful next step is to obtain the selected grade's own data sheet and confirm the sample material.</p><p>Keep both nominal caliper and the agreed tolerance in the specification. A nominal value helps start the design; sample measurements and fit checks decide whether that design works.</p>"
+      "<p>Holmen's published <a href=\"https://www.holmen.com/en/board-and-paper/products/paperboard/invercote/invercote-g/\">Invercote G technical data sheet</a> lists 350 g/m² at a nominal thickness of 465 µm, or 0.465 mm. It gives separate grammage and thickness tolerances of ±4%, with ISO 536 and ISO 534 as the respective methods. These are supplier specifications, checked on 25 October 2026.</p><p>That figure belongs solely to Invercote G. The MTT quotation says only “350 gsm white paperboard” for the lattice; it does not identify Invercote G, so we cannot assign that grade's published caliper to the quoted insert. The useful next step is to obtain the selected grade's own data sheet and confirm the sample material.</p><p>Keep both nominal caliper and the agreed tolerance in the specification. A nominal value helps start the design; sample measurements and fit checks decide whether that design works.</p>"
     ],
     [
       "Why the distinction matters in this 24-cavity box",
