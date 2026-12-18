@@ -58,9 +58,9 @@
     "title": "Packaging Typography: Small Text, Foil and Proof Readability",
     "seoTitle": "Packaging Typography: Small Text, Foil and Proofs",
     "summary": "Check small packaging text before tooling: positive vs knockout type sizes, foil stroke spread, textured paper bleed and wet-proof readability checks.",
-    "intro": "Digital screens zoom cleanly to 400%, which hides why 5-point serif copy, reversed knockouts and hairline foil borders fail on real packaging stock. Separate functional small print from decorative finishes early in artwork setup, check minimum stroke widths for the chosen substrate and inspect physical press or foil proofs at 100% scale under normal room light before approving production.",
+    "intro": "Packaging typography looks sharp when zoomed to 400% on screen, which hides why tiny serif copy, reversed knockouts, and hairline foil borders fail on real paperboard stock. Separate functional small print from decorative finishes early in artwork setup, check minimum stroke widths for the chosen substrate, and inspect physical press or foil proofs at 100% scale under normal room light before approving production.",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-11-25",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "Why does small reversed white text fill in on dark uncoated packaging paper?",
@@ -69,13 +69,17 @@
       [
         "Can I apply hot foil stamping to 6-point regulatory or ingredient text?",
         "Usually not reliably. Heat, pressure and foil release cause thin metallic strokes to bridge or break up, especially on textured or uncoated paper. Keep small compliance text in crisp single-colour print and reserve foil for larger brand marks or short headings."
+      ],
+      [
+        "What is MTT Packaging's MOQ and proofing rule for custom printed boxes with small text?",
+        "MTT Packaging in Changzhou, Jiangsu, China produces custom rigid boxes and folding cartons starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), verifying a physical sample before mass tooling and printing."
       ]
     ],
     "cta": "Send your dieline artwork, target substrate, foil or varnish layers, quantity per design and destination for a prepress typography check. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
     "sections": [
       [
         "Separate decorative typography from functional copy",
-        "<p>Many packaging artwork failures start when a single font family and treatment are stretched across both the front logo and the rear base panel. A high-contrast hairline serif that reads well at 28 pt on a lid often loses its thin cross-strokes when shrunk to 6 pt for ingredient lists, batch codes or recycling marks.</p><p>Before exporting print-ready PDFs, split typography into two clear tiers: display brand marks (which may use foil, debossing or textured specialty stock) and functional copy (which needs clean contrast, open letter counters and stable ink registration). Read our <a href=\"/insights/packaging-artwork-dieline-preflight\">packaging artwork and dieline preflight checklist</a> alongside <a href=\"/insights/food-packaging-small-print-legibility\">small-print legibility planning</a> for regulatory panel layout.</p>"
+        "<p>Many packaging artwork failures start when a single font family and treatment are stretched across both the front logo and the rear base panel. A high-contrast hairline serif that reads well at large display sizes on a lid often loses its thin cross-strokes when shrunk to 6 pt for ingredient lists, batch codes or recycling marks.</p><p>Before exporting print-ready PDFs, split typography into two clear tiers: display brand marks (which may use foil, debossing or textured specialty stock) and functional copy (which needs clean contrast, open letter counters and stable ink registration). Read our <a href=\"/insights/packaging-artwork-dieline-preflight\">packaging artwork and dieline preflight checklist</a> alongside <a href=\"/insights/food-packaging-small-print-legibility\">small-print legibility planning</a> for regulatory panel layout.</p>"
       ],
       [
         "Match type size and stroke weight to substrate and process",
@@ -87,7 +91,7 @@
       ],
       [
         "Inspect physical proofs at 100% scale under realistic light",
-        "<p>Before releasing mass production or ordering brass foil dies, print a full-size 1:1 proof on office paper first to catch line-weight crowding at natural reading distance, then inspect a physical press proof or foil sample on the actual production stock. Check readability on matte laminated versus gloss laminated surfaces under both warm retail lighting and daylight, because matte coatings slightly soften ink contrast while uncoated wraps scatter light along paper grain. Review <a href=\"/insights/matte-vs-gloss-packaging-scuffing\">matte vs gloss surface tradeoffs</a> and <a href=\"/insights/qr-code-on-packaging-print-test\">QR code print testing</a> when finalizing small rear-panel details.</p>"
+        "<p>Before releasing mass production or ordering brass foil dies, print a full-size 1:1 proof on office paper first to catch line-weight crowding at natural reading distance, then inspect a physical press proof or foil sample on the actual production stock. Check readability on matte laminated versus gloss laminated surfaces under both warm retail lighting and daylight, because matte coatings slightly soften ink contrast while uncoated wraps scatter light along paper grain. Review <a href=\"/insights/matte-vs-gloss-packaging-scuffing\">matte vs gloss surface tradeoffs</a> and <a href=\"/insights/qr-code-on-packaging-print-test\">QR code print testing</a> when finalizing small rear-panel details.</p><p>Confirm fine-type ink density and dot gain against <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2</a> offset tolerances on your approved physical proof before releasing mass plates.</p>"
       ],
       [
         "Artwork typography checklist before requesting a sample",

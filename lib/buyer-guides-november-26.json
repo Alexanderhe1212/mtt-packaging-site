@@ -348,7 +348,7 @@
     "summary": "Compare packaging finishes: hot foil stamping, spot UV, matte vs. soft-touch lamination, anti-scuff varnish, crease-cracking prevention, and recyclability.",
     "intro": "Choose surface finishes for both shelf contrast and transit durability. Matte or anti-scuff BOPP lamination protects dark flood-coated boxes from rub marks and fold cracking, while hot foil stamping and spot UV create high-contrast focal points on logos. Avoid running thick UV varnish or soft-touch film across sharp 90-degree crease lines without testing a folded sample, and verify local recyclability rules when exporting to EU PPWR markets.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-26",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "What is the difference between hot foil stamping and metallic ink?",
@@ -367,11 +367,11 @@
     "sections": [
       [
         "Compare protective coatings and decorative accents",
-        "<table class=\"comparison-table\"><thead><tr><th>Finish</th><th>Role</th><th>Tooling &amp; cost</th><th>Handling / recyclability note</th></tr></thead><tbody><tr><td>Matte / Gloss BOPP Lamination</td><td>Scuff &amp; fold-crack protection</td><td>No custom die; low unit add-on</td><td>Plastic film layer; check EU PPWR paper-stream limits</td></tr><tr><td>Aqueous / Anti-Scuff Varnish</td><td>Light rub protection, fiber-friendly</td><td>Inline press blanket</td><td>Easier repulping than BOPP film; less crack resistance on dark solids</td></tr><tr><td>Hot Foil Stamping</td><td>Mirror metallic or pigment branding</td><td>Brass/magnesium stamping die</td><td>Avoid 0.25 mm ultra-fine lines; keep off 90° folds</td></tr><tr><td>Spot UV / Raised UV</td><td>Gloss contrast over matte background</td><td>Screen/UV plate</td><td>Keep 1.5–2.0 mm clear of score lines to prevent flaking</td></tr></tbody></table>"
+        "<table class=\"comparison-table\"><thead><tr><th>Finish</th><th>Role</th><th>Tooling &amp; cost</th><th>Handling / recyclability note</th></tr></thead><tbody><tr><td>Matte / Gloss BOPP Lamination</td><td>Scuff &amp; fold-crack protection</td><td>No custom die; low unit add-on</td><td>Plastic film layer; check EU PPWR paper-stream limits</td></tr><tr><td>Aqueous / Anti-Scuff Varnish</td><td>Light rub protection, fiber-friendly</td><td>Inline press blanket</td><td>Easier repulping than BOPP film; less crack resistance on dark solids</td></tr><tr><td>Hot Foil Stamping</td><td>Mirror metallic or pigment branding</td><td>Brass/magnesium stamping die</td><td>Avoid ultra-fine hairline strokes (<a href=\"https://www.kurz-graphics.com/hot-stamping/faq-hot-stamping/\" target=\"_blank\" rel=\"noopener noreferrer\">KURZ hot stamping guidance</a>); keep off 90° folds</td></tr><tr><td>Spot UV / Raised UV</td><td>Gloss contrast over matte background</td><td>Screen/UV plate</td><td>Keep 1.5–2.0 mm clear of score lines to prevent flaking</td></tr></tbody></table>"
       ],
       [
         "Prevent rubbing and burnishing in transit",
-        "<p>Dark uncoated papers and velvet soft-touch films pick up shiny rub marks wherever two boxes slide against each other or touch rough corrugated dividers. Pair finish selection with our <a href=\"/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide\">emboss vs. deboss tooling guide</a> and <a href=\"/insights/printing-finishing-guide\">printing and finishing overview</a>, then check a packed sample after simulated handling.</p>"
+        "<p>Dark uncoated papers and velvet soft-touch films pick up shiny rub marks wherever two boxes slide against each other or touch rough corrugated dividers. Pair finish selection with our <a href=\"/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide\">emboss vs. deboss tooling guide</a> and <a href=\"/insights/printing-finishing-guide\">printing and finishing overview</a>, then check a packed sample after simulated handling.</p><p>When planning laminated or coated boxes for European retail, check fiber-recyclability thresholds under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">EU PPWR Regulation (EU) 2025/40</a> and verify color drift under <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2</a> on a physical decorated proof.</p>"
       ],
       [
         "Combine foil and spot UV cleanly on cartons",
