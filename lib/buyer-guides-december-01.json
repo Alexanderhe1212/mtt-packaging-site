@@ -382,7 +382,7 @@
     "summary": "Compare sliding drawer rigid boxes and book-style magnetic rigid boxes by unit cost, freight volume, insert depth, and unboxing feel at 1,000 pieces.",
     "intro": "Choose a sliding drawer rigid box when you want a sleek horizontal reveal, zero magnets, and easy mono-material recycling for lightweight to medium-weight items like jewelry, perfume vials, or skincare tubes. Choose a book-style magnetic rigid box when you need a wide single-hand opening, a strong front-flap snap, or a deep display frame for heavier bottles and multi-item gift sets. Both structures ship pre-assembled and take similar carton volume, so your choice comes down to hardware cost, slide tolerance, and how buyers lift the product out.",
     "datePublished": "2026-12-04",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "Which costs less at 1,000 pieces: a sliding drawer rigid box or a book-style magnetic box?",
@@ -417,7 +417,7 @@
       ],
       [
         "Three real-world failure modes and 4-step sample checklist",
-        "<p>When we review custom rigid box samples at our Changzhou facility, most production problems trace back to three predictable structural issues:</p><ol><li><strong>Drawer sleeve binding in humid transit:</strong> If slide clearance is under 0.8mm, ocean-freight humidity causes greyboard and wrap paper to swell slightly, locking the tray inside the sleeve. Conversely, a gap over 2.0mm lets the tray slide out when tilted.</li><li><strong>Ribbon pull tear-out on heavy trays:</strong> A glued satin or grosgrain ribbon works well for lightweight jewelry or perfume discovery sets. When a tray holds heavy glass jars, pulling the ribbon puts all friction load on one small glue tab. Review our <a href=\"/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide\">ribbon pull vs thumb notch guide</a> before specifying heavy drawers, or switch to a book-style magnetic box.</li><li><strong>Book-style magnetic lid lifting or bowing:</strong> If the insert sits 1mm too high or the magnets are undersized for a tall box, the lid will not snap shut flush. Always test closure with the real filled product and any booklet or tissue paper inside.</li></ol><p>Before approving mass production from a white dummy or printed sample, run four physical checks with your actual product inside:</p><ul><li><strong>Tilt and slide test (Drawer Box):</strong> Load the tray, hold the box vertically, and gently shake it once. The tray should stay seated without sliding out on its own, yet pull open smoothly with two fingers.</li><li><strong>One-hand flip and snap test (Book-Style Box):</strong> Open and close the lid 20 times to confirm the spine hinge does not crack the lamination or textured wrap paper and the magnets snap flat.</li><li><strong>Full packout clearance check:</strong> Place every item inside, including instruction cards and inserts, to verify nothing rubs the sleeve roof or pushes up against the magnetic lid.</li><li><strong>Export carton drop check:</strong> Pack the filled rigid box inside its planned corrugated master carton and verify corner protection with zero loose void space.</li></ul>"
+        "<p>When we review custom rigid box samples at our Changzhou facility, most production problems trace back to three predictable structural issues:</p><ol><li><strong>Drawer sleeve binding in humid transit:</strong> If slide clearance is too tight, ocean-freight humidity causes greyboard (<a href=\"https://www.iso.org/standard/77583.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 536</a>) and wrap paper to swell slightly, locking the tray inside the sleeve; verify loaded slide tolerance on a physical white sample and validate transit durability under <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA test procedures</a>. Conversely, a gap over 2.0mm lets the tray slide out when tilted.</li><li><strong>Ribbon pull tear-out on heavy trays:</strong> A glued satin or grosgrain ribbon works well for lightweight jewelry or perfume discovery sets. When a tray holds heavy glass jars, pulling the ribbon puts all friction load on one small glue tab. Review our <a href=\"/insights/rigid-drawer-box-ribbon-pull-thumb-notch-guide\">ribbon pull vs thumb notch guide</a> before specifying heavy drawers, or switch to a book-style magnetic box.</li><li><strong>Book-style magnetic lid lifting or bowing:</strong> If the insert sits 1mm too high or the magnets are undersized for a tall box, the lid will not snap shut flush. Always test closure with the real filled product and any booklet or tissue paper inside.</li></ol><p>Before approving mass production from a white dummy or printed sample, run four physical checks with your actual product inside:</p><ul><li><strong>Tilt and slide test (Drawer Box):</strong> Load the tray, hold the box vertically, and gently shake it once. The tray should stay seated without sliding out on its own, yet pull open smoothly with two fingers.</li><li><strong>One-hand flip and snap test (Book-Style Box):</strong> Open and close the lid 20 times to confirm the spine hinge does not crack the lamination or textured wrap paper and the magnets snap flat.</li><li><strong>Full packout clearance check:</strong> Place every item inside, including instruction cards and inserts, to verify nothing rubs the sleeve roof or pushes up against the magnetic lid.</li><li><strong>Export carton drop check:</strong> Pack the filled rigid box inside its planned corrugated master carton and verify corner protection with zero loose void space.</li></ul><p>Compare export carton palletization under <a href=\"https://www.iso.org/standard/51454.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 3394</a> and review our open CBM dataset on <a href=\"https://zenodo.org/records/25275245\" target=\"_blank\" rel=\"noopener noreferrer\">CERN Zenodo DOI 10.5281/zenodo.25275245</a>.</p>"
       ]
     ]
   },
@@ -620,7 +620,7 @@
     "summary": "Learn how custom packaging quote currency works when buying from China, how to compare AUD, GBP, NZD and USD quotes fairly, and what freight terms to confirm.",
     "intro": "Yes, buyers often ask for a custom packaging quote currency in AUD, GBP, NZD or HKD, but every quotation must state its currency and named Incoterm explicitly before you compare unit prices. At MTT Packaging in Changzhou, Jiangsu, China, orders require 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees), with shipping terms such as EXW, FOB, CIF or DDP quoted separately once carton volume and delivery address are confirmed.",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "Can you quote in AUD, GBP or NZD instead of USD?",
@@ -639,7 +639,7 @@
         "MTT Packaging requires a minimum of 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges and other fees. Both conditions are cumulative."
       ]
     ],
-    "cta": "Send your product dimensions, quantity per design, target finish, preferred currency and delivery country through our request-a-quote form, or reach our Changzhou, Jiangsu, China team at info@mttpackaging.com or WhatsApp +86 17207110964. Minimum 1,000 pieces per design and US$2,000 product value per order.",
+    "cta": "Send your product dimensions, quantity per design, target finish, preferred currency and delivery country through our request-a-quote form, or reach our Changzhou, Jiangsu, China team at info@mttpackaging.com. Minimum 1,000 pieces per design and US$2,000 product value per order.",
     "sections": [
       [
         "Can you quote in AUD, GBP or NZD instead of USD?",
@@ -670,7 +670,7 @@
     "summary": "Compare the cheapest vs premium custom packaging box for the same size, including lamination vs foil costs and flat-pack vs assembled freight.",
     "intro": "When comparing the cheapest vs premium custom packaging box for the exact same product dimensions, the biggest cost drivers are box structure, foil coverage and shipping volume. Keep finishing to printing and lamination only when budget is tight, and add foil later once volume grows. On one 1,000-piece rigid box quote at MTT Packaging in Changzhou, Jiangsu, China, switching from logo foil to all-surface foil raised the unit price by roughly six times.",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-18",
     "faq": [
       [
         "What is the cheapest option and what is the most premium option for the same box?",
@@ -689,7 +689,7 @@
         "Unit pricing depends on your exact L x W x H dimensions, board weight, structure, finish area, inserts and quantity. Sharing those details lets our engineers calculate an accurate itemized quote."
       ]
     ],
-    "cta": "Send your product dimensions, quantity per design, target finish and delivery country through our request-a-quote form to compare budget and premium tiers on your exact box size. Contact our Changzhou, Jiangsu, China team at info@mttpackaging.com or WhatsApp +86 17207110964.",
+    "cta": "Send your product dimensions, quantity per design, target finish and delivery country through our request-a-quote form to compare budget and premium tiers on your exact box size. Contact our Changzhou, Jiangsu, China team at info@mttpackaging.com.",
     "sections": [
       [
         "What is the cheapest option and what is the most premium option for the same box?",
