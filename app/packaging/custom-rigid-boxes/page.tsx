@@ -8,25 +8,27 @@ import MttShowcaseVideo, { mttShowcaseVideoSchema } from "../../../components/Mt
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Custom Rigid Boxes: Magnetic, Drawer & Lift-Off | MTT",
+  title: "Custom Rigid Boxes: Magnetic, Drawer & Fold-Flat | MTT",
   description:
-    "Custom rigid boxes from MTT Packaging (Changzhou, China): magnetic, drawer, lift-off & fold-flat. Physical sample first. MOQ 1,000 pcs, US$2,000 min.",
+    "OEM custom rigid boxes from Changzhou, China: magnetic, drawer, lift-off & fold-flat. Physical white sample first. MOQ 1,000 pcs, US$2,000 min.",
   alternates: { canonical: "/packaging/custom-rigid-boxes" },
   openGraph: { type: 'website' as const,
-    title: "Custom Rigid Boxes: Magnetic, Drawer & Lift-Off | MTT",
+    title: "Custom Rigid Boxes: Magnetic, Drawer & Fold-Flat | MTT",
     description:
-      "Custom rigid boxes from MTT Packaging (Changzhou, China): magnetic, drawer, lift-off & fold-flat. Physical sample first. MOQ 1,000 pcs, US$2,000 min.",
+      "OEM custom rigid boxes from Changzhou, China: magnetic, drawer, lift-off & fold-flat. Physical white sample first. MOQ 1,000 pcs, US$2,000 min.",
     url: "/packaging/custom-rigid-boxes",
     images: ["/design/rigid-editorial.webp"],
   },
 };
 
 const faqs = [
-  ["What is a custom rigid box?", "A rigid box is a thick, hand-assembled box made from greyboard (typically 1.5–3mm) wrapped with printed or specialty paper. Conventional rigid boxes hold their shape; purpose-designed fold-flat versions can collapse for transport. Rigid boxes are used for luxury gifting, product launches and premium retail presentation."],
+  ["What is a custom rigid box?", "A rigid box is a thick, hand-assembled box made from greyboard (typically 1.5 to 3 mm) wrapped with printed or specialty paper. Conventional rigid boxes hold their shape; purpose-designed fold-flat versions can collapse for transport. Rigid boxes are used for luxury gifting, product launches and premium retail presentation."],
   ["What structures are available for rigid boxes?", "MTT Packaging coordinates production of magnetic closure boxes, lift-off lid boxes, drawer boxes, shoulder-neck boxes, fold-flat rigid boxes and custom presentation cases. Each structure offers a different opening experience and level of protection."],
-  ["What is the MOQ for custom rigid boxes?", "The minimum order quantity for custom rigid boxes is 1,000 pieces per design. The final specification and quotation depend on the structure, materials, finishes and production method."],
-  ["How much does a custom rigid box cost?", "Unit cost depends on size, board thickness, wrapping paper, printing, finishes, insert material and order quantity. Send your specification and quantity for a project-specific quotation; sample/tooling charges and shipping are confirmed separately."],
-  ["Can I order a sample before production?", "Yes. Physical sampling is recommended before mass production. A structural or printed sample is produced for your approval. Sampling typically takes 7–14 days depending on complexity."],
+  ["What is the MOQ for custom rigid boxes?", "The minimum order quantity for custom rigid boxes is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). The final specification and quotation depend on the structure, materials, finishes and production method."],
+  ["How much does a custom rigid box cost?", "Unit cost depends on size, board thickness, wrapping paper, printing, finishes, insert material and order quantity. Send your specification and quantity for a project-specific quotation; sample charges, tooling and shipping are confirmed separately."],
+  ["Can I order a sample before production?", "Yes. Physical sampling is recommended before mass production. We produce a physical white-dummy or printed sample for your approval before cutting bulk production dies. Sampling typically takes 7 to 14 days depending on complexity."],
+  ["How do EU PPWR Article 10 and Article 24 apply to rigid gift boxes?", "Under Regulation (EU) 2025/40, Article 10 targets gift box minimisation and bars double walls or false bottoms built solely to inflate perceived size, without applying a fixed 50% cap to primary gift boxes. Article 24 applies the 50% maximum empty-space cap separately to grouped, transport and e-commerce outer shipping cartons, counting loose void fill as empty space."],
+  ["When should rigid box buyers switch from LCL to a 20GP or 40HQ container?", "For custom rigid boxes shipped from China to the US West Coast, LCL is usually cheaper below roughly 12 CBM. The LCL-to-20GP break-even commonly lands between 12 and 25 CBM depending on fixed origin and destination fees. Above roughly 26 to 28 CBM floor-loaded, a single 40HQ typically beats two 20GP containers. Compare volume first in our Freight CBM Calculator and container break-even guide."],
 ];
 
 const structuredData = {
@@ -66,9 +68,10 @@ export default function CustomRigidBoxesPage() {
           <p>Custom Rigid Boxes</p>
           <h1>Custom Rigid Boxes for Premium Brands</h1>
           <p>
-            Magnetic, lift-off lid, drawer and shoulder-neck rigid boxes
-            developed around your product. Premium materials, foil stamping,
-            embossing and precision inserts. MOQ from 1,000 pcs.
+            Custom rigid boxes from MTT Packaging in Changzhou, Jiangsu, China use 1.5 to 3 mm
+            greyboard wrapped in printed or specialty paper for magnetic, drawer, lift-off and
+            fold-flat formats. Every run starts with a physical white sample first, from 1,000
+            pieces per design and US$2,000 product value per order.
           </p>
         </div>
         <img
@@ -185,6 +188,56 @@ export default function CustomRigidBoxesPage() {
           </table>
         </div>
         <p>Use the <a href="/tools/box-size-calculator">box size &amp; shipping CBM calculator</a> to estimate packed carton volume, or review the <a href="/insights/compare-custom-packaging-supplier-quotes">supplier quote comparison checklist</a> before sending your brief.</p>
+      </section>
+
+      <section className="purchase-guide" aria-labelledby="ppwr-art10-art24-guide">
+        <p className="section-kicker">EU PPWR Design &amp; Freight Planning · Updated 2026-12-19</p>
+        <h2 id="ppwr-art10-art24-guide">How do EU PPWR Article 10 and Article 24 affect custom rigid box design and shipping?</h2>
+        <p>
+          Under <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 2025/40 (EU PPWR)</a>, EU compliance splits primary gift-box design from outer shipping-carton void limits. <strong>Article 10</strong> bans double walls, false bottoms and extra layers built solely to increase perceived volume on retail gift boxes (luxury aesthetics alone do not qualify as an exemption). <strong>Article 24</strong> separately caps empty space at <strong>50%</strong> in grouped, transport and e-commerce outer cartons, and counts loose void fill such as air cushions or shredded paper as empty space. Note that MTT Packaging provides component-level BOM records and physical white-dummy checks; final legal compliance stays with the EU operator and compliance adviser.
+        </p>
+        <div style={{ overflowX: "auto" }} role="region" aria-label="EU PPWR Article 10 vs Article 24 and rigid box freight matrix" tabIndex={0}>
+          <table>
+            <caption>Separating EU PPWR Article 10 gift-box minimisation from Article 24 outer carton empty-space and ocean freight planning</caption>
+            <thead>
+              <tr>
+                <th scope="col">Compliance or freight lever</th>
+                <th scope="col">What rule governs it</th>
+                <th scope="col">Rigid box engineering action</th>
+                <th scope="col">Verification check</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Primary gift box volume</th>
+                <td>PPWR Article 10 (no fixed 50% cap; bans false bottoms and double hollow walls)</td>
+                <td>Trim unnecessary false risers; size single-wall 1,200 to 1,500 gsm greyboard shells to the actual product footprint.</td>
+                <td>Approve internal cavity dimensions on a physical white-dummy sample first.</td>
+              </tr>
+              <tr>
+                <th scope="row">Outer shipping &amp; e-commerce carton</th>
+                <td>PPWR Article 24 (50% max empty-space ratio incl. void fill from Jan 2030)</td>
+                <td>Pair right-sized <a href="/packaging/corrugated-boxes">FEFCO 0201 corrugated cartons</a> with fitted paperboard or pulp inserts instead of loose filler.</td>
+                <td>Measure filled carton L &times; W &times; H against <a href="https://www.iso.org/standard/43235.html" target="_blank" rel="noopener noreferrer">ISO 3394</a> module sizes.</td>
+              </tr>
+              <tr>
+                <th scope="row">Wrap &amp; finish recyclability</th>
+                <td>EU recyclability design criteria (component BOM review)</td>
+                <td>Evaluate water-based dispersion varnish, selective hot foil and molded pulp trays in place of full-sheet plastic film.</td>
+                <td>Test dry-rub wear and crease cracking on printed sample sheets.</td>
+              </tr>
+              <tr>
+                <th scope="row">Ocean container break-even</th>
+                <td><a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">LCL vs 20GP vs 40HQ</a> (12 to 25 CBM inflection zone)</td>
+                <td>Compare assembled vs <a href="/packaging/collapsible-rigid-boxes">collapsible fold-flat rigid boxes</a> before locking master-carton cube and container mode.</td>
+                <td>Model CBM in the <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a> and inspect under <a href="https://www.iso.org/standard/1141.html" target="_blank" rel="noopener noreferrer">ISO 2859-1</a> AQL 2.5.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Review the full freight math in our <a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">LCL vs 20GP vs 40HQ container break-even guide for custom rigid boxes</a> and our <a href="/insights/eu-ppwr-empty-space-water-based-coating-rigid-box-guide">EU PPWR empty-space and aqueous coating guide</a>.
+        </p>
       </section>
 
       <section className="purchase-guide" aria-labelledby="us-ad-tariff-callout">

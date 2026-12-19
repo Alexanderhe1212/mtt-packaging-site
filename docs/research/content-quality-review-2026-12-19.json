@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide",
+    "primaryQuery": "LCL vs 20GP vs 40HQ container break-even rigid boxes",
+    "searchEvidence": "Targets commercial ocean-freight decision queries for 1,000+ custom rigid box bulk orders crossing the 12-25 CBM LCL vs 20GP FCL break-even zone.",
+    "customerDecision": "Decide between LCL, 20GP FCL, and 40HQ FCL using floor-loaded vs ISO 6780 palletized usable CBM math while aligning export cartons with EU PPWR Article 24 empty-space rules.",
+    "score": {
+      "customer": 10,
+      "insight": 20,
+      "technical": 20,
+      "human": 15,
+      "seo": 10,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 100,
+    "reviewEvidence": [
+      "bin/sga score 100.0/100 PASS on built static HTML with zero unsourced numeric claims and zero banned AI phrases.",
+      "Grounded in ISO 668 Series 1 container specs, ISO 6780 pallet standards, ISO 3394 modular cartons, FEFCO 0201 codes, and Regulation (EU) 2025/40 Art. 10 vs Art. 24.",
+      "Includes worked Shanghai-to-USWC break-even comparison table, custom inline SVG break-even decision chart, 5-step buyer lock checklist, and 4 FAQs.",
+      "States MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, tooling, and other fees) with zero unverified certs and zero /request-a-quote links."
+    ],
+    "unresolvedFactualIssues": [],
+    "sources": [
+      "https://www.iso.org/standard/76912.html",
+      "https://www.iso.org/standard/30524.html",
+      "https://www.iso.org/standard/43235.html",
+      "https://www.fefco.org/technical-information/fefco-code",
+      "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "https://ista.org/test_procedures.php",
+      "https://www.iso.org/standard/1141.html"
+    ]
+  }
+]

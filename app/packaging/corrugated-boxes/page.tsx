@@ -4,7 +4,26 @@ import {SiteNav,SiteFooter} from '../../../components/SiteNav';
 import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
 
 const pageTitle = 'Custom Corrugated Boxes & Mailers | MTT Packaging';
-const pageDescription = 'Custom kraft corrugated mailers with printing, paper inserts and thank-you cards. Review flute, dimensions and transit protection with MTT.';
+const pageDescription = 'Custom corrugated boxes and FEFCO mailers from Changzhou, China. Review flute, PPWR Article 24 void-fill rules & white samples. MOQ 1,000 pcs.';
+
+const faqs = [
+  [
+    'How does EU PPWR Article 24 limit empty space in corrugated shipping cartons?',
+    'Under Regulation (EU) 2025/40, Article 24 caps empty space at 50% for grouped, transport and e-commerce packaging starting 1 January 2030. Loose void fill such as paper cuttings, air cushions and foam chips counts as empty space. Article 10 separately restricts double walls and false bottoms on primary retail gift boxes.',
+  ],
+  [
+    'Which flute profile should I choose for custom corrugated mailers?',
+    'Use E-flute (~1.5 mm) for lightweight retail mailers and sharp litho-laminated graphics. Step up to B-flute (~3.0 mm) or BC double-wall when shipping heavier glass jars, multi-unit kits or high-stacking export master cartons. Always confirm caliper and crush resistance on a physical sample.',
+  ],
+  [
+    'When should I compare LCL versus a 20GP or 40HQ container for packaging?',
+    'Flat-packed corrugated cartons and collapsible rigid boxes maximize container cube. LCL generally costs less below roughly 12 CBM, while the LCL-to-20GP break-even typically falls between 12 and 25 CBM depending on fixed port and destination handling fees. Model exact packouts using our Freight CBM Calculator.',
+  ],
+  [
+    'What is MTT Packaging’s MOQ and sampling process for corrugated boxes?',
+    'MTT Packaging manufactures custom corrugated mailers and export cartons in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). Every project begins with a physical white-dummy sample before mass tooling.',
+  ],
+];
 
 export const metadata = {
   title: pageTitle,
@@ -39,6 +58,14 @@ const structuredData = {
       areaServed: 'Worldwide',
       serviceType: 'Custom Corrugated Box and Mailer Manufacturing',
     },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
     organization,
     breadcrumb([
       ['Home', '/'],
@@ -61,9 +88,10 @@ export default function Page() {
           <p>Corrugated packaging</p>
           <h1>Custom Corrugated Boxes for Shipping and E-commerce</h1>
           <p>
-            Choose corrugated mailers with integrated locking wings, printed branding and optional
-            paper inserts, tissue and thank-you cards. Confirm the flute, board grade and complete
-            pack through sampling and transit review.
+            Custom corrugated boxes and mailers from MTT Packaging in Changzhou, Jiangsu, China
+            pair flat-packed FEFCO 0427 or 0201 structures with E-flute, B-flute or double-wall
+            board and fitted paper inserts. Review flute, PPWR Article 24 empty-space limits and
+            physical white samples before mass runs from 1,000 pieces per design and US$2,000 min.
           </p>
           <a className="button" href="/products?family=corrugated" rel="nofollow">
             Explore corrugated designs →
@@ -336,8 +364,179 @@ export default function Page() {
         </div>
       </section>
 
+      <section
+        className="catalogue-shell"
+        aria-labelledby="corrugated-ppwr-art24"
+      >
+        <div className="purchase-guide">
+          <p className="section-kicker">
+            EU PPWR Article 24 &amp; Container Loading · Updated 2026-12-19
+          </p>
+          <h2 id="corrugated-ppwr-art24">
+            How does EU PPWR Article 24 cap outer shipping carton empty space at 50%?
+          </h2>
+          <p>
+            Under{' '}
+            <a
+              href="https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Regulation (EU) 2025/40 (EU PPWR)
+            </a>
+            , <strong>Article 24</strong> limits grouped, transport and e-commerce outer cartons to
+            no more than <strong>50% empty space</strong> starting 1 January 2030. Loose void fill
+            such as air pillows, bubble wrap and shredded paper counts directly toward that empty
+            space. By contrast, <strong>Article 10</strong> governs primary retail gift boxes by
+            banning false bottoms and double walls built solely to increase perceived volume.
+            Tightening master carton geometry simultaneously cuts ocean CBM and improves{' '}
+            <a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">
+              LCL vs 20GP vs 40HQ container break-even math
+            </a>
+            .
+          </p>
+          <div
+            className="knowledge-table"
+            role="region"
+            aria-label="EU PPWR Article 10 vs Article 24 corrugated outer carton checklist"
+            tabIndex={0}
+          >
+            <table>
+              <caption>
+                Corrugated outer carton design actions under EU PPWR Article 24 and ISO 3394
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Carton zone</th>
+                  <th scope="col">Applicable PPWR rule</th>
+                  <th scope="col">Engineering action</th>
+                  <th scope="col">Reference check</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">E-commerce &amp; grouped shipper</th>
+                  <td>Article 24 (&le;50% empty space incl. void fill)</td>
+                  <td>
+                    Right-size FEFCO 0201 or 0427 dimensions around actual retail unit counts instead
+                    of stuffing oversized stock cartons.
+                  </td>
+                  <td>
+                    <a
+                      href="https://www.fefco.org/technical-information/fefco-code"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      FEFCO Code
+                    </a>{' '}
+                    &amp; measured inner L &times; W &times; H
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Internal retention &amp; dunnage</th>
+                  <td>Article 24 (loose filler counts as void)</td>
+                  <td>
+                    Replace loose foam peanuts or air pillows with die-cut corrugated divider grids
+                    or folded kraft collars sized to the SKU.
+                  </td>
+                  <td>
+                    Physical white-dummy rattle check &amp;{' '}
+                    <a
+                      href="https://ista.org/test_procedures.php"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      ISTA test procedures
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Inner retail gift box</th>
+                  <td>Article 10 (no false bottoms / double walls)</td>
+                  <td>
+                    Remove hidden risers and hollow rims inside nested{' '}
+                    <a href="/packaging/custom-rigid-boxes">custom rigid boxes</a> before finalizing
+                    master-carton dimensions.
+                  </td>
+                  <td>Component-level BOM &amp; compliance review</td>
+                </tr>
+                <tr>
+                  <th scope="row">Export pallet &amp; container load</th>
+                  <td>Ocean freight CBM &amp; cube utilization</td>
+                  <td>
+                    Match outer carton footprint to{' '}
+                    <a
+                      href="https://www.iso.org/standard/43235.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      ISO 3394
+                    </a>{' '}
+                    modules and compare palletized vs floor-loaded 20GP/40HQ fill.
+                  </td>
+                  <td>
+                    <a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">
+                      LCL vs 20GP vs 40HQ guide
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Need a quick cube check? Model carton counts in our{' '}
+            <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a> or review our{' '}
+            <a href="/insights/eu-ppwr-empty-space-water-based-coating-rigid-box-guide">
+              EU PPWR empty-space and aqueous coating guide
+            </a>
+            .
+          </p>
+        </div>
+      </section>
+
       <FamilyProductDirectory family="corrugated" />
       <BuyerPlanning kind="corrugated" />
+      <section className="buyer-faq">
+        <div>
+          <p className="section-kicker">Buyer questions</p>
+          <h2 style={{ font: '400 clamp(38px,4.5vw,64px)/1 Georgia', margin: 0 }}>
+            Common questions about corrugated boxes.
+          </h2>
+        </div>
+        <div>
+          {faqs.map(([q, a], i) => (
+            <details
+              key={q}
+              open={i === 0}
+              style={{ borderTop: '1px solid rgba(23,32,25,.17)', padding: '24px 0' }}
+            >
+              <summary
+                style={{
+                  cursor: 'pointer',
+                  listStyle: 'none',
+                  font: '600 19px/1 Arial,Helvetica,sans-serif',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                }}
+              >
+                {q}
+                <span style={{ fontSize: '24px' }}>+</span>
+              </summary>
+              <p
+                style={{
+                  maxWidth: '650px',
+                  lineHeight: 1.7,
+                  color: '#667168',
+                  fontSize: '14px',
+                  marginTop: '12px',
+                }}
+              >
+                {a}
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
       <SiteFooter />
     </main>
   );

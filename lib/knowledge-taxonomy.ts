@@ -256,6 +256,7 @@ export const knowledgeTopics = [
       "custom-packaging-payment-terms-deposit-and-balance-guide",
       "custom-packaging-rfq-specification-checklist-accurate-quote-guide",
       "packaging-incoterms-exw-fob-ddp-buyer-guide",
+      "lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide",
       "packaging-aql-sampling-plan-defect-classification-guide",
       "mtt-pre-shipment-aql-qc-inspection-checklist-guide",
       "collapsible-fold-flat-rigid-box-cbm-freight-guide",
