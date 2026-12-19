@@ -6,7 +6,7 @@ import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies
 import { products } from "../../../lib/products";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
-const pageTitle = "Custom Shoulder-Neck Rigid Boxes | Luxury Reveal | MTT";
+const pageTitle = "Custom Shoulder Neck Rigid Boxes | Reveal Tolerances | MTT";
 const pageDescription =
   "Custom shoulder-neck rigid boxes with calibrated neck-reveal clearance and friction-fit lid tolerances. Physical white-dummy sample first. MOQ 1,000 pcs.";
 
@@ -111,7 +111,7 @@ export default function ShoulderNeckBoxesPage() {
             flacons, scented candles, fine jewelry and boutique gift sets. Each
             box combines a rigid base, glued inner neck and matching lid
             calibrated for smooth friction-fit closure and crisp contrast reveal
-            lines—verified on a physical white-dummy sample before mass
+            lines, verified on a physical white-dummy sample before mass
             production. Minimum order is 1,000 pieces per design and US$2,000
             product value per order (excluding freight, sampling and third-party
             fees).
@@ -154,6 +154,33 @@ export default function ShoulderNeckBoxesPage() {
           exact wall squareness: base, inner neck and lid. Use the engineering
           reference below to lock neck reveal height, friction-fit clearance and
           glue-seat depth before ordering your physical white-dummy sample.
+          Specify lot acceptance criteria under{" "}
+          <a
+            href="https://www.iso.org/standard/1141.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ISO 2859-1
+          </a>
+          , transit drop verification under{" "}
+          <a
+            href="https://ista.org/test_procedures.php"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ISTA test procedures
+          </a>
+          , and European sales-pack minimization (Article 10, no false bottoms)
+          plus outer-carton empty-space limits (Article 24, at or below 50%)
+          under{" "}
+          <a
+            href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Regulation (EU) 2025/40 (EU PPWR)
+          </a>
+          .
         </p>
         <div
           style={{ overflowX: "auto" }}
@@ -177,7 +204,7 @@ export default function ShoulderNeckBoxesPage() {
             <tbody>
               <tr>
                 <th scope="row">Visible neck reveal when closed</th>
-                <td>0 mm — lid wall rests flush on base rim</td>
+                <td>0 mm (lid wall rests flush on base rim)</td>
                 <td>3–15 mm contrast band (metallic, dyed or foil wrap)</td>
                 <td>0–6 mm uniform reveal around front and two sides</td>
               </tr>
