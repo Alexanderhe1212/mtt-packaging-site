@@ -2,18 +2,52 @@ import { siteUrl } from "../lib/seo";
 
 export const mttShowcaseVideoSchema = {
   "@type": "VideoObject",
-  "@id": `${siteUrl}/#showcase-video`,
+  "@id": `${siteUrl}/videos/mtt-rigid-box-showcase#video`,
+  url: `${siteUrl}/videos/mtt-rigid-box-showcase`,
+  mainEntityOfPage: `${siteUrl}/videos/mtt-rigid-box-showcase`,
   name: "MTT Packaging Official OEM Showcase: Custom Rigid Boxes & White-Dummy Sampling",
   description:
-    "41-second factory showcase from MTT Packaging in Changzhou, China: V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, physical white-dummy sampling before tooling, MOQ 1,000 pcs per design and US$2,000 minimum order, and EU PPWR component BOM readiness.",
+    "Factory showcase from MTT Packaging in Changzhou, China: V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, physical white-dummy sampling before tooling, MOQ 1,000 pcs per design and US$2,000 minimum order, and EU PPWR component BOM readiness.",
   thumbnailUrl: [`${siteUrl}/videos/mtt-rigid-showcase-poster.jpg`],
-  uploadDate: "2026-12-12",
+  uploadDate: "2026-12-12T08:00:00+08:00",
   duration: "PT41S",
   contentUrl: `${siteUrl}/videos/mtt-rigid-showcase.mp4`,
+  embedUrl: `${siteUrl}/videos/mtt-rigid-box-showcase`,
+  isFamilyFriendly: true,
   width: 1280,
   height: 720,
   publisher: { "@id": `${siteUrl}/#organization` },
   inLanguage: ["en", "zh-Hans"],
+  hasPart: [
+    {
+      "@type": "Clip",
+      name: "V-Grooved Rigid Box & Magnetic Closure Structures",
+      startOffset: 0,
+      endOffset: 10,
+      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-structures`,
+    },
+    {
+      "@type": "Clip",
+      name: "Physical White-Dummy Sample Verification",
+      startOffset: 10,
+      endOffset: 22,
+      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-sampling`,
+    },
+    {
+      "@type": "Clip",
+      name: "Custom Fitted Inserts & Interior Protection",
+      startOffset: 22,
+      endOffset: 33,
+      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-inserts`,
+    },
+    {
+      "@type": "Clip",
+      name: "Changzhou OEM Production & Export Packing",
+      startOffset: 33,
+      endOffset: 41,
+      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-moq`,
+    },
+  ],
 };
 
 export default function MttShowcaseVideo({
@@ -132,6 +166,17 @@ export default function MttShowcaseVideo({
               }}
             >
               Estimate Freight CBM
+            </a>
+            <a
+              href="/videos/mtt-rigid-box-showcase"
+              style={{
+                color: "#d2dbd5",
+                fontSize: "13px",
+                textDecoration: "underline",
+                textUnderlineOffset: "4px",
+              }}
+            >
+              Full video &amp; chapters →
             </a>
           </div>
         </div>

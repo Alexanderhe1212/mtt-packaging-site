@@ -22,6 +22,9 @@ try {
   const productXml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+products.map(p=>{const url='https://mttpackaging.com/products/'+p.slug;const lastmod=lastmodByUrl.get(url);return '<url><loc>'+escape(url)+'</loc>'+(lastmod?'<lastmod>'+escape(lastmod)+'</lastmod>':'')+(p.conceptSingleView?[0]:[0,1,2,3,4]).map(i=>'<image:image><image:loc>https://mttpackaging.com'+p.image.replace('.webp','-'+i+'.webp')+'</image:loc></image:image>').join('')+'</url>';}).join('')+'</urlset>';
   await writeFile('public/sitemap-products.xml',productXml);
   await writeFile('dist/client/sitemap-products.xml',productXml);
+  const videoXml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n<url><loc>https://mttpackaging.com/videos/mtt-rigid-box-showcase</loc><lastmod>2026-12-19</lastmod><video:video><video:thumbnail_loc>https://mttpackaging.com/videos/mtt-rigid-showcase-poster.jpg</video:thumbnail_loc><video:title>MTT Packaging Official OEM Showcase: Custom Rigid Boxes &amp; White-Dummy Sampling</video:title><video:description>Factory showcase from MTT Packaging in Changzhou, China: V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, and physical white-dummy sampling before tooling (MOQ 1,000 pcs).</video:description><video:content_loc>https://mttpackaging.com/videos/mtt-rigid-showcase.mp4</video:content_loc><video:duration>41</video:duration><video:publication_date>2026-12-12T08:00:00+08:00</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>\n</urlset>\n';
+  await writeFile('public/sitemap-videos.xml',videoXml);
+  await writeFile('dist/client/sitemap-videos.xml',videoXml);
 } finally { await server.close(); }
 
 async function collect(dir) {

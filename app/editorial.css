@@ -900,3 +900,9 @@ body.mtt-editorial {
   font-weight: 600;
   text-decoration: underline;
 }
+
+/* 2026-12-19 Speed + Sticky Header Email Copy Polish */
+.ed-topbar-email{display:inline-flex;align-items:center;gap:8px}
+.ed-copy-email{appearance:none;background:#182920;color:#ffffff;border:1px solid #dfc58d;border-radius:999px;padding:2px 9px;min-height:24px;font:600 11px/1.2 Arial,Helvetica,sans-serif;cursor:pointer;transition:background .18s ease,border-color .18s ease}
+.ed-copy-email:hover{background:#2f4c3a;border-color:#f6f3eb}
+@media(max-width:420px){.ed-topbar-email{display:none}}

@@ -65,6 +65,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/custom-watch-boxes': '2026-12-15',
   industries: '2026-12-13',
   products: '2026-12-06',
+  'videos/mtt-rigid-box-showcase': '2026-12-19',
 };
 
 const INDUSTRY_LASTMOD = '2026-12-05';
@@ -117,6 +118,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'tools/paper-gsm-thickness-converter',
     'tools/rigid-box-cost-estimator',
     'tools/eu-ppwr-compliance-checklist',
+    'videos/mtt-rigid-box-showcase',
     'products',
     ...[
       'paperboard-sleeve-tray-boxes',
