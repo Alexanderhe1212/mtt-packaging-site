@@ -298,7 +298,7 @@ export default async function IndustryPage({
             </table>
           </div>
           <p>
-            Review board grades in our <a href="/materials">materials library</a>, compare blind debossing and satin foil in our <a href="/finishes">finishes library</a>, or estimate flat-pack vs. rigid freight volume in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
+            Review board grades in our <a href="/materials">materials library</a>, compare blind debossing and satin foil in our <a href="/finishes">finishes library</a>, or estimate flat-pack vs. rigid freight volume in the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Outer shipping cartons and void-fill ratios follow <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 2025/40 (EU PPWR)</a> Article 24 where shipped to the EU, <a href="https://www.iso.org/standard/43235.html" target="_blank" rel="noopener noreferrer">ISO 3394</a> dimensional standards for palletization, and <a href="https://www.iso.org/standard/1141.html" target="_blank" rel="noopener noreferrer">ISO 2859-1</a> AQL sampling checks before dispatch.
           </p>
         </section>
       )}
