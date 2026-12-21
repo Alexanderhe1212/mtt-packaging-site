@@ -34,7 +34,7 @@ try {
     ['hinged-lid-drawer-two-tier-gift-box', 'MTT-R1306', [162,90,42,123,40,19,821], '123 × 40 × 19 mm','Rigid Box'],
   ];
   for (const [i,[slug,code,values,expected,kind]] of cases.entries()) {
-    await page.setViewport({width:i?1280:390,height:844});
+    await page.setViewport({width:i?1440:390,height:i?900:844});
     await page.goto(base+'/products/'+slug+'/',{waitUntil:'networkidle0'});
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow '+code);
     assert.equal(await page.$$eval('.product-faqs h3',x=>x.length),3);
@@ -54,6 +54,8 @@ try {
     await page.waitForSelector(submit+':enabled');
     const accessory=await page.$('.product-accessories input[type=checkbox]');
     if (accessory) await accessory.evaluate(e=>e.click());
+    const quantity = i ? '10,000+' : '3,000-4,999';
+    await page.select('#pack-measurements select',quantity);
     const before = sent.length;
     await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click(submit)]);
     const target=new URL(page.url());
@@ -67,6 +69,8 @@ try {
     assert.equal(await value('boxDimensions'),'');
     assert((await value('message')).includes((i?'821':'634')+' g'));
     assert.equal(await page.$('[name=calculator_summary]'),null);
+    assert.equal(await value('quantity'),quantity);
+    assert(!target.href.includes(encodeURIComponent(quantity)));
     await page.select('[name=quantity]','Not sure - planning stage');
     await page.evaluate(()=>{
       for(const [k,v] of Object.entries({email:'local@example.test',country:'Canada',name:'Local sample'})){
@@ -81,11 +85,16 @@ try {
     await page.waitForSelector('form[aria-busy=false] [role=alert]',{timeout:7000});
     assert.equal(sent.length,before+1);
     assert(sent.at(-1).includes('Edit kept.'));
+    assert(sent.at(-1).includes('Not sure - planning stage'));
+    assert(sent.at(-1).includes('sample_fit'));
+    const ticket = sent.at(-1).match(/MTT-[a-f0-9]{32}/)?.[0];
+    assert(ticket);
     assert(await page.evaluate(k=>Boolean(sessionStorage.getItem(k)),key));
     assert((await value('message')).endsWith('Edit kept.'));
     accept=true;await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),press()]);
     assert(page.url().includes('/thank-you'));
     assert.equal(sent.length,before+2);
+    assert(sent.at(-1).includes(ticket));
     assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),key),null);
     await page.goto(target.href,{waitUntil:'networkidle0'});
     assert.equal(await value('productDimensions'),'');

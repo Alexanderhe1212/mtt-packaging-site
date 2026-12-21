@@ -2,11 +2,12 @@
 
 import {useState} from 'react';
 import {useEnquiry} from './ProductAccessories';
-import {FIT_KEY, fitFields, makeFit} from '../lib/sample-fit';
+import {FIT_KEY, FIT_QUANTITIES, fitFields, makeFit, quantityLabel} from '../lib/sample-fit';
 
 export default function PackMeasurements({code}: {code: string}) {
   const {href} = useEnquiry();
   const [offline, setOffline] = useState(false);
+  const [quantity, setQuantity] = useState('');
   const labels = fitFields(code);
   const [values, setValues] = useState<string[]>(() => labels?.map(() => '') ?? []);
   if (!labels) return null;
@@ -23,7 +24,9 @@ export default function PackMeasurements({code}: {code: string}) {
       if (!preview) return;
       try {
         const nonce = crypto.randomUUID().replaceAll('-', '');
-        const storage = JSON.stringify({at: Date.now(), nonce, code, values});
+        const params = new URLSearchParams(href.split('?')[1]);
+        const storage = JSON.stringify({at: Date.now(), nonce, code, values, quantity,
+          product:params.get('product'), accessories:params.get('accessories') || ''});
         sessionStorage.setItem(FIT_KEY, storage);
         if (sessionStorage.getItem(FIT_KEY) !== storage) throw new Error();
         location.assign(href + '&source=sample-fit#fit-' + nonce);
@@ -40,9 +43,15 @@ export default function PackMeasurements({code}: {code: string}) {
               setValues(prev => prev.map((v, n) => n === index ? raw : v));
             }}/>
         </label>)}
+        <label className="measure-quantity">Quantity per design (optional)
+          <select value={quantity} onChange={event => setQuantity(event.target.value)}>
+            <option value="">Choose in quote form</option>
+            {FIT_QUANTITIES.map(q => <option key={q} value={q}>{quantityLabel(q)}</option>)}
+          </select>
+        </label>
       </div>
       <div className="pack-measure-preview" role="status">
-        {preview ? <>{preview.measurements}<br/>{preview.note}</> :
+        {preview ? <>{preview.measurements}<br/>{preview.note}{quantity && <><br/>Quantity per design: {quantityLabel(quantity)}</>}</> :
           'Enter positive numbers with up to two decimal places. Use a full stop for decimals.'}
       </div>
       <p className="pack-measure-note">Review or edit the figures on the next page. The figures can be imported from this tab for two hours. Close the tab to discard the local draft. Only submitting the enquiry sends them to MTT.</p>

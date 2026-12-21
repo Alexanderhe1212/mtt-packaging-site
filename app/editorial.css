@@ -925,8 +925,9 @@ body.mtt-editorial {
 .pack-measurements h2 { margin-block:8px 18px; }
 .pack-measure-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); gap:17px 12px; margin:24px 0 16px; }
 .pack-measure-fields label { display:flex; flex-direction:column; justify-content:space-between; gap:7px; min-width:0; font:600 14px/1.45 Arial,sans-serif; }
-.pack-measure-fields input { line-height:1.4; padding:11px 10px; width:100%; min-height:46px; background:#fff; font-size:16px; border-radius:6px; border:1px solid #657469; box-sizing:border-box; }
-.pack-measure-fields input:focus-visible { outline:2px solid #214c36; outline-offset:2px; }
+.pack-measure-fields .measure-quantity { grid-column:1/-1; max-width:360px; }
+.pack-measure-fields :is(input,select) { line-height:1.4; padding:11px 10px; width:100%; min-height:46px; background:#fff; font-size:16px; border-radius:6px; border:1px solid #657469; box-sizing:border-box; }
+.pack-measure-fields :is(input,select):focus-visible { outline:2px solid #214c36; outline-offset:2px; }
 .pack-measure-preview, .pack-brief-status { padding:13px 16px; border-left:3px solid #587663; background:#e7ede4; font-size:.94rem; line-height:1.5; overflow-wrap:anywhere; }
 .pack-measurements .pack-measure-note { font-size:.87rem; line-height:1.56; margin:15px 0; }
 .pack-measurements .button { white-space:normal; text-align:left; max-width:100%; cursor:pointer; line-height:1.45; }

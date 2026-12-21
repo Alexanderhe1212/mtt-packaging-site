@@ -3,18 +3,28 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import ts from 'typescript';
+import {webcrypto} from 'node:crypto';
+const sampleAPI={};
+vm.runInNewContext(ts.transpileModule(fs.readFileSync('lib/sample-fit.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,{exports:sampleAPI,URLSearchParams});
+const nonce='a'.repeat(32);
+const fitPage=new URL('https://example.test/request-a-quote?source=sample-fit&product=MTT-B0103&product_family=bag#fit-'+nonce);
+const draft=JSON.stringify({code:'MTT-B0103',values:['110','120','130','450',''],nonce,at:Date.now(),quantity:'10,000+'});
+
 const source=fs.readFileSync('components/QuoteForm.tsx','utf8');
 const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX}}).outputText;
-async function scenario({ok=true,result={ok:true},networkError=false,attached=true,valid=true,path="/request-a-quote",leadSource="",attribution=null}={}){
+async function scenario({ok=true,result={ok:true},networkError=false,attached=true,valid=true,path="/request-a-quote",leadSource="",attribution=null,fit=false,imported=false,raw=draft,brokenRedirect=false,unsupported=false,move=false,changed=false}={}){
  const removed=[],redirects=[],events=[],requests=[];const exports={};
- const react={useSyncExternalStore:(_subscribe,_read,serverRead)=>serverRead(),useEffect:()=>{},useRef:v=>({current:v}),useState:v=>[v,()=>{}]};
+ const react={useSyncExternalStore:(_subscribe,_read,serverRead)=>fit?fitPage.search:serverRead(),useEffect:()=>{},useRef:v=>({current:v}),useState:v=>[v,()=>{}]};
  const jsx=(type,props)=>({type,props});
- const context={window:{mttInquiryAttribution:()=>attribution},exports,URLSearchParams,require:name=>name==='react'?react:name==='react/jsx-runtime'?{jsx,jsxs:jsx}:name.includes('interface')?{resources:{en:{translation:{sendError:'failed'}}}}:name.includes('analytics')?{trackEvent:(...a)=>events.push(a)}:{CALC_HANDOFF_KEY:'mtt_calc_handoff'},
- sessionStorage:{removeItem:k=>removed.push(k)},location:{pathname:path,assign:v=>redirects.push(v)},FormData:class extends Map {constructor(){super(leadSource?[['lead_source',leadSource]]:[]) }},
- fetch:async(...args)=>{requests.push(args);if(networkError)throw new Error('offline');return {ok,json:async()=>result}}};
+ const context={crypto:unsupported?undefined:webcrypto,window:{mttInquiryAttribution:()=>attribution},exports,URLSearchParams,require:name=>name==='react'?react:name==='react/jsx-runtime'?{jsx,jsxs:jsx}:name.includes('sample-fit')?sampleAPI:name.includes('interface')?{resources:{en:{translation:{sendError:'failed'}}}}:name.includes('analytics')?{trackEvent:(...a)=>events.push(a)}:{CALC_HANDOFF_KEY:'mtt_calc_handoff'},
+ sessionStorage:{getItem:()=>raw,removeItem:k=>removed.push(k)},location:{search:fit?fitPage.search:'',hash:fit?fitPage.hash:'',pathname:path,assign:v=>{if(brokenRedirect)throw new Error('redirect unavailable');redirects.push(v)}},FormData:class extends Map {constructor(){super(leadSource?[['lead_source',leadSource]]:[]) }},
+ fetch:async(...args)=>{requests.push(args);
+ if(move){context.location.hash='#fit-'+'b'.repeat(32);raw=draft.replace(nonce,'b'.repeat(32));}
+ if(changed)raw=draft.replace('450','400');
+ if(networkError)throw new Error('offline');return {ok,json:async()=>result}}};
  vm.runInNewContext(compiled,context);
  const form=exports.default({action:'/test-only'});
- const event={preventDefault(){},currentTarget:{reportValidity:()=>valid,action:'/test-only',querySelector:()=>attached?{}:null}};
+ const event={preventDefault(){},currentTarget:{dataset:imported?{measurementDraft:fitPage.hash}:{},reportValidity:()=>valid,action:'/test-only',querySelector:()=>attached?{}:null}};
  await form.props.onSubmit(event);
  return {removed,redirects,events,requests,submit:()=>form.props.onSubmit(event)};
 }
@@ -59,3 +69,41 @@ for(const source of ['chatgpt','perplexity','copilot','gemini','claude']){
  assert.equal(h.requests[0][1].body.get('entry_source_category'),source);
 }
 console.log('All five consented AI source categories survive form submission.');
+
+const measured=await scenario({attached:false,fit:true,imported:true});
+const ref=measured.requests[0][1].body.get('inquiry_ref');
+assert.match(ref,/^MTT-[0-9a-f]{32}$/);
+assert.equal(measured.requests[0][1].body.get('lead_source'),'sample_fit');
+assert.deepEqual(measured.removed,[sampleAPI.FIT_KEY]);
+assert.equal(measured.events[0][1].brief_type,'sample_fit');
+assert(!JSON.stringify([measured.events,measured.redirects]).includes(ref));
+for(const config of [{imported:false},{imported:true,raw:null},{imported:true,raw:'bad'}]){
+ const r=await scenario({attached:false,fit:true,...config});
+ assert.equal(r.requests[0][1].body.get('lead_source'),'quote_page');
+ assert.equal(r.removed.length,0,'do not erase an unrelated or unimported draft');
+}
+const retried=await scenario({fit:true,imported:true,networkError:true,attached:false});
+await retried.submit();
+assert.equal(retried.requests[0][1].body.get('inquiry_ref'),retried.requests[1][1].body.get('inquiry_ref'));
+assert.notEqual(retried.requests[0][1].body.get('inquiry_ref'),ref);
+assert.equal(retried.removed.length,0);
+const redirected=await scenario({brokenRedirect:true});
+await redirected.submit();
+assert.equal(redirected.requests.length,1,'local navigation errors cannot reopen an accepted form');
+assert.equal(redirected.events.length,1);
+const legacy=await scenario({unsupported:true});
+assert.equal(legacy.requests.length,1);
+assert.equal(legacy.events[0][0],'generate_lead');
+console.log('PASS Real draft attribution, anonymous reference, unknown results, retry and post-acceptance errors.');
+
+for(const config of [{move:true},{changed:true}]){
+ const pair=await scenario({fit:true,imported:true,attached:true,...config});
+ assert.deepEqual(pair.removed,[],'a later draft must survive an earlier acceptance');
+ if(config.move){
+  assert.equal(pair.redirects.length,0);
+  assert.equal(pair.events.length,0);
+ }
+}
+const movedFailure=await scenario({fit:true,imported:true,attached:false,move:true,networkError:true});
+assert.deepEqual(movedFailure.events,[]);
+console.log('PASS A delayed receipt cannot delete or redirect the next draft.');

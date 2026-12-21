@@ -1,6 +1,11 @@
-// Transfer measurements only. No contact details, guesses about tolerances or promises of load capacity.
+// Transfer measurements and an optional quantity band. No contact details, guesses about tolerances or promises of load capacity.
 export const FIT_KEY = 'mtt_sample_fit_v1';
 export const FIT_TTL = 2 * 60 * 60 * 1000;
+
+export const FIT_QUANTITIES = ['Not sure - planning stage','1,000-2,999','3,000-4,999','5,000-9,999','10,000+'] as const;
+export function quantityLabel(value:string) {
+  return value === FIT_QUANTITIES[0] ? 'Not sure yet - planning stage' : value;
+}
 
 const bag = 'MTT-B0103', drawer = 'MTT-R1306';
 const grams = 'Total packed weight (g)';
@@ -40,12 +45,19 @@ export function makeFit(code: string, values: string[]) {
 export function readFit(raw: string | null, url: Pick<Location, 'search'|'hash'>, now = Date.now()) {
   const params = new URLSearchParams(url.search);
   if (!raw || raw.length > 1024 || params.get('source') !== 'sample-fit') return null;
+  if (['product','product_family','source'].some(k => params.getAll(k).length !== 1)
+    || params.getAll('accessories').length > 1) return null;
   try {
-    const { nonce, at, code, values } = JSON.parse(raw);
+    const { nonce, at, code, values, quantity = '', product, accessories } = JSON.parse(raw);
+    if ((product !== undefined || accessories !== undefined) &&
+        (typeof product !== 'string' || product !== params.get('product') ||
+         typeof accessories !== 'string' || accessories !== (params.get('accessories') || ''))) return null;
     if (!Number.isSafeInteger(at) || now < at || now - at >= FIT_TTL ||
         typeof nonce !== 'string' || !/^[\da-f]{32}$/.test(nonce) || url.hash !== '#fit-' + nonce ||
         !fitFields(code) || params.get('product')?.split(' ')[0] !== code ||
         params.get('product_family') !== (code === bag ? 'bag' : 'rigid')) return null;
-    return makeFit(code, values);
+    if (typeof quantity !== 'string' || (quantity !== '' && !FIT_QUANTITIES.some(v => v === quantity))) return null;
+    const brief = makeFit(code, values);
+    return brief ? { ...brief, quantity } : null;
   } catch { return null; }
 }

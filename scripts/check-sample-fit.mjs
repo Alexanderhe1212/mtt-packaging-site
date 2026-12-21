@@ -57,3 +57,53 @@ for(const count of [3,4]) {
 }
 assert(illustration.includes(outside(4)+' − '+outside(3)+' = '+(outside(4)-outside(3))+' mm'));
 console.log('PASS Tea divider layout arithmetic. Sample dimensions remain illustrative.');
+
+// Revisions may add order bands. Stale or tampered drafts must not preselect a quantity.
+const withQty=quantity=>JSON.stringify({at:now,nonce,code:bag,values,quantity});
+assert.equal(read(form).quantity,'');
+for(const v of ['1,000-2,999','3,000-4,999','5,000-9,999','10,000+','Not sure - planning stage','']){
+  assert.equal(read(withQty(v)).quantity,v);
+}
+for(const v of ['500','Not sure',0,{},null,['10,000+']])assert.equal(read(withQty(v)),null);
+const fillJs=ts.transpileModule(readFileSync('components/CalcPreFill.tsx','utf8'), {
+ compilerOptions:{target:ts.ScriptTarget.ES2022, jsx:ts.JsxEmit.ReactJSX,module:ts.ModuleKind.CommonJS}
+}).outputText;
+function fill(raw,existing={}){
+ const form={dataset:{}}, ev=[],out={}, ref={current:{closest:()=>form}};
+ const fields=Object.fromEntries(['quantity','productDimensions','message'].map(k=>[k,{value:existing[k]||'',form,dispatchEvent:e=>ev.push([k,e.type])}]));
+ form.elements={namedItem:k=>fields[k]};
+ const context={exports:out,URLSearchParams,location:url,Event,sessionStorage:{getItem:()=>raw},
+   document:{querySelector:()=>assert.fail('prefill must stay in the current form')},
+   require:key=>key.includes('sample-fit')?api:key==='react'?{useRef:()=>ref,useEffect:f=>f()}:{jsx:()=>null}};
+ vm.runInNewContext(fillJs,context);out.default();
+ return {form,ev,fields};
+}
+const full=fill(withQty('3,000-4,999'));
+assert.equal(full.fields.quantity.value,'3,000-4,999');
+assert.equal(full.fields.productDimensions.value,preview.measurements);
+assert.equal(full.fields.message.value,preview.note);
+assert.equal(full.form.dataset.measurementDraft,url.hash);
+assert.equal(full.ev.length,6);
+const existing=fill(withQty('3,000-4,999'),{quantity:'10,000+',message:'Keep it'});
+assert.equal(existing.fields.quantity.value,'10,000+');
+assert.equal(existing.fields.message.value,'Keep it');
+assert.equal(existing.fields.productDimensions.value,preview.measurements);
+assert.equal(fill(form).fields.quantity.value,'');
+assert.equal(fill(null).form.dataset.measurementDraft,undefined);
+assert.equal(fill(form,{productDimensions:'old',message:'old'}).form.dataset.measurementDraft,undefined);
+console.log('PASS Real prefill, quantity bands, legacy drafts and untouched edits.');
+
+for (const key of ['product','source','product_family','accessories']) {
+ const target=new URL(url);
+ if(key==='accessories')target.searchParams.set(key,'tray');
+ target.searchParams.append(key,'other');
+ assert.equal(read(form,target),null);
+}
+const identity={product:url.searchParams.get('product'),accessories:''};
+const identified=JSON.stringify({at:now,nonce,code:bag,values,...identity});
+assert.equal(read(identified).note,preview.note);
+const rename=new URL(url);rename.searchParams.set('product',bag+' Different item');
+assert.equal(read(identified,rename),null);
+const extra=new URL(url);extra.searchParams.set('accessories','insert');
+assert.equal(read(identified,extra),null);
+console.log('PASS Duplicate handoff parameters, renamed products and changed accessories fail closed.');

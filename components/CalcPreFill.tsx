@@ -44,6 +44,8 @@ function mapPackagingToQuoteOption(calcKey: string): string {
 export default function CalcPreFill() {
   const note = useRef<HTMLParagraphElement>(null);
   useEffect(() => {
+    const form = note.current?.closest('form');
+    if (!form) return;
     const source = new URLSearchParams(location.search).get('source');
     if (source === 'sample-fit') {
       const report = (message: string) => {
@@ -57,17 +59,19 @@ export default function CalcPreFill() {
         const brief = readFit(sessionStorage.getItem(FIT_KEY), location);
         if (!brief) return report(unavailable);
         let filled = 0;
-        for (const [name, value] of [['productDimensions', brief.measurements], ['message', brief.note]]) {
-          const field = document.querySelector<HTMLInputElement | HTMLTextAreaElement>('[name="' + name + '"]');
-          if (!field || field.value.trim()) continue;
+        for (const [name, value] of [['productDimensions', brief.measurements], ['message', brief.note], ['quantity', brief.quantity]]) {
+          const field = form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement | null;
+          if (!value || !field || field.value.trim()) continue;
           field.value = value;
+          if (field.value !== value) continue;
+          form.dataset.measurementDraft = location.hash;
           field.dispatchEvent(new Event('input', { bubbles: true }));
           field.dispatchEvent(new Event('change', { bubbles: true }));
           filled++;
         }
-        report(filled === 2
-          ? 'Measurements copied from this tab. Check the packing note and the product dimensions in step 2 before submitting.'
-          : 'We kept your existing entries. Please review the packing note and product dimensions before submitting.');
+        report(filled === (brief.quantity ? 3 : 2)
+          ? 'Measurements copied from this tab. Review dimensions, quantity and the packing note before submitting.'
+          : 'We kept your existing entries. Please check dimensions, quantity and the packing note before submitting.');
       } catch { report(unavailable); }
       return;
     }
@@ -90,8 +94,8 @@ export default function CalcPreFill() {
     // Set a field value and dispatch events so React controlled components update
     const setField = (name: string, value: string) => {
       if (!value) return;
-      const el = document.querySelector(`[name="${name}"]`) as HTMLInputElement | HTMLSelectElement | null;
-      if (!el) return;
+      const el = form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement | null;
+      if (!el || el.value.trim()) return;
       const nativeSet = Object.getOwnPropertyDescriptor(
         el.tagName === 'SELECT' ? HTMLSelectElement.prototype : HTMLInputElement.prototype,
         'value',

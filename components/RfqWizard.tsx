@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { FIT_QUANTITIES, quantityLabel } from '../lib/sample-fit';
 import CalcQuoteSummary from './CalcQuoteSummary';
 import QuoteReadinessPreview from './QuoteReadinessPreview';
 
@@ -254,11 +255,7 @@ export default function RfqWizard() {
               </span>
               <select name="quantity" required style={SELECT_STYLE}>
                 <option value="">Select quantity</option>
-                <option value="Not sure - planning stage">Not sure yet - planning stage</option>
-                <option value="1,000-2,999">1,000-2,999</option>
-                <option value="3,000-4,999">3,000-4,999</option>
-                <option value="5,000-9,999">5,000-9,999</option>
-                <option value="10,000+">10,000+</option>
+                {FIT_QUANTITIES.map(q => <option value={q} key={q}>{quantityLabel(q)}</option>)}
               </select>
             </label>
 
