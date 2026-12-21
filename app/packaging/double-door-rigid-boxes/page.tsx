@@ -6,9 +6,9 @@ import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies
 import { products } from "../../../lib/products";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
-const pageTitle = "Custom Double-Door Rigid Boxes | Hinged Gift Boxes | MTT";
+const pageTitle = "Double-Door Rigid Gift Box Manufacturer | Custom OEM | MTT";
 const pageDescription =
-  "Custom double-door rigid gift boxes with symmetrical hinged doors, fitted inserts and concealed magnets. Physical white-dummy sample first. MOQ 1,000 pcs.";
+  "Direct double-door rigid gift box manufacturer in Changzhou. Symmetrical hinged doors, fitted inserts, physical white sample first. MOQ 1,000 pcs.";
 
 export const metadata: Metadata = {
   title: pageTitle,
