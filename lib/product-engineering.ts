@@ -31,7 +31,9 @@ export function engineeringChecks(p:PackagingProduct,zh=false){
  'diecut-bag':['Check handle-hole reinforcement, edge tearing, bottom strength and loaded carrying.','检查手挽孔加强、边缘撕裂、袋底强度及装载提携。']
  };
  const bagStructure=['cord-bag','twisted-bag','flat-handle-bag'].includes(p.structure)?'ribbon-bag':p.structure;
- const pair=checks[p.structure]||extra[bagStructure];
+ const pair=p.code==='MTT-R1306'
+   ? ['Load the upper panel before judging drawer travel. Check the pull, the front gap and the lid stay together.', '装好上层后再判断抽屉行程。一起核对拉带、抽屉面间隙与翻盖支撑。']
+   : checks[p.structure]||extra[bagStructure];
  const notes=[pair[zh?1:0],zh?'尺寸请分别确认成品内尺寸、成品外尺寸和产品最大外廓。内托槽位需要取放空间；图片不能确定公差、板厚或运输保护效果。':'Confirm finished internal dimensions, finished external dimensions and the product maximum envelope separately. Insert cavities need removal access; images do not establish tolerances, board thickness or transit performance.'];
  if(['tea-coffee-chocolate','bakery-food','nutrition-wellness'].includes(p.category))notes.push(zh?'明确食品或营养品是否独立密封包装。若材料直接接触内容物，需按目标市场核对接触材料及适用证明；外盒外观不代表食品接触合格。':'Specify whether contents have separate sealed primary packaging. For direct contact, review contact materials and applicable evidence for the destination market; an outer box image does not establish food-contact suitability.');
  if(p.category==='jewelry-watches')notes.push(zh?'使用实际首饰或手表检查内衬摩擦、固定和取放；绒布外观不能证明防刮或防变色性能。':'Check lining abrasion, retention and removal with the actual jewelry or watch; a fabric appearance does not establish scratch or tarnish protection.');

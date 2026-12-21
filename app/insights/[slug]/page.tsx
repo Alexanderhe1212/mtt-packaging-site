@@ -87,7 +87,7 @@ export default async function InsightPage({
         <p>
           {article.number} / {article.angle}
         </p>
-        <h1>{article.title}</h1>
+        <h1 className={article.slug === 'tea-gift-box-drawer-analysis' ? 'tea-brief-title' : undefined}>{article.title}</h1>
         <p className="section-kicker">Quick answer</p><p>{article.intro}</p>
         <div className="article-byline" style={{display:"flex",alignItems:"center",gap:12}}><img src="/authors/hugo-he.webp" alt="Hugo He, MTT Packaging custom packaging consultant" width="64" height="64" style={{width:64,height:64,borderRadius:"50%",objectFit:"cover",objectPosition:"50% 42%",flexShrink:0}} /><span>By <a href="/about">Hugo He</a> · Custom Packaging Consultant, MTT Packaging · Updated {article.dateModified}</span></div>
         {!caseStages[article.slug] && (

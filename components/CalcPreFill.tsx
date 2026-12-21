@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
+import { FIT_KEY, readFit } from '../lib/sample-fit';
 import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
 
 /**
@@ -41,8 +42,36 @@ function mapPackagingToQuoteOption(calcKey: string): string {
  * - Keeps handoff data for retry; QuoteForm clears only after accepted submission.
  */
 export default function CalcPreFill() {
+  const note = useRef<HTMLParagraphElement>(null);
   useEffect(() => {
-    if(new URLSearchParams(location.search).get('source')!=='calculator') return;
+    const source = new URLSearchParams(location.search).get('source');
+    if (source === 'sample-fit') {
+      const report = (message: string) => {
+        if (note.current) {
+          note.current.textContent = message;
+          note.current.hidden = false;
+        }
+      };
+      const unavailable = 'No current measurements were found for this design in this tab. Enter your figures below.';
+      try {
+        const brief = readFit(sessionStorage.getItem(FIT_KEY), location);
+        if (!brief) return report(unavailable);
+        let filled = 0;
+        for (const [name, value] of [['productDimensions', brief.measurements], ['message', brief.note]]) {
+          const field = document.querySelector<HTMLInputElement | HTMLTextAreaElement>('[name="' + name + '"]');
+          if (!field || field.value.trim()) continue;
+          field.value = value;
+          field.dispatchEvent(new Event('input', { bubbles: true }));
+          field.dispatchEvent(new Event('change', { bubbles: true }));
+          filled++;
+        }
+        report(filled === 2
+          ? 'Measurements copied from this tab. Check the packing note and the product dimensions in step 2 before submitting.'
+          : 'We kept your existing entries. Please review the packing note and product dimensions before submitting.');
+      } catch { report(unavailable); }
+      return;
+    }
+    if (source !== 'calculator') return;
     let data: CalcHandoff | null = null;
 
     try {
@@ -87,5 +116,5 @@ export default function CalcPreFill() {
 
   }, []);
 
-  return null;
+  return <p hidden role="status" ref={note} className="pack-brief-status"/>;
 }

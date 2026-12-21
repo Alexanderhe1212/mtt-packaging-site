@@ -112,6 +112,7 @@ stage_build() {
   fi
   step npm run audit:dependencies
   step npm run build
+  step node scripts/check-sample-fit.mjs
   step npm run check:types
   step npm run lint
   step npm run check:release
@@ -146,6 +147,7 @@ stage_browser() {
   step start_qa_server
   step npm run audit:enquiry
   step node scripts/check-accessory-selection.mjs
+  step node scripts/check-measurement-browser.mjs
   step node scripts/check-calculator-navigation.mjs
   step npm run audit:guides
   step npm run audit:optional-chunks

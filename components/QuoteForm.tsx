@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState, useSyncExternalStore, type ComponentProps } from 'react';
 import {resources} from '../lib/locales/interface.mjs';
+import { FIT_KEY, readFit } from '../lib/sample-fit';
 import { trackEvent } from '../lib/analytics';
 import { CALC_HANDOFF_KEY } from '../lib/box-calculator';
 
@@ -53,6 +54,11 @@ export default function QuoteForm({locale='en',...props}: ComponentProps<'form'>
       if (!response.ok || !result || typeof result !== "object" || !("ok" in result) || result.ok !== true) throw new Error('Request not accepted');
       if (form.querySelector('[name=calculator_summary]')) {
         try { sessionStorage.removeItem(CALC_HANDOFF_KEY); } catch { /* A storage failure must not invalidate an accepted enquiry. */ }
+      }
+      if (params.get('source') === 'sample-fit') {
+        try {
+          if (readFit(sessionStorage.getItem(FIT_KEY), location)) sessionStorage.removeItem(FIT_KEY);
+        } catch { /* An accepted request stays accepted even if local cleanup fails. */ }
       }
       trackEvent('generate_lead', { form_id: location.pathname === '/' ? 'homepage' : 'request_a_quote', ...(attribution ? { entry_source_category: attribution.source_category } : {}) });
       location.assign(locale==='zh'?'/zh/thank-you':'/thank-you');

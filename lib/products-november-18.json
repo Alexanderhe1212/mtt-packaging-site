@@ -191,11 +191,11 @@
     "structureZh": "翻盖及下层抽屉",
     "name": "Hinged lid and drawer two-tier gift box",
     "nameZh": "翻盖双层抽屉礼盒",
-    "description": "AI-generated coloured packaging concept and original structural references. Example logo and decoration are illustrative; custom artwork, colour and structure require a physical sample.",
+    "description": "Hinged presentation compartment above a sliding accessory drawer. The imagery is an illustrative concept. Check both levels together on a physical sample.",
     "descriptionZh": "翻盖打开后先展示上层开槽面板，下层抽屉可独立取出。请分层提供物品尺寸与重量，打样时检查抽拉是否碰到上层内托。图片为 AI 定制示意；颜色、图案和客户 Logo 可按要求调整，以确认样品为准。",
     "material": "Paper-wrapped 1,200-1,500 gsm rigid greyboard; confirmed by sample",
     "materialZh": "硬纸板和裱纸；材料以样品确认",
-    "board": "1,200-1,500 gsm (2.0-2.5 mm) V-grooved rigid greyboard; confirmed on physical white sample",
+    "board": "V-grooved rigid greyboard with a paper wrap. Confirm caliper on the wrapped sample",
     "boardZh": "硬纸板；厚度以样品确认",
     "wrap": "Custom paper wrap; color confirmed by sample",
     "wrapZh": "定制裱纸；颜色以样品确认",
@@ -209,16 +209,16 @@
     "logicZh": "翻盖上层置于独立抽拉的下层抽屉之上",
     "check": "Check lid stay, loaded insert, drawer travel and pack-out sequence",
     "checkZh": "检查拉带、装载内托、抽屉行程与装配顺序",
-    "contents": "Presentation set; dimensions and support confirmed by sample",
+    "contents": "a presentation set with a separate accessory drawer",
     "contentsZh": "礼品套装；尺寸与支撑方式以样品确认",
     "art": "Custom artwork and logo to customer requirements",
     "image": "/products/mtt-r1306.webp",
-    "seoTitle": "Hinged lid and drawer two-tier gift box | Custom",
+    "seoTitle": "Hinged Lid and Drawer Two-Tier Gift Box | MTT",
     "searchTerms": [
       "hinged lid drawer two tier gift box",
       "custom hinged gift box with bottom drawer"
     ],
-    "seoDescription": "Explore a custom hinged lid and drawer two-tier gift box. Review construction, fit and samples with MTT. Minimum 1,000 pieces per design.",
+    "seoDescription": "Plan the upper insert and lower drawer of a two-tier gift box. Check lid clearance, loaded travel and how to hold both levels closed for shipment.",
     "searchUse": "hinged lid drawer two tier gift box"
   },
   {

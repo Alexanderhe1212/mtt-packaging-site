@@ -1263,60 +1263,56 @@
   "tea-gift-box-drawer-analysis": {
     "angle": "Design Analysis",
     "title": "Tea Gift Boxes: Use the Opening Sequence to Organize Choice",
-    "summary": "Plan a tea gift box drawer around sealed packs, divider widths, ribbon pulls and card space, with a worked layout calculation and food-contact checks.",
-    "intro": "A tea gift box should let the recipient find and remove one tea without disturbing the others. Plan the tin or sachet layout, divider widths, ribbon pull and information card together, then check loaded drawer travel after wrapping. The gift box organises presentation. The tea’s sealed primary packaging has to meet its own freshness and food-contact requirements, and the outer box should not be described as food-safe without documents.",
-    "dateModified": "2026-12-03",
+    "summary": "Plan a tea gift box drawer around sealed tins or sachets. Compare three and four compartments, calculate tray width and check how each tea lifts out.",
+    "intro": "Start a tea gift box drawer with the sealed packs in their intended order. Try removing the middle tin while the other tins stay seated. If you can only lift it by the lid, change the finger space or the divider profile. Then check the full drawer, including the card and ribbon, inside the wrapped sleeve.",
+    "dateModified": "2026-12-21",
     "sections": [
       [
-        "Teabox: organising an assortment in a sliding pack",
-        "Pentagram’s Teabox project uses a coordinated identity, a colour system and slide-open packaging. Its published description also discusses tactile printed finishes. The useful reference is the relationship between navigation and presentation, rather than a template to copy. Read the <a href=\"https://www.pentagram.com/work/teabox/story\" target=\"_blank\" rel=\"noopener noreferrer\">Pentagram: Teabox</a>."
+        "Can you take out the middle tea first?",
+        "<!-- kb:MTT-F-0005 MTT-F-0006 MTT-F-0008 MTT-F-0036 --><p>The teal and yellow concept above puts three tins in one row. With the drawer partly open, a thumb can reach the front tin wall but the sleeve may still cover the back edge. Pull the loaded tray to its intended stopping point. Try taking the centre tin by the body. If the lid comes away first, a lower divider or a finger recess may be more useful than a wider box.</p><p>For sachets, run the same check with a partly empty row. Take out the front packet, then look again. Can the next variety still be identified when the sachets lean forward? A shorter front lip can expose the label. A loose stack may still need a support behind it.</p>"
       ],
       [
-        "Let the recipient find a tea without unpacking everything",
-        "A tea assortment should help the recipient understand what is inside before removing every packet. Organize the range with clear names and an intentional sequence. The presentation box and the tea’s sealed primary pack have separate jobs."
+        "Worked example for three tea tins or four",
+        "<p>This is a layout example. Assume a clear cell width of 40 mm, including the room each pack needs for removal. Each divider occupies 1 mm. In this sketch the outer ends of the divider assembly need a further 3 mm on each side. Each tray wall adds 2 mm. Use measured values from your own mock-up before releasing artwork.</p><table class=\"comparison-table\"><thead><tr><th scope=\"col\">Width across the row</th><th scope=\"col\">Three cells</th><th scope=\"col\">Four cells</th></tr></thead><tbody><tr><th scope=\"row\">Cells plus dividers</th><td>3 × 40 + 2 × 1 = 122 mm</td><td>4 × 40 + 3 × 1 = 163 mm</td></tr><tr><th scope=\"row\">Inside the tray</th><td>122 + 6 = 128 mm</td><td>163 + 6 = 169 mm</td></tr><tr><th scope=\"row\">Outside the tray</th><td>128 + 4 = 132 mm</td><td>169 + 4 = 173 mm</td></tr></tbody></table><p>The extra cell and divider use 173 − 132 = 41 mm. The finished sleeve still needs room for the tray to slide. Measure both wrapped parts separately. The end allowances above apply to the insert in the tray and cannot be reused as the sliding gap. If the wider pack changes the carton layout, compare a second row before choosing another drawer.</p>"
       ],
       [
         "Compare tea gift box formats",
         "<table class=\"comparison-table\"><thead><tr><th>Format</th><th>Best for</th><th>What to check</th><th>When not to choose it</th></tr></thead><tbody><tr><td>Single drawer with dividers</td><td>Sachets or small tins in one layer</td><td>Loaded travel, pull attachment, sleeve clearance</td><td>Tall tins that need lid clearance</td></tr><tr><td>Stacked drawers</td><td>Two or more assortments</td><td>Each drawer separately, plus clearance between drawers</td><td>Low budgets, since each drawer is a full tray</td></tr><tr><td>Lift-off box with divided insert</td><td>Tins and a scoop</td><td>Lid fit over the tallest tin</td><td>When the reveal should be a slide-out</td></tr><tr><td>Book box with tin cradles</td><td>Two or three premium tins</td><td>Cover alignment, magnet position</td><td>Large assortments of loose sachets</td></tr></tbody></table><p class=\"table-source\">Sources: MTT product engineering checks for drawer, stacked-drawer, lift-off and book-style boxes. Examples: <a href=\"/products/tea-and-honey-pairing-stacked-drawers\">tea and honey stacked drawers</a> and <a href=\"/products/two-tea-tins-scoop-book-gift-box\">two tea tins and scoop book box</a>.</p>"
       ],
       [
-        "Worked example: divider widths decide the drawer",
-        "<p>The cell size is illustrative; the clearance and board values are MTT calculator defaults for rigid boxes.</p><ul><li>Three cells 40 mm wide with two 1 mm dividers span 3 × 40 + 2 × 1 = 122 mm, before walls or fit clearance.</li><li>Add 3 mm clearance per side: 122 + 6 = 128 mm internal drawer width.</li><li>Add 2 mm board per side for the drawer tray: 128 + 4 = 132 mm outside the tray, and the sleeve must clear that.</li><li>A fourth cell adds 41 mm, so the drawer grows to 173 mm outside, which may change the outer carton count.</li></ul>"
+        "How do you test a ribbon pull and a brewing card together?",
+        "<ol><li>Fit the sealed packs in the intended sequence. Slide the tray without the card and note the first point of resistance.</li><li>Add the folded card at its final thickness. If it snags at the sleeve mouth, move it into a recess or secure it under a band before increasing the sleeve height.</li><li>Pull from the ribbon, then push the loaded drawer home. Check the inside attachment for contact with the nearest pack. Repeat with a finished wrap and record any scuff marks.</li></ol><p>For a different pack with the same moving parts, see the <a href=\"/insights/drawer-box-clearance-ribbon-pull\">drawer and ribbon clearance review</a>.</p>"
       ],
       [
-        "Plan the pull, compartments and card together",
-        "Compare a drawer format with a divided lift-off box. Check that packets or tins can be removed without pulling neighbouring items out. Keep drawer friction practical after wrapping, and specify whether the ribbon is a functional pull or a decorative bow. For a documented quotation-stage example, see the <a href=\"/insights/drawer-box-clearance-ribbon-pull\">MTT 24-truffle drawer fit case</a>."
+        "How a sliding sleeve guides the choice",
+        "<p>In <a href=\"https://www.pentagram.com/work/teabox/story\" target=\"_blank\" rel=\"noopener noreferrer\">Pentagram’s Teabox design</a>, sliding the outer packaging reveals the tea containers. A useful question for a mixed set is which label appears first. Try the actual names at reading distance. If two varieties are easy to confuse, use words or symbols alongside colour.</p>"
       ],
       [
-        "Keep the tea’s primary pack and the gift box separate",
-        "<p>In the EU, <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation (EC) No 1935/2004</a> sets the general safety and inertness principles for materials that contact food. MTT asks whether tea, coffee and chocolate contents have their own sealed primary packaging, because an outer box image does not establish food-contact suitability. If loose tea will touch the board, the board, inks and adhesives need documentation for that use. Review odour and barrier needs with the primary-pack supplier.</p><p>For parcel delivery, <a href=\"https://ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">ISTA 3A</a> is one general simulation a lab can run on the packed gift set.</p>"
+        "Which layer touches the tea?",
+        "<p>The presentation drawer organises the assortment. Ask the primary pack supplier to confirm the seal, barrier and odour requirements for the tea. For the EU, the <a href=\"https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en\" target=\"_blank\" rel=\"noopener noreferrer\">European Commission’s food contact overview</a> explains the general safety and inertness requirements under Regulation (EC) No 1935/2004. Establish the intended contact conditions and market before selecting materials. A photograph cannot establish food-contact suitability.</p><p>For parcel delivery, review the filled drawer inside its shipping pack. The <a href=\"https://www.ista.org/getting_started_with_design.php\">ISTA design and testing overview</a> can help plan that separate evaluation.</p>"
       ],
       [
-        "Reserve space for the card without changing the fit",
-        "Place the brewing card above or beside the sealed packs only after checking drawer travel. A loose card can catch at the sleeve mouth; a thick folded leaflet can change the loaded height. We would locate it deliberately and trial opening after the full set has been packed."
-      ],
-      [
-        "List every pack size and information insert",
-        "List every tea pack size, assortment quantity, primary-pack format and information insert. Ask for the gift box and inner components as separate quotation items. <a href=\"/insights/custom-box-structure-guide\">Compare opening structures</a> or read the <a href=\"/insights/custom-tea-tins-buying-guide\">tea tin buying guide</a>."
+        "What belongs in the sample brief?",
+        "<p>Record the widest point of each sealed tin, including the lid rim, or the filled thickness of each sachet stack. Add a top view, filled weights, pack counts by flavour, the folded card size and the order of removal. Mark the item that should be easiest to replace.</p><p>If a second selection should stay out of sight, compare <a href=\"/products/tea-and-honey-pairing-stacked-drawers\">separately opening drawers</a>. If all tins should be visible together, review a <a href=\"/products/tea-tin-pairing-lift-off\">lift-off box with a shared insert</a>. For the inner pack, see the <a href=\"/insights/custom-tea-tins-buying-guide\">tea tin buying guide</a>.</p>"
       ],
       [
         "Image and project credits",
         "The four-stage images were generated specifically for this analysis. They illustrate a proposed direction and do not show the referenced brand’s packaging. Original project credit belongs to the creators linked above. No affiliation, manufacturing relationship or production performance is implied."
       ]
     ],
-    "cta": "Send the sealed tea-pack dimensions, assortment, quantities and card requirements. MTT can review drawer access and inner partitions. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.",
+    "cta": "Send a top view of the sealed packs, their measurements, the folded card and quantities. MTT can compare a drawer and a divided lift-off sample before mass production. The minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.",
     "faq": [
       [
-        "Is a tea gift box food safe?",
-        "The outer gift box is usually not in direct contact with tea, because the tea sits in sealed sachets or tins. If loose tea will touch the board, ask for documentation covering the board, inks and adhesives for that use."
+        "How wide should each compartment be?",
+        "Measure the sealed pack at its widest point, including the lid rim. Use a mock-up to find the finger room needed to lift the pack. Add divider thickness only after establishing the clear cell width."
       ],
       [
-        "Drawer or lift-off lid for a tea gift box?",
-        "A drawer suits one layer of sachets and a slide-out reveal. A lift-off lid with a divided insert suits tins and a scoop. Check lid or sleeve clearance against the tallest item either way."
+        "When is a lift-off lid a better choice for tea tins?",
+        "Use a lift-off lid if tall tins need access from above or if the buyer wants every flavour visible at once. A drawer suits a sequence of choices when the sleeve clears the selected pack."
       ],
       [
-        "How wide should the compartments in a tea drawer be?",
-        "Size each cell from the measured sachet or tin plus a small clearance, then add the divider thickness. The total sets the drawer width, so add a cell only after checking the outer box and carton count."
+        "Can loose tea go directly in the drawer?",
+        "Keep tea in its intended primary pack unless the proposed materials and construction have been assessed for direct contact under the intended conditions. Confirm suitability with the supplier for your target market."
       ]
     ],
     "append": false,

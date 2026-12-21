@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "tea-gift-box-drawer-analysis",
+    "primaryQuery": "tea gift box drawer layout",
+    "searchEvidence": "Existing impression-bearing page. Mixed query intent supports keeping the title and addressing pack removal and cell layout directly.",
+    "customerDecision": "Choose the drawer layout, tray width and removal opening for a sealed assortment.",
+    "reviewEvidence": [
+      "Reviewed the four existing illustrative views including the three-compartment tray. Image credits and the reference project are distinct.",
+      "Three cells 132 mm and four cells 173 mm under explicit assumptions. Sleeve fit remains a separate test.",
+      "Checked the original Pentagram Teabox design and the European Commission food contact legislation overview on 2026-12-21.",
+      "Guide body links to drawers and lift-off structures. Commercial next step remains outside the editorial body."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-21"
+  }
+]

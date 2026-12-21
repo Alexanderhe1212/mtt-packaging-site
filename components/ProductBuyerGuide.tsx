@@ -12,6 +12,7 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
   if (!guide) return null;
   const faqs = guide.faqs ?? [];
   return <section className="purchase-guide" aria-label={zh?'选型与采购说明':'Selection and buying guide'}>
+    {!zh && (code==='MTT-B0103' || code==='MTT-R1306') && <FitReview bag={code==='MTT-B0103'} guide={guide}/>}
     <aside className="product-buying-resources">
       <p><a href={`/insights/${guide.guide}`}>{zh?'阅读相关选型指南（英文） →':'Read the related selection guide →'}</a></p>
       {code==='MTT-R0612' && <div>
@@ -55,5 +56,49 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
         </div>
       ))}
     </div>}
+  </section>;
+}
+
+function FitReview({bag, guide}: {bag:boolean; guide:ProductGuideEntry}) {
+  const rows = bag ? [
+    ['Box catches at the rim', 'Try the closed box without tissue. Repeat with the full gift set.', 'Relocate the fixing if it catches. Increase the gusset only if the pack still binds.'],
+    ['Base bows under the load', 'Stand the pack on a flat surface, then lift it by both handles.', 'Compare a better fitting base card and the way it spans the bottom fold.'],
+    ['Paper creases at the ribbon', 'Look for pulling at the attachment and a change in the folded edge.', 'Check the fold, reinforcement and way the ribbon is secured before changing paper stock.'],
+  ] : [
+    ['Upper tray', 'Lift the tallest item out by hand, then close the lid with it seated.', 'Move a finger recess or lower the support if the item touches the lid.'],
+    ['Lower drawer', 'Repeat the pull with and without the upper items in place.', 'Check the divider and protruding items before making the drawer narrower.'],
+    ['Shipping carton', 'Pack the complete set with the proposed restraint. Look for drawer movement and rubbing.', 'Compare a retaining band with an outer sleeve. Check the new outside dimensions and carton count.'],
+  ];
+  return <section id="fit-review" className="fit-review" aria-labelledby="fit-question">
+    <span hidden dangerouslySetInnerHTML={{__html:bag
+      ? '<!-- kb:MTT-F-0005 MTT-F-0006 MTT-F-0007 MTT-F-0008 MTT-F-0051 MTT-F-0283 -->'
+      : '<!-- kb:MTT-F-0005 MTT-F-0006 MTT-F-0007 MTT-F-0008 MTT-F-0036 -->'}}/>
+    <h2 id="fit-question">{bag ? 'Will the finished perfume box pass through the opening?' : 'Which pieces should sit above the drawer?'}</h2>
+    <p>{guide.selection[0]}</p>
+    <div className="fit-table" role="region" aria-label="Sample checks by part" tabIndex={0}>
+      <table className="comparison-table" role="table">
+        <thead role="rowgroup"><tr role="row"><th scope="col">{bag ? 'What you notice' : 'Part'}</th><th scope="col">Check on the sample</th><th scope="col">What to compare</th></tr></thead>
+        <tbody role="rowgroup">{rows.map(([title, test, decision]) =>
+          <tr key={title} role="row">
+            <th scope="row" role="rowheader">{title}</th>
+            <td role="cell"><span aria-hidden="true">Check on the sample</span>{test}</td>
+            <td role="cell"><span aria-hidden="true">What to compare</span>{decision}</td>
+          </tr>)}</tbody>
+      </table>
+    </div>
+    <h3>{bag ? 'How to brief a loaded carry sample' : 'How to check the opening sequence'}</h3>
+    <ol>{(bag ? [
+      'Pack the retail box exactly as the customer receives it. Weigh the full arrangement.',
+      'Mark the intended bag width, side gusset and body height. Measure handle drop separately.',
+      'Have someone carry the sample and remove the gift. Photograph any marks or movement at the handle folds and base.',
+    ] : [
+      'Set out the top and bottom groups on separate sheets. Mark the space a hand needs to remove each item.',
+      'Fit the lower group and tuck in the pull. Load the upper panel, close the lid and reopen the drawer on a table.',
+      'Repeat with the finished paper wrap. Check for a tight corner, a scrape line or a drawer that opens when tilted.',
+    ]).map(step => <li key={step}>{step}</li>)}</ol>
+    <p>{guide.review[0]}</p>
+    {bag ? <p>For the box inside, compare a <a href="/products/signature-perfume-lift-off">single fragrance presentation box</a> with a <a href="/products/perfume-and-refill-lift-off">bottle and refill set</a>. The <a href="https://www.thepaperbag.org/for-high-quality">paper carrier bag industry guide</a> covers construction and durability testing.</p> :
+      <p>For a direct comparison, see how a <a href="/insights/custom-box-structure-guide">single-tray box opens</a>. Use the <a href="https://www.ista.org/getting_started_with_design.php">ISTA testing guide</a> to plan a separate review of the packed shipment and its distribution route.</p>}
+    <a className="fit-jump" href="#pack-measurements">Enter the measured sizes ↓</a>
   </section>;
 }

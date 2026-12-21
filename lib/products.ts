@@ -27,6 +27,8 @@ export const productLastModifiedBySlug: Record<string, string> = {
   ...Object.fromEntries(
     PRODUCT_BATCH_DATES.flatMap(([batch, date]) => batch.map((p) => [p.slug, date])),
   ),
+  'custom-perfume-bottle-ribbon-bag': '2026-12-21',
+  'hinged-lid-drawer-two-tier-gift-box': '2026-12-21',
   'double-door-upright-frame-gift-box': '2026-12-13',
   'perfume-bottle-travel-spray-book-box': '2026-12-13',
   'skincare-ritual-book': '2026-12-18',

@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "slug": "custom-perfume-bottle-ribbon-bag",
+      "primaryQuery": "ribbon handle perfume gift bag",
+      "searchEvidence": "Existing product has impressions. Retain the URL and clarify fit around a packed fragrance.",
+      "customerDecision": "Specify opening and base dimensions and decide what to ask for in a loaded sample.",
+      "reviewEvidence": [
+        "Reviewed the five product illustrations. A presentation arrangement does not demonstrate bottle restraint or carry strength.",
+        "Replicate with the actual gift box and ribbon, compare opening interference and base movement. Separate measurements from allowances and ratings.",
+        "Reference for construction and testing context https://www.thepaperbag.org/for-high-quality (viewed 2026-12-21)."
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 17,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 93,
+      "unresolvedFactualIssues": [],
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "hinged-lid-drawer-two-tier-gift-box",
+      "primaryQuery": "two tier gift box with hinged lid and drawer",
+      "searchEvidence": "Existing product has impressions. Retain the product path and help compare a single layer.",
+      "customerDecision": "Verify the opening sequence and identify whether adding a second level is warranted.",
+      "reviewEvidence": [
+        "Checked five illustrative views. The sample brief asks for the two groups separately. No claims of completed transport testing.",
+        "Use the loaded divider, wrap and release path to diagnose friction before changing drawer dimensions.",
+        "Reference for planning a separate transit review https://www.ista.org/getting_started_with_design.php (viewed 2026-12-21)."
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 94,
+      "unresolvedFactualIssues": [],
+      "date": "2026-12-21"
+    }
+  ]
+}

@@ -2,6 +2,8 @@ import type {ReactNode} from 'react';
 import OptionalFeatureBoundary from './OptionalFeatureBoundary';
 import {breadcrumb, siteUrl} from "../lib/seo";
 import ProductBuyerGuide from './ProductBuyerGuide';
+import PackMeasurements from './PackMeasurements';
+import {fitFields} from '../lib/sample-fit';
 import ProductSpecificationBrief from './ProductSpecificationBrief';
 import ProductAccessories, {ProductEnquiryProvider, ProductEnquiryLink} from './ProductAccessories';
 import {engineeringChecks} from '../lib/product-engineering';
@@ -29,7 +31,9 @@ function shortBoardSpec(board: string): string {
 
 // Keep a server-rendered product view available if an interactive chunk fails.
 export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boolean}){
-  const guideEntry=(productGuides as unknown as Record<string,{faqs?:Array<{q:[string,string];a:[string,string]}>}>)[p.code];
+  const guideEntry=(productGuides as unknown as Record<string,{answer?:[string,string];faqs?:Array<{q:[string,string];a:[string,string]}>}>)[p.code];
+  const sampleSheet=!zh && Boolean(fitFields(p.code));
+  const intro=sampleSheet?guideEntry?.answer?.[0]:null;
   const faqItems=guideEntry?.faqs??[];
   const faqNode=faqItems.length?[{"@type":"FAQPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#faq`,mainEntity:faqItems.map(item=>({"@type":"Question",name:item.q[zh?1:0],acceptedAnswer:{"@type":"Answer",text:item.a[zh?1:0]}}))}]:[];
   const h1Text=zh?productH1Zh(p):productH1(p);
@@ -60,7 +64,8 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
       <div className="product-summary">
         <p className="section-kicker">{p.code} · {zh?p.categoryZh:p.categoryName}</p>
         <h1>{h1Text}</h1>
-        <p className="product-lead">{zh?`${h1Text}（${p.code}）：${p.colorZh}${p.structureZh}（${p.code}），适配${p.contentsZh}。`:`${h1Text} (${p.code}): ${p.color} ${p.structureName} (${p.code}) built for ${p.contents}.`}</p>
+        <p className="product-lead">{intro || (zh?`${h1Text}（${p.code}）：${p.colorZh}${p.structureZh}（${p.code}），适配${p.contentsZh}。`:`${h1Text} (${p.code}): ${p.color} ${p.structureName} (${p.code}) built for ${p.contents}.`)}</p>
+        {sampleSheet && <a className="fit-jump" href="#fit-review">Check the layout and prepare a sample brief ↓</a>}
         <aside className="b2b-terms-aside" aria-label={zh?'B2B 工厂核心规格':'B2B Factory Commercial Terms'}>
           <div className="b2b-spec-bar">
             <div><span>{zh?'起订量 MOQ':'MOQ'}</span><strong>{zh?'1,000 件/款':'1,000 pcs/design'}</strong></div>
@@ -75,7 +80,7 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
           <a className="button-wa" href={`https://wa.me/8617207110964?text=${encodeURIComponent((zh?'你好，我想咨询这款包装的报价：':'Hi Hugo, I would like a factory quote for: ')+p.code+' '+(zh?p.nameZh:p.name))}`} target="_blank" rel="noopener noreferrer">{zh?'WhatsApp 报价':'WhatsApp Direct'}</a>
         </div>
       </div>
-      {interactive?<ProductGallery src={p.image} name={zh?p.nameZh:`Custom ${p.searchUse} packaging — ${p.structureName}`} zh={zh} bag={p.family==='bag'} foldFlat={p.structure==='fold-flat'} singleView={p.conceptSingleView}/>:<div className="product-gallery"><img src={p.image.replace(".webp","-0.webp")} alt={zh?p.nameZh:p.name} width="1200" height="1200" style={{width:"100%",height:"auto"}}/></div>}
+      {interactive?<ProductGallery src={p.image} name={zh?p.nameZh:p.code==='MTT-B0103'?'Emerald and peach paper bag with flat ribbon handles':p.code==='MTT-R1306'?'Concept for a navy hinged box with ivory insert and lower drawer':`Custom ${p.searchUse} packaging — ${p.structureName}`} zh={zh} bag={p.family==='bag'} foldFlat={p.structure==='fold-flat'} singleView={p.conceptSingleView}/>:<div className="product-gallery"><img src={p.image.replace(".webp","-0.webp")} alt={zh?p.nameZh:p.name} width="1200" height="1200" style={{width:"100%",height:"auto"}}/></div>}
       {conceptNoticeCodes.has(p.code)&&<aside className="product-note product-note-subtle"><p>{zh?'注：以上为多视角结构概念展示，实际公差、纸张纹理、颜色与配件以常州工厂实物白样为准。':'Note: Views above illustrate structural concepts. Final board thickness, paper texture, colour and inserts are confirmed on a Changzhou factory physical sample.'}</p></aside>}
       <section className="product-specifications">
         <section className="product-spec-table-wrap" aria-label={zh?'工程规格与定制参数':'Engineering Specification'}>
@@ -105,6 +110,8 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
           <dl>{fields.map(([key,value])=><div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}</dl>
         </aside>
         <ProductBuyerGuide code={p.code} zh={zh}/>
+        {sampleSheet && interactive && <PackMeasurements code={p.code}/> }
+        {sampleSheet && !interactive && <p id="pack-measurements">Include the packed dimensions and weight in your <a href={href} rel="nofollow">sample request</a>.</p>}
         <aside className="product-quote-aside" aria-label={zh?'询价与打样清单':'Quotation & Sample Checklist'}>
           <details className="product-quote-checklist"><summary>{zh?`准备 ${p.code} 询价资料`:`Prepare ${p.code} quote checklist`}</summary><ProductSpecificationBrief p={p} zh={zh}/></details>
           <h2>{zh?`${p.code} 打样重点`:`${p.code} sample review priorities`}</h2>
