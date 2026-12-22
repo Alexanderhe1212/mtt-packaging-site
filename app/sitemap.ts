@@ -105,6 +105,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'materials',
     'finishes',
     'about',
+    'author',
+    'reviews',
     'about/changzhou-rigid-box-factory',
     'quality-control',
     'ppwr-compliant-packaging',

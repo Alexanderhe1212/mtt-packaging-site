@@ -102,6 +102,48 @@ lockfile_in_sync() {
   return "$status"
 }
 
+# Verify the actual export. An entry in PAGE_LASTMOD alone does not put a page in the sitemap.
+check_sitemap_coverage() {
+  python3 - <<'PY'
+from collections import Counter
+from html.parser import HTMLParser
+from pathlib import Path
+from xml.etree import ElementTree
+
+class Head(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.canonical = None
+        self.indexable = True
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "link" and "canonical" in a.get("rel", "").lower().split():
+            self.canonical = a.get("href")
+        if tag == "meta" and a.get("name", "").lower() == "robots":
+            rules = a.get("content", "").lower().replace(",", " ").split()
+            if "noindex" in rules or "none" in rules:
+                self.indexable = False
+
+root = Path("dist/client")
+entries = Counter(node.text.strip().rstrip("/") for node in
+                  ElementTree.parse(root / "sitemap.xml").findall("./{*}url/{*}loc"))
+pages = set()
+for file in root.rglob("*.html"):
+    head = Head()
+    head.feed(file.read_text(encoding="utf-8").partition("</head>")[0])
+    # The exporter writes both route.html and route/index.html. Verification files have no canonical.
+    if head.canonical and head.indexable:
+        pages.add(head.canonical.rstrip("/"))
+
+missing = sorted(pages - entries.keys())
+extra = sorted(entries.keys() - pages)
+duplicates = sorted(key for key, count in entries.items() if count > 1)
+if not pages or missing or extra or duplicates:
+    raise SystemExit(f"Sitemap coverage failed. Missing {missing[:10]}, unexpected {extra[:10]}, duplicates {duplicates[:10]}")
+print(f"Sitemap coverage OK for {len(pages)} unique indexable canonical URLs.")
+PY
+}
 stage_build() {
   if [ "$CI_MODE" = 1 ]; then
     step npm ci --no-audit --no-fund
@@ -118,6 +160,7 @@ stage_build() {
   step npm run check:types
   step npm run lint
   step npm run check:release
+  step check_sitemap_coverage
 }
 
 QA_SERVER_PID=""
