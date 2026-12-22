@@ -23,7 +23,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   terms: '2026-12-13',
   'quality-control': '2026-12-13',
   sustainability: '2026-11-23',
-  'case-studies': '2026-11-23',
+  'case-studies': '2026-12-23',
   'request-a-quote': '2026-12-22',
   'ppwr-compliant-packaging': '2026-12-22',
   'privacy-policy': '2026-11-23',

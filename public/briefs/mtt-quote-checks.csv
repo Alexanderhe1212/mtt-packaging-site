@@ -1,0 +1,18 @@
+Review,Variable,Value,Unit,Evidence,How to check
+Freight,Box outside length,240,mm,Quotation input,Closed assembled box
+Freight,Box outside width,170,mm,Quotation input,Closed assembled box
+Freight,Box outside height,35,mm,Quotation input,Closed assembled box
+Freight,Units per carton,40,boxes,Packing assumption,Confirm with a trial load
+Freight,Carton count,25,cartons,Packing assumption,Before pallets
+Freight,Carton outside length,500,mm,Budget estimate,Remeasure after sealing
+Freight,Carton outside width,360,mm,Budget estimate,Remeasure after sealing
+Freight,Carton outside height,380,mm,Budget estimate,Remeasure after sealing
+Freight,Total volume,1.710,m3,Calculated,Multiply carton outside length by width by height by count. Divide by one billion for millimetres.
+Freight,Minimum box stack,480 x 340 x 350,mm,Proposed layout,Two along the length and two across in ten layers. Excludes protection and carton walls.
+Freight,Space before walls,20 x 20 x 30,mm,Calculated,Total differences by axis. No per-side or usable clearance implied.
+Materials,Requested build,MDF and EVA,combination,Quotation input,Box core and insert both specified
+Materials,Proposed alternate,Greyboard with EPE or sponge,combination,Quotation option,Choose a specific insert before sampling. No approval or savings inferred.
+Materials,Comparison control,Hold insert constant,trial,Suggested check,Compare the shell first. Then hold the shell constant and compare inserts.
+Weight,Target,65,g,Project brief,Specific to this project. Confirm the items included in any new limit.
+Weight,Packaging only,125.1,g,Design estimate,Includes the mailer and insert. Verify on a scale.
+Weight,Over target,60.1,g,Calculated,Subtract the target from the packaging estimate. No measured or carrier result.

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "pages": [
+    {
+      "path": "/case-studies",
+      "primaryQuery": "packaging design case studies",
+      "searchEvidence": "One disclosed Search Console query for this page in the period ending 20 December was about packaging design case studies. This is too little data for a ranking forecast. The main reason to edit is the gap between proposed designs and demonstrated outcomes.",
+      "customerDecision": "A sourcing team needs to know which quoted assumptions can be checked on paper and which call for a filled sample.",
+      "reviewEvidence": [
+        "Compared the prior freight, savings and postal claims with original MTT quotation records. Removed outcome and pricing claims without comparable terms or a test record.",
+        "Recalculated the freight estimate using the outside dimensions and carton count. The proposed stack ignores carton walls and pads so usable clearance and final billed volume remain open.",
+        "Reviewed two alternatives for the same outer size. Both shell and insert varied. This is an option comparison with no attributed saving.",
+        "Matched the mass estimate and project target to a packaging drawing estimate. The gap is arithmetic only. No rate, weight test or postal eligibility claim.",
+        "A public CSV provides the assumptions and arithmetic without buyer references or costs. DHL UK is linked only for service-specific weight and dimension limits.",
+        "Checked the links and title of every retained study and matched the three WebPageElement anchors to the visible reviews. The thirteen linked article pages retain their existing headings and routes."
+      ],
+      "publicInputs": "/briefs/mtt-quote-checks.csv",
+      "references": [
+        "https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions",
+        "https://mttpackaging.com/terms"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 19,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 94,
+      "unresolvedFactualIssues": []
+    }
+  ]
+}

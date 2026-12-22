@@ -31,6 +31,7 @@ export function discoveryText(){
   ['Corrugated boxes','/packaging/corrugated-boxes','Mailers, dividers and shipping-pack review.'],
   ['Paper bags','/packaging/custom-paper-bags','Custom handles, printing and coordinated retail bags.'],
   ['Custom inserts','/packaging/custom-inserts','Compare paperboard, molded pulp, foam and other insert options.'],
+  ['Packaging design case studies','/case-studies','Check a carton loading estimate, isolate changes in rigid box materials and compare packaging weight with a project target. Includes calculation inputs.'],
   ['Design Your Box','/tools/gift-box-solution-builder','Choose a structure and prepare a design brief; engineering review is required.'],
   ['Box size calculator','/tools/box-size-calculator','Plan size and handling clearance before a physical sample.'],
   ['Freight CBM and chargeable weight calculator','/tools/freight-cbm-calculator','Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.'],
