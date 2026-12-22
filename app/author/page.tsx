@@ -82,7 +82,7 @@ const flagshipGuides = [
   [
     "Custom Packaging Quotation Checklist: 10 RFQ Specs",
     "/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide",
-    "The 10 engineering inputs required for an itemized 24-hour factory quote and opening-video pre-check.",
+    "Ten specifications for an itemised quotation and a review of the opening sequence.",
   ],
   [
     "Custom Packaging Sampling Process (White-Dummy First)",
@@ -183,7 +183,7 @@ export default function AuthorPage() {
       <section className="catalogue-shell" aria-labelledby="direct-contact-title">
         <div className="purchase-guide">
           <p className="section-kicker">Direct Project Review</p>
-          <h2 id="direct-contact-title">Contact Hugo He for a 24-Hour Specification Review</h2>
+          <h2 id="direct-contact-title">Ask Hugo He to review your specifications</h2>
           <p>
             Share your capped product dimensions (L x W x H), filled weight, target box structure,
             order quantity (MOQ 1,000 pcs/design; US$2,000 product value/order), and destination
@@ -191,7 +191,7 @@ export default function AuthorPage() {
           </p>
           <p>
             <a className="button" href="/request-a-quote">
-              Request a 24h Factory Quote →
+              Request a Factory Quote →
             </a>{" "}
             <a href="mailto:info@mttpackaging.com">info@mttpackaging.com</a> ·{" "}
             <a href="https://wa.me/8617207110964" target="_blank" rel="noopener noreferrer">

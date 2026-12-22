@@ -42,7 +42,7 @@ const collapsibleProducts = products.filter((p) => p.structure === "fold-flat");
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom collapsible rigid boxes?",
-    "Custom collapsible magnetic rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, insert type and destination country for a factory review within 24 hours.",
+    "Custom collapsible magnetic rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, insert type and destination country for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "How much freight CBM can collapsible rigid boxes save compared with set-up rigid boxes?",

@@ -42,7 +42,7 @@ const shoulderProducts = products.filter((p) => p.structure === "shoulder");
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom shoulder-neck rigid boxes?",
-    "Custom shoulder-neck rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share capped product dimensions, filled weight and target neck-reveal height for a factory review within 24 hours.",
+    "Custom shoulder-neck rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share capped product dimensions, filled weight and target neck-reveal height for review. We aim to reply within 24 hours. Sample and quote timing depend on the brief.",
   ],
   [
     "What is the difference between a flush shoulder-neck box and an exposed-neck reveal?",
@@ -156,7 +156,7 @@ export default function ShoulderNeckBoxesPage() {
           glue-seat depth before ordering your physical white-dummy sample.
           Specify lot acceptance criteria under{" "}
           <a
-            href="https://www.iso.org/standard/1141.html"
+            href="https://www.iso.org/standard/2859-1"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -170,17 +170,17 @@ export default function ShoulderNeckBoxesPage() {
           >
             ISTA test procedures
           </a>
-          , and European sales-pack minimization (Article 10, no false bottoms)
-          plus outer-carton empty-space limits (Article 24, at or below 50%)
-          under{" "}
+          , and the purpose of the shoulder, collar and any concealed supports.
+          For sales packaging, record why the reveal and clearance are needed. Check the sales pack and any shipping carton separately under{" "}
           <a
             href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng"
             target="_blank"
             rel="noopener noreferrer"
           >
             Regulation (EU) 2025/40 (EU PPWR)
-          </a>
-          .
+            </a>. Review the applicable{" "}
+            <a href="/ppwr-compliant-packaging">dates, calculation methods and exceptions</a>
+            before using an empty-space figure.
         </p>
         <div
           style={{ overflowX: "auto" }}

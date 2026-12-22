@@ -296,14 +296,14 @@ export default function RfqWizard() {
             <input
               type="checkbox"
               name="eu_ppwr_bom_sheet"
-              value="Yes - Include EU PPWR Component-Level BOM & PFAS-Free Screening Sheet (Aug 2026 Compliance)"
+              value="Request a component list and identify EU PPWR evidence to review"
             />
             <span>
               <strong>
-                Include EU PPWR Component-Level BOM &amp; PFAS-Free Screening Sheet (Aug 2026 Compliance)
+                Request a component list and EU PPWR evidence review
               </strong>
               <small>
-                Greyboard, wrap paper, adhesive, and aqueous varnish mass breakdown to support EU Declaration of Conformity (DoC) and Annex VII technical files.
+                Tell us the intended use and destination. For food contact, flag any PFAS evidence you need. We will identify the material records available for review. This request cannot certify the pack.
               </small>
             </span>
           </label>
@@ -468,7 +468,7 @@ export default function RfqWizard() {
               Submit Quote Request →
             </button>
             <p className="rfq-submit-trust">
-              24-hour engineering quote · NDA protected · Physical white dummy before mass production
+              24-hour reply target · Agree confidentiality terms before sharing sensitive files · Sample before production
             </p>
             <p
               style={{

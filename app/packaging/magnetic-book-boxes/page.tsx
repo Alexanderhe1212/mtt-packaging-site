@@ -50,7 +50,7 @@ const hingedCount = bookProducts.length - magneticCount;
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom magnetic book boxes?",
-    "Custom magnetic book-style and hinged rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target closure feel for a factory review within 24 hours.",
+    "Custom magnetic book-style and hinged rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target closure feel for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "How do you choose the right magnet size and board thickness for a book-style box?",

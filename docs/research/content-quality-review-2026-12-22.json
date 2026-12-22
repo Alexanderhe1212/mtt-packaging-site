@@ -1,0 +1,804 @@
+[
+  {
+    "slug": "corporate-gift-box-custom-kitting-multi-sku-insert-guide",
+    "primaryQuery": "corporate gift box inserts",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide how to locate items of different weights without blocking removal or slowing the packing team.",
+    "reviewEvidence": [
+      "Checked the tumbler and notebook shelf dimensions from one datum. The scenario is illustrative and excludes inferred tolerances.",
+      "Separated data exchange, packed sample handling and laboratory test selection. The image describes the visible pair of tins.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "corrugated-shipping-carton-sizes-pallet-stacking-guide",
+    "primaryQuery": "shipping carton sizes",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include fit, shipping. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Choose a case pack that fits the pallet and can be checked against actual handling and stacking conditions.",
+    "reviewEvidence": [
+      "Recalculated the occupied volume dimensions, gross mass, two grid orientations and the deck footprint. The example does not set working clearances or a handling threshold.",
+      "Checked FEFCO board and case test scope, the ASTM compression reference and HSE risk guidance.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data",
+    "primaryQuery": "custom gift box freight CBM",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare complete shipment volume for assembled and fold-flat boxes and identify the separate EU packaging questions.",
+    "reviewEvidence": [
+      "Verified all four volume lines, the partial carton alternative, complete component counts, absolute difference and rounded percentage using identical kit quantities.",
+      "Checked Articles 10 and 24 against the official text and separated shipping cube from the legal method. Preserved the existing URL, title and H1.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-metal-tin-packaging-tooling-moq-food-grade-guide",
+    "primaryQuery": "custom metal tin packaging",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include cost, standards, supply. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare an existing tin with a new shape and decide which tooling the complete gift set really needs.",
+    "reviewEvidence": [
+      "Recalculated the two rim and body layouts, keeping the retaining collar separate from the tray opening.",
+      "Separated the supplier minimum from the general order minimum and checked that each food-contact question points to a market-specific review.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-packaging-payment-terms-deposit-and-balance-guide",
+    "primaryQuery": "packaging deposit and balance",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include cost, shipping. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide which signed revision, invoice and inspection record support the next payment.",
+    "reviewEvidence": [
+      "Reconciled the two balance outcomes against a separate sample invoice. A requested deposit never reduces the outstanding amount.",
+      "Checked the order terms, sample requirement, ISO scope, ICC payment boundary and independent verification advice.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-packaging-rfq-specification-checklist-accurate-quote-guide",
+    "primaryQuery": "custom packaging quotation checklist",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include cost, fit, shipping, standards, supply. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare two packaging offers on the same dimensions, contents, quantities and delivery basis.",
+    "reviewEvidence": [
+      "Recalculated equivalent offers, first-run and two-run totals with explicit repeat assumptions. Kept enquiry response time separate from a completed quotation.",
+      "Checked size definitions and material units against GS1 and ISO. Preserved the protected title, headline and URL.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 10,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-packaging-tooling-die-plate-charges-guide",
+    "primaryQuery": "custom packaging tooling charges",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include cost. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Identify the tool that changed, what it makes and who must approve the next cost.",
+    "reviewEvidence": [
+      "Reconciled the shared sleeve and separate insert allocations back to the full hypothetical tool spend. No market prices or reusable tooling were promised.",
+      "Checked combined finishing, caliper and corrugated style references. Kept the profile and approval of each tool independent.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 91,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-rigid-box-sample-fee-and-tooling-breakdown-guide",
+    "primaryQuery": "custom rigid box sample fee",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include cost, shipping, supply. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide whether to pay for a plain fit model, a decorated proof or a repeat sample after a revision.",
+    "reviewEvidence": [
+      "Checked the US$280 sample total and separated reusable tooling, courier and product spend. Reuse and credits remain conditional on written confirmation.",
+      "Reviewed the physical sampling requirement, transit scope, paper measurement and carton sign-off boundaries.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 17,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 91,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-wine-spirits-rigid-box-glass-weight-drop-testing-guide",
+    "primaryQuery": "custom wine and spirits rigid boxes",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Agree where the filled bottle bears on the insert and how the parcel will be tested before choosing a board thickness.",
+    "reviewEvidence": [
+      "Checked the two bottle masses, retail and parcel additions and six-unit extension. The handling discussion makes no universal safe weight claim.",
+      "Separated caliper from grammage and limited the procedure examples to a lab selection discussion. No test result or carrier permission is implied.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "direct-rigid-box-factory-vs-packaging-broker-china",
+    "primaryQuery": "direct rigid box factory vs packaging broker China",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare two suppliers with the same sample change, scope questions and delivered cost assumptions.",
+    "reviewEvidence": [
+      "Recalculated the two unit extensions and first-order subtotals, including the separately billed kitting service.",
+      "Checked the six decision rows against both supplier models and treated certificate scope and inspection results as independent evidence.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 17,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 91,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "flocking-tray-vs-eva-foam-cosmetic-packaging",
+    "primaryQuery": "flocked tray vs EVA foam for cosmetics",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include fit. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare two samples around a filled jar and decide which contact surfaces can hold it without marking the finish.",
+    "reviewEvidence": [
+      "Calculated radial gaps at the widest lid, widest body and narrowest body with a nominal opening. Kept measurement variability explicit.",
+      "Reviewed the difference between a substrate and flocking, and separated loose tray freight from the completed gift pack.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "flocking-vs-velvet-vs-paperboard-inserts-cosmetic-box-guide",
+    "primaryQuery": "flocking vs velvet vs paperboard inserts",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include fit. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Select a surface and a supporting structure for a cosmetic set, then mark the gaps and handling points the packer needs.",
+    "reviewEvidence": [
+      "Rechecked the four-opening calculations. The revised middle strip leaves two 5 mm strips, subject to converter feasibility.",
+      "Kept textile rubbing, printed abrasion, visible lint and assembled transport as separate observations with different evidence.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide",
+    "primaryQuery": "food contact gift box packaging",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include standards. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Identify which surfaces need review when a bakery, tea or chocolate gift changes its primary pack.",
+    "reviewEvidence": [
+      "Recalculated trial and control quantities and treated the test plan as a purchasing estimate only.",
+      "Checked the FDA notification boundary, EU printing transfer routes and the food-contact scope and application date in Article 5(5).",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "fsc-certified-spirits-liquor-packaging-guide",
+    "primaryQuery": "FSC certified paper boxes for spirits",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide what evidence to request for a packaging claim and which parts of the bottle pack need a separate fit trial.",
+    "reviewEvidence": [
+      "Verified the distinction between organisation scope, order evidence and a label approval. No certification is asserted for the seller.",
+      "Reconciled both bottle weights, the closed box and the separate carrier and retained a separate distribution trial.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 9,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "litho-laminated-vs-direct-flexo-corrugated-boxes",
+    "primaryQuery": "litho-laminated vs flexo printing",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include comparison, shipping. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Choose a corrugated print route from folded proofs, the print surfaces and the cost of a repeat run.",
+    "reviewEvidence": [
+      "Matched each process description to a manufacturer example and kept preprint and protective film distinct.",
+      "Checked both first invoices and repeat totals, including recurring setup and one-time tools.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide",
+    "primaryQuery": "alternatives to foam packaging inserts",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include comparison, fit, standards. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare paperboard, moulded pulp and the current foam using a common protection requirement and a cost crossover you can recalculate.",
+    "reviewEvidence": [
+      "Recalculated the 6,000 and 10,500 unit crossover points and each cost difference without a fixed market tooling price.",
+      "Linked claims to the tested construction and reviewed how the available recycling process differs from the legal decision for a whole package.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 10,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "perfume-fragrance-hazmat-export-shipping-box-guide",
+    "primaryQuery": "how to ship cologne and perfume glass bottles safely",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include shipping. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide who will establish transport requirements and which parts of the glass, insert and shipper need a physical trial.",
+    "reviewEvidence": [
+      "Checked the common datum subtraction for all three clearance cases, including a negative final gap.",
+      "Distinguished a qualified route and contents review from physical fit checks, closure performance and parcel test scope.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "scented-cards-cosmetic-gift-box-supplier-brief",
+    "primaryQuery": "scented cards in cosmetic gift boxes",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include supply. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Decide who owns the fragrance, card, sleeve and packing checks before releasing the insert drawing.",
+    "reviewEvidence": [
+      "Recalculated the total length and width allowances and the difference between seam and flat-face clearance.",
+      "Checked the IFRA supplier and intended-use limits. Product classification, scent retention and transport remain separate review steps.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "slim-letterbox-postal-weight-jewellery-box-guide",
+    "primaryQuery": "slim letterbox jewellery box",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include fit. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Choose the service and cover first, then measure the thickest point and gross mass of a sample ready for posting.",
+    "reviewEvidence": [
+      "Verified the UK 2nd Class Large Letter values and the jewellery compensation exclusion separately. No coverage is inferred for another service.",
+      "Added each layer at the same location, checked the 0.1 mm initial margin and 0.5 mm overrun, and confirmed 103 g gross weight.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "us-custom-packaging-ddp-shipping-tariff-guide",
+    "primaryQuery": "US custom packaging DDP shipping",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. The evidence is too sparse to infer a specific query preference. Retained the headline, SEO title and canonical path.",
+    "customerDecision": "Compare an import-cleared offer with a buyer-managed import using the same warehouse, goods and delivery assumptions.",
+    "reviewEvidence": [
+      "Checked the delivered cost arithmetic at three buyer-paid cost levels, including the 880 dollar break-even amount.",
+      "Separated importer eligibility, classification, the treatment of unloading and Incoterms obligations. Excluded tariff predictions and unverified classifications.",
+      "Checked the illustrated product reference and the printable worksheet fields against this guide. The worksheet includes the canonical path and supporting references."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "best-luxury-perfume-rigid-box-structures-1000-moq-guide",
+    "primaryQuery": "luxury perfume rigid box 1000 pieces",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Select two structures to sample for one bottle, then compare filling labour, tooling and delivered cost for a 1,000-piece launch.",
+    "reviewEvidence": [
+      "Confirmed seven distinct opening and assembly choices and rechecked the image against the fragrance layout. Removed categorical price rankings.",
+      "Verified 10 labour hours, the remaining $30 and the three-cent threshold. Kept the minimum per design separate from shared tooling and flagged filled-product transport."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "air-freight-vs-sea-freight-custom-packaging-boxes-guide",
+    "primaryQuery": "air freight vs sea freight packaging",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include comparison, fit, shipping. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Decide how many empty presentation boxes need to travel first, then check the price and deadline of each part of the order.",
+    "reviewEvidence": [
+      "Recomputed 25 cartons, the dimensional weight and the separate 200 and 800 unit allocations. Confirmed that separate trays would change the example.",
+      "Checked the carrier divisor, ICC delivery distinction and procedure selection. Removed universal transit times, break-even claims and implied regulatory approval."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "paper-bag-gsm-thickness-and-handle-load-guide",
+    "primaryQuery": "paper bag thickness and handle load",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Choose a bag that opens over the packed gift and carries the intended load without the handle tearing through the rim.",
+    "reviewEvidence": [
+      "Compared the cited grammage, caliper and carrier testing scopes. Removed fixed load ratings and mandatory card claims.",
+      "Recalculated the nominal and usable A5 example and verified the reference image shows ribbon rather than knotted cord."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "eu-ppwr-rigid-box-recyclability-design-checklist",
+    "primaryQuery": "EU PPWR rigid box recyclability checklist",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Decide which components need further evidence and which design changes deserve a second sample before making a recyclability claim.",
+    "reviewEvidence": [
+      "Verified the later-of date and checked the distinction between component review, paper testing and signed conformity documentation.",
+      "Reconciled the 302 g item total with the 310 g sample and kept the 8 g difference separate from any grade."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "china-custom-packaging-rfq-logistics-shipping-guide",
+    "primaryQuery": "China custom packaging RFQ export logistics",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Get a supplier and forwarder to price the same export pack and identify what the receiving warehouse must confirm.",
+    "reviewEvidence": [
+      "Verified 53 cartons and 3.276 cubic metres, including the partial card carton. Checked the missing component effect separately.",
+      "Reviewed ISO module and sampling scope, ICC handovers, the reply target and sample requirement. Removed a guaranteed quote time."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "piano-lacquer-wooden-gift-box-finish-hardness-compliance-guide",
+    "primaryQuery": "piano lacquer wooden gift box hardness",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Decide whether to request a lacquered construction, what the coating test needs to cover and who checks the US material rules.",
+    "reviewEvidence": [
+      "Verified EPA panel categories, the separate MDF and thin MDF limits and the wood packaging exemption. Kept scope approval with the importer and cited the date of the CFR edition.",
+      "Checked ASTM D3363 against the film hardness use case. Separated the flat specimen from hinge, abrasion and transit decisions."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "double-bottle-wine-gift-box-divider-load-cbm-guide",
+    "primaryQuery": "double bottle wine gift box divider",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Check whether the divider, base and outer shipper can protect a pair of filled bottles before scheduling a parcel test.",
+    "reviewEvidence": [
+      "Verified that the illustration shows two bottles. Checked the 3.42 kg retail unit, 4 kg parcel and 63-carton volume including the final half load.",
+      "Matched the parcel review to the published procedure scope. Removed generic impact multipliers, prescribed drop heights and implied test outcomes."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "custom-confectionery-chocolate-truffle-box-tray-barrier-guide",
+    "primaryQuery": "chocolate truffle box cavity trays",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Choose cavity shapes, a contact layer and a lid clearance that protect the tallest decoration through the intended storage period.",
+    "reviewEvidence": [
+      "Recalculated the gap with a cup and lid pad and reviewed the six-place illustration for orientation.",
+      "Checked the FDA, European Commission, printing ink and PFAS evidence boundaries. No material, sensory result or legal status is inferred from appearance."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "collapsible-rigid-vs-corrugated-die-cut-us-tariff-landed-cost-guide",
+    "primaryQuery": "US custom packaging tariff and landed cost",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Identify the evidence needed to compare a corrugated carton and a collapsible gift box without assuming a rate or an exclusion.",
+    "reviewEvidence": [
+      "Verified the dated Commerce and USITC announcements, countries and investigation types. Kept pending procedures distinct from entry-specific liability.",
+      "Reconciled both illustrative subtotals, the per-set gap and the separate tray volume. Removed unsupported rates and blanket exclusions."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "eu-ppwr-empty-space-water-based-coating-rigid-box-guide",
+    "primaryQuery": "EU PPWR empty space rigid box",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. No exact page row was returned for this period. Preserve the current topic. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Decide where volume can be reduced, which protection needs to remain and whether a different finish helps the actual pack.",
+    "reviewEvidence": [
+      "Verified the dates in Articles 10 and 24, including the later-of condition and exclusions, and kept protective function separate from cosmetic height.",
+      "Recomputed 4.80 versus 3.00 cubic metres with trays included. Distinguished the resulting freight change from a regulatory ratio."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide",
+    "primaryQuery": "LCL vs 20GP vs 40HQ break even",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. No exact page row was returned for this period. Preserve the current topic. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Find the point where a full container becomes competitive for this shipment, then check that the cartons will actually fit.",
+    "reviewEvidence": [
+      "Recomputed the 18 and 14 cubic metre crossing points, four-cube overflow and $20 difference from a single larger container.",
+      "Checked the carrier equipment caveat, 5 mm overrun and 10 versus 13 pallets. Removed fixed route cutoffs and EU compliance shortcuts."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "foil-stamping-spot-uv-lamination-packaging-finishes",
+    "primaryQuery": "foil stamping spot UV and lamination",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Page impressions are available. Query evidence is too limited for a narrower targeting decision. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Choose the finish for a specific surface and agree what the converter needs to prove on a folded sample.",
+    "reviewEvidence": [
+      "Checked the example using individual movements from a common reference and explained the different combined-tolerance case.",
+      "Reviewed the physical sample, finishing process and print abrasion boundaries. Removed universal clearances and automatic recyclability claims."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "wet-press-vs-dry-press-molded-pulp-inserts-guide",
+    "primaryQuery": "wet press vs dry press molded pulp inserts",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. Visible query themes include fit. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Compare the quoted moulding route, tool release and actual bottle fit before approving production tooling.",
+    "reviewEvidence": [
+      "Recalculated the two idealised draft openings with angles from vertical. No universal radius, draft or finished wall thickness is implied.",
+      "Checked the association’s process descriptions. Separated tooling, nesting and customer removal observations from performance or recycling claims."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "packaging-incoterms-exw-fob-ddp-buyer-guide",
+    "primaryQuery": "custom packaging Incoterms EXW FOB DDP",
+    "searchEvidence": "Reviewed the existing Search Console page and available query coverage through 19 December 2026. No exact page row was returned for this period. Preserve the current topic. Retained the existing headline, SEO title and path.",
+    "customerDecision": "Match the delivery rule to the actual handover and reconcile the costs the buyer still pays for a box order.",
+    "reviewEvidence": [
+      "Checked the named-place, FCA loading, on-board, DAP and DDP distinctions against ICC guidance. Separated custody, commercial risk and invoice milestones.",
+      "Recomputed $4,700 and $4,790 at the same dock, the $90 gap and the effect of early unit rounding."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 13,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-22"
+  }
+]

@@ -785,7 +785,7 @@ export default function FreightCbmCalculator() {
               <p className="fcalc-kicker">Direct Changzhou Factory · Confirmed Freight &amp; Box Quote</p>
               <h3>Need Exact EXW, FOB or DDP Freight Rates?</h3>
               <p>
-                Freight tariffs move weekly by port, carrier and destination postcode. Share this CBM estimate with Hugo for a confirmed factory quote and fresh air/sea freight comparison within 24 hours.
+                Freight rates vary by route, service and date. Share this volume estimate, the packed weight and delivery postcode with Hugo to compare current air and sea offers.
               </p>
               <div className="fcalc-cta-actions">
                 <a
@@ -807,15 +807,18 @@ export default function FreightCbmCalculator() {
                 Engineering estimate for preliminary freight planning only. Final export master carton dimensions, inner dividers, PE moisture liners and gross weight are confirmed on the approved physical sample.
               </p>
             </div>
-            <CalculatorSpecCapture
-              calculatorId="freight_cbm_calculator"
-              specSummary={buildSpecText()}
-            />
             <footer className="mtt-print-footer">
               MTT Packaging · Changzhou OEM Factory · MOQ 1,000 pcs/design &amp; US$2,000 min order · Physical White Dummy First · info@mttpackaging.com · mttpackaging.com
             </footer>
           </>
         )}
+        {/* Keep pending requests and receipts while dimensions are being edited. */}
+        <div hidden={!result}>
+          <CalculatorSpecCapture
+            calculatorId="freight_cbm_calculator"
+            specSummary={buildSpecText()}
+          />
+        </div>
       </div>
     </div>
   );

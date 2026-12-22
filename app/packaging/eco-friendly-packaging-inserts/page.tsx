@@ -29,19 +29,19 @@ const insertProducts = products
 const faqs: Array<[string, string]> = [
   [
     "What is the best recyclable alternative to EVA foam for a 1,000-piece rigid box run?",
-    "For 1,000-piece orders, die-cut folded paperboard cradles (350 to 400 gsm SBS or kraft) and E-flute corrugated dividers deliver the lowest steel-rule die cost and stay 100% mono-material curbside recyclable alongside the outer paperboard box.",
+    "Compare a folded card cradle with a corrugated divider for the same load. Ask for the die, unit and assembly prices separately. Check the actual materials and collection route before describing a pack as recyclable.",
   ],
   [
     "When does wet-press molded pulp make sense over folded paperboard?",
-    "Wet-press sugarcane bagasse or bamboo molded pulp creates smooth, sculpted 3D cavities for curved glass bottles and luxury electronics. Because custom aluminum pulp forming molds typically cost US$3,000+ depending on complexity, wet-press pulp is most economical on higher or repeat production volumes.",
+    "Trial formed pulp for a shape that needs support at several levels. Compare the actual tool charge and assembled unit price with board, using only quantities that will share the tool.",
   ],
   [
     "How do eco-friendly fiber inserts support EU PPWR Regulation (EU) 2025/40?",
-    "Mono-material paperboard, corrugated dividers, and molded fiber trays recycle in the same paper stream as rigid greyboard shells without requiring consumers to pry out glued plastic foam blocks.",
+    "List the fibre, surface treatments, adhesive and any pieces retained in the shell. Check the complete pack and destination before making a claim. The choice of insert alone cannot determine compliance.",
   ],
   [
     "How does MTT Packaging verify drop protection on plastic-free inserts?",
-    "Our Changzhou factory builds a physical white-dummy sample with your exact filled bottle or jar inside so cavity retention, finger-lift clearance, and rub protection are confirmed before mass production (MOQ 1,000 pieces per design and US$2,000 product value per order).",
+    "Use the filled product or an appropriate agreed test unit in a physical sample. Check retention, removal and rubbing, then agree a separate distribution test for the complete shipment with the buyer and laboratory.",
   ],
 ];
 
@@ -151,7 +151,7 @@ export default function EcoFriendlyPackagingInsertsPage() {
         ) : null}
 
         <p style={{ marginTop: 28 }}>
-          Read our deep engineering breakdown in <a href="/insights/best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes">5 eco-friendly alternatives to EVA foam packaging inserts</a>, check <a href="/insights/eu-ppwr-rigid-box-recyclability-design-checklist">EU PPWR rigid box recyclability rules</a>, or browse <a href="/packaging/custom-inserts">all custom packaging inserts</a>.
+          Read our deep engineering breakdown in <a href="/insights/best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes">5 eco-friendly alternatives to EVA foam packaging inserts</a>, check <a href="/insights/eu-ppwr-rigid-box-recyclability-design-checklist">EU packaging review questions</a>, or browse <a href="/packaging/custom-inserts">all custom packaging inserts</a>.
         </p>
 
         <h2 style={{ marginTop: 32 }}>Frequently Asked Questions</h2>

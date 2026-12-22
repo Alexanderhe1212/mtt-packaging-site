@@ -953,3 +953,53 @@ body.mtt-editorial {
  .pack-measure-fields { grid-template-columns:repeat(2,minmax(0,1fr)); }
  .pack-measure-fields label { font-size:13px; }
 }
+
+/* Print-friendly buyer sheets and evidence tables. */
+.ppwr-page .purchase-guide :is(h3,p) { max-width: 85ch; line-height: 1.65; }
+.ppwr-page .purchase-guide h3 { margin-top: 28px; }
+.ppwr-page .purchase-guide p + p { margin-top: 14px; }
+.ppwr-page .purchase-guide a:not(.button) { color: #254832; text-decoration: underline; text-underline-offset: 3px; }
+.ppwr-page .ppwr-expand::after { content: "+"; font-size: 24px; margin-left: 12px; }
+.ppwr-page details[open] .ppwr-expand::after { content: "−"; }
+.ppwr-page .industry-priorities .section-kicker.light { color: #eadbb5; }
+.article-body .mtt-review-sheet {
+  padding: clamp(18px,3vw,30px);
+  background: #f1f3ec;
+  border-left: 3px solid #6b805d;
+  color: #182f23;
+  margin: 28px 0 8px;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+.article-body .mtt-review-sheet .mtt-sheet-label {
+  margin: 0 0 10px;
+  font: 650 12px/1.55 Arial,sans-serif;
+  letter-spacing: .12em;
+  color: #405138;
+  text-transform: uppercase;
+}
+.article-body .mtt-review-sheet h3 { margin: 0 0 12px; font: 400 clamp(22px,2vw,30px)/1.25 Georgia,serif; }
+.article-body .mtt-review-sheet summary { cursor: pointer; padding: 9px 0; font-size: 16px; font-weight: 600; line-height: 1.6; }
+.article-body .mtt-review-sheet summary:focus-visible,
+.article-body .mtt-review-sheet a:focus-visible { outline: 3px solid #8e6025; outline-offset: 3px; }
+.article-body .mtt-review-sheet a { display: inline-block; color: #174629; padding: 12px 0 9px; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
+.article-body .mtt-review-sheet li { font-size: 16px; line-height: 1.5; }
+.article-body .mtt-review-sheet details + p { margin: 0; }
+@media print {
+  .article-page > :is(.ed-topbar,.payment-section,.footer-legal,.article-related,.article-designs,.article-decisions) { display: none !important; }
+  :is(.ppwr-page,.article-page) .article-table-scroll { overflow: visible; }
+  :is(.ppwr-page,.article-page) .article-table-scroll table { min-width: 0; font-size: 10pt; overflow-wrap: anywhere; }
+  :is(.ppwr-page,.article-page) .article-table-scroll :is(td,th) { min-width: 0; padding: 5pt; break-inside: avoid; }
+  .article-page .article-table-hint { display: none; }
+}
+
+.ppwr-horizontal { display: none; }
+.ppwr-measure table { min-width: 0; width: 100%; table-layout: fixed; }
+.ppwr-measure th[scope=row] { min-width: 0; }
+.ppwr-measure.ppwr-mass th:first-child { width: 46%; }
+@media screen and (max-width: 860px) {
+  .purchase-guide .ppwr-horizontal, .eu-reference .ppwr-horizontal { display: block; margin: 20px 0 6px; color: #455c49; font: 14px/1.5 Arial, sans-serif; }
+  .purchase-guide .ppwr-horizontal + .article-table-scroll, .eu-reference .ppwr-horizontal + .article-table-scroll { margin-top: 0; }
+  .article-table-scroll.ppwr-measure :is(th,td,caption) { padding: 11px 6px; font-size: 14px; line-height: 1.42; overflow-wrap: anywhere; }
+  .article-table-scroll.ppwr-measure caption { padding-inline: 10px; }
+}

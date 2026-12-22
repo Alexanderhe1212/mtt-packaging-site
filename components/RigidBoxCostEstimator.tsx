@@ -216,7 +216,7 @@ export default function RigidBoxCostEstimator() {
               {copied ? 'Copied Spec Summary' : 'Copy Spec Summary'}
             </button>
             <a className="button small" href="/request-a-quote">
-              Request Exact 24h Factory Quote →
+              Request an Itemised Factory Quote →
             </a>
           </div>
         </div>

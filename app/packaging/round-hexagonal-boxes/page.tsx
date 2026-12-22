@@ -50,7 +50,7 @@ const hexCount = roundHexProducts.filter(
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom round and hexagonal rigid boxes?",
-    "Custom round cylinder and hexagonal rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share exact product diameter or outer dimensions, height and filled weight for a factory review within 24 hours.",
+    "Custom round cylinder and hexagonal rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share exact product diameter or outer dimensions, height and filled weight for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "How is a spiral-wound round paper tube made differently from a hexagonal rigid box?",

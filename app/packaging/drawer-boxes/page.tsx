@@ -46,7 +46,7 @@ const multiDrawerCount = drawerProducts.filter((p) => p.structure === "stacked-d
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom rigid drawer boxes?",
-    "Custom rigid drawer and two-drawer box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target pull style for a factory review within 24 hours.",
+    "Custom rigid drawer and two-drawer box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target pull style for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "Should I choose a ribbon pull or a thumb notch for a rigid drawer box?",

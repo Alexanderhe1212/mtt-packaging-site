@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website' as const,
     title: 'Custom Rigid Box Cost & Tooling Estimator | MTT',
-    description: 'Plan custom rigid gift box tooling setup, volume tier unit-cost drivers, and flat-pack sea freight savings before requesting an exact 24-hour factory quote.',
+    description: 'Plan custom rigid gift box tooling setup, volume tier unit-cost drivers, and flat-pack sea freight savings before requesting an itemised factory quote.',
     url: '/tools/rigid-box-cost-estimator',
     images: ['/og.jpg'],
   },
@@ -84,7 +84,7 @@ export default function RigidBoxCostEstimatorPage() {
         <div className="calc-v2-hero-inner">
           <p className="calc-v2-hero-kicker">Free Pre-RFQ Engineering Tool</p>
           <h1 className="calc-v2-hero-title">Custom Rigid Box Cost &amp; Tooling Estimator</h1>
-          <p className="calc-v2-hero-subtitle">Check MOQ eligibility, map one-off cutting dies and foil plates, compare volume amortization across 1,000 to 10,000 pieces, and prepare a clean structural brief for an exact 24-hour factory quote.</p>
+          <p className="calc-v2-hero-subtitle">Check MOQ eligibility, map one-off cutting dies and foil plates, compare volume amortization across 1,000 to 10,000 pieces, and prepare a clean structural brief for an itemised factory quote.</p>
         </div>
       </header>
 
@@ -128,9 +128,9 @@ export default function RigidBoxCostEstimatorPage() {
       <aside className="page-cta">
         <p className="section-kicker light">Changzhou OEM Factory · MOQ 1,000 pcs / US$2,000 Min</p>
         <h2>Ready for an Exact EXW, FOB Shanghai, or DDP Quote?</h2>
-        <p>Send your box dimensions, structure, quantity per design, and destination address for a detailed factory breakdown within 24 hours.</p>
+        <p>Send your box dimensions, structure, quantity per design, and destination address for an itemised factory quotation.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote">Request a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
         </div>
       </aside>
 

@@ -180,9 +180,9 @@ export default function PaperGsmThicknessConverterPage() {
       <aside className="page-cta">
         <p className="section-kicker light">Changzhou OEM Factory · Physical White-Dummy First</p>
         <h2>Need Board Samples for Your Exact Box Structure?</h2>
-        <p>Share your box dimensions, product weight, target board caliper, and quantity (MOQ 1,000 pcs/design; US$2,000 min order) for a 24-hour engineering quote.</p>
+        <p>Share your box dimensions, product weight, target board caliper, and quantity (MOQ 1,000 pcs/design; US$2,000 min order) for a review before pricing.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote">Request a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
         </div>
       </aside>
 

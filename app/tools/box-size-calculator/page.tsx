@@ -165,9 +165,9 @@ export default function BoxSizeCalculatorPage() {
       <aside className="page-cta">
         <p className="section-kicker light">Direct Changzhou Factory · MOQ 1,000 pcs/design</p>
         <h2>Have Your Dimensions Ready?</h2>
-        <p>Share your product dimensions, quantity and packaging requirements. Hugo can confirm board thickness, inserts, finishing and a 24h factory quote.</p>
+        <p>Share your product dimensions, quantity and packaging requirements. Hugo can review board thickness, insert fit and finishing before pricing.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote?source=calculator" rel="nofollow">Get a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote?source=calculator" rel="nofollow">Request a Factory Quote →</a>
           <a
             className="button-wa-inverse"
             href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20just%20estimated%20my%20box%20dimensions%20with%20the%20MTT%20Box%20Size%20Calculator%20and%20would%20like%20a%20quote."

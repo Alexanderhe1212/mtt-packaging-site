@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
+const regulation = "https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng";
+const guidance = "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026XC03084";
+
 export const metadata: Metadata = {
-  title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
+  title: "PPWR Packaging Requirements for EU Brands | MTT Packaging",
   description:
-    "Custom packaging for EU brands with PPWR-ready material documentation and structural guidance across rigid boxes, cartons, paper bags and inserts.",
+    "Check EU PPWR documentation for custom packaging, from materials and food contact to empty space, labelling dates and the declaration of conformity.",
   alternates: { canonical: "/ppwr-compliant-packaging" },
   openGraph: { type: 'website' as const,
-    title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
+    title: "PPWR Packaging Requirements for EU Brands | MTT Packaging",
     description:
       "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
     url: "/ppwr-compliant-packaging",
@@ -16,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
+    title: "PPWR Packaging Requirements for EU Brands | MTT Packaging",
     description:
       "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
     images: ["/design/development-worktable.webp"],
@@ -27,7 +30,7 @@ const faqs = [
   ["What is PPWR?", "PPWR is Regulation (EU) 2025/40 on packaging and packaging waste. It establishes EU-wide requirements covering packaging sustainability, waste prevention, recyclability, labelling and conformity-related responsibilities."],
   ["Does PPWR apply to packaging manufactured in China?", "Packaging manufactured outside the EU may still need to meet applicable PPWR requirements when it is placed on the EU market. Responsibilities depend on the role of the manufacturer, importer, distributor and other economic operators involved."],
   ["What is an EU Declaration of Conformity for packaging?", "It is a declaration used under the PPWR conformity framework to state that the applicable packaging requirements have been met. Responsibility for issuing the declaration depends on who qualifies as the manufacturer for the specific packaging."],
-  ["Is PPWR a certification?", "PPWR is an EU regulation, not a generic packaging certification scheme. Compliance is supported by the applicable conformity assessment, technical documentation and EU Declaration of Conformity requirements."],
+  ["Is PPWR a certification?", "PPWR is an EU regulation. A label or supplier certificate alone cannot establish conformity. Compliance is supported by the applicable conformity assessment, technical documentation and EU Declaration of Conformity requirements."],
   ["Can MTT provide PPWR documentation?", "MTT can provide manufacturing-side information for the packaging projects we coordinate, including material and component information, structural specifications and relevant supplier or test documentation where available. The exact documentation depends on the project."],
   ["Are custom rigid boxes covered by PPWR?", "Rigid boxes placed on the EU market fall within the broader PPWR packaging framework. The applicable requirements depend on their materials, components, intended use and market role."],
   ["How can luxury packaging be designed with recyclability in mind?", "Possible approaches include reducing unnecessary mixed-material components, simplifying structures, improving component separation and selecting materials with recycling pathways appropriate to the target market. The final solution depends on product protection and presentation requirements."],
@@ -40,16 +43,16 @@ const structuredData = {
     {
       "@type": "WebPage",
       "@id": `${siteUrl}/ppwr-compliant-packaging#webpage`,
-      name: "PPWR Compliant Packaging for EU Brands | MTT Packaging",
+      name: "PPWR Packaging Requirements for EU Brands | MTT Packaging",
       description:
-        "Custom packaging for EU brands with PPWR-ready material documentation and structural guidance across rigid boxes, cartons, paper bags and inserts.",
+        "Check EU PPWR documentation for custom packaging, from materials and food contact to empty space, labelling dates and the declaration of conformity.",
       url: `${siteUrl}/ppwr-compliant-packaging`,
-      dateModified: "2026-12-15",
+      dateModified: "2026-12-22",
       isPartOf: { "@id": `${siteUrl}/#website` },
     },
     {
       "@type": "Service",
-      name: "PPWR-Ready Custom Packaging Support",
+      name: "Custom Packaging Documentation Support",
       description: "Custom packaging manufacturing and documentation support for EU-bound packaging projects preparing for PPWR requirements.",
       url: `${siteUrl}/ppwr-compliant-packaging`,
       image: `${siteUrl}/design/development-worktable.webp`,
@@ -84,15 +87,16 @@ export default function PPWRPage() {
 
       {/* Breadcrumbs */}
       <nav
+        aria-label="Breadcrumb"
         style={{
           padding: "12px 7vw",
           fontSize: "12px",
-          color: "#6b746d",
+          color: "#47554a",
           borderBottom: "1px solid rgba(23,32,25,.17)",
           background: "#fff",
         }}
       >
-        <a href="/" style={{ color: "#6b746d" }}>Home</a>
+        <a href="/" style={{ color: "#47554a" }}>Home</a>
         <span style={{ margin: "0 8px" }}>/</span>
         <span>PPWR Packaging Support</span>
       </nav>
@@ -101,17 +105,12 @@ export default function PPWRPage() {
       <header className="page-hero">
         <div>
           <p>EU PPWR Packaging Support</p>
-          <h1>PPWR-Ready Custom Packaging for the EU Market</h1>
+          <h1>PPWR packaging requirements for EU projects</h1>
           <p>
-            MTT Packaging supports EU-bound packaging projects with custom
-            structures, material documentation and manufacturing information
-            designed to help brands and importers prepare for PPWR conformity
-            requirements.
-          </p>
-          <p>
-            From rigid boxes and folding cartons to paper bags and fitted
-            inserts, we help customers understand the materials, components and
-            construction of their packaging before production.
+            The EU Packaging and Packaging Waste Regulation (PPWR) sets requirements for packaging
+            placed on the EU market. For a custom gift box, start with a drawing, a list of components
+            and a packed sample. MTT can provide construction details and material records for the
+            responsible party to review before production.
           </p>
           <div style={{ display: "flex", gap: "16px", marginTop: "24px", flexWrap: "wrap" }}>
             <a className="button" href="/request-a-quote">
@@ -119,14 +118,14 @@ export default function PPWRPage() {
             </a>
             <a
               className="button"
-              href="/request-a-quote"
-              style={{ background: "#fff", border: "1px solid rgba(23,32,25,.17)" }}
+              href="/tools/eu-ppwr-compliance-checklist"
+              style={{ color: "#253c2e", background: "#fff", border: "1px solid rgba(23,32,25,.17)" }}
             >
-              Request PPWR Documentation Support →
+              Open the evidence checklist →
             </a>
           </div>
-          <p style={{ fontSize: "11px", color: "#6b746d", marginTop: "12px", textTransform: "uppercase", letterSpacing: ".1em" }}>
-            Custom Structures · Material Documentation · Sampling · Production Support · Updated 2026-12-15
+          <p style={{ fontSize: "11px", color: "#47554a", marginTop: "12px", textTransform: "uppercase", letterSpacing: ".1em" }}>
+            Custom Structures · Material Documentation · Sampling · Production Support · Updated 2026-12-22
           </p>
         </div>
         <img
@@ -139,183 +138,104 @@ export default function PPWRPage() {
         />
       </header>
 
-      {/* GEOLab Extractable Engineering Evidence Block */}
       <section className="catalogue-shell" aria-labelledby="ppwr-engineering-evidence">
         <div className="purchase-guide">
-          <p className="section-kicker">
-            Engineering Specification &amp; Evidence Summary · Last Updated 2026-12-15
-          </p>
-          <h2 id="ppwr-engineering-evidence">
-            EU PPWR Engineering Limits, Recyclability Specs &amp; Factory Workflow
-          </h2>
+          <p className="section-kicker">Buyer review · 22 December 2026</p>
+          <h2 id="ppwr-engineering-evidence">What to check before releasing the artwork</h2>
           <p>
-            <strong>Quick Answer:</strong> EU PPWR (Regulation (EU) 2025/40, live across the European Union since August 12, 2026) is the binding European packaging law that requires every custom rigid box, folding carton, paper bag, and insert placed on the EU market to meet strict substance limits (including food-contact PFAS ceilings and heavy metals under 100 ppm), carry component-level technical documentation for an EU Declaration of Conformity (DoC), and transition toward high-yield mono-material recyclability.
+            Start with a complete packed sample. Identify the operator responsible for each layer and the date it
+            will be placed on the EU market. Ask for a record of the material, mass, finish and supplier revision
+            of every component. Keep open decisions visible until the reviewer accepts the evidence.
           </p>
-          <ul>
-            <li>
-              <strong>Commercial MOQ &amp; factory scope:</strong> All PPWR-ready custom rigid boxes, folding cartons, and fitted inserts are manufactured at our Changzhou, Jiangsu factory starting at 1,000 pcs per design and US$2,000 product value per order (excluding freight, sampling, and third-party lab fees).
-            </li>
-            <li>
-              <strong>Physical white-dummy first:</strong> Every EU compliance redesign starts with an unprinted CAD-cut physical white-dummy sample in 5 to 7 days to validate loaded product fit, crease durability, and empty-space ratio before bulk cutting dies are opened.
-            </li>
-            <li>
-              <strong>Zero stock-exhaustion grace period:</strong> Packaging placed on the EU market on or after 12 August 2026 must satisfy applicable Regulation (EU) 2025/40 substance and documentation controls immediately, with no sell-through exemption for newly placed non-compliant inventory.
-            </li>
-          </ul>
-
-          <h3>1. EU PPWR Substance &amp; Documentation Limits (Regulation (EU) 2025/40)</h3>
           <p>
-            The thresholds below summarize statutory limits and conformity controls cited from Regulation (EU) 2025/40 and European Commission implementation guidance for brands exporting paperboard packaging into the EU.
+            For example, a glass serum bottle, its retail gift box and the outer delivery carton can require different
+            checks. A change from a foam tray to a folded board cradle affects the load path, the space above the
+            pump and the materials list. Review all three before buying a new die.
           </p>
-          <div style={{ overflowX: "auto", margin: "20px 0" }}>
-            <table className="comparison-table">
-              <caption>
-                EU PPWR Substance Ceilings, Screening Protocol &amp; Conformity Documentation (Source: Regulation (EU) 2025/40 &amp; European Commission Guidance)
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Compliance Control</th>
-                  <th scope="col">Statutory Threshold / Requirement</th>
-                  <th scope="col">Effective Date &amp; Transition Rule</th>
-                  <th scope="col">Changzhou Factory Verification Action</th>
-                </tr>
-              </thead>
+          <p className="ppwr-horizontal">Scroll across the table for all columns.</p>          <div className="article-table-scroll" aria-label="Design and documentation decisions" role="region" tabIndex={0}>
+            <table>
+              <caption>Evidence for a proposed gift box revision</caption>
+              <thead><tr><th scope="col">Packaging decision</th><th scope="col">Record to request</th><th scope="col">When to reopen the decision</th></tr></thead>
               <tbody>
-                <tr>
-                  <th scope="row">General Applicability &amp; Stock Rule</th>
-                  <td>Binding EU-wide Regulation (EU) 2025/40; zero stock-exhaustion grace period for non-compliant packaging placed on the market after applicability</td>
-                  <td>12 August 2026 (live)</td>
-                  <td>Lock compliant board, coating, and insert BOMs before mass production (15 to 25 days lead time)</td>
-                </tr>
-                <tr>
-                  <th scope="row">EU Declaration of Conformity (DoC) &amp; Technical File</th>
-                  <td>Component-level Technical File (Annex VII) + EU Declaration of Conformity (Annex VIII) retained for 5 years (single-use) or 10 years (reusable)</td>
-                  <td>12 August 2026 (live)</td>
-                  <td>Deliver gram-level component BOM, dielines, material specs, and batch traceability IDs per PO</td>
-                </tr>
-                <tr>
-                  <th scope="row">Food-Contact PFAS Substance Limits</th>
-                  <td>25 ppb for any single target PFAS; 250 ppb for the sum of non-polymeric PFAS; 50 ppm for total PFAS (including polymeric PFAS)</td>
-                  <td>12 August 2026 (live)</td>
-                  <td>Specify PFAS-free virgin FBB, SBS, and water-based barrier coatings with mill declarations</td>
-                </tr>
-                <tr>
-                  <th scope="row">EC 3-Step PFAS Screening Protocol</th>
-                  <td>Step 1: &lt;50 mg/kg total fluorine screening; Step 2: pyrolysis-GC/MS confirmation; Step 3: TOP (Total Oxidizable Precursor) assay if fluorine triggers</td>
-                  <td>European Commission guidance (2026)</td>
-                  <td>Coordinate accredited third-party lab screening on paperboard, greaseproof liners, and coatings when required</td>
-                </tr>
-                <tr>
-                  <th scope="row">Heavy Metals Ceiling</th>
-                  <td>&lt;100 ppm combined concentration of lead, cadmium, mercury, and hexavalent chromium by weight across inks, foils, and substrates</td>
-                  <td>12 August 2026 (continuous)</td>
-                  <td>Supply soy or vegetable-based offset inks and verified foil/board supplier compliance records</td>
-                </tr>
-                <tr>
-                  <th scope="row">Recyclability Grades &amp; Empty-Space Ratio</th>
-                  <td>&gt;=70% recyclability (Grade A, B, or C) and &lt;=50% maximum empty-space ratio for grouped, transport, and e-commerce packaging</td>
-                  <td>1 January 2030</td>
-                  <td>Engineer tight-clearance mono-material paperboard structures verified on a physical white-dummy</td>
-                </tr>
+                <tr><th scope="row">Paper wrap and finish</th><td>Paper grade, coating specification, adhesive and mass per finished unit</td><td>A new coating, film or ink system replaces the one reviewed</td></tr>
+                <tr><th scope="row">Insert and closure</th><td>Component drawing, attached parts and evidence for the proposed separation route</td><td>A fastener moves under a glued liner or the buyer switches the tray material</td></tr>
+                <tr><th scope="row">Free space</th><td>Sales and transport dimensions, photos of loaded samples and reasons for each allowance</td><td>A bottle changes height or a new packing pattern introduces a void</td></tr>
+                <tr><th scope="row">Food contact</th><td>Contact surfaces, conditions of use, supplier documentation and relevant testing</td><td>A sealed pouch becomes an open liner or a new grease barrier is requested</td></tr>
+                <tr><th scope="row">Artwork</th><td>Destination, pack role, applicable date, label reviewer and signed print file</td><td>The destination or applicable rule changes before the next order</td></tr>
               </tbody>
             </table>
           </div>
-
-          <h3>2. Recyclability &amp; Material Spec Comparison (4evergreen v4 / Cepi v3 Alignment)</h3>
+          <h3>Worked example comparing two inserts for a serum bottle</h3>
           <p>
-            Comparing traditional BOPP film lamination against water-based matte or velvet dispersion varnish and uncoated cotton or FBB clarifies the structural and repulping trade-offs for luxury EU packaging aligned with 4evergreen v4 and Cepi v3 design-for-recycling guidelines.
+            Suppose a design team tries a folded board cradle in place of a foam tray. Both options hold
+            the same filled bottle. The comparison below covers the presentation packaging only.
+            It excludes the bottle, product and shipping carton. The figures illustrate a weighing exercise.
           </p>
-          <div style={{ overflowX: "auto", margin: "20px 0" }}>
-            <table className="comparison-table">
-              <caption>
-                BOPP Laminated Cartons &amp; Rigid Boxes vs. Water-Based Varnish + Uncoated Cotton/FBB (4evergreen v4 / Cepi v3 Alignment)
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Engineering Parameter</th>
-                  <th scope="col">BOPP Laminated Rigid &amp; Folding Cartons (Legacy)</th>
-                  <th scope="col">Water-Based Matte/Velvet Varnish + Uncoated Cotton/FBB (PPWR-Aligned)</th>
-                  <th scope="col">Buyer Trade-Off &amp; Spec Guidance</th>
-                </tr>
-              </thead>
+          <div className="article-table-scroll ppwr-measure ppwr-mass" role="region" tabIndex={0} aria-label="Presentation pack mass comparison">
+            <table>
+              <caption>Packaging mass per unit before and after a tray change</caption>
+              <thead><tr><th scope="col">Component</th><th scope="col">Foam tray</th><th scope="col">Board cradle</th></tr></thead>
               <tbody>
-                <tr>
-                  <th scope="row">Standard Folding Carton Board</th>
-                  <td>300 to 400 gsm FBB or SBS (0.35 to 0.55 mm caliper) plus 15 to 25 micron BOPP film</td>
-                  <td>300 to 400 gsm FBB (0.35 to 0.55 mm caliper) with aqueous matte or velvet dispersion varnish</td>
-                  <td>Aqueous varnish removes 100% of plastic film while maintaining retail rub protection on 300 to 400 gsm cartons</td>
-                </tr>
-                <tr>
-                  <th scope="row">High-Caliper Flat-Pack Carton</th>
-                  <td>600 to 800 gsm duplex-laminated FBB (0.85 to 1.15 mm caliper) with matte BOPP film</td>
-                  <td>600 to 800 gsm laminated FBB (0.85 to 1.15 mm caliper) with water-based velvet varnish or uncoated tactile stock</td>
-                  <td>Delivers near-rigid wall stiffness with 100% flat-pack freight efficiency and clean curbside repulping</td>
-                </tr>
-                <tr>
-                  <th scope="row">Rigid Box Greyboard Core</th>
-                  <td>1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in BOPP-laminated art paper</td>
-                  <td>1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in uncoated dyed cotton or FSC specialty paper</td>
-                  <td>Uncoated dyed cotton stock avoids film peel-off issues and supports crisp blind deboss and foil stamping</td>
-                </tr>
-                <tr>
-                  <th scope="row">4evergreen v4 / Cepi v3 Repulping</th>
-                  <td>Plastic film layer increases mill screen rejects and can downgrade fiber recovery below 80%</td>
-                  <td>Mono-material fiber stream keeps non-fiber content under 5% and supports high-yield standard paper mill repulping</td>
-                  <td>Run a rub test on dark solid inks during physical sampling when switching from BOPP to aqueous matte varnish</td>
-                </tr>
-                <tr>
-                  <th scope="row">Inserts &amp; Closure Hardware</th>
-                  <td>Glued EVA foam trays and concealed neodymium magnets complicate material separation</td>
-                  <td>Folded 350 gsm SBS paperboard cradles or wet-press molded pulp trays with friction-fit shoulder-neck closures</td>
-                  <td>Eliminating glued EVA foam and permanent magnets simplifies Annex VII BOM reporting and EU sorting</td>
-                </tr>
-                <tr>
-                  <th scope="row">Factory MOQ &amp; Sampling Terms</th>
-                  <td>1,000 pcs per design / US$2,000 minimum product value per order; 5 to 7 days white-dummy</td>
-                  <td>1,000 pcs per design / US$2,000 minimum product value per order; 5 to 7 days white-dummy</td>
-                  <td>Same Changzhou factory MOQ and tooling timeline; verify finish durability on a physical sample before mass run</td>
-                </tr>
+                <tr><th scope="row">Wrapped shell and lid</th><td>170 g</td><td>170 g</td></tr>
+                <tr><th scope="row">Support</th><td>46 g</td><td>28 g</td></tr>
+                <tr><th scope="row">Separate top pad</th><td>0 g</td><td>9 g</td></tr>
+                <tr><th scope="row">Card and ribbon</th><td>11 g</td><td>11 g</td></tr>
+                <tr><th scope="row">Complete presentation pack</th><td>227 g</td><td>218 g</td></tr>
               </tbody>
             </table>
           </div>
-
-          <h3>3. 5-Step Changzhou Factory Compliance Workflow</h3>
           <p>
-            To keep EU-bound packaging projects audit-ready without delaying launch schedules, our Changzhou engineering team executes a 5-step workflow from initial BOM intake to final AQL inspection:
+            Check the sum against a complete empty pack. The support is 18 g lighter, but the new pad adds 9 g. The net reduction is 9 g per pack,
+            or 9 kg across 1,000 identical packs. This calculation cannot establish recyclability,
+            protection in transit or conformity. A different lid depth would require a new comparison.
           </p>
           <ol>
-            <li>
-              <strong>Step 1: Component BOM Weight Breakdown.</strong> Separate the packaging into every physical part (greyboard, FBB or SBS shell, wrap paper, ink, varnish, adhesive, insert, and closure hardware) and log each component in grams and percentage of total unit weight for your Annex VII technical file.
-            </li>
-            <li>
-              <strong>Step 2: PFAS-Free Material &amp; Water-Based Coating Selection.</strong> Replace BOPP plastic film and fluorochemical barriers with PFAS-free paperboard (300 to 400 gsm FBB, 600 to 800 gsm laminated FBB, or 1,000 to 1,500 gsm greyboard), uncoated cotton specialty paper, and water-based matte or velvet dispersion varnish aligned with 4evergreen v4 and Cepi v3 guidelines.
-            </li>
-            <li>
-              <strong>Step 3: Physical White-Dummy Structural Test.</strong> Plot an unprinted CAD-cut physical white-dummy sample in 5 to 7 days at our Changzhou factory using the exact target board caliper to verify loaded product fit, score-line crack resistance, and empty-space ratio (&lt;=50% target) before cutting bulk dies.
-            </li>
-            <li>
-              <strong>Step 4: Pre-Production DoC &amp; Technical File Package.</strong> Assemble approved structural dielines, material composition sheets, heavy-metal (&lt;100 ppm) and PFAS (&lt;50 mg/kg total fluorine screening) supplier declarations, and revision-controlled batch IDs so your EU importer or legal manufacturer can issue the EU Declaration of Conformity (DoC).
-            </li>
-            <li>
-              <strong>Step 5: AQL 2.5 Mass-Production QC.</strong> Release bulk production starting at 1,000 pcs per design and US$2,000 product value per order (15 to 25 days production lead time), with AQL 2.5 major-defect sampling, varnish rub-resistance checks, and carton-level traceability labels applied before export.
-            </li>
+            <li><strong>Check the fit.</strong> Check the shoulder contact and photograph the pump clearance with the pad in place and inspect the lid after closing.</li>
+            <li><strong>Review the route.</strong> Compare both loaded packs under the same test plan and record any movement, leakage or scuffing.</li>
+            <li><strong>Update the file.</strong> Identify the new components, supplier specifications and drawings. Ask the responsible reviewer which assessments need repeating.</li>
           </ol>
-
-          <div style={{ display: "flex", gap: "16px", marginTop: "24px", flexWrap: "wrap", alignItems: "center" }}>
-            <a className="button" href="/tools/eu-ppwr-compliance-checklist">
-              Run the Interactive EU PPWR Compliance Checklist →
-            </a>
-            <a
-              className="button"
-              href="/request-a-quote"
-              style={{ background: "#fff", border: "1px solid rgba(23,32,25,.17)" }}
-            >
-              Request PPWR BOM &amp; White-Dummy Quote →
-            </a>
+          <p>
+            If the shortlist also includes moulded pulp, use the <a href="/insights/molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide">insert comparison</a> to compare tooling and unit costs. Include the pad in the board assembly price.
+          </p>
+          <h3>Which date matters for each decision?</h3>
+          <p>
+            Review the current text of <a href={regulation}>Regulation (EU) 2025/40</a>, applicable later acts and
+            any relevant exemptions with the responsible reviewer. These are selected questions for a custom box brief.
+          </p>
+          <p className="ppwr-horizontal">Scroll across the table for all columns.</p>          <div className="article-table-scroll" role="region" tabIndex={0} aria-label="PPWR provisions and timing">
+            <table>
+              <caption>Planning dates and conditions in <a href={regulation}>Regulation (EU) 2025/40</a></caption>
+              <thead><tr><th scope="col">Topic</th><th scope="col">Timing to confirm</th><th scope="col">What the buyer can prepare</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Food-contact PFAS · Article 5(5)</th><td>The concentration limits apply from 12 August 2026 for food-contact packaging in scope.</td><td>List materials and intended use. Refer the analytical evidence to a qualified reviewer.</td></tr>
+                <tr><th scope="row">Sales packaging · Article 24(4)</th><td>By 12 February 2028, minimise empty space while preserving necessary functions, including product protection.</td><td>Document clearance around the product, the reason for it and the loaded trial.</td></tr>
+                <tr><th scope="row">Material labels · Article 12(1)</th><td>The later of 12 August 2028 and 24 months after the applicable implementing acts enter into force.</td><td>Check the packaging category and exceptions before signing artwork.</td></tr>
+                <tr><th scope="row">Weight and volume · Article 10</th><td>By 1 January 2030, review minimum necessary weight and volume against packaging function.</td><td>Show why each layer is needed and record what happened when a thinner option was tried.</td></tr>
+                <tr><th scope="row">Design for recycling · Article 6</th><td>The A, B or C grade requirement is tied to the later of 1 January 2030 and 24 months after the relevant delegated acts enter into force. Check any exceptions.</td><td>Obtain the applicable category and assessment method. Paper weight alone cannot determine a grade.</td></tr>
+                <tr><th scope="row">Grouped, transport and e-commerce packs · Article 24</th><td>For packs in scope, the 50% maximum empty-space ratio applies by the later of 1 January 2030 and three years after the relevant implementing acts enter into force.</td><td>Identify the filler and packaging level. Check the method and exemptions, including Article 24(5).</td></tr>
+              </tbody>
+            </table>
           </div>
+          <h3>How to handle old stock and new coatings</h3>
+          <p>
+            For food-contact PFAS, record the date the packaging was placed on the market. An invoice for unused
+            stock or a production date alone may leave that question open. The
+            <a href={guidance}> European Commission guidance, section 5 (PDF)</a> distinguishes food-contact packaging
+            already placed on the market before 12 August 2026 from later placements and discusses imported goods.
+            Ask the reviewer to confirm the relevant event for the supply chain.
+          </p>
+          <p>
+            A water-based coating can change drying, fold appearance and resistance to scuffing. Ask for the proposed
+            formulation and the evidence covering its intended use. Compare rub marks on decorated samples and check
+            the crease after folding. A satisfactory appearance test cannot establish chemical or recycling performance.
+          </p>
+          <p>
+            Use the <a href="/tools/eu-ppwr-compliance-checklist">EU PPWR evidence checklist</a> to collect document
+            references and open requests. Keep actual test reports and signed declarations in your project file.
+            For shipping estimates, review the <a href="/insights/custom-gift-box-freight-cbm-eu-ppwr-benchmark-data">carton volume example</a>.
+          </p>
         </div>
       </section>
-
       {/* What PPWR Means */}
       <section className="industry-section">
         <div>
@@ -324,7 +244,7 @@ export default function PPWRPage() {
         </div>
         <div>
           <p>
-            Regulation (EU) 2025/40, the Packaging and Packaging Waste
+            <a href={regulation}>Regulation (EU) 2025/40</a>, the Packaging and Packaging Waste
             Regulation (PPWR), applies across the EU on a phased basis from 12
             August 2026.
           </p>
@@ -348,7 +268,7 @@ export default function PPWRPage() {
       <section className="industry-priorities">
         <div>
           <p className="section-kicker light">Our approach</p>
-          <h2>How MTT Supports PPWR-Ready Packaging Projects</h2>
+          <h2>How MTT supports an EU packaging review</h2>
         </div>
         <div className="ppwr-grid ppwr-grid-three">
           {[
@@ -380,7 +300,7 @@ export default function PPWRPage() {
             assessment. MTT can support customers with manufacturing-side
             information relevant to the packaging projects we coordinate.
           </p>
-          <ul className="ppwr-grid" style={{ listStyle: "none", padding: 0, margin: "24px 0" }}>
+          <ul className="ppwr-grid" style={{ cursor: "pointer", padding: 0, margin: "24px 0" }}>
             {[
               "Packaging description",
               "Material composition",
@@ -510,7 +430,7 @@ export default function PPWRPage() {
       <section className="industry-priorities">
         <div>
           <p className="section-kicker light">Timeline</p>
-          <h2>PPWR Timeline: 2026 and Beyond</h2>
+          <h2>Key dates for packaging teams</h2>
         </div>
         <div>
           {[
@@ -523,7 +443,7 @@ export default function PPWRPage() {
               <p style={{ fontSize: "14px", lineHeight: 1.7, color: "#bac5bc", margin: 0 }}>{desc}</p>
             </div>
           ))}
-          <p style={{ marginTop: "20px", fontSize: "12px", color: "#8a9a8d", fontStyle: "italic" }}>
+          <p style={{ marginTop: "20px", fontSize: "12px", color: "#c1ccbf", fontStyle: "italic" }}>
             Exact application dates vary by requirement and packaging type.
             Customers should confirm the requirements relevant to their specific
             packaging and market role.
@@ -550,19 +470,19 @@ export default function PPWRPage() {
                 style={{
                   cursor: "pointer",
                   listStyle: "none",
-                  font: "600 19px/1 Arial,Helvetica,sans-serif",
+                  font: "600 19px/1.35 Arial,Helvetica,sans-serif",
                   display: "flex",
                   justifyContent: "space-between",
                 }}
               >
                 {q}
-                <span style={{ fontSize: "24px" }}>+</span>
+                <span aria-hidden="true" className="ppwr-expand" />
               </summary>
               <p
                 style={{
                   maxWidth: "650px",
                   lineHeight: 1.7,
-                  color: "#667168",
+                  color: "#46544b",
                   fontSize: "14px",
                   marginTop: "12px",
                 }}
@@ -582,15 +502,14 @@ export default function PPWRPage() {
           our team.
         </h2>
         <p style={{ fontSize: "15px", color: "#b7c1b9", maxWidth: "700px", lineHeight: 1.7, marginBottom: "24px" }}>
-          We can review the project from a manufacturing, material and
-          documentation perspective before sampling and production.
+          Include dimensions, quantity per design, destination and the documents your reviewer needs. MTT requires a physical sample before production. Minimums are 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.
         </p>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
           <a className="button" href="/request-a-quote">
             Discuss Your EU Packaging Project →
           </a>
           <a
-            href="https://wa.me/8617207110964?text=Hi%20Hugo!%20I%27m%20looking%20for%20PPWR-ready%20packaging%20for%20the%20EU%20market."
+            href="https://wa.me/8617207110964?text=Hi%20Hugo!%20I%27m%20looking%20for%20material%20documentation%20for%20the%20EU%20market."
             target="_blank"
             rel="noopener noreferrer"
             style={{ fontSize: "13px", fontWeight: 700, color: "#fff", borderBottom: "1px solid", paddingBottom: "4px" }}

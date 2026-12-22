@@ -95,7 +95,7 @@ const finishFamilies = [
 const faqs: Array<[string, string]> = [
   [
     "How do luxury box wrap materials tolerate water-based dispersion coating versus soft-touch lamination?",
-    "Water-based dispersion coating protects coated or uncoated wrap papers against light rub while preserving mono-material fiber recyclability under EU PPWR rules, though dark flood-coated folds still require grain alignment and rub testing. Soft-touch or anti-scratch BOPP lamination delivers higher scuff resistance on dark luxury wraps but adds a plastic film layer that can trigger eco-modulation fees in Europe.",
+    "Compare the coated and laminated versions on the same printed wrap. Check rub, fold cracking, lid friction and colour under agreed lighting. List the coating chemistry, film and adhesive and review recycling evidence for the finished construction.",
   ],
   [
     "What is the minimum line weight for hot foil stamping and blind debossing?",
@@ -180,9 +180,9 @@ export default function FinishesLibraryPage() {
             tolerate luxury box wrap materials based on coating porosity, fiber
             stiffness, and fold stress. Water-based dispersion coatings, hot
             foil stamping, blind debossing, spot UV, and soft-touch lamination
-            each balance scuff resistance against EU PPWR recyclability. Our
-            Changzhou, Jiangsu, China factory confirms every finish on physical
-            samples first (MOQ 1,000 pcs &amp; US$2,000/order).
+            change both handling performance and the materials left on the box.
+            Review a physical sample with the team in Changzhou before mass production. Orders start at
+            1,000 pieces per design and US$2,000 in product value per order, excluding freight, sampling and other fees.
           </p>
           <p style={{ fontSize: "13px", color: "#556158", marginTop: "8px" }}>
             By <a href="/about">Hugo Chen</a> · Updated 2026-12-18
@@ -219,15 +219,14 @@ export default function FinishesLibraryPage() {
       </header>
 
       <section className="purchase-guide" aria-labelledby="wrap-durability-ppwr-table">
-        <p className="section-kicker">Wrap surface tolerance &amp; EU PPWR matrix · Updated 2026-12-18</p>
+        <p className="section-kicker">Wrap surface tolerance &amp; EU PPWR matrix · Updated 2026-12-22</p>
         <h2 id="wrap-durability-ppwr-table">
           How do luxury box wrap materials tolerate water-based coating, foil, debossing, spot UV, and soft-touch film?
         </h2>
         <p>
-          Selecting a surface finish for rigid gift boxes or folding cartons
-          means balancing abrasion resistance on 90-degree V-groove corners
-          against mono-material fiber recovery under EU PPWR rules. Review the
-          durability and recyclability trade-offs below before ordering your{" "}
+          Fold two printed wrap samples around the same board corner.
+          Compare scuffing, whitening and lift at the edge. Check the recycling evidence for the actual print, coating and adhesive system.
+          Review the options below before ordering your{" "}
           <a href="/samples">Changzhou physical sample</a>, or read our full{" "}
           <a href="/insights/eu-ppwr-empty-space-water-based-coating-rigid-box-guide">
             EU PPWR water-based dispersion coating and rigid box guide
@@ -242,45 +241,45 @@ export default function FinishesLibraryPage() {
         >
           <table>
             <caption>
-              Verifiable finish durability and EU PPWR recyclability comparison for luxury box wrap materials
+              Compare appearance, handling and records for a finished wrap
             </caption>
             <thead>
               <tr>
                 <th scope="col">Finish process</th>
                 <th scope="col">Wrap material tolerance &amp; scuff behavior</th>
-                <th scope="col">EU PPWR recyclability trade-off</th>
+                <th scope="col">What to check for an EU packaging review</th>
                 <th scope="col">Changzhou physical sample check</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">Water-based dispersion coating</th>
-                <td>Good rub protection on 157 gsm C1S/art paper; requires grain alignment on dark folds</td>
-                <td>Plastic-film-free; preserves mono-material paper fiber pulping under EU PPWR</td>
+                <td>Check grain direction and rub on the actual printed stock</td>
+                <td>Identify the coating and coverage. Ask for evidence on the complete printed sheet.</td>
                 <td>Rub-test dark flood coats and inspect 90-degree corner crease cracking</td>
               </tr>
               <tr>
-                <th scope="row">Hot foil stamping (&lt;5% accent)</th>
-                <td>Sharp metallic opacity on smooth laminated or dyed uncoated wraps (≥0.30-0.40 mm stroke)</td>
-                <td>Localized accent foil stays tolerable when carrier film is separated from board</td>
-                <td>Verify fine serif bridging and ≥3-5 mm clearance from V-groove seams</td>
+                <th scope="row">Hot foil stamping</th>
+                <td>Compare fine lettering on smooth and textured wraps</td>
+                <td>Record the transferred layer, adhesive and coverage. Separate process waste from layers on the pack.</td>
+                <td>Check fine serif detail and measure clearance from the nearest seam</td>
               </tr>
               <tr>
                 <th scope="row">Blind debossing &amp; embossing</th>
-                <td>High fiber tolerance on 120-157 gsm uncoated cotton or dyed specialty wraps</td>
-                <td>Zero ink, zero foil, zero film; highest mono-material recyclability profile</td>
+                <td>Inspect fibre lift on uncoated cotton or dyed specialty wraps</td>
+                <td>Document any additional coating even when the impression uses no ink or foil</td>
                 <td>Confirm die depth avoids fiber tearing or rigid board edge distortion</td>
               </tr>
               <tr>
                 <th scope="row">Spot UV coating</th>
-                <td>Crisp gloss contrast on matte-coated wraps; avoid crossing folding score lines</td>
-                <td>Small-area UV accents over dispersion-coated stock beat full-sheet BOPP film</td>
-                <td>Inspect 0.2-0.3 mm registration alignment against base offset artwork</td>
+                <td>Check gloss contrast and avoid crossing score lines</td>
+                <td>Record chemistry, cured coverage and results for the actual print system</td>
+                <td>Measure alignment against the approved offset artwork</td>
               </tr>
               <tr>
                 <th scope="row">Soft-touch &amp; anti-scratch lamination</th>
-                <td>Highest scuff protection on matte black or dark navy luxury rigid boxes</td>
-                <td>Adds BOPP plastic film layer; weigh against EU PPWR eco-modulation fees</td>
+                <td>Run a side-by-side rub trial on dark printed wraps</td>
+                <td>List the film and adhesive in the component breakdown</td>
                 <td>Measure added lid/drawer friction drag on loaded physical white dummy</td>
               </tr>
             </tbody>
@@ -291,21 +290,21 @@ export default function FinishesLibraryPage() {
       <section className="purchase-guide" aria-labelledby="finishes-tolerance-table">
         <p className="section-kicker">Engineering tolerances &amp; clearances</p>
         <h2 id="finishes-tolerance-table">
-          Minimum line weights, fold clearances and substrate compatibility
+          Which lines, folds and gaps should a printer test?
         </h2>
         <p>
-          Prepare print-ready vector artwork with realistic mechanical margins
-          so dies, foils and UV screens register cleanly at production speed.
+          The dimensions below are examples for a trial strip. Include positive lines, reverses and the actual logo at several sizes.
+          Ask your printer to confirm working limits on the selected stock and process before approving the file.
         </p>
         <div
           style={{ overflowX: "auto" }}
           role="region"
-          aria-label="Packaging finishes minimum line weight and clearance table"
+          aria-label="Trial artwork details and sample clearances"
           tabIndex={0}
         >
           <table>
             <caption>
-              Production artwork guidelines for custom rigid boxes, folding cartons and paper bags
+              Sample starting points for custom rigid boxes, folding cartons and paper bags
             </caption>
             <thead>
               <tr>
@@ -365,130 +364,42 @@ export default function FinishesLibraryPage() {
       </section>
 
       <section className="purchase-guide" aria-labelledby="eu-print-recyclable-finishes">
-        <p className="section-kicker">
-          2026-2027 European Print &amp; Recyclable Finish Engineering · Updated 2026-12-16
-        </p>
-        <h2 id="eu-print-recyclable-finishes">
-          ISO 12647-2:2027 Offset Revision &amp; PPWR De-Inkable Metallic Coatings (EU Foil-Free
-          Pathway)
-        </h2>
+        <p className="section-kicker">Printed wrap review · Updated 2026-12-22</p>
+        <h2 id="eu-print-recyclable-finishes">Will the metallic finish match the proof and suit the recycling brief?</h2>
         <p>
-          European packaging buyers preparing for 2026 to 2027 compliance face two converging
-          engineering shifts: the upcoming{" "}
-          <a href="https://www.iso.org/standard/57833.html" target="_blank" rel="noopener noreferrer">
-            <strong>ISO 12647-2</strong>
-          </a>{" "}
-          offset print standard revision (ISO TC130 WG3 agreement) and{" "}
-          <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">
-            <strong>EU PPWR (Regulation (EU) 2025/40)</strong>
-          </a>{" "}
-          recyclability gates that penalize heavy plastic film lamination and excessive
-          non-de-inkable metallic coverage. ISO 12647-2:2027 consolidates offset color control into{" "}
-          <strong>3 standardized print conditions</strong> paired with{" "}
-          <strong>12 native substrate profiles</strong>, allowing repeatable color targeting across
-          coated art papers, uncoated cotton stocks, and recycled greyboard wraps without forcing
-          unrealistic white-point assumptions. On the decoration side,{" "}
-          <strong>PPWR-compliant de-inkable metallic coatings</strong> (such as Stahl Senoprint UV
-          and water-based metallic coating routes) give EU brands a foil-free metallic effect that
-          preserves fiber recovery under{" "}
-          <a href="https://4evergreenforum.eu/about/circularity-by-design-guideline/" target="_blank" rel="noopener noreferrer">
-            4evergreen Circularity by Design
-          </a>{" "}
-          and Cepi v3 recyclability protocols.
+          Proof the brand colour and the metallic detail separately. For an offset job, record the stock, print condition and
+          the edition of the agreed standard. Check the publication status of{" "}
+          <a href="https://www.iso.org/standard/93279.html">ISO 12647-2</a> before using a revision in a contract.
+          Use an agreed measurement procedure such as{" "}
+          <a href="https://www.iso.org/standard/65430.html">ISO 13655</a> for relevant colour measurements.
+          Keep a decorated reference and inspect the metallic area from more than one angle.
         </p>
-        <div
-          style={{ overflowX: "auto" }}
-          role="region"
-          aria-label="De-inkable metallic coatings vs traditional hot foil stamping under 4evergreen v4 and Cepi v3"
-          tabIndex={0}
-        >
+        <div className="article-table-scroll" tabIndex={0} role="region" aria-label="Metallic finish sample comparison">
           <table>
-            <caption>
-              EU recyclability and de-inking comparison: de-inkable metallic coatings vs.
-              traditional hot foil stamping (4evergreen v4 / Cepi v3 reference)
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Metallic decoration route</th>
-                <th scope="col">4evergreen v4 / Cepi v3 de-inking &amp; fiber recovery</th>
-                <th scope="col">EU PPWR &amp; plastic-film impact</th>
-                <th scope="col">Best-fit European packaging use case</th>
-              </tr>
-            </thead>
+            <caption>Compare three ways to finish the same mark</caption>
+            <thead><tr><th scope="col">Option</th><th scope="col">What to approve</th><th scope="col">What to document</th></tr></thead>
             <tbody>
-              <tr>
-                <th scope="row">De-inkable metallic coating (e.g., Stahl Senoprint UV / water-based)</th>
-                <td>
-                  Engineered for standard mill pulping and de-inking; avoids large metallic flake
-                  contamination in screening
-                </td>
-                <td>
-                  Foil-free and BOPP-film-free; supports high-grade mono-material paperboard
-                  recyclability targets
-                </td>
-                <td>
-                  Large-area metallic panels, EU beauty folding cartons, and high-volume luxury
-                  sleeves
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Localized accent hot foil stamping (&lt;5% surface coverage)</th>
-                <td>
-                  Typically tolerable in standard recycling streams when carrier film is separated
-                  and coverage stays minimal
-                </td>
-                <td>
-                  No full-sheet plastic lamination required when stamped directly onto dyed-through
-                  uncoated paper
-                </td>
-                <td>
-                  Crisp brand crests and minimalist logos on rigid gift boxes paired with blind
-                  debossing
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Traditional large-area hot foil or metallized PET lamination</th>
-                <td>
-                  High risk of pulper screening rejects and lower Cepi v3 recyclability scores on
-                  heavy coverage
-                </td>
-                <td>
-                  Triggers eco-modulation fee penalties under EU PPWR recyclability performance
-                  grades
-                </td>
-                <td>
-                  Legacy non-EU collector editions where archival presentation outweighs municipal
-                  pulping
-                </td>
-              </tr>
+              <tr><th scope="row">Metallic ink or coating</th><td>Colour next to the printed brand mark, rub and edge coverage</td><td>Ink system, stock, coverage and applicable test report</td></tr>
+              <tr><th scope="row">Transferred foil</th><td>Fine gaps, edge lift and continuity across the mark</td><td>Transfer layers, adhesive, finished area and production waste</td></tr>
+              <tr><th scope="row">Embossed paper</th><td>Depth, fibre cracking and marks on the reverse side</td><td>Board, wrap, added finishes and backing material</td></tr>
             </tbody>
           </table>
         </div>
-        <h3>4-step EU sample approval checklist (Changzhou factory)</h3>
+        <p>
+          A small foil area or a statement about ink removal cannot establish recyclability for a finished box.
+          Check the material and process addressed by any{" "}
+          <a href="https://pub.ingede.com/en/methods/">deinking test</a>. For a fibre-based packaging trial, discuss the{" "}
+          <a href="https://www.cepi.org/cepi-recyclability-test-method-version-3/">Cepi laboratory method</a> with the lab.
+          Review the actual packaging and intended market under{" "}
+          <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng">Regulation (EU) 2025/40</a> as a separate step.
+        </p>
+        <h3>What to keep with the signed sample</h3>
         <ol>
-          <li>
-            <strong>Step 1 (Substrate &amp; ISO 12647-2:2027 profile):</strong> Match your target
-            coated, uncoated, or recycled board to the nearest native substrate profile and agree on{" "}
-            <a href="/insights/packaging-color-tolerance-delta-e-pantone-proof-guide">
-              Delta E2000 color tolerances
-            </a>
-            .
-          </li>
-          <li>
-            <strong>Step 2 (Finish &amp; PPWR BOM selection):</strong> Choose between de-inkable
-            metallic coatings, aqueous varnish, or localized accent foil (&lt;5% coverage) to align
-            with <a href="/ppwr-compliant-packaging">EU PPWR recyclability guidelines</a>.
-          </li>
-          <li>
-            <strong>Step 3 (Physical white-dummy &amp; wet-proof review):</strong> Approve structural
-            fit on a physical white-dummy and inspect decorated rub resistance and metallic sheen
-            under D50 viewing light from our Changzhou facility.
-          </li>
-          <li>
-            <strong>Step 4 (Production release &amp; MOQ):</strong> Lock plates, coating screens,
-            and material declarations before bulk production (MOQ 1,000 pieces per design and US$2,000
-            product value per order, excluding freight, sampling, and third-party fees).
-          </li>
+          <li>Record the substrate, print condition and agreed <a href="/insights/packaging-color-tolerance-delta-e-pantone-proof-guide">colour tolerance</a>.</li>
+          <li>Mark the finished surface, area and nearest fold on the drawing. Review the{" "}
+            <a href="/tools/eu-ppwr-compliance-checklist">packaging evidence checklist</a> for gaps.</li>
+          <li>Check the decorated wrap on a made-up box after opening, rubbing and handling. Inspect the corners and any sliding faces.</li>
+          <li>Keep the approved reference, artwork revision and material records together. Review substitutions before ordering the next run.</li>
         </ol>
       </section>
 

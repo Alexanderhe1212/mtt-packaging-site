@@ -41,7 +41,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "What is the minimum order quantity for custom candle gift boxes?",
-    "Custom candle and diffuser packaging runs at our Changzhou factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), with 24-hour brief review.",
+    "Custom candle and diffuser packaging runs at our Changzhou factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). We aim to reply within 24 hours.",
   ],
 ];
 
@@ -90,7 +90,7 @@ export default function CustomCandleGiftBoxesPage() {
             MTT Packaging manufactures custom luxury candle rigid gift boxes, reed diffuser drawer sets, and protective E-flute candle mailers in Changzhou, Jiangsu, China. We engineer 1,200 to 1,500 gsm V-grooved greyboard shells and fitted glass-jar inserts around actual filled jar diameter and weight, verified on a physical white-dummy sample before tooling (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote">Request a 24h Candle Box Quote →</a>
+            <a className="button" href="/request-a-quote">Request a Candle Box Quote →</a>
             <a className="button" href="/tools/box-size-calculator" style={{ background: "#fff", color: "#253c2e", border: "1.5px solid #253c2e" }}>Size Your Candle Box →</a>
           </div>
         </div>

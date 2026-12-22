@@ -1,4 +1,5 @@
 import guides from '../lib/product-buyer-guides.json';
+import {fitFields} from '../lib/sample-fit';
 type ProductGuideEntry = {
   answer: [string, string];
   selection: [string, string];
@@ -12,7 +13,16 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
   if (!guide) return null;
   const faqs = guide.faqs ?? [];
   return <section className="purchase-guide" aria-label={zh?'选型与采购说明':'Selection and buying guide'}>
-    {!zh && (code==='MTT-B0103' || code==='MTT-R1306') && <FitReview bag={code==='MTT-B0103'} guide={guide}/>}
+    {!zh && fitFields(code) && (
+      code === 'MTT-B0103' || code === 'MTT-R1306'
+        ? <FitReview bag={code === 'MTT-B0103'} guide={guide}/>
+        : <section className="fit-review" id="fit-review" aria-labelledby="fit-question">
+            <h2 id="fit-question">What to compare on your first sample</h2>
+            <p>{guide.selection[0]}</p>
+            <p>{guide.review[0]}</p>
+            <a className="fit-jump" href="#pack-measurements">Enter measurements for this design ↓</a>
+          </section>
+    )}
     <aside className="product-buying-resources">
       <p><a href={`/insights/${guide.guide}`}>{zh?'阅读相关选型指南（英文） →':'Read the related selection guide →'}</a></p>
       {code==='MTT-R0612' && <div>
@@ -41,9 +51,8 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
         <p>{zh?'倒数日历规划：':'Advent calendar planning: '}<a href="/packaging/custom-advent-calendar-boxes">{zh?'定制倒数日历包装总览':'Custom advent calendar boxes hub'}</a>{' · '}<a href="/insights/custom-advent-calendar-packaging-drawer-grid-guide">{zh?'多抽屉网格公差指南':'Drawer grid tolerance guide'}</a>{' · '}<a href="/tools/freight-cbm-calculator">{zh?'海运 CBM 计算器':'Freight CBM Calculator'}</a>{' · '}<a href="/samples">{zh?'常州工厂实物打样流程':'Physical white-dummy sampling'}</a></p>
       </div>}
       {code==='MTT-B0199' && <div>
-        <h2>{zh?'定制欧式手提纸袋的纸张克重、提手与垫底如何选型？':'How do you specify Euro tote luxury paper bag GSM, handles, and base boards?'}</h2>
-        <p>{zh?guide.answer[1]:guide.answer[0]}</p>
-        <div style={{overflowX:'auto'}}><table className="comparison-table"><thead><tr><th scope="col">{zh?'选型维度':'Decision factor'}</th><th scope="col">{zh?'210-250 gsm 常规零售款':'210-250 gsm Standard Retail'}</th><th scope="col">{zh?'250-300 gsm 重载精品款':'250-300 gsm Heavy Luxury'}</th><th scope="col">{zh?'常州实物打样核验':'Changzhou Sample Check'}</th></tr></thead><tbody><tr><th scope="row">{zh?'纸张克重与基材':'Paper GSM & stock'}</th><td>{zh?'210-250 gsm 单铜卡或原生牛皮纸':'210-250 gsm C1S art paper or virgin kraft'}</td><td>{zh?'250-300 gsm 单铜卡或原浆特种纸':'250-300 gsm C1S art paper or dyed specialty stock'}</td><td>{zh?'实测折痕爆边、覆膜与耐刮性':'Verify fold crease cracking and ink rub on exact stock'}</td></tr><tr><th scope="row">{zh?'提手结构':'Handle type'}</th><td>{zh?'扭绳纸提手或打结 PP/棉绳':'Twisted paper or knotted PP/cotton cord'}</td><td>{zh?'打结棉绳、罗纹织带或缎面丝带':'Knotted cotton cord, grosgrain, or satin ribbon'}</td><td>{zh?'满载测试绳结防脱与握持舒适度':'Test knot pull-through and hand comfort under load'}</td></tr><tr><th scope="row">{zh?'袋口与袋底加强':'Top & base reinforcement'}</th><td>{zh?'折边袋口加强卡 + 350-450 gsm 垫底卡':'Folded turnover top + 350-450 gsm base card'}</td><td>{zh?'450 gsm 袋口加强卡 + 450 gsm 硬纸板垫底':'450 gsm turnover header + 450 gsm bottom board'}</td><td>{zh?'装入满盒后检查底板下陷与孔位抗撕':'Check base sag and top eyelet tear with filled box'}</td></tr><tr><th scope="row">{zh?'起订量与商务条款':'MOQ & commercial terms'}</th><td>{zh?'每款 1,000 件起且每单满 US$2,000':'MOQ 1,000 pcs & US$2,000/order (EXW/FOB/DDP)'}</td><td>{zh?'常州直发，先出实物白样确认后生产':'MOQ 1,000 pcs & US$2,000/order (Changzhou OEM)'}</td><td>{zh?'实物打样确认并按 ISO 2859-1 抽检':'Physical sample first; ISO 2859-1 AQL inspection'}</td></tr></tbody></table></div>
+        <h3>{zh?'纸张、提手和底卡如何搭配？':'How should the handle and base work together?'}</h3>
+        <p>{zh?'比较单铜卡和牛皮纸时，把折边、提手内侧固定处和底卡一起做成样袋。先将完整礼盒穿过袋口，再装齐内件提起，观察提手是否滑移、折边是否开裂、底部是否下垂。':'Compare folded samples in coated and kraft stocks with the proposed top reinforcement and base card. Try the complete gift through the opening, then carry the intended load and look for a slipping handle, a cracked fold or a bowed base.'}</p>
         <p>{zh?'手提袋选型规划：':'Euro tote planning: '}<a href="/insights/paper-bag-gsm-thickness-and-handle-load-guide">{zh?'纸袋克重厚度与提手承重指南':'Paper bag GSM thickness & handle load guide'}</a>{' · '}<a href="/packaging/custom-paper-bags">{zh?'定制精品纸袋方案总览':'Custom luxury paper bags hub'}</a>{' · '}<a href="/samples">{zh?'常州工厂实物打样流程':'Physical sample workflow'}</a>{' · '}<a href="/tools/freight-cbm-calculator">{zh?'海运 CBM 计算器':'Freight CBM Calculator'}</a></p>
       </div>}
     </aside>

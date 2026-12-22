@@ -1,0 +1,65 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    231
+A rigid box recyclability file for an EU buyer
+
+Decide which components need further evidence and which design changes deserve a second sample before making a recyclability claim.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Intended market, planned date, packaging category and responsible operator
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Component list, material references and what remains attached
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Measured unit mass, itemised sum and unexplained difference
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Applicable assessment method, laboratory scope and supporting records
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Baseline and alternative fit, separation and transport observations
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Outstanding evidence, person responsible and artwork release decision
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/eu-ppwr-rigid-box-recyclability-design-checklist
+
+Supporting references
+https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng
+https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026XC03084
+https://www.cepi.org/cepi-recyclability-test-method-version-3/
+https://4evergreenforum.eu/about/recyclability-evaluation-protocol/

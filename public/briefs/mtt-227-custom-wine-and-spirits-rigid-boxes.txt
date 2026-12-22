@@ -1,0 +1,72 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    227
+Bottle support, board thickness and distribution tests
+
+Agree where the filled bottle bears on the insert and how the parcel will be tested before choosing a board thickness.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Bottle reference, fill, closure, label and actual mass
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Contact zones, no-contact areas and removal grip
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Board grade, measured caliper and trial case revision
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Support at the base and shoulder, divider and cap clearance
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Retail unit mass, finished parcel mass and outer case dimensions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Intended route, permitted contents, carrier and test plan
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+07   Damage criteria, observations and next sample change
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/custom-wine-spirits-rigid-box-glass-weight-drop-testing-guide
+
+Supporting references
+https://www.hse.gov.uk/msd/manual-handling-risk-filters.htm
+https://www.iso.org/standard/53060.html
+https://www.iso.org/standard/77583.html
+https://www.ista.org/test_procedure_training_tpt.php
+https://store.astm.org/standards/d4169

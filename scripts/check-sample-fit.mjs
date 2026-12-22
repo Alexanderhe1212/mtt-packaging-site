@@ -1,4 +1,4 @@
-// Exercise the two measured-pack handoffs without a browser, storage account or live form.
+// Exercise the measured-pack handoffs without a browser, storage account or live form.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
@@ -107,3 +107,52 @@ assert.equal(read(identified,rename),null);
 const extra=new URL(url);extra.searchParams.set('accessories','insert');
 assert.equal(read(identified,extra),null);
 console.log('PASS Duplicate handoff parameters, renamed products and changed accessories fail closed.');
+
+// Product-specific dimensions must not be imported into other product drafts.
+const products = [
+  ['R1208', [32,29,28,186], 'Largest piece', '32 × 29 × 28 mm'],
+  ['R0104', [11.5,71,104], 'Largest vial', 'Ø 11.5 × 71 mm'],
+  ['R0103', [75,50,38,38,134,42,41,140,672], 'Bottle 2', '42 × 41 × 140 mm'],
+  ['R0105', [71.5,51,245], 'Capped jar', 'Ø 71.5 × 51 mm'],
+  ['R0112', [20,22,87,235], 'Largest tube', '20 × 22 × 87 mm'],
+  ['R0113', [41,113,93,54,9,325], 'Stone', '93 × 54 × 9 mm'],
+  ['R0114', [65,40,122,276], 'Capped bottle', '65 × 40 × 122 mm'],
+  ['B0199', [177,78,191,654,110], 'Finished pack', '177 × 78 × 191 mm'],
+  ['R1310', [74,38,115,14,89,394], 'Travel spray', 'Ø 14 × 89 mm'],
+];
+for(const [id,numbers,label,example] of products) {
+  const code='MTT-'+id, vals=numbers.map(String), product=code+' test', accessories='';
+  const fam=id[0]==='B'?'bag':'rigid';
+  const target=new URL('https://mttpackaging.com/request-a-quote?'+new URLSearchParams({product,product_family:fam,source:'sample-fit'})+'#fit-'+nonce);
+  const labels=api.fitFields(code);
+  const formInfo=api.fitFields(code,'form');
+  assert.deepEqual(formInfo.labels,labels);
+  assert(formInfo.instructions && formInfo.title);
+  assert.equal(formInfo.optionalIndex, fam==='bag'?4:undefined);
+  assert.equal(labels?.length,vals.length,code);
+  assert.equal(new Set(labels).size,labels.length);
+  const brief=api.makeFit(code,vals);
+  assert(brief.measurements.includes(label),code);
+  assert(brief.measurements.includes(example),code);
+  assert(!/undefined|NaN|Infinity/.test(JSON.stringify(brief)));
+  for(const number of vals)assert((brief.measurements+' '+brief.note).includes(number));
+  const state={at:now,nonce,code,values:vals,quantity:'3,000-4,999',product,accessories};
+  const raw=JSON.stringify(state);
+  assert.equal(read(raw,target).note,brief.note);
+  for(const changed of [{code:bag},{product:product+' changed'},{quantity:'Unknown'},{accessories:'Tissue paper'},{at:now-api.FIT_TTL},{values:vals.slice(1)},{code:'constructor'}]){
+    assert.equal(read(JSON.stringify({...state,...changed}),target),null,code);
+  }
+  const swapped=new URL(target);swapped.searchParams.set('product_family',fam==='bag'?'rigid':'bag');
+  assert.equal(read(raw,swapped),null);
+  assert.equal(read(raw,url),null);
+  for(const [i] of vals.entries()){
+    for(const bad of [null,'-1','0','1e6','15,3','0.0001','95 g','200mm','NaN','Infinity','-0.2',' 40','1.','1.01\n']){
+      const edited=[...vals];edited[i]=bad;
+      assert.equal(api.makeFit(code,edited),null,code+' value '+bad);
+    }
+  }
+  if(id==='B0199')assert(api.makeFit(code,[...vals.slice(0,4),'']));
+  else assert.equal(api.makeFit(code,[...vals.slice(0,-1),'']),null);
+}
+for(const key of ['__proto__','hasOwnProperty','toString','MTT-R0104X','',5,{},[bag]])assert.equal(api.fitFields(key),undefined);
+console.log('PASS Nine additional product briefs. Checked sizes, quantities, accessories, expiry and cross-product boundaries.');

@@ -21,7 +21,7 @@ const tools = [
   { title: 'Pallet Loading & Container Calculator', status: 'Available' as const, href: '/tools/pallet-loading-calculator', desc: 'Calculate cartons per layer, stack height, gross pallet weight and 20GP, 40GP and 40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.', cta: 'Calculate Pallet Load →' },
   { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
   { title: 'Rigid Box Cost & Tooling Estimator', status: 'Available' as const, href: '/tools/rigid-box-cost-estimator', desc: 'Check MOQ eligibility (1,000 pcs / US$2,000 min), map cutting/foil/insert tooling items, and compare volume tier cost drivers before quoting.', cta: 'Estimate Tooling →' },
-  { title: 'EU PPWR 2026-2030 Compliance Self-Check', status: 'Available' as const, href: '/tools/eu-ppwr-compliance-checklist', desc: 'Score 8 Regulation (EU) 2025/40 engineering controls (mono-material inserts, magnet separation, PFAS-free barriers, <=50% empty space) and export a PDF spec sheet.', cta: 'Run PPWR Check →' },
+  { title: 'EU PPWR packaging evidence checklist', status: 'Available' as const, href: '/tools/eu-ppwr-compliance-checklist', desc: 'Record material, space, labelling and documentation questions. Print a worksheet with open items and references for independent review.', cta: 'Open worksheet →' },
   { title: 'Sheet Layout Calculator', status: 'Coming Soon' as const },
   { title: 'Dieline Generator', status: 'Coming Soon' as const },
 ];
@@ -114,13 +114,13 @@ export default function ToolsPage() {
                 <th scope="row"><a href="/tools/rigid-box-cost-estimator">Rigid Box Cost &amp; Tooling Estimator</a></th>
                 <td>Structure, board caliper, insert, finishes &amp; quantity</td>
                 <td>MOQ check, one-off tooling breakdown, relative unit-cost index &amp; freight signal</td>
-                <td>Procurement teams comparing lift-off, magnetic, and collapsible rigid boxes before requesting a 24-hour factory quote.</td>
+                <td>Procurement teams comparing lift-off, magnetic, and collapsible rigid boxes before requesting a factory quote.</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/tools/eu-ppwr-compliance-checklist">EU PPWR 2026-2030 Compliance Self-Check</a></th>
-                <td>8 Regulation (EU) 2025/40 structural &amp; BOM controls</td>
-                <td>0-100 readiness score, risk tier, prioritized engineering fixes &amp; printable PDF spec sheet</td>
-                <td>EU-bound beauty, food, and luxury brands auditing mono-material inserts, PFAS-free barriers, and empty-space limits before tooling.</td>
+                <th scope="row"><a href="/tools/eu-ppwr-compliance-checklist">EU PPWR packaging evidence checklist</a></th>
+                <td>Packaging type, component details and document references</td>
+                <td>Open requests, declared exclusions and a printable worksheet</td>
+                <td>Teams preparing sample and material records for an EU packaging review.</td>
               </tr>
               <tr>
                 <th scope="row">Sheet Layout &amp; Dieline Tools</th>
@@ -138,7 +138,7 @@ export default function ToolsPage() {
         <h2>Ready to Turn Your Spec into a Physical Sample?</h2>
         <p>Share your product dimensions, target quantity and delivery country. Hugo responds within 24 hours with a focused factory quote.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote">Request a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
           <a
             className="button-wa-inverse"
             href="https://wa.me/8617207110964?text=Hi%20Hugo%2C%20I%20am%20using%20MTT%20Packaging%20Tools%20and%20would%20like%20a%20custom%20packaging%20quote."

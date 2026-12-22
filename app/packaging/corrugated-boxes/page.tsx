@@ -9,7 +9,7 @@ const pageDescription = 'Custom corrugated boxes and FEFCO mailers from Changzho
 const faqs = [
   [
     'How does EU PPWR Article 24 limit empty space in corrugated shipping cartons?',
-    'Under Regulation (EU) 2025/40, Article 24 caps empty space at 50% for grouped, transport and e-commerce packaging starting 1 January 2030. Loose void fill such as paper cuttings, air cushions and foam chips counts as empty space. Article 10 separately restricts double walls and false bottoms on primary retail gift boxes.',
+    'For grouped, transport and e-commerce packaging in scope, the maximum empty-space ratio is 50% by the later of 1 January 2030 and three years after the relevant implementing acts enter into force. Filling materials count as empty space. Confirm the applicable method and exceptions for the shipment.',
   ],
   [
     'Which flute profile should I choose for custom corrugated mailers?',
@@ -17,7 +17,7 @@ const faqs = [
   ],
   [
     'When should I compare LCL versus a 20GP or 40HQ container for packaging?',
-    'Flat-packed corrugated cartons and collapsible rigid boxes maximize container cube. LCL generally costs less below roughly 12 CBM, while the LCL-to-20GP break-even typically falls between 12 and 25 CBM depending on fixed port and destination handling fees. Model exact packouts using our Freight CBM Calculator.',
+    'Request all three rates for the same dates and delivery point when the final carton plan is available. Compare origin charges, freight, destination handling, final delivery and available capacity in each offer.',
   ],
   [
     'What is MTT Packaging’s MOQ and sampling process for corrugated boxes?',
@@ -264,48 +264,34 @@ export default function Page() {
       >
         <div className="purchase-guide">
           <p className="section-kicker">
-            US Trade Policy &amp; Total Landed Cost (TLC) Firewall · Updated 2026-12-16
+            US delivery cost review · Updated 2026-12-22
           </p>
           <h2 id="corrugated-us-ad-firewall">
-            Navigating the Oct 20, 2026 U.S. DOC Corrugated Die-Cut Antidumping Investigation
-            (97.71% to 297.26%) and Dec 1, 2026 USTR Section 301 Review
+            Which records do US buyers need for a corrugated box review?
           </h2>
           <p>
-            On <strong>October 20, 2026</strong>, the U.S. Department of Commerce (DOC) initiated an
-            antidumping (AD) duty investigation into corrugated die-cut cardboard boxes imported
-            from China, citing alleged dumping margins of <strong>97.71% to 297.26%</strong> (source:{' '}
-            <a
-              href="https://www.trade.gov"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              trade.gov
-            </a>
-            ). In parallel, the <strong>December 1, 2026 USTR Section 301 review</strong> evaluates
-            proposed <strong>15% to 35%</strong> duties across selected paper and plastic packaging
-            categories. For U.S. importers whose primary retail or gift packaging does not require
-            corrugated fluting, evaluating out-of-scope board constructions at the{' '}
-            <strong>physical white-dummy stage</strong> at our Changzhou factory protects Total
-            Landed Cost (TLC) before tooling is released (MOQ 1,000 pieces per design and US$2,000
-            product value per order, excluding freight, sampling and third-party fees).
+            On 20 October 2026 the{" "}
+            <a href="https://www.trade.gov/initiation-ad-cvd-investigations-corrugated-die-cut-cardboard-boxes-peoples-republic-china-malaysia">US Department of Commerce announced investigations concerning corrugated die-cut cardboard boxes</a>.
+            The alleged margins at initiation do not set the duty payable on your shipment.
+            Give the customs adviser a section through the board, a drawing of the die-cut features, the imported configuration, origin and entry date.
+            Ask for a dated review of the current notices and their written scope. Discuss unresolved questions with an appropriate trade specialist.
           </p>
           <div
             className="knowledge-table"
             role="region"
-            aria-label="US corrugated die-cut antidumping scope vs out-of-scope rigid and folding carton comparison"
+            aria-label="Construction records and transport costs for a US import review"
             tabIndex={0}
           >
             <table>
               <caption>
-                In-scope U.S. corrugated die-cut cardboard boxes vs. out-of-scope rigid greyboard
-                and high-caliper SBS/FBB folding carton alternatives
+                Compare specifications and delivery assumptions for the same product
               </caption>
               <thead>
                 <tr>
                   <th scope="col">Packaging structure</th>
                   <th scope="col">Board specification</th>
-                  <th scope="col">Oct 20, 2026 U.S. DOC AD scope status</th>
-                  <th scope="col">TLC &amp; white-dummy strategy</th>
+                  <th scope="col">Evidence for the import review</th>
+                  <th scope="col">Physical sample and costs</th>
                 </tr>
               </thead>
               <tbody>
@@ -313,13 +299,10 @@ export default function Page() {
                   <th scope="row">Corrugated die-cut cardboard boxes</th>
                   <td>E-flute, B-flute, or BC-flute corrugated fiberboard</td>
                   <td>
-                    <strong>In-scope</strong> of Oct 20, 2026 U.S. DOC AD initiation (alleged
-                    margins 97.71% to 297.26%) plus Dec 1, 2026 USTR 301 review (15% to 35%
-                    proposed)
+                    Show the flute, cutting pattern, intended use and form as imported. Check the written scope for the relevant origin and date.
                   </td>
                   <td>
-                    Reserve for non-U.S. destinations or confirm HS classification and landed duty
-                    exposure with your customs broker before ordering dies.
+                    Check compression, pack-out, weight and delivery cost for the actual case.
                   </td>
                 </tr>
                 <tr>
@@ -329,12 +312,10 @@ export default function Page() {
                   </th>
                   <td>1,200 to 1,500 gsm solid greyboard core wrapped in specialty or art paper</td>
                   <td>
-                    <strong>Out-of-scope</strong> of corrugated die-cut cardboard box AD scope
-                    (solid rigid greyboard construction, non-corrugated)
+                    Identify the core, wrap, joints and any additional shipping carton separately.
                   </td>
                   <td>
-                    Use collapsible flat-pack rigid structures to cut export CBM while upgrading
-                    retail presentation; validate fit on a physical white-dummy first.
+                    Compare assembled volume, setup time and tray freight. Confirm the fit on a physical sample.
                   </td>
                 </tr>
                 <tr>
@@ -343,23 +324,20 @@ export default function Page() {
                   </th>
                   <td>600 to 800 gsm multi-ply virgin SBS or FBB solid paperboard</td>
                   <td>
-                    <strong>Out-of-scope</strong> of corrugated die-cut cardboard box AD scope
-                    (solid folding boxboard, non-corrugated)
+                    Show each layer, closure and accessory. Check the classification and applicable measures for that build.
                   </td>
                   <td>
-                    Ideal for U.S. retail kits and lightweight DTC inner packs; ships 100% flat at
-                    low ocean CBM and confirms stiffness on a CAD-cut white dummy.
+                    Compare stiffness, crush clearance and any additional transit protection on the filled sample.
                   </td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Disclaimer: Tariff classification and antidumping scope applicability depend on final
-            product construction and formal U.S. Customs and Border Protection (CBP) rulings. Pair
-            our <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a> with a{' '}
-            <a href="/samples">Changzhou white-dummy sample</a> to compare landed box cost across
-            corrugated, rigid, and solid paperboard structures.
+            Discuss tariff classification with a customs professional and consult{" "}
+            <a href="https://www.help.cbp.gov/s/article/Article-1106?language=en_US">CBP classification ruling guidance</a>. For an antidumping or countervailing duty order, review the{" "}
+            <a href="https://www.trade.gov/scope">Commerce scope process</a> separately.
+            Use the <a href="/tools/freight-cbm-calculator">freight calculator</a> for carton volume only.
           </p>
         </div>
       </section>
@@ -370,10 +348,10 @@ export default function Page() {
       >
         <div className="purchase-guide">
           <p className="section-kicker">
-            EU PPWR Article 24 &amp; Container Loading · Updated 2026-12-19
+            EU PPWR Article 24 &amp; Container Loading · Updated 2026-12-22
           </p>
           <h2 id="corrugated-ppwr-art24">
-            How does EU PPWR Article 24 cap outer shipping carton empty space at 50%?
+            Which empty-space rule applies to the outer shipping carton?
           </h2>
           <p>
             Under{' '}
@@ -384,12 +362,12 @@ export default function Page() {
             >
               Regulation (EU) 2025/40 (EU PPWR)
             </a>
-            , <strong>Article 24</strong> limits grouped, transport and e-commerce outer cartons to
-            no more than <strong>50% empty space</strong> starting 1 January 2030. Loose void fill
-            such as air pillows, bubble wrap and shredded paper counts directly toward that empty
-            space. By contrast, <strong>Article 10</strong> governs primary retail gift boxes by
-            banning false bottoms and double walls built solely to increase perceived volume.
-            Tightening master carton geometry simultaneously cuts ocean CBM and improves{' '}
+            , <strong>Article 24</strong> sets a 50% maximum empty-space ratio for grouped, transport and e-commerce packaging in scope
+            by the later of 1 January 2030 and three years after the relevant implementing acts enter into force.
+            Air cushions and other filling materials count as empty space. Confirm exceptions and the applicable measurement method.
+            For sales packaging, Article 24(4) requires minimising empty space by 12 February 2028 while preserving necessary functions.
+            Article 10 addresses necessary weight and volume, including features added only to make a pack look larger.
+            Keep the legal assessment separate from the{" "}
             <a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">
               LCL vs 20GP vs 40HQ container break-even math
             </a>
@@ -416,7 +394,7 @@ export default function Page() {
               <tbody>
                 <tr>
                   <th scope="row">E-commerce &amp; grouped shipper</th>
-                  <td>Article 24 (&le;50% empty space incl. void fill)</td>
+                  <td>Article 24(1) after checking the date and applicability above</td>
                   <td>
                     Right-size FEFCO 0201 or 0427 dimensions around actual retail unit counts instead
                     of stuffing oversized stock cartons.
@@ -452,11 +430,10 @@ export default function Page() {
                 </tr>
                 <tr>
                   <th scope="row">Inner retail gift box</th>
-                  <td>Article 10 (no false bottoms / double walls)</td>
+                  <td>Article 10 and Article 24(4) for sales packaging</td>
                   <td>
-                    Remove hidden risers and hollow rims inside nested{' '}
-                    <a href="/packaging/custom-rigid-boxes">custom rigid boxes</a> before finalizing
-                    master-carton dimensions.
+                    Explain the purpose of each support in the{" "}
+                    <a href="/packaging/custom-rigid-boxes">rigid box</a>. Review any feature added only to increase perceived volume.
                   </td>
                   <td>Component-level BOM &amp; compliance review</td>
                 </tr>
@@ -466,7 +443,7 @@ export default function Page() {
                   <td>
                     Match outer carton footprint to{' '}
                     <a
-                      href="https://www.iso.org/standard/43235.html"
+                      href="https://www.iso.org/standard/50990.html"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

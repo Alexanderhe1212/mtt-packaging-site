@@ -1,3 +1,4 @@
+import InsertComparison from '../../../components/InsertComparison';
 import {knowledgeTopics} from '../../../lib/knowledge-taxonomy';
 import {articleNavigation} from '../../../lib/article-navigation';
 import CaseStages from '../../../components/CaseStages';
@@ -112,6 +113,7 @@ export default async function InsightPage({
             <div>
               <h2>{title}</h2>
               <div dangerouslySetInnerHTML={{ __html: copy }} />
+              {article.slug === "molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide" && title === "Worked example for tooling and volume" && <InsertComparison />}
             </div>
           </section>
         ))}

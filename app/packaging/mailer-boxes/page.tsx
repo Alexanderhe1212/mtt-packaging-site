@@ -50,7 +50,7 @@ const dividedMailerCount = mailerProducts.filter(
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom branded DTC mailer boxes?",
-    "Custom printed roll-end mailer boxes start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share internal L × W × H, packed weight, flute preference and inside/outside print requirements for a factory quote within 24 hours.",
+    "Custom printed roll-end mailer boxes start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share internal L × W × H, packed weight, flute preference and inside/outside print requirements for a factory quote. We aim to reply within 24 hours.",
   ],
   [
     "How is a branded DTC mailer box different from a standard corrugated shipping carton?",

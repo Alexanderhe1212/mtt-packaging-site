@@ -4,7 +4,7 @@ import { breadcrumb, businessSummary, organization, siteUrl } from "../../lib/se
 
 const contactTitle = "Contact MTT Packaging | Custom Box Factory in China";
 const contactDescription =
-  "Contact MTT Packaging in Changzhou, Jiangsu, China by email or WhatsApp. MOQ 1,000 pieces per design and US$2,000 per order. Typical reply within 24 hours.";
+  "Contact MTT Packaging in Changzhou, Jiangsu, China by email or WhatsApp. MOQ 1,000 pieces per design and US$2,000 per order. 24-hour reply target.";
 
 export const metadata: Metadata = {
   title: contactTitle,
@@ -65,7 +65,7 @@ export default function ContactPage() {
           <p>
             Reach our packaging development and manufacturing team in Changzhou,
             Jiangsu, China. Primary contact Hugo He reviews every project brief
-            with a typical response within 24 hours.
+            with a target of replying within 24 hours.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 16px", marginTop: "20px" }}>
             <a className="button" href="/request-a-quote">
@@ -102,8 +102,7 @@ export default function ContactPage() {
             <h3>Email</h3>
             <p>
               Send product dimensions, drawings, artwork links or full project
-              briefs for specification review and formal quotation. Typical
-              response within 24 hours.
+              briefs for specification review and formal quotation. We aim to reply within 24 hours.
             </p>
             <a className="about-card-link" href="mailto:info@mttpackaging.com">
               info@mttpackaging.com <span aria-hidden="true">→</span>

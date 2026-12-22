@@ -340,42 +340,50 @@
   {
     "slug": "foil-stamping-spot-uv-lamination-packaging-finishes",
     "number": "172",
-    "angle": "Surface finishing & print durability",
-    "image": "/products/mtt-c0101-0.webp",
-    "imageAlt": "Custom folding carton with matte lamination, metallic foil stamping, and spot UV finish",
+    "angle": "Which finish belongs on each part of a box",
+    "image": "/products/mtt-r0106-4.webp",
+    "imageAlt": "Gold-coloured floral details on a textured dark box near the front closure",
     "title": "Foil Stamping, Spot UV & Lamination: Packaging Finish Tradeoffs",
     "seoTitle": "Foil Stamping, Spot UV & Lamination Guide | MTT",
-    "summary": "Compare packaging finishes: hot foil stamping, spot UV, matte vs. soft-touch lamination, anti-scuff varnish, crease-cracking prevention, and recyclability.",
-    "intro": "Choose surface finishes for both shelf contrast and transit durability. Matte or anti-scuff BOPP lamination protects dark flood-coated boxes from rub marks and fold cracking, while hot foil stamping and spot UV create high-contrast focal points on logos. Avoid running thick UV varnish or soft-touch film across sharp 90-degree crease lines without testing a folded sample, and verify local recyclability rules when exporting to EU PPWR markets.",
+    "summary": "Compare foil stamping, spot UV and protective lamination on a dark gift box. Check the artwork masks, fold lines, adhesion and rub before ordering.",
+    "intro": "Choose hot foil for a reflective detail, spot UV for a change in gloss and a protective coating or laminate for a larger area exposed to rubbing. Ask to see the proposed combination on the actual paper, folded over the intended edges. The most useful comparison puts two versions of the same artwork under the same light after packing and handling.",
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-22",
     "faq": [
       [
-        "What is the difference between hot foil stamping and metallic ink?",
-        "Hot foil stamping transfers a thin metallic or pigment film onto paper using a heated brass/magnesium die, producing a mirror-like shine and crisp edge. Metallic offset ink prints flatter and duller, especially on uncoated stock."
+        "Can metallic ink replace hot foil?",
+        "It may produce an acceptable effect. Compare the same detail on the actual stock under the intended lighting and check the cost at your quantity."
       ],
       [
-        "Does soft-touch lamination scuff easily during shipping?",
-        "Standard soft-touch film can show shiny burnish marks where boxes rub against corrugated dividers. For dark matte or soft-touch boxes, specify anti-scuff matte lamination or wrap each box in tissue or a polybag inside the master carton."
+        "How far should spot UV stay from a crease?",
+        "Ask the converter for a working margin based on the coating, board, scoring and register. Test the folded edge before accepting the layout."
       ],
       [
-        "Can spot UV crack along folding carton crease lines?",
-        "Yes. Cured UV varnish is brittle and flakes if applied directly over score lines. Always keep spot UV at least 1.5–2.0 mm away from fold creases and die-cut edges."
+        "Will a soft-touch film stop scuffs?",
+        "The film can still show shiny marks from rubbing. Test the exact surface against the next box, divider or protective sheet."
+      ],
+      [
+        "Can the logo be approved on an unprinted sample?",
+        "An unprinted sample establishes position and fit. Approve colour, gloss, edge detail and adhesion on a decorated version."
       ]
     ],
-    "cta": "Send your artwork layers (CMYK, foil mask, spot UV mask) and target market for a finish durability and tooling review. Minimum 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees.",
+    "cta": "Send MTT the panel artwork, paper preference, finish layers and a photo of any current rub mark. We can identify the trial details and separate the protective and decorative options.",
     "sections": [
       [
-        "Compare protective coatings and decorative accents",
-        "<table class=\"comparison-table\"><thead><tr><th>Finish</th><th>Role</th><th>Tooling &amp; cost</th><th>Handling / recyclability note</th></tr></thead><tbody><tr><td>Matte / Gloss BOPP Lamination</td><td>Scuff &amp; fold-crack protection</td><td>No custom die; low unit add-on</td><td>Plastic film layer; check EU PPWR paper-stream limits</td></tr><tr><td>Aqueous / Anti-Scuff Varnish</td><td>Light rub protection, fiber-friendly</td><td>Inline press blanket</td><td>Easier repulping than BOPP film; less crack resistance on dark solids</td></tr><tr><td>Hot Foil Stamping</td><td>Mirror metallic or pigment branding</td><td>Brass/magnesium stamping die</td><td>Avoid ultra-fine hairline strokes (<a href=\"https://www.kurz-graphics.com/hot-stamping/faq-hot-stamping/\" target=\"_blank\" rel=\"noopener noreferrer\">KURZ hot stamping guidance</a>); keep off 90° folds</td></tr><tr><td>Spot UV / Raised UV</td><td>Gloss contrast over matte background</td><td>Screen/UV plate</td><td>Keep 1.5–2.0 mm clear of score lines to prevent flaking</td></tr></tbody></table>"
+        "Start with a single panel under shop lighting",
+        "<p>Take the dark floral lid in the reference image. Suppose the buyer wants a gold-coloured branch to catch the light and the background to stay quiet. Compare the branch in foil with a printed version. Then try a clear gloss motif on the dark background. Tilt both towards the light. One may read well from the shelf while the other only becomes visible when the box moves.</p><p>Keep a version without the extra decoration. It gives the team a way to decide whether the second press operation earns its place. A product illustration alone cannot identify the process used.</p><p class=\"article-table-hint\">Scroll across on small screens to read all columns.</p><div class=\"article-table-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"What each proposed finish changes\"><table><caption>What each proposed finish changes</caption><thead><tr><th scope=\"col\">Finish</th><th scope=\"col\">Place it where</th><th scope=\"col\">Check on the actual construction</th></tr></thead><tbody><tr><th scope=\"row\">Hot foil stamping</th><td>A wordmark, border or small area needs strong reflection</td><td>Missing areas, bridging between fine lines and loss of detail in textured paper</td></tr><tr><th scope=\"row\">Spot UV varnish</th><td>A clear gloss shape needs contrast against a quieter ground</td><td>Edge alignment, surface adhesion and behaviour where the panel flexes</td></tr><tr><th scope=\"row\">Matte or soft-touch film</th><td>A larger area needs a particular feel or decorative surface</td><td>Burnished patches, seams, glue compatibility and edge lifting</td></tr><tr><th scope=\"row\">Aqueous or other protective varnish</th><td>The printed surface needs a different rub response</td><td>Colour change, transfer under pressure and the finished fold</td></tr></tbody></table></div><p>Keep a record of the process order. A varnish that adheres to a printed sheet may behave differently on top of the proposed film. <a href=\"https://www.heidelberg.com/global/en/print_and_packaging/finishing/hot_foiling/duopress/duopress_1.jsp\">Heidelberg’s foiling equipment overview</a> illustrates how operations can be combined. Ask which ones your converter intends to run together and which require a new pass.</p>"
       ],
       [
-        "Prevent rubbing and burnishing in transit",
-        "<p>Dark uncoated papers and velvet soft-touch films pick up shiny rub marks wherever two boxes slide against each other or touch rough corrugated dividers. Pair finish selection with our <a href=\"/insights/emboss-vs-deboss-rigid-box-tooling-paper-guide\">emboss vs. deboss tooling guide</a> and <a href=\"/insights/printing-finishing-guide\">printing and finishing overview</a>, then check a packed sample after simulated handling.</p><p>When planning laminated or coated boxes for European retail, check fiber-recyclability thresholds under <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\" target=\"_blank\" rel=\"noopener noreferrer\">EU PPWR Regulation (EU) 2025/40</a> and verify color drift under <a href=\"https://www.iso.org/standard/57833.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 12647-2</a> on a physical decorated proof.</p>"
+        "Worked example for the gap around a foil border",
+        "<p>Imagine a clear gloss panel surrounded by a thin foil frame. The file shows 0.7 mm of dark paper between the two. Suppose the converter expects the foil edge to move up to 0.3 mm towards the gloss and the gloss edge to move up to 0.2 mm towards the foil, measured against the same artwork reference.</p><p>In this worst-direction example, the gap could narrow to 0.2 mm. If the designer needs at least 0.4 mm visible, the artwork would need a 0.9 mm nominal gap under those assumptions. Ask for the converter’s own registration limits. If they already give a combined relative tolerance, applying both figures again would overstate the movement.</p><ol><li>Supply separate named layers for print, foil, clear varnish, cutting and creasing. Give every layer the same origin and revision.</li><li>Mark the details that must remain legible and the edges that may move. Ask the converter to return a composite proof with overlaps visible.</li><li>Place a trial motif near a real fold. Inspect it after scoring, folding and opening. Check the straight edge and the wrapped corner separately.</li><li>Approve a decorated sample in writing and keep the same file and finish sequence for the run. Recheck affected areas after a stock or adhesive change.</li></ol><p>Ask for a separate line for new dies, plates or screens. The <a href=\"/insights/custom-packaging-tooling-die-plate-charges-guide\">tooling comparison</a> helps when one supplier includes those charges in the unit price.</p>"
       ],
       [
-        "Combine foil and spot UV cleanly on cartons",
-        "<p>When combining hot foil and spot UV on one panel, maintain at least 1.0 mm registration gap between foil edges and UV varnish unless using a single-pass inline tooling setup. See our <a href=\"/products/custom-foil-stamped-folding-carton\">custom foil-stamped folding carton</a>, <a href=\"/ppwr-compliant-packaging\">PPWR packaging compliance guide</a>, and <a href=\"/insights/eu-ppwr-rigid-box-recyclability-design-checklist\">EU PPWR rigid box recyclability checklist</a> for export material planning.</p>"
+        "Check where the box rubs during distribution",
+        "<p>A smooth dark lid can develop a bright patch directly above the end of a divider. Put a piece of unmarked paper between the two surfaces to locate the contact line, then run the comparison again with the proposed production packing. The extra paper changes the contact, so record which version you checked.</p><p>Ask the lab about <a href=\"https://store.astm.org/d5264-98r19.html\">ASTM D5264</a> for a printed specimen. Specify the opposing material, exposure and acceptance rule. Inspect the complete pack as well. A flat specimen cannot reproduce the corner where the lower box meets a raised logo on the box above it.</p><p>If only the front panel needs protection, quote one option with a different divider and one with the proposed full laminate. Compare material, process cost, assembly time and the appearance after handling.</p>"
+      ],
+      [
+        "Record what stays on the finished pack",
+        "<p>For a recycling review, identify the outer paper, any permanent film, coating, adhesive and transferred decorative layer. Ask whether any backing is removed during production. Record the coverage and mass information available for the finished pack. Use the <a href=\"/insights/eu-ppwr-rigid-box-recyclability-design-checklist\">recyclability checklist</a> for the target market before choosing a claim.</p><div class=\"mtt-review-sheet\"><p class=\"mtt-sheet-label\">Buyer worksheet</p><h3>Approve the finish sequence on one panel</h3><details><summary>Preview the worksheet fields</summary><ul><li>Stock, print colours, ink coverage and reference artwork revision</li><li>Finish layers, application order and operations priced separately</li><li>Required visible gap and supplier registration basis</li><li>Fold, corner and glued area to inspect on the finished box</li><li>Adjacent rubbing surface, comparison method and acceptance criterion</li><li>Retained decorated sample and review of the material statement</li></ul></details><p><a download=\"mtt-172-foil-stamping-spot-uv-and-lamination.txt\" href=\"/briefs/mtt-172-foil-stamping-spot-uv-and-lamination.txt\">Download the blank worksheet (TXT)</a></p></div>"
       ]
     ]
   },

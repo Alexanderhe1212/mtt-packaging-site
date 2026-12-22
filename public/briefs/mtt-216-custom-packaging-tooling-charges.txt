@@ -1,0 +1,64 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    216
+Which tools change with the artwork?
+
+Identify the tool that changed, what it makes and who must approve the next cost.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Part name, supplier reference and current drawing revision
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Operation, artwork separation or cavity that requires the tool
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Existing tool reference and reason for reuse, adjustment or replacement
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Separate charge, included setup and allocation across designs
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Proof needed before the tool is released for production
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Tool holder, expected storage period and repeat-order check
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/custom-packaging-tooling-die-plate-charges-guide
+
+Supporting references
+https://www.heidelberg.com/global/en/print_and_packaging/finishing/hot_foiling/duopress/duopress_1.jsp
+https://www.iso.org/standard/53060.html
+https://www.fefco.org/technical-information/fefco-code

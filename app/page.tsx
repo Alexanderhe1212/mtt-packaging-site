@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: 'MTT Packaging', type: 'website', url: '/', images: [{ url: '/og.jpg?v=gold-triangle', width: 1200, height: 630, alt: 'MTT Packaging custom packaging' }] },
   alternates: { canonical: '/' },
   title: 'Custom Rigid Box Manufacturer China | MOQ 1,000 | MTT',
-  description: 'Changzhou OEM factory for custom rigid boxes, cartons, paper bags & inserts. MOQ 1,000 pcs ($2,000), white sample first, ISO 2859-1 AQL QC, 24h RFQ.',
+  description: 'Custom rigid boxes, cartons, paper bags and inserts from Changzhou, China. Review a physical sample before production. MOQ 1,000 pieces per design.',
 };
 
 const packagingChoices = [
@@ -38,7 +38,7 @@ const keyFacts = [
   ['Sample first', 'Physical sample before production'],
   ['20–35 days', 'Typical production after approval'],
   ['Worldwide', 'Export packing and shipping'],
-  ['24 hours', 'Reply to every brief'],
+  ['24 hours', 'First reply target'],
 ];
 const buyerPaths = [
   ['By packaging type', 'Rigid boxes, folding cartons, mailers, paper bags and inserts.', '/packaging'],
@@ -96,8 +96,8 @@ export default function Home() {
         <p className="ed-eyebrow">B2B OEM/ODM Manufacturer · Direct Factory in Changzhou, China</p>
         <h1>Custom Luxury Rigid Box Manufacturer in China.</h1>
         <p className="ed-lead">Direct B2B factory for custom rigid gift boxes, folding cartons, corrugated mailers, paper bags and fitted inserts for perfume, cosmetics, jewelry and gift brands. Sampled and produced in Changzhou, shipped worldwide.</p>
-        <div className="ed-actions"><a className="button" href="/request-a-quote">Request 24h Factory Quote <span aria-hidden="true">→</span></a><a className="ed-text-link" href="/products">Browse 298+ B2B Designs</a></div>
-        <ul className="hp-hero-points"><li>MOQ 1,000 pieces per design</li><li>Physical sample before production</li><li>Reply within 24 hours</li></ul>
+        <div className="ed-actions"><a className="button" href="/request-a-quote">Request a Factory Quote <span aria-hidden="true">→</span></a><a className="ed-text-link" href="/products">Browse 298+ B2B Designs</a></div>
+        <ul className="hp-hero-points"><li>MOQ 1,000 pieces per design</li><li>Physical sample before production</li><li>24-hour reply target</li></ul>
       </div>
       <div className="home-hero-scene"><div className="home-hero-plane"><img data-home-image="hero" className="ed-hero-image" src="/design/home-v4/hero-v5.webp" srcSet="/design/home-v4/hero-v5-480.webp 480w, /design/home-v4/hero-v5-800.webp 800w, /design/home-v4/hero-v5.webp 1448w" sizes="(max-width: 850px) calc(100vw - 48px), 53vw" alt="Cobalt blue rigid gift box with a separate lift-off lid, fitted perfume bottles, an apricot paper bag and matching gift card" width="1448" height="1086" fetchPriority="high" /></div></div>
     </section>
@@ -155,9 +155,9 @@ export default function Home() {
           <li><b>Structure and insert engineering</b><span>Magnetic, lift-off, drawer, shoulder-neck and carton structures in custom dimensions, with paper, molded pulp, EVA or fabric-covered inserts.</span></li>
           <li><b>Materials and finishes</b><span>Board, wrapping paper, foil, embossing, spot UV and lamination specified per component and confirmed on a physical sample.</span></li>
           <li><b>Quality checks at each stage</b><span>Material, printing, finishing, assembly and packing checks; print colours compared against Pantone references and approved proofs.</span></li>
-          <li><b>Export packing and delivery</b><span>Carton count, CBM, labelling, <a href="/tools/eu-ppwr-compliance-checklist">EU PPWR 2026-2030 compliance checklist</a> and shipping terms confirmed for your destination.</span></li>
+          <li><b>Export packing and delivery</b><span>Carton count, CBM, labelling, <a href="/tools/eu-ppwr-compliance-checklist">EU PPWR evidence checklist</a> and shipping terms confirmed for your destination.</span></li>
         </ul>
-        <div className="hp-why-contact"><div><b>Hugo He</b><span>Custom packaging consultant · replies within 24 hours</span></div><a className="button" href="/request-a-quote">Send your brief →</a><a className="ed-text-link" href={whatsapp} target="_blank" rel="noreferrer">WhatsApp Hugo</a></div>
+        <div className="hp-why-contact"><div><b>Hugo He</b><span>Custom packaging consultant · 24-hour reply target</span></div><a className="button" href="/request-a-quote">Send your brief →</a><a className="ed-text-link" href={whatsapp} target="_blank" rel="noreferrer">WhatsApp Hugo</a></div>
       </div>
     </section>
 
@@ -272,7 +272,7 @@ export default function Home() {
         <div className="hp-quote-info hp-reveal">
           <p className="hp-kicker">Start a Project</p>
           <h2 className="hp-section-h2">Request a<br/>packaging quote</h2>
-          <p className="hp-quote-sub">Share your product details and Hugo will respond within 24 hours with a focused recommendation.</p>
+          <p className="hp-quote-sub">Share your product details. Hugo aims to reply within 24 hours and will flag missing specifications before pricing.</p>
           <div className="hp-quote-checklist"><b>For an accurate quote, include:</b><ul><li>Product dimensions, weight and every item in the set</li><li>Quantity per design (MOQ 1,000 pieces)</li><li>Preferred opening, materials, finishes and artwork references</li><li>Delivery country and target timing</li></ul></div>
           <div className="hp-quote-channels">
             <a className="v2-quote-wa" href={whatsapp} target="_blank" rel="noreferrer">
@@ -281,7 +281,7 @@ export default function Home() {
             </a>
             <a className="v2-quote-email" href="mailto:info@mttpackaging.com">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <div><b>info@mttpackaging.com</b><span>Reply within 24 hours</span></div>
+              <div><b>info@mttpackaging.com</b><span>24-hour reply target</span></div>
             </a>
           </div>
           <div className="hp-quote-trust">

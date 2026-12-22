@@ -1,0 +1,66 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    197
+The delivery line on a packaging quotation
+
+Match the delivery rule to the actual handover and reconcile the costs the buyer still pays for a box order.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Three-letter rule, edition and exact named place or port
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Collection, loading and export responsibilities at the first handover
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Transfer of risk and evidence retained by each party
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Freight, insurance, terminal costs and any destination exclusions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Import formalities, duties, taxes, final delivery and unloading
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Quantity, order total before rounding and outstanding charges
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide
+
+Supporting references
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-exw-or-ddp/
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-fca-or-fob/
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-dap-or-ddp/
+https://library.iccwbo.org/clp/clp-incoterms-qa-2020.htm?AGENT=ICC_HQ

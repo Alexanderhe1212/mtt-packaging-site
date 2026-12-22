@@ -50,7 +50,7 @@ const twoTierCount = liftOffProducts.filter(
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom lift-off lid rigid boxes?",
-    "Custom two-piece lift-off lid and two-tier rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target lid coverage for a factory review within 24 hours.",
+    "Custom two-piece lift-off lid and two-tier rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target lid coverage for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "How is the slow, controlled 'friction-drop' lid feel engineered?",

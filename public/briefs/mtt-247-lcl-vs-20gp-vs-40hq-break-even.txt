@@ -1,0 +1,64 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    247
+The LCL, 20GP and 40HQ decision
+
+Find the point where a full container becomes competitive for this shipment, then check that the cartons will actually fit.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Same pickup, delivery point, dates and cost exclusions for all offers
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   LCL fixed fees, minimum, weight or measure basis and marginal charge
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Full booking totals for each equipment type and rate validity
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Carton and pallet dimensions including protection and last partial load
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Door, payload, orientation, stack and receiving limits confirmed
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Overflow cost, second delivery consequences and selected booking
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide
+
+Supporting references
+https://www.maersk.com/transportation-services/lcl
+https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/20-standard.html
+https://www.hapag-lloyd.com/content/dam/website/downloads/pdf/17038_Update_Container_Specification_engl.pdf

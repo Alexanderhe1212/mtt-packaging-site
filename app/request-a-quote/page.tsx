@@ -8,11 +8,11 @@ import RfqWizard from "../../components/RfqWizard";
 export const metadata: Metadata = {
   title: "Request a Quote | Custom Packaging | MTT Packaging",
   description:
-    "Request a custom packaging quote from MTT Packaging. Send your product details, quantity and requirements. Typical response within 24 hours.",
+    "Request a custom packaging quote from MTT Packaging. Send your product details, quantity and requirements. We aim to reply within 24 hours.",
   alternates: { canonical: "/request-a-quote" },
   openGraph: { type: 'website' as const,
     title: "Request a Custom Packaging Quote | MTT Packaging",
-    description: "Send your product details, quantity and requirements. Typical response within 24 hours.",
+    description: "Send your product details, quantity and requirements. We aim to reply within 24 hours.",
     url: "/request-a-quote",
     images: ["/design/giftset-engineering-v2.webp"],
   },
@@ -75,7 +75,7 @@ export default function RequestAQuotePage() {
             Get a Custom Packaging Quote
           </h1>
           <p style={{ fontSize: "17px", lineHeight: 1.65, color: "#5f6961", maxWidth: "660px" }}>
-            Takes 30 seconds: share what you are packing, your estimated quantity and delivery country. Hugo reviews every brief and replies within 24 hours with structure advice and pricing. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). Prefer direct email, WhatsApp or factory location details? Visit our <a className="ed-text-link" href="/contact">contact page</a>.
+            Takes 30 seconds: share what you are packing, your estimated quantity and delivery country. Hugo aims to reply within 24 hours. Quote timing depends on the construction, quantities and delivery details. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). Prefer direct email, WhatsApp or factory location details? Visit our <a className="ed-text-link" href="/contact">contact page</a>.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 16px", alignItems: "center", marginTop: "20px" }}>
             <a className="button" href="#quote-details">Start 30-second quote form →</a>
@@ -303,7 +303,7 @@ export default function RequestAQuotePage() {
             <tbody>
               <tr>
                 <th scope="row">RFQ response SLA</th>
-                <td>Direct review by Hugo with structure advice and itemized pricing within 24 hours.</td>
+                <td>Hugo reviews the structure and quantity. We aim to reply within 24 hours and confirm when pricing will be ready.</td>
                 <td>Product type, rough dimensions, estimated quantity and delivery country.</td>
               </tr>
               <tr>

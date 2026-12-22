@@ -201,7 +201,7 @@ export default function HugoContactWidget({
             <p className="hugo-message">
               Let’s talk about your packaging.
               <span className="hugo-trust-note">
-                White sample first · 24h reply · MOQ 1,000 pcs
+                Sample first · 24h reply target · 1,000 per design
               </span>
             </p>
             <div className="hugo-actions">

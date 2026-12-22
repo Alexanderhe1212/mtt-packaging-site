@@ -1,0 +1,65 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    237
+One export schedule for a China packaging RFQ
+
+Get a supplier and forwarder to price the same export pack and identify what the receiving warehouse must confirm.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Kit quantities, component quantities and excluded accessories
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Carton contents, partial cartons, external sizes and gross weights
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Packing orientation, pallet dimensions, stack limits and receiving rules
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Named handover, carrier selection, included charges and validity
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Approved sample, lot definition, defect list and inspection plan
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Packing list revision, missing components and person clearing exceptions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/china-custom-packaging-rfq-logistics-shipping-guide
+
+Supporting references
+https://www.iso.org/standard/50990.html
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-fca-or-fob/
+https://academy.iccwbo.org/incoterms/article/incoterms-2020-dap-or-ddp/
+https://www.iso.org/standard/2859-1

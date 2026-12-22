@@ -25,7 +25,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     'What is the minimum order quantity for Changzhou OEM rigid box production?',
-    'Custom packaging production starts at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). Briefs are reviewed within 24 hours.',
+    'Custom packaging production starts at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). We aim to reply within 24 hours.',
   ],
   [
     'Can buyers approve a physical white-dummy sample before mass production tooling?',
@@ -103,7 +103,7 @@ export default function ChangzhouFactoryPage() {
             </thead>
             <tbody>
               <tr>
-                <th scope="row">1. Engineering Brief (24h)</th>
+                <th scope="row">1. Engineering brief</th>
                 <td>Product L x W x H, weight, structure, quantity, destination</td>
                 <td>Board caliper recommendation, insert family, EXW/FOB/DDP quote</td>
                 <td>Confirm target unit price, tooling list &amp; MOQ</td>
@@ -156,9 +156,9 @@ export default function ChangzhouFactoryPage() {
       <aside className="page-cta">
         <p className="section-kicker light">Direct Changzhou OEM · info@mttpackaging.com · WhatsApp +86 17207110964</p>
         <h2>Start Your Custom Packaging Brief</h2>
-        <p>Share your product dimensions, target structure, quantity (MOQ 1,000 pcs/design; US$2,000 min order), and delivery country for a 24-hour factory review.</p>
+        <p>Share your product dimensions, target structure, quantity (MOQ 1,000 pcs/design; US$2,000 min order), and delivery country for a factory review.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote">Request a 24h Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
           <a className="button" href="/contact">Contact Changzhou Team</a>
         </div>
       </aside>

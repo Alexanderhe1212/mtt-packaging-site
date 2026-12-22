@@ -1,0 +1,93 @@
+.article-body .insert-comparison {
+  margin: 28px 0;
+  padding: clamp(16px, 3vw, 32px);
+  color: #1b352a;
+  background: #f4f4ee;
+  border: 1px solid #c4cebc;
+  font: 400 16px/1.55 Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.article-body .insert-comparison .ic-eyebrow {
+  color: #4b6046;
+  font: 650 12px/1.5 Arial, sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.article-body .insert-comparison h3 {
+  margin: 6px 0 14px;
+  color: inherit;
+  font: 400 clamp(25px, 3vw, 34px)/1.1 Georgia, serif;
+}
+.article-body .insert-comparison p {
+  margin: 0 0 16px;
+  font: inherit;
+  color: inherit;
+}
+.insert-comparison .ic-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  gap: 12px 18px;
+}
+.insert-comparison .ic-field { min-width: 0; }
+.insert-comparison .ic-field label { display: block; font: 600 14px/1.5 Arial, sans-serif; }
+.insert-comparison .ic-field input {
+  border: 1px solid #667963;
+  background: white;
+  color: #192b20;
+  font: 500 17px/1.4 Arial, sans-serif;
+  padding: 10px;
+  border-radius: 3px;
+  min-height: 46px;
+  margin: 5px 0 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+.insert-comparison .ic-field input[aria-invalid="true"] { border-color: #9b2e16; }
+.insert-comparison .ic-field span { display: block; margin-top: 6px; font-size: 14px; color: #902911; }
+.insert-comparison :is(input,button):focus-visible { outline: 3px solid #88532a; outline-offset: 3px; }
+.insert-comparison fieldset { border: 0; padding: 0; margin: 16px 0; min-width: 0; }
+.insert-comparison legend {
+  width: 100%;
+  padding: 12px 0 8px;
+  font: 400 22px/1.25 Georgia, serif;
+  border-top: 1px solid #c4cebc;
+}
+.article-body .insert-comparison .ic-result {
+  background: #18382c;
+  color: #fff;
+  padding: clamp(14px, 2vw, 24px);
+  margin: 20px 0 15px;
+}
+.article-body .insert-comparison .ic-result strong {
+  display: block;
+  font: 400 clamp(22px,2.5vw,29px)/1.25 Georgia,serif;
+  color: inherit;
+  margin-top: 5px;
+}
+.article-body .insert-comparison .ic-result dl {
+  margin: 15px 0;
+  padding: 12px 0;
+  border-block: 1px solid #69857a;
+}
+.insert-comparison .ic-result dl div { display: flex; flex-wrap: wrap; gap: 2px 10px; justify-content: space-between; }
+.insert-comparison .ic-result dd { margin: 0; font-weight: 700; min-width: 0; }
+.article-body .insert-comparison .ic-result p { margin: 0; font-size: 16px; }
+.insert-comparison .ic-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.insert-comparison .ic-actions button {
+  border-radius: 3px;
+  border: 1px solid #18382c;
+  color: #fff;
+  background: #18382c;
+  cursor: pointer;
+  padding: 12px 16px;
+  min-height: 46px;
+  font: 600 15px/1.4 Arial, sans-serif;
+}
+.insert-comparison .ic-actions button + button { background: transparent; color: #18382c; }
+.insert-comparison .ic-actions button:hover:not(:disabled) { background: #3f5844; color: #fff; }
+.insert-comparison .ic-actions button:disabled { cursor: default; color: #515b50; background: #e3e6df; border-color: #969d91; }
+@media print {
+  .insert-comparison .ic-actions { display: none; }
+  .article-body .insert-comparison .ic-result { background: white; color: #182f23; break-inside: avoid; }
+}

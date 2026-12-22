@@ -201,7 +201,7 @@ const terms: GlossaryTerm[] = [
     letter: "E",
     category: "Compliance & Sustainability",
     definition:
-      "Regulation (EU) 2025/40 establishing EU-wide recyclability, minimization (empty-space caps) and labeling rules for packaging placed on the European market. Annex VII defines the conformity assessment and technical documentation manufacturers and importers must maintain to substantiate recyclability and material declarations.",
+      "EU rules for packaging and packaging waste. Annex VII describes internal production control and technical documentation. Annex VIII gives the model for the EU declaration of conformity. Check the applicable obligations, dates and economic operator for the actual package.",
     linkHref: "/ppwr-compliant-packaging",
     linkLabel: "Review EU PPWR packaging support →",
   },
@@ -213,7 +213,7 @@ const terms: GlossaryTerm[] = [
     definition:
       "Closed-cell, high-density polymer foam die-cut or CNC-routed to hold heavy glass bottles, precision metrology gauges or diagnostic instruments with zero play and high shock absorption. Often laminated with dyed paper or velvet flock for visual refinement.",
     engineeringNote:
-      "When brand sustainability or EU PPWR mono-material targets restrict polymer foams, evaluate folded paperboard or wet-press molded pulp alternatives.",
+      "When a project calls for less foam, compare folded board and moulded pulp on the same loaded sample. Review the layers and recycling evidence for the complete construction.",
     linkHref: "/packaging/custom-inserts",
     linkLabel: "Compare custom insert materials →",
   },
@@ -355,7 +355,7 @@ const terms: GlossaryTerm[] = [
     letter: "M",
     category: "Sustainability",
     definition:
-      "A complete packaging assembly engineered from a single recyclable material stream—such as magnet-free two-piece lift-off or shoulder-neck paperboard boxes paired with uncoated/water-based wraps and folded paperboard or molded pulp inserts—simplifying consumer sorting and EU PPWR recyclability.",
+      "A design based on one material family. Identify coatings, inks, adhesives, magnets and separate parts before using the term. Suitability for a local recycling route needs its own assessment.",
     linkHref: "/sustainability",
     linkLabel: "Explore sustainability options →",
   },

@@ -1,0 +1,65 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    183
+Export carton sizing and stacking
+
+Choose a case pack that fits the pallet and can be checked against actual handling and stacking conditions.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Finished inner pack dimensions, weight and required orientation
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Units per row, number of rows and number of layers
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Separator thickness, side protection, pads and loading allowance
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Confirmed carton internal size, taped outer size and gross weight
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Pallet deck, support locations, height and receiving restrictions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Full and partial carton plans, test basis and acceptance criteria
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/corrugated-shipping-carton-sizes-pallet-stacking-guide
+
+Supporting references
+https://www.fefco.org/technical-information/fefco-code
+https://www.fefco.org/technical-information/fefco-testing-methods-recommendations
+https://store.astm.org/standards/d642
+https://www.hse.gov.uk/msd/manual-handling-risk-filters.htm

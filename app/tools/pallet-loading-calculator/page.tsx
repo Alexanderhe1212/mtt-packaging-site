@@ -231,7 +231,7 @@ export default function PalletLoadingCalculatorPage() {
         <p className="section-kicker light">Direct Changzhou OEM Factory · Physical White-Dummy First</p>
         <h2>Ready to Confirm Your Master Carton &amp; Pallet Packout?</h2>
         <p>
-          Share your box dimensions, order quantity (MOQ 1,000 pieces per design and US$2,000 product value per order) and destination postcode. Hugo replies within 24 hours via info@mttpackaging.com or WhatsApp +86 17207110964.
+          Share your box dimensions, order quantity (MOQ 1,000 pieces per design and US$2,000 product value per order) and destination postcode. Hugo aims to reply within 24 hours via info@mttpackaging.com or WhatsApp +86 17207110964.
         </p>
         <div className="tools-cta-row">
           <a className="button inverse" href="/request-a-quote">

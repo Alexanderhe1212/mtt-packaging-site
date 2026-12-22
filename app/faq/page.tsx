@@ -64,7 +64,7 @@ const faqGroups: FaqGroup[] = [
         linkLabel: "Read the supplier quote comparison guide →",
       },
       {
-        q: "What information should I send to get an accurate factory quote within 24 hours?",
+        q: "Which details do you need to prepare a factory quote?",
         a: "Share product dimensions (Length × Width × Height in mm), filled product weight, target structure or opening style, quantity per design, insert preference, artwork or finish references, delivery country and target schedule. Flag any undecided items so our Changzhou team can recommend practical options.",
         linkHref: "/contact",
         linkLabel: "Contact our Changzhou team →",
@@ -353,7 +353,7 @@ export default function FaqPage() {
 
       <aside className="page-cta">
         <p>Still have a project-specific question?</p>
-        <h2>Send your dimensions and quantity to Hugo He for a 24-hour review.</h2>
+        <h2>Send your dimensions and quantity to Hugo He for a first review.</h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
           <a className="button" href="/request-a-quote">
             Request a Quote →

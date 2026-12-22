@@ -1,0 +1,88 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    224
+Ten specifications for a comparable quotation
+
+Compare two packaging offers on the same dimensions, contents, quantities and delivery basis.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Product list, maximum dimensions with units and filled weight per item
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Clear internal box size and any maximum closed external size
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Quantity by design, print version and proposed repeat volume
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Opening direction and preferred way to lift out the product
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Board caliper, wrap reference and approved alternatives
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Insert cavities, load points, fragile and finish-sensitive areas
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+07   Artwork revision, printed surfaces, colours and finish positions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+08   Sample scope, destination, reviewer and approval criteria
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+09   Flat or assembled supply, packing owner and outer carton assumptions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+10   Delivery term, named place, postcode and required arrival date
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide
+
+Supporting references
+https://ref.gs1.org/standards/ppm/
+https://www.iso.org/standard/77583.html
+https://www.iso.org/standard/53060.html

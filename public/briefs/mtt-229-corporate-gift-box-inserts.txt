@@ -1,0 +1,63 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    229
+Mixed gift sets and packing order
+
+Decide how to locate items of different weights without blocking removal or slowing the packing team.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Kit code, item quantities, version and packing location
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Product maximum dimensions and packed mass for each item
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Load-bearing faces, protected areas and permitted movement
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Platform reference height, removal order and finger access
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   First part packed, last part packed and orientation check
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Shipper configuration, distribution route and acceptance criteria
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/corporate-gift-box-custom-kitting-multi-sku-insert-guide
+
+Supporting references
+https://ref.gs1.org/standards/ppm/
+https://ista.org/test_procedures.php

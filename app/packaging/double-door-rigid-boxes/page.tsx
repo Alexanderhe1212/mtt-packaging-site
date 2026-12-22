@@ -42,7 +42,7 @@ const doubleDoorProducts = products.filter((p) => p.structure === "double-door")
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom double-door rigid boxes?",
-    "Custom double-door rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share finished product dimensions, filled weight and target delivery country for a factory review within 24 hours.",
+    "Custom double-door rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share finished product dimensions, filled weight and target delivery country for a factory review. We aim to reply within 24 hours.",
   ],
   [
     "Can a brand logo or foil crest cross the center seam of a double-door box?",

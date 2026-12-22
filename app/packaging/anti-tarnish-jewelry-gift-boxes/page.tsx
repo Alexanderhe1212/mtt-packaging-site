@@ -8,11 +8,11 @@ import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 const pageTitle = "Custom Anti-Tarnish Jewelry Boxes | Suede-Lined | MTT";
 const pageDescription =
-  "Changzhou OEM custom anti-tarnish jewelry gift boxes with sulfur-free suede lining, pH-neutral glue, and white-dummy sampling. MOQ 1,000 pcs/design.";
+  "Custom jewelry boxes from Changzhou. Compare suede, velvet and paper trays, check tarnish risk and trial clasp clearance. MOQ 1,000 per design.";
 
 export const metadata: Metadata = {
   title: "Custom Anti-Tarnish Jewelry Boxes | Suede-Lined | MTT",
-  description: "Changzhou OEM custom anti-tarnish jewelry gift boxes with sulfur-free suede lining, pH-neutral glue, and white-dummy sampling. MOQ 1,000 pcs/design.",
+  description: "Custom jewelry boxes from Changzhou. Compare suede, velvet and paper trays, check tarnish risk and trial clasp clearance. MOQ 1,000 per design.",
   alternates: { canonical: "/packaging/anti-tarnish-jewelry-gift-boxes" },
   openGraph: {
     type: "website",
@@ -44,19 +44,19 @@ const jewelryProducts = products
 const faqs: Array<[string, string]> = [
   [
     "What causes sterling silver and gold-plated jewelry to tarnish inside gift boxes?",
-    "Silver sulfide forms when airborne sulfur gases react with sterling silver or plated brass inside sealed cartons. Common packaging sources include acidic greyboard, sulfur-cured adhesives, and unwashed synthetic velvet dyes. Switching to pH-neutral water-based PVA glue and sulfur-free microfiber suede removes the primary tarnish triggers.",
+    "Silver can darken after contact with sulfur-containing gases. Ask which metals and coatings are exposed and check the complete lining, adhesive, board and storage conditions with a materials specialist. Gold plating and its base metal need their own review.",
   ],
   [
     "How do you verify anti-tarnish performance before a 1,000-piece production run?",
-    "We build a physical white-dummy sample with your exact board, wrap, suede lining, and glue stack at our Changzhou factory. Brands then run an accelerated tarnish check or third-party ISO 18916 Photographic Activity Test (PAT) on the full bonded material stack before approving bulk tooling.",
+    "Approve the fit on a physical sample. Then ask a qualified lab to compare the actual metal finish in the complete bonded box with a suitable control. Agree the conditions, exposure time, acceptance limits and lot identification before testing.",
   ],
   [
     "What is the minimum order quantity for custom anti-tarnish jewelry boxes?",
     "Minimum order quantity is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees). You can share one structural box die across multiple jewelry SKUs by swapping interior ring, earring, or pendant insert pads.",
   ],
   [
-    "Are suede-lined anti-tarnish jewelry boxes compatible with EU PPWR 2026-2030 rules?",
-    "Yes, when engineered with removable inserts. Under Regulation (EU) 2025/40 (PPWR), consumers must be able to separate textile-lined foam trays or magnets from the rigid paperboard shell. We design friction-fit trays and glue-free paperboard cradles that lift out cleanly for recycling.",
+    "Does a removable suede tray establish EU PPWR compliance?",
+    "A removable tray can help separate components. Check the entire package, including adhesives, closures, coatings and the intended collection route. Record the evidence and review the applicable EU requirements before making a claim.",
   ],
 ];
 
@@ -80,7 +80,7 @@ const structuredData = {
       url: `${siteUrl}/packaging/anti-tarnish-jewelry-gift-boxes`,
       image: `${siteUrl}/products/mtt-r0402-0.webp`,
       datePublished: "2026-12-15T00:00:00Z",
-      dateModified: "2026-12-15T00:00:00Z",
+      dateModified: "2026-12-22T00:00:00Z",
       author: {
         "@type": "Person",
         name: "Hugo He",
@@ -121,18 +121,15 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
       <header className="page-hero">
         <div>
           <p>
-            By Hugo He · <a href="/about">MTT Packaging Engineering</a> · Updated 2026-12-15
+            By Hugo He · <a href="/about">MTT Packaging Engineering</a> · Updated 2026-12-22
           </p>
           <h1>
             Custom Anti-Tarnish Jewelry Gift Boxes (Suede-Lined)
           </h1>
           <p>
-            MTT Packaging manufactures custom anti-tarnish jewelry gift boxes at
-            our Changzhou, Jiangsu factory for sterling silver, vermeil, and
-            fine jewelry brands. We pair sulfur-free microfiber suede or cotton
-            velvet linings with pH-neutral water-based adhesives and rigid
-            greyboard shells. Every project verifies material neutrality, clasp
-            clearance, and lid friction on a physical white-dummy sample first.
+            MTT Packaging develops custom jewelry gift boxes in Changzhou, Jiangsu.
+            For silver, vermeil and other sensitive finishes, compare the lined tray with the exact metal and coating.
+            Check clasp clearance and lid friction on a physical sample, then review the bonded materials for the intended storage period.
             Minimum order is 1,000 pieces per design and US$2,000 product value
             per order (excluding freight, sample charges, and other fees).
           </p>
@@ -149,7 +146,7 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
                 border: "1.5px solid #253c2e",
               }}
             >
-              EU PPWR Self-Check →
+              EU PPWR Evidence Review →
             </a>
           </div>
         </div>
@@ -162,8 +159,7 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
             height="900"
           />
           <figcaption style={{ fontSize: "0.85rem", color: "#475569", marginTop: "8px" }}>
-            Changzhou OEM anti-tarnish jewelry drawer box with sulfur-free
-            suede-wrapped pendant insert and crisp 90-degree V-grooved walls.
+            Drawer layout showing the pendant position and space for the chain. Confirm the lining and adhesive on the production sample.
           </figcaption>
         </figure>
       </header>
@@ -177,33 +173,13 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
           Compare anti-tarnish jewelry box linings, adhesives, and board stacks
         </h2>
         <p>
-          Tarnish protection fails when a brand specifies clean suede fabric but
-          bonds it with standard solvent glue onto acidic board. Evaluate the
-          complete enclosure stack together against{" "}
-          <a
-            href="https://www.iso.org/standard/39864.html"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ISO 18916 archival enclosure standards
-          </a>
-          ,{" "}
-          <a
-            href="https://www.iso.org/standard/53060.html"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ISO 534 paperboard caliper rules
-          </a>
-          , and{" "}
-          <a
-            href="https://eur-lex.europa.eu/eli/reg/2025/40/oj"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Regulation (EU) 2025/40 (PPWR)
-          </a>{" "}
-          separability targets.
+          The finish on the jewelry is the starting point. The{" "}
+          <a href="https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html">Canadian Conservation Institute explains how silver tarnishes</a>.
+          Ask a laboratory about the actual alloy, coating and storage conditions.{" "}
+          <a href="https://www.iso.org/standard/84731.html">ISO 18916</a> addresses photographic materials.
+          A photographic enclosure result cannot establish protection for silver jewelry.
+          For an EU project, review the complete packaging under{" "}
+          <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng">Regulation (EU) 2025/40</a>.
         </p>
         <div
           style={{ overflowX: "auto" }}
@@ -219,76 +195,48 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
             <thead>
               <tr>
                 <th scope="col">Lining &amp; adhesive stack</th>
-                <th scope="col">Sulfur &amp; acid risk</th>
+                <th scope="col">Material evidence to request</th>
                 <th scope="col">Surface scratch protection</th>
-                <th scope="col">EU PPWR recyclability</th>
+                <th scope="col">Separation and recycling review</th>
                 <th scope="col">Best jewelry application</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">
-                  Sulfur-free microfiber suede + pH-neutral PVA glue
-                </th>
-                <td>
-                  Very low (validated via{" "}
-                  <a
-                    href="https://www.iso.org/standard/39864.html"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    ISO 18916
-                  </a>
-                  )
-                </td>
-                <td>High plush nap resists micro-scratches on polished gold</td>
-                <td>
-                  Removable tray lifts from rigid shell (
-                  <a
-                    href="https://eur-lex.europa.eu/eli/reg/2025/40/oj"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    EU 2025/40
-                  </a>
-                  )
-                </td>
+                  Microfiber suede with water-based adhesive
+                  </th>
+                  <td>Fibre, dye and adhesive references, plus compatibility results for the finished tray</td>
+                  <td>Check pile transfer and rub on polished surfaces</td>
+                  <td>Try lifting out the tray. Identify the backing left on the board.</td>
                 <td>Sterling silver rings, vermeil hoops, heirloom pendants</td>
               </tr>
               <tr>
                 <th scope="row">
-                  Cotton-backed archival velvet + water-based PVA
+                  Cotton-backed velvet with water-based adhesive
                 </th>
-                <td>Low when dyed sulfur-free</td>
-                <td>Soft directional pile holds heavy chains firmly</td>
-                <td>Removable insert pad separates cleanly from board</td>
+                <td>Dyed fabric lot and test results on the assembled pad</td>
+                <td>Check nap direction, chain grip and visible marks</td>
+                <td>Check how the pad, textile and board can be separated</td>
                 <td>Bridal jewelry sets, pearl necklaces, flagship cuffs</td>
               </tr>
               <tr>
                 <th scope="row">
-                  Acid-free dyed paperboard tray (350 to 400 gsm,{" "}
-                  <a
-                    href="https://www.iso.org/standard/53060.html"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    ISO 534
-                  </a>
-                  )
-                </th>
-                <td>Very low (zero foam off-gassing)</td>
-                <td>Smooth matte finish; add slit tabs for post clearance</td>
-                <td>Mono-material paper stream ready</td>
+                  Folded, dyed paperboard tray
+                  </th>
+                  <td>Review colour, adhesive and coatings. Record thickness using a method such as <a href="https://www.iso.org/standard/53060.html">ISO 534</a>.</td>
+                  <td>Check cut edges against the finish and leave room behind earring posts</td>
+                  <td>Review inks, barrier layers and attachments with the proposed recycling route</td>
                 <td>DTC earring cards, minimalist demi-fine collections</td>
               </tr>
               <tr>
                 <th scope="row">
                   Standard synthetic flock + solvent contact glue
                 </th>
-                <td>High (residual sulfur accelerates silver darkening)</td>
-                <td>Moderate; sheds fibers on repeat opening</td>
+                <td>Review the bonded construction before it touches the piece</td>
+                <td>Inspect for loose fibres and contact marks after repeated use</td>
                 <td>Difficult to separate if permanently glued</td>
-                <td>Avoid for sterling silver or long ocean transit</td>
+                <td>Trial with the intended finish and storage period</td>
               </tr>
             </tbody>
           </table>
@@ -299,10 +247,9 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
             jewelry and watch packaging hub
           </a>{" "}
           for full collection planning. Check board calipers in our{" "}
-          <a href="/materials">packaging materials library</a>, score EU
-          recyclability with our{" "}
+          <a href="/materials">packaging materials library</a>, list missing documents in the{" "}
           <a href="/tools/eu-ppwr-compliance-checklist">
-            EU PPWR compliance checklist
+            EU PPWR evidence checklist
           </a>
           , or plan export master cartons in the{" "}
           <a href="/tools/pallet-loading-calculator">
@@ -324,10 +271,8 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
           lining
         </h2>
         <p>
-          Every catalog reference below can be re-engineered at our Changzhou
-          factory with sulfur-free microfiber suede, pH-neutral glue, and custom
-          ring, earring, or necklace slits. Confirm loaded tolerances on a
-          physical white-dummy sample before mass production.
+          Choose a reference structure and mark the ring, earring or chain positions.
+          Request a physical sample with the proposed lining and actual fastenings before approving the production drawing.
         </p>
         <div className="product-grid">
           {jewelryProducts.map((p) => (
@@ -365,16 +310,16 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
         <div>
           {[
             [
-              "1. Acid-free board and sulfur-free adhesive lock",
-              "Specify 1,000 to 1,200 gsm rigid greyboard wrapped with pH-neutral water-based PVA glue. Allow wrapped shells to cure and off-gas completely before sealing inside export polybags.",
+              "1. Check the complete bonded tray",
+              "Record the board, wrap, adhesive and lining. Agree curing conditions with the supplier. A neutral pH claim on one material cannot establish the performance of the finished box.",
             ],
             [
               "2. Ring slit, earring post, and chain-tangle clearance",
-              "Cut ring slots and earring-card slits to match exact shank width and butterfly-back depth. Add recessed rear pockets so fine chains never pinch under the lid.",
+              "Cut ring slots and earring-card slits to match exact shank width and butterfly-back depth. Add recessed rear pockets and check for pinched links when the lid closes.",
             ],
             [
-              "3. Removable insert for EU PPWR compliance",
-              "Leave a 0.5 mm finger-lift gap around suede-wrapped pads so buyers can separate the insert from the rigid box shell for paper recycling.",
+              "3. Trial insert removal",
+              "Mark a lift point on the tray and check it with the jewelry removed. Identify adhesives, backing and closures that remain attached to the shell.",
             ],
             [
               "4. Hot foil stamping and dark wrap scuff control",
@@ -382,7 +327,7 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
             ],
             [
               "5. Transit humidity and ISTA drop validation",
-              "Ocean freight containers experience wide humidity swings that accelerate silver tarnishing. Pair moisture-barrier master cartons with silica desiccant packs and verify survival under ISTA parcel procedures and ASTM D4169 distribution cycles.",
+              "Ask the logistics and materials teams to review humidity exposure and the expected storage period. Assess tarnish separately from the drop, vibration or compression work chosen for the shipping pack.",
             ],
           ].map(([title, copy]) => (
             <article key={title}>
@@ -451,30 +396,12 @@ export default function AntiTarnishJewelryGiftBoxesPage() {
           </h2>
         </div>
         <div>
-          <article style={{ marginBottom: "20px" }}>
-            <h3>What causes sterling silver and gold-plated jewelry to tarnish inside gift boxes?</h3>
-            <p>
-              Silver sulfide forms when airborne sulfur gases react with sterling silver or plated brass inside sealed cartons. Common packaging sources include acidic greyboard, sulfur-cured adhesives, and unwashed synthetic velvet dyes. Switching to pH-neutral water-based PVA glue and sulfur-free microfiber suede removes the primary tarnish triggers.
-            </p>
-          </article>
-          <article style={{ marginBottom: "20px" }}>
-            <h3>How do you verify anti-tarnish performance before a 1,000-piece production run?</h3>
-            <p>
-              We build a physical white-dummy sample with your exact board, wrap, suede lining, and glue stack at our Changzhou factory. Brands then run an accelerated tarnish check or third-party ISO 18916 Photographic Activity Test (PAT) on the full bonded material stack before approving bulk tooling.
-            </p>
-          </article>
-          <article style={{ marginBottom: "20px" }}>
-            <h3>What is the minimum order quantity for custom anti-tarnish jewelry boxes?</h3>
-            <p>
-              Minimum order quantity is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees). You can share one structural box die across multiple jewelry SKUs by swapping interior ring, earring, or pendant insert pads.
-            </p>
-          </article>
-          <article style={{ marginBottom: "20px" }}>
-            <h3>Are suede-lined anti-tarnish jewelry boxes compatible with EU PPWR 2026-2030 rules?</h3>
-            <p>
-              Yes, when engineered with removable inserts. Under Regulation (EU) 2025/40 (PPWR), consumers must be able to separate textile-lined foam trays or magnets from the rigid paperboard shell. We design friction-fit trays and glue-free paperboard cradles that lift out cleanly for recycling.
-            </p>
-          </article>
+          {faqs.map(([question, answer]) => (
+            <article key={question} style={{ marginBottom: "20px" }}>
+              <h3>{question}</h3>
+              <p>{answer}</p>
+            </article>
+          ))}
         </div>
       </section>
 

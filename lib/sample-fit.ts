@@ -8,26 +8,131 @@ export function quantityLabel(value:string) {
 }
 
 const bag = 'MTT-B0103', drawer = 'MTT-R1306';
-const grams = 'Total packed weight (g)';
-const config: Record<string, string[]> = {
-  [bag]: ['Pack width (mm)', 'Pack depth (mm)', 'Pack height (mm)', grams, 'Handle drop (mm, optional)'],
-  [drawer]: ['Upper length (mm)', 'Upper width (mm)', 'Upper height (mm)',
-             'Lower length (mm)', 'Lower width (mm)', 'Lower height (mm)', grams],
+type Body = [string, 'round' | 'rect'];
+type Brief = {
+  title: string;
+  instructions: string;
+  parts: Body[];
+  mass: string;
+  check: string;
+};
+const briefs: Record<string, Brief> = {
+  'MTT-R1208': {
+    title: 'Measure the largest finished chocolate',
+    instructions: 'Include the topping and any cup or wrapper. For mixed shapes, add the other profiles and any direct food contact on the next page.',
+    parts: [['Largest piece', 'rect']], mass: 'All six pieces',
+    check: 'Check six positions, the lid above the tallest topping and the food contact layer.',
+  },
+  'MTT-R0104': {
+    title: 'Measure a capped discovery vial',
+    instructions: 'Use the widest and tallest limits across six labelled vials. If the bottles differ, give each profile on the next page.',
+    parts: [['Largest vial', 'round']], mass: 'All six filled vials',
+    check: 'Check access to the two middle vials and the clearance under both doors.',
+  },
+  'MTT-R0103': {
+    title: 'Measure the jar and both bottles',
+    instructions: 'Use the closed jar and the widest outline of each bottle. Include the pumps or droppers in their shipping position.',
+    parts: [['Jar', 'round'], ['Bottle 1', 'rect'], ['Bottle 2', 'rect']], mass: 'Three filled items',
+    check: 'Check jar removal, pump clearance and the supports between bottles.',
+  },
+  'MTT-R0105': {
+    title: 'Measure the closed cream jar',
+    instructions: 'Include the widest part of the cap and the label. For a non-round jar, add its other dimension on the next page.',
+    parts: [['Capped jar', 'round']], mass: 'Filled jar',
+    check: 'Check the cap gap, jar removal and lid fit over the shoulder.',
+  },
+  'MTT-R0112': {
+    title: 'Measure the largest lip colour tube',
+    instructions: 'Measure the tube with its cap fitted. Add the shade order and any variations between tubes on the next page.',
+    parts: [['Largest tube', 'rect']], mass: 'All five tubes',
+    check: 'Test the loaded slide and access to the middle tube without rubbing the others.',
+  },
+  'MTT-R0113': {
+    title: 'Measure the bottle and stone separately',
+    instructions: 'Include the dropper. Measure the longest, widest and thickest points of the stone laid flat. Add the smallest stone dimensions on the next page if sizes vary.',
+    parts: [['Bottle', 'round'], ['Stone', 'rect']], mass: 'Filled bottle and stone',
+    check: 'Check that the stone stays in its seat and clears the glass and dropper.',
+  },
+  'MTT-R0114': {
+    title: 'Measure the capped fragrance bottle',
+    instructions: 'Include the widest shoulders and any raised label. If a card is planned, add its size and position on the next page.',
+    parts: [['Capped bottle', 'rect']], mass: 'Filled bottle',
+    check: 'Check the cap, card position and centre seam of both doors.',
+  },
+  'MTT-R1310': {
+    title: 'Measure both fragrance sizes',
+    instructions: 'Keep both caps on. For a non-round travel spray, add its full outline on the next page.',
+    parts: [['Main bottle', 'rect'], ['Travel spray', 'round']], mass: 'Both filled items',
+    check: 'Check each item after removing its neighbour, including spray access and label rub.',
+  },
 };
 
-export function fitFields(code: string): string[] | undefined {
-  return code === bag || code === drawer ? config[code] : undefined;
+function productBrief(code: string): Brief | undefined {
+  return typeof code === 'string' && Object.prototype.hasOwnProperty.call(briefs, code) ? briefs[code] : undefined;
+}
+function isFitBag(code: string) {
+  return code === bag || code === 'MTT-B0199';
+}
+function labelsFor(code: string): string[] | undefined {
+  if (isFitBag(code)) return ['Pack width (mm)', 'Pack depth (mm)', 'Pack height (mm)', 'Total packed weight (g)', 'Handle drop (mm, optional)'];
+  if (code === drawer) return ['Upper length (mm)', 'Upper width (mm)', 'Upper height (mm)',
+    'Lower length (mm)', 'Lower width (mm)', 'Lower height (mm)', 'Total packed weight (g)'];
+  const brief = productBrief(code);
+  if (!brief) return;
+  const fields = brief.parts.flatMap(([name, shape]) => {
+    const axes = shape === 'round' ? ['diameter','height'] : ['length','width',name === 'Stone' ? 'thickness' : 'height'];
+    return axes.map(axis => name + ' ' + axis + ' (mm)');
+  });
+  return [...fields, brief.mass + ' (g)'];
+}
+
+type MeasureForm = Pick<Brief, 'title' | 'instructions'> & {
+  labels: string[];
+  optionalIndex?: number;
+};
+
+export function fitFields(code: string): string[] | undefined;
+export function fitFields(code: string, format: 'form'): MeasureForm | undefined;
+export function fitFields(code: string, format?: 'form') {
+  const labels = labelsFor(code);
+  if (!labels || !format) return labels;
+  if (isFitBag(code)) return {
+    labels, optionalIndex: 4,
+    title: 'Measure the boxed set',
+    instructions: 'Stand the complete pack as it will sit in the bag. Include the box lid and any pouch. Measure handle drop from the bag rim to the inside of the raised loop.',
+  };
+  const brief = productBrief(code);
+  return {
+    labels,
+    title: brief?.title ?? 'Measure each group separately',
+    instructions: brief?.instructions ?? 'Lay out each group in its intended position. Use its widest points, including any cap or projection. The divider, wrap and insert will add space.',
+  };
 }
 
 export function makeFit(code: string, values: string[]) {
-  const fields = fitFields(code);
-  if (!fields || !Array.isArray(values) || values.length !== fields.length) return null;
+  const form = fitFields(code, 'form');
+  if (!form || !Array.isArray(values) || values.length !== form.labels.length) return null;
   for (const [i, value] of values.entries()) {
-    if (code === bag && i === 4 && value === '') continue;
+    if (i === form.optionalIndex && value === '') continue;
     if (typeof value !== 'string' || !/^\d{1,6}(?:\.\d{1,2})?$/.test(value) || Number(value) <= 0) return null;
   }
-  const size = (start: number) => values.slice(start, start + 3).map(Number).join(' × ') + ' mm';
-  if (code === bag) {
+  const size = (start: number, count = 3) => values.slice(start, start + count).map(Number).join(' × ') + ' mm';
+  const brief = productBrief(code);
+  if (brief) {
+    let offset = 0;
+    const parts = brief.parts.map(([name, shape]) => {
+      const n = shape === 'round' ? 2 : 3;
+      const label = name + (n === 2 ? ' Ø ' : ' ') + size(offset,n);
+      offset += n;
+      return label;
+    });
+    return {
+      measurements: parts.join('. '),
+      note: brief.mass + ' (' +
+        Number(values[offset]) + ' g). ' + brief.check,
+    };
+  }
+  if (isFitBag(code)) {
     const drop = values[4] ? ' Preferred handle drop ' + Number(values[4]) + ' mm.' : '';
     return {
       measurements: 'Finished pack W × D × H ' + size(0),
@@ -49,13 +154,14 @@ export function readFit(raw: string | null, url: Pick<Location, 'search'|'hash'>
     || params.getAll('accessories').length > 1) return null;
   try {
     const { nonce, at, code, values, quantity = '', product, accessories } = JSON.parse(raw);
+    if (code !== bag && code !== drawer && (typeof product !== 'string' || typeof accessories !== 'string')) return null;
     if ((product !== undefined || accessories !== undefined) &&
         (typeof product !== 'string' || product !== params.get('product') ||
          typeof accessories !== 'string' || accessories !== (params.get('accessories') || ''))) return null;
     if (!Number.isSafeInteger(at) || now < at || now - at >= FIT_TTL ||
         typeof nonce !== 'string' || !/^[\da-f]{32}$/.test(nonce) || url.hash !== '#fit-' + nonce ||
         !fitFields(code) || params.get('product')?.split(' ')[0] !== code ||
-        params.get('product_family') !== (code === bag ? 'bag' : 'rigid')) return null;
+        params.get('product_family') !== (isFitBag(code) ? 'bag' : 'rigid')) return null;
     if (typeof quantity !== 'string' || (quantity !== '' && !FIT_QUANTITIES.some(v => v === quantity))) return null;
     const brief = makeFit(code, values);
     return brief ? { ...brief, quantity } : null;

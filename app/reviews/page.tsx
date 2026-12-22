@@ -151,14 +151,14 @@ export default function ReviewsPage() {
       <section className="catalogue-shell" aria-labelledby="reviews-cta-title">
         <div className="purchase-guide">
           <p className="section-kicker">Start With a Structural Review</p>
-          <h2 id="reviews-cta-title">Request a 24-Hour Specification &amp; Sample Plan</h2>
+          <h2 id="reviews-cta-title">Request a specification and sample plan</h2>
           <p>
             Send your product dimensions (L x W x H), filled weight, quantity per design, and
             destination country to our Changzhou team.
           </p>
           <p>
             <a className="button" href="/request-a-quote">
-              Request a 24h Factory Quote →
+              Request a Factory Quote →
             </a>{" "}
             <a href="mailto:info@mttpackaging.com">info@mttpackaging.com</a> ·{" "}
             <a href="https://wa.me/8617207110964" target="_blank" rel="noopener noreferrer">

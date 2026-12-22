@@ -41,7 +41,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "What is MTT Packaging's MOQ for custom chocolate gift boxes?",
-    "Custom orders at our Changzhou factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), with 24-hour brief review and physical sampling before bulk tooling.",
+    "Custom orders at our Changzhou factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). We aim to reply within 24 hours. Confirm a physical sample before production.",
   ],
 ];
 
@@ -90,7 +90,7 @@ export default function CustomChocolateConfectioneryBoxesPage() {
             MTT Packaging manufactures custom luxury chocolate and confectionery rigid gift boxes in Changzhou, Jiangsu, China for chocolatiers, gourmet gifting brands, and seasonal retail collections. We combine low-odor 1,200 to 1,500 gsm greyboard shells with fitted praline trays, glassine pads, and grease-barrier inner liners verified on a physical white-dummy sample first (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote">Request a 24h Chocolate Box Quote →</a>
+            <a className="button" href="/request-a-quote">Request a Chocolate Box Quote →</a>
             <a className="button" href="/tools/box-size-calculator" style={{ background: "#fff", color: "#253c2e", border: "1.5px solid #253c2e" }}>Box Size Calculator →</a>
           </div>
         </div>

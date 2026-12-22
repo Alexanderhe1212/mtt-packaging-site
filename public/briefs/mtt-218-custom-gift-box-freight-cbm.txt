@@ -1,0 +1,69 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    218
+Freight volume and packaging functions
+
+Compare complete shipment volume for assembled and fold-flat boxes and identify the separate EU packaging questions.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Quantity of usable kits and parts required per kit
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Assembled packout, full carton count and measured outer dimensions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Separate shell, insert, accessory and last carton dimensions and counts
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Gross weight, pallet size, number of pallets and carrier rating basis
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Destination labour, receiving space, rework and handling assumptions
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Packaging level, responsible operator and source of the applicable method
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+07   Dated component list, evidence for necessary clearance and open documents
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/custom-gift-box-freight-cbm-eu-ppwr-benchmark-data
+
+Supporting references
+https://store.astm.org/standards/d4169
+https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng

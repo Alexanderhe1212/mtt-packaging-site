@@ -37,7 +37,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "What is the minimum order quantity for custom double-bottle wine boxes?",
-    "Minimum order at our Changzhou factory is 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees), with 24-hour brief review and physical sampling before bulk tooling.",
+    "Minimum order at our Changzhou factory is 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). We aim to reply within 24 hours. Confirm a physical sample before production.",
   ],
   [
     "How should double-bottle rigid wine gift boxes be packed for export shipping?",
@@ -90,7 +90,7 @@ export default function DoubleBottleWineGiftBoxesPage() {
             MTT Packaging manufactures custom double-bottle hinged and double-door rigid wine gift boxes in Changzhou, Jiangsu, China for wineries, spirits importers, and corporate gifting programs. We engineer 1,500 to 1,800 gsm V-grooved greyboard shells with twin fitted 750 ml cavities, concealed magnets, and foil or blind-debossed branding verified on a physical white-dummy sample first (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote">Request a 24h Wine Box Quote →</a>
+            <a className="button" href="/request-a-quote">Request a Wine Box Quote →</a>
             <a className="button" href="/tools/rigid-box-cost-estimator" style={{ background: "#fff", color: "#253c2e", border: "1.5px solid #253c2e" }}>Cost &amp; Tooling Estimator →</a>
           </div>
         </div>

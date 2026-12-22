@@ -26,9 +26,9 @@ const faqs = [
   ["What structures are available for rigid boxes?", "MTT Packaging coordinates production of magnetic closure boxes, lift-off lid boxes, drawer boxes, shoulder-neck boxes, fold-flat rigid boxes and custom presentation cases. Each structure offers a different opening experience and level of protection."],
   ["What is the MOQ for custom rigid boxes?", "The minimum order quantity for custom rigid boxes is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). The final specification and quotation depend on the structure, materials, finishes and production method."],
   ["How much does a custom rigid box cost?", "Unit cost depends on size, board thickness, wrapping paper, printing, finishes, insert material and order quantity. Send your specification and quantity for a project-specific quotation; sample charges, tooling and shipping are confirmed separately."],
-  ["Can I order a sample before production?", "Yes. Physical sampling is recommended before mass production. We produce a physical white-dummy or printed sample for your approval before cutting bulk production dies. Sampling typically takes 7 to 14 days depending on complexity."],
-  ["How do EU PPWR Article 10 and Article 24 apply to rigid gift boxes?", "Under Regulation (EU) 2025/40, Article 10 targets gift box minimisation and bars double walls or false bottoms built solely to inflate perceived size, without applying a fixed 50% cap to primary gift boxes. Article 24 applies the 50% maximum empty-space cap separately to grouped, transport and e-commerce outer shipping cartons, counting loose void fill as empty space."],
-  ["When should rigid box buyers switch from LCL to a 20GP or 40HQ container?", "For custom rigid boxes shipped from China to the US West Coast, LCL is typically lower cost below roughly 12 CBM, and the LCL-to-20GP break-even commonly falls between 12 and 25 CBM depending on origin and destination fees. For larger floor-loaded shipments, a single 40HQ container typically outperforms two 20GP containers. Model your exact carton volume in our Freight CBM Calculator and LCL vs 20GP vs 40HQ container break-even guide."],
+  ["Can I order a sample before production?", "Yes. Confirm the physical sample before mass production. Ask for the cost and timing of a plain structural sample or a decorated sample against the agreed drawing."],
+  ["How do EU PPWR Article 10 and Article 24 apply to rigid gift boxes?", "Article 10 addresses packaging weight and volume. Article 24 gives sales packaging a separate minimisation requirement by 12 February 2028. The 50% empty-space ceiling for grouped, transport and e-commerce packs in scope applies by the later of 1 January 2030 and three years after the relevant implementing acts enter into force."],
+  ["When should rigid box buyers compare LCL with a 20GP or 40HQ container?", "As soon as the packed carton count, gross weight and dimensions are available. Compare quotes covering the same route, dates, delivery and handling. Check pallet and weight limits before relying on a volume estimate."],
 ];
 
 const structuredData = {
@@ -190,10 +190,15 @@ export default function CustomRigidBoxesPage() {
       </section>
 
       <section className="purchase-guide" aria-labelledby="ppwr-art10-art24-guide">
-        <p className="section-kicker">EU PPWR Design &amp; Freight Planning · Updated 2026-12-19</p>
+        <p className="section-kicker">EU PPWR Design &amp; Freight Planning · Updated 2026-12-22</p>
         <h2 id="ppwr-art10-art24-guide">How do EU PPWR Article 10 and Article 24 affect custom rigid box design and shipping?</h2>
         <p>
-          Under <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 2025/40 (EU PPWR)</a>, EU compliance splits primary gift-box design from outer shipping-carton void limits. <strong>Article 10</strong> bans double walls, false bottoms and extra layers built solely to increase perceived volume on retail gift boxes (luxury aesthetics alone do not qualify as an exemption). <strong>Article 24</strong> separately caps empty space at <strong>50%</strong> in grouped, transport and e-commerce outer cartons, and counts loose void fill such as air cushions or shredded paper as empty space. Note that MTT Packaging provides component-level BOM records and physical white-dummy checks; final legal compliance stays with the EU operator and compliance adviser.
+          Under <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng">Regulation (EU) 2025/40</a>, identify the function of each layer first.
+          Article 10 calls for reducing weight and volume to what the pack needs by 1 January 2030.
+          Document the function of raised platforms and double walls. Check features serving only to increase perceived size against Article 10(2) and its exceptions.
+          Under Article 24(4), minimise empty space in sales packaging by 12 February 2028 while preserving necessary functions.
+          For grouped, transport and e-commerce packaging in scope, Article 24 sets a maximum empty-space ratio of 50% by the later of 1 January 2030 and three years after the relevant implementing acts enter into force.
+          Filling materials such as air cushions count as empty space. Confirm the method, role and applicable exemptions for the actual pack.
         </p>
         <div style={{ overflowX: "auto" }} role="region" aria-label="EU PPWR Article 10 vs Article 24 and rigid box freight matrix" tabIndex={0}>
           <table>
@@ -209,27 +214,27 @@ export default function CustomRigidBoxesPage() {
             <tbody>
               <tr>
                 <th scope="row">Primary gift box volume</th>
-                <td>PPWR Article 10 (no fixed 50% cap; bans false bottoms and double hollow walls)</td>
-                <td>Trim unnecessary false risers; size single-wall 1,200 to 1,500 gsm greyboard shells to the actual product footprint.</td>
+                <td>Article 10 and the sales packaging requirement in Article 24(4)</td>
+                <td>Draw the product envelope and the clearance needed for protection and removal.</td>
                 <td>Approve internal cavity dimensions on a physical white-dummy sample first.</td>
               </tr>
               <tr>
                 <th scope="row">Outer shipping &amp; e-commerce carton</th>
-                <td>PPWR Article 24 (50% max empty-space ratio incl. void fill from Jan 2030)</td>
+                <td>Article 24(1) where applicable. Check the timing and calculation method above.</td>
                 <td>Pair right-sized <a href="/packaging/corrugated-boxes">FEFCO 0201 corrugated cartons</a> with fitted paperboard or pulp inserts instead of loose filler.</td>
-                <td>Measure filled carton L &times; W &times; H against <a href="https://www.iso.org/standard/43235.html" target="_blank" rel="noopener noreferrer">ISO 3394</a> module sizes.</td>
+                <td>Record outside carton dimensions for freight and the separate volume inputs required for the packaging assessment.</td>
               </tr>
               <tr>
                 <th scope="row">Wrap &amp; finish recyclability</th>
                 <td>EU recyclability design criteria (component BOM review)</td>
                 <td>Evaluate water-based dispersion varnish, selective hot foil and molded pulp trays in place of full-sheet plastic film.</td>
-                <td>Test dry-rub wear and crease cracking on printed sample sheets.</td>
+                <td>Check printed wear and crease cracking separately from recycling evidence for the complete pack.</td>
               </tr>
               <tr>
                 <th scope="row">Ocean container break-even</th>
-                <td><a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">LCL vs 20GP vs 40HQ</a> (12 to 25 CBM inflection zone)</td>
+                <td><a href="/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide">LCL vs 20GP vs 40HQ</a></td>
                 <td>Compare assembled vs <a href="/packaging/collapsible-rigid-boxes">collapsible fold-flat rigid boxes</a> before locking master-carton cube and container mode.</td>
-                <td>Model CBM in the <a href="/tools/freight-cbm-calculator">Freight CBM Calculator</a> and inspect under <a href="https://www.iso.org/standard/1141.html" target="_blank" rel="noopener noreferrer">ISO 2859-1</a> AQL 2.5.</td>
+                <td>Model the complete pack in the <a href="/tools/freight-cbm-calculator">freight volume calculator</a> and compare current quotes.</td>
               </tr>
             </tbody>
           </table>
@@ -240,10 +245,16 @@ export default function CustomRigidBoxesPage() {
       </section>
 
       <section className="purchase-guide" aria-labelledby="us-ad-tariff-callout">
-        <p className="section-kicker">U.S. Buyer Tariff &amp; Landed Cost Note · Updated 2026-12-16</p>
-        <h2 id="us-ad-tariff-callout">Why U.S. brands compare 1,200 to 1,500 gsm rigid boxes against corrugated die-cut mailers</h2>
+        <p className="section-kicker">US delivery costs · Updated 2026-12-22</p>
+        <h2 id="us-ad-tariff-callout">What should a US buyer check before changing the box?</h2>
         <p>
-          Following the <strong>October 20, 2026 U.S. Department of Commerce (DOC) antidumping initiation</strong> on corrugated die-cut cardboard boxes from China (alleged dumping margins of <strong>97.71% to 297.26%</strong>, source: <a href="https://www.trade.gov" target="_blank" rel="noopener noreferrer">trade.gov</a>) and the <strong>December 1, 2026 USTR Section 301 review</strong> (<strong>15% to 35%</strong> proposed paper and plastic duties), U.S. packaging buyers are auditing Total Landed Cost (TLC) early in structural design. Solid <strong>1,200 to 1,500 gsm greyboard rigid boxes</strong> (including <a href="/packaging/collapsible-rigid-boxes">collapsible flat-pack rigid boxes</a>) and <strong>600 to 800 gsm high-caliper SBS/FBB folding cartons</strong> are non-corrugated constructions outside the corrugated die-cut AD scope. Confirm exact board caliper, export CBM, and HS classification with your customs broker alongside a physical white-dummy sample from our Changzhou factory (MOQ 1,000 pieces per design and US$2,000 product value per order). See our <a href="/packaging/corrugated-boxes">corrugated box tariff comparison</a> for full details.
+          <a href="https://www.trade.gov/initiation-ad-cvd-investigations-corrugated-die-cut-cardboard-boxes-peoples-republic-china-malaysia">US Commerce announced an investigation on 20 October 2026</a> concerning certain corrugated die-cut cardboard boxes.
+          The initiation described allegations. For the entry date, have your adviser check the latest proceeding, its written scope, origin and applicable measures.
+          A greyboard weight or the name of a construction cannot establish coverage. Compare
+          {" "}<a href="/packaging/collapsible-rigid-boxes">fold-flat rigid boxes</a> and{" "}
+          <a href="/packaging/corrugated-boxes">corrugated packs</a> using the same protection criteria and delivered quantity.
+          Include extra outer packaging and assembly at destination. Use the{" "}
+          <a href="/insights/us-custom-packaging-ddp-shipping-tariff-guide">US delivery worksheet</a> to keep classification, scope and quoted costs separate.
         </p>
       </section>
 

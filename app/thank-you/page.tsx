@@ -2,13 +2,13 @@ import { SiteFooter, SiteNav } from '../../components/SiteNav';
 
 export const metadata = {
   title: 'Thank You | MTT Packaging',
-  description: 'Your quote request has been received. Hugo will respond within 24 hours.',
+  description: 'Your quote request has been received. Hugo aims to reply within 24 hours.',
   robots: { index: false },
 };
 
 const whatsapp = 'https://wa.me/8617207110964?text=Hi%20Hugo!%20I%20just%20submitted%20a%20quote%20request.';
 const nextSteps = [
-  ['Project review', 'Hugo reviews your product details, structure and quantity, and replies within 24 hours.'],
+  ['Project review', 'Hugo reviews your product details, structure and quantity, and aims to reply within 24 hours.'],
   ['Recommendation and quotation', 'Structure, materials, insert and finishes are recommended, followed by formal pricing with unit cost, tooling and lead time.'],
   ['Physical sample', 'A sample is produced for your approval before any production commitment.'],
   ['Production and delivery', 'Production follows the approved sample with quality checks, then export packing and shipping to your destination.'],

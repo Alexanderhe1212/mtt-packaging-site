@@ -1,0 +1,63 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    191
+Getting a moulded tray out of its tool and the bottle out of its tray
+
+Compare the quoted moulding route, tool release and actual bottle fit before approving production tooling.
+
+Project code  ____________________      Revision  ____________
+Reviewer  ________________________      Date  ________________
+
+Use a copy for each design or quotation. Mark an unknown as open.
+Keep private details and payment instructions out of this worksheet.
+
+01   Forming, transfer, drying, pressing and trimming operations quoted
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+02   Depth, base width, wall angle from vertical and opening dimension
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+03   Contact band, radius, release axis and finish on each face
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+04   Trial part revision, maximum stack height and separation observations
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+05   Bottle extremes, dust or scuff evidence and extraction result
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+06   Sample tooling, production tooling and approved quantity per revision
+
+     ____________________________________________________________
+
+     Record or file  ____________________   Open / Checked
+
+OPEN DECISION
+What must change before the next approval?
+
+_________________________________________________________________
+
+Who checks the next revision?  __________________________________
+
+Reference only. This worksheet does not approve an order, payment,
+product claim, shipping route or test result. Use the written project terms.
+
+MTT Packaging  /  Changzhou, Jiangsu, China  /  22 December 2026
+https://mttpackaging.com/insights/wet-press-vs-dry-press-molded-pulp-inserts-guide
+
+Supporting references
+https://www.imfa.org/about-molded-fiber-1/
+https://ista.org/test_procedures.php

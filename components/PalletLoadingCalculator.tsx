@@ -869,7 +869,7 @@ export default function PalletLoadingCalculator() {
               <p className="fcalc-kicker">Direct Changzhou OEM Factory · Physical White-Dummy First</p>
               <h3>Need Confirmed Master Carton Packout &amp; Palletized Freight?</h3>
               <p>
-                MTT Packaging manufactures custom rigid boxes, folding cartons and matched 5-ply export cartons in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). Share this pallet estimate with Hugo for a 24-hour EXW, FOB or DDP quote.
+                MTT Packaging manufactures custom rigid boxes, folding cartons and matched 5-ply export cartons in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). Share this pallet estimate with Hugo to compare EXW, FOB or DDP where applicable.
               </p>
               <div className="fcalc-cta-actions">
                 <a className="button fcalc-cta-primary" href="/request-a-quote">
@@ -889,16 +889,19 @@ export default function PalletLoadingCalculator() {
               </p>
             </div>
 
-            <CalculatorSpecCapture
-              calculatorId="pallet_loading_calculator"
-              specSummary={buildSpecText()}
-            />
 
             <footer className="mtt-print-footer">
               MTT Packaging · Changzhou OEM Factory · MOQ 1,000 pcs/design &amp; US$2,000 min order · Physical White Dummy First · info@mttpackaging.com · mttpackaging.com
             </footer>
           </>
         )}
+        {/* Keep pending requests and receipts while dimensions are being edited. */}
+        <div hidden={!result}>
+          <CalculatorSpecCapture
+            calculatorId="pallet_loading_calculator"
+            specSummary={buildSpecText()}
+          />
+        </div>
       </div>
     </div>
   );

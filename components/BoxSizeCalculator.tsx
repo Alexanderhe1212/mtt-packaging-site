@@ -726,7 +726,7 @@ export default function BoxSizeCalculator() {
                   Open in Design Your Box →
                 </button>
                 <button type="button" className="button calc-v2-quote-btn calc-v2-quote-primary" onClick={handleQuoteCta}>
-                  Send Dimensions for 24h Factory Quote →
+                  Request a Quote for These Dimensions →
                 </button>
                 <a
                   className="button-wa calc-v2-quote-wa"
@@ -741,10 +741,6 @@ export default function BoxSizeCalculator() {
               </div>
             </div>
 
-            <CalculatorSpecCapture
-              calculatorId="box_size_calculator"
-              specSummary={formatHandoffText(buildHandoffData())}
-            />
 
             <p className="calc-v2-disclaimer">
               Estimated dimensions for preliminary packaging planning. Final dimensions may vary
@@ -765,6 +761,13 @@ export default function BoxSizeCalculator() {
             <p>Enter your product dimensions and packaging preferences, then click <b>Calculate Packaging Plan</b> to see your recommended box dimensions.</p>
           </div>
         )}
+        {/* Keep pending requests and receipts while dimensions are being edited. */}
+        <div hidden={!result}>
+          <CalculatorSpecCapture
+            calculatorId="box_size_calculator"
+            specSummary={result ? formatHandoffText(buildHandoffData()) : ''}
+          />
+        </div>
       </div>
     </div>
   );

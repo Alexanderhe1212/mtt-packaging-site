@@ -90,7 +90,7 @@ export default function CustomFoodGradeMetalTinsPage() {
             MTT Packaging coordinates custom food-grade metal tin boxes in round, square, rectangular, hinged, and custom-embossed shapes for specialty tea, coffee, biscuits, mints, and chocolates. We match 0.21 to 0.28 mm tinplate with US FDA 21 CFR 175.300 and EU BPA-NI food-contact interior lacquers, verified on a physical sample before mass production (MOQ 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples, and other fees).
           </p>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote">Request a 24h Metal Tin Quote →</a>
+            <a className="button" href="/request-a-quote">Request a Metal Tin Quote →</a>
             <a className="button" href="/tools/freight-cbm-calculator" style={{ background: "#fff", color: "#253c2e", border: "1.5px solid #253c2e" }}>Estimate Tin Freight CBM →</a>
           </div>
         </div>
