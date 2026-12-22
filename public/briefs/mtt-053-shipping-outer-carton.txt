@@ -1,0 +1,57 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    053
+Shipping carton and packed size
+
+Compare the proposed layout with a closed carton. Keep internal fit and
+external size separate.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Retail unit
+Measure the finished pack at its widest points, including the sleeve, wrap
+or ribbon.
+
+Gift box L x W x H (mm)  _________________________________________________
+
+Loaded weight per unit (kg)  _____________________________________________
+
+Units along L / W / H  ___________________________________________________
+
+Orientation and protected surfaces  ______________________________________
+
+02   Carton interior
+For each axis, add both end pads and all internal separators to the row of
+boxes.
+
+Total pads per axis L / W / H (mm)  ______________________________________
+
+Total dividers per axis L / W / H (mm)  __________________________________
+
+Planned internal L x W x H (mm)  _________________________________________
+
+Measured internal L x W x H (mm)  ________________________________________
+
+03   Closed shipper
+Record the route and actual outside measurements before pricing the
+shipment.
+
+Measured external L x W x H (cm)  ________________________________________
+
+Gross weight (kg) / packed count  ________________________________________
+
+Service and handling checks  _____________________________________________
+
+Condition on opening / photo ID  _________________________________________
+
+DECISION CHECK
+Revisit the layout if the carton bows, a unit moves or the finish rubs
+during handling.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/rigid-gift-box-shipping-outer-carton
+
+UPS  /  Packaging tips
+https://www.ups.com/us/en/support/shipping-support/packaging-tips

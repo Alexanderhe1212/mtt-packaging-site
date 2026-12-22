@@ -1,0 +1,55 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    235
+Folding carton color approval
+
+Compare one color on one stock and finish. Use another sheet if the board
+or coating changes.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Reference sample
+Mark the same solid area on the signed sample and the production pull.
+
+Target ID / Pantone suffix if used  ______________________________________
+
+Mill, grade and printed face  ____________________________________________
+
+Ink route / finish and film  _____________________________________________
+
+Reference patch location  ________________________________________________
+
+02   Measurement agreement
+Match settings before comparing readings. Agree the limit with the
+printer.
+
+Device / mode / aperture  ________________________________________________
+
+Backing / illuminant / observer  _________________________________________
+
+Delta E formula / agreed limit  __________________________________________
+
+Viewing condition / reference ID  ________________________________________
+
+03   Finished carton
+Compare the finished surfaces side by side. Record appearance separately.
+
+Sample ID / location  ____________________________________________________
+
+Reading / agreed result  _________________________________________________
+
+Visual difference or surface defect  _____________________________________
+
+Retained sample IDs / next pull  _________________________________________
+
+DECISION CHECK
+Hold if the reference, settings or finish differ, even with a low reported
+color difference.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/folding-carton-pantone-delta-e-color-matching
+
+CIE  /  CIEDE2000 Colour-Difference Formula
+https://www.cie.co.at/publications/colorimetry-part-6-ciede2000-colour-difference-formula-1

@@ -1,0 +1,55 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    076
+Void fill or fitted insert?
+
+Pack the same products for the same route. Record any change to the
+shipping carton.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Set up the comparison
+Use the same release criteria. Label each photo with its packing method.
+
+Product / full mass (g) / fragile area  __________________________________
+
+Route / handling trial or test reference  ________________________________
+
+A   Fill type and placement  _____________________________________________
+
+B   Support points and clearance  ________________________________________
+
+02   Inspect after opening
+Look for movement, contact marks, damaged closures and difficult removal.
+
+A   Movement or rub location  ____________________________________________
+
+B   Movement or rub location  ____________________________________________
+
+A   Removal and condition  _______________________________________________
+
+B   Removal and condition  _______________________________________________
+
+03   Compare packing effort
+Divide total packing seconds by the number of completed packs for each
+method.
+
+A   Total seconds / completed packs  _____________________________________
+
+B   Total seconds / completed packs  _____________________________________
+
+A   Seconds per pack / carton size  ______________________________________
+
+B   Seconds per pack / carton size  ______________________________________
+
+DECISION CHECK
+Compare cost only after both methods pass the agreed protection and
+removal checks.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/void-fill-vs-fitted-inserts
+
+UPS  /  Packaging Tips
+https://www.ups.com/us/en/support/shipping-support/packaging-tips

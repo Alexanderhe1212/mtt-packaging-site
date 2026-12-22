@@ -1,0 +1,57 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    177
+Shoulder and neck fit record
+
+Mark the front of the base and lid. Use the signed sample to identify the
+intended stop surface.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Closed reveal
+With the lid fully seated, measure the visible neck at the agreed point on
+each face.
+
+Front / back reveal (mm)  ________________________________________________
+
+Left / right reveal (mm)  ________________________________________________
+
+Largest less smallest reveal (mm)  _______________________________________
+
+Target and signed acceptance range (mm)  _________________________________
+
+02   Lid travel
+Keep orientation fixed. Check whether the loaded insert changes the lid
+stop.
+
+Lid opening / neck outside width (mm)  ___________________________________
+
+Lid opening / neck outside depth (mm)  ___________________________________
+
+Contact point and position of paper join  ________________________________
+
+Empty versus filled lid travel  __________________________________________
+
+03   Repeat and compare
+Check a second pairing where parts are intended to interchange. Record the
+conditions.
+
+Lid and base pair IDs  ___________________________________________________
+
+Room conditions / time at review  ________________________________________
+
+Rub marks, tilt or rocking  ______________________________________________
+
+Approved reference and reviewer  _________________________________________
+
+DECISION CHECK
+Hold if the product stops the lid, opposite faces disagree beyond the
+agreed range or the neck rubs.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/shoulder-neck-rigid-box-tolerance-reveal-guide
+
+RISE  /  Hygroexpansion of paper and paperboard
+https://www.ri.se/en/packaging/pulp-and-paper/service/hygroexpansion-of-paper-and-paperboard

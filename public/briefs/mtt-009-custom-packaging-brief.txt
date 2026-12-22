@@ -1,0 +1,54 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    009
+Custom packaging brief
+
+Use the same revision for each supplier. Mark unconfirmed details as open
+before comparing prices.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Product as packed
+Include the largest projection and any parts that move or need protection.
+
+Item / pieces in each set  _______________________________________________
+
+Maximum L x W x H (mm) / mass (g)  _______________________________________
+
+Photo or drawing reference  ______________________________________________
+
+Contact area to protect / orientation  ___________________________________
+
+02   Box and artwork
+Label inside and outside dimensions. Split quantities by artwork version.
+
+Structure / usable inside L x W x H (mm)  ________________________________
+
+Outer limit (mm) / packing route  ________________________________________
+
+Insert / print / finish  _________________________________________________
+
+Units per design / artwork revision  _____________________________________
+
+03   Quotation scope
+Separate unit charges from one-time items and the cost of delivery.
+
+Sample type / approval date sought  ______________________________________
+
+Tooling / setup / packing included  ______________________________________
+
+Delivery basis / named place  ____________________________________________
+
+Target receipt date / missing inputs  ____________________________________
+
+DECISION CHECK
+Request a revised quote if dimensions, quantity per design or delivery
+scope changes.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/how-to-write-a-packaging-brief
+
+GS1  /  Package and Product Measurement Standard
+https://ref.gs1.org/standards/ppm/

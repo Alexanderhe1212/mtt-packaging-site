@@ -615,44 +615,50 @@
   },
   "christmas-drawer-gift-box-packout-review": {
     "angle": "Design Analysis",
-    "title": "Christmas Gift Box Packaging: Four-Drawer Design and Pack-Out Checklist",
-    "summary": "Review a four-drawer Christmas gift box for mixed items: compartment sizing, loading order, ribbon pulls, artwork versions and quote inputs.",
-    "intro": "We begin a four-drawer Christmas gift box with a simple packing question: what goes into each drawer, and what will the recipient find when they pull it open? Different gifts may need different support even when the drawer fronts look identical. We would map the contents, access and loading order, then ask the packing team to review a representative filled sample before the layout is approved.",
-    "dateModified": "2026-11-16",
+    "title": "Christmas gift boxes and a four-drawer export packing checklist",
+    "summary": "Map four gift drawers, check wrapped contents and ribbon pulls, then record carton marks, weights and packing list details on a fillable sheet.",
+    "intro": "For a four-drawer Christmas gift box, map the wrapped gifts by position, close a filled sample and check each drawer again after handling. Before export, compare the shipping carton marks, pack count, measurements and weights with the packing list. Record any movement before approving the layout.",
+    "dateModified": "2026-12-23",
     "sections": [
       [
-        "Start with four gift groups, not four identical-looking cavities",
-        "<p>The <a href=\"/products/four-drawer-christmas-gift-cabinet\">four-drawer Christmas cabinet</a> has a two-by-two layout. Equal drawer fronts give a balanced appearance, but the items inside may need different supports. List each gift with its primary packaging, dimensions and weight. Decide which gifts belong together and whether a recipient should encounter them in a particular order.</p><p>This is a four-drawer gifting format, not automatically a 24-day advent calendar. If the brief calls for a daily calendar, the compartment count, numbering, pack-out and overall size need a separate design.</p>"
+        "Gift box export packing checklist",
+        "<p>Start with a marked front view of the <a href=\"/products/four-drawer-christmas-gift-cabinet\">four-drawer Christmas cabinet</a>. A packer can turn the cabinet around to load it and accidentally reverse the left and right gifts. A small front arrow on the drawing gives both teams the same starting point.</p><p>Keep one record for the gift arrangement and another for the cartons that leave the warehouse. A correct carton count can still conceal a missing gift inside a drawer.</p><p class=\"article-table-hint\">On a small screen, scroll across the table to see all columns.</p><div class=\"article-table-scroll\" role=\"region\" aria-label=\"Checks from the packing bench to the shipping carton\" tabindex=\"0\"><table><caption>Checks from the packing bench to the shipping carton</caption><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Record</th><th scope=\"col\">Stop and review if</th></tr></thead><tbody><tr><th scope=\"row\">Before loading</th><td>Wrapped size, mass and drawer position for each gift</td><td>The wrapper seam folds over a drawer edge.</td></tr><tr><th scope=\"row\">After closing</th><td>A front photo, pull positions and the approved artwork revision</td><td>A tab is trapped or a drawer projects beyond the cabinet.</td></tr><tr><th scope=\"row\">After handling</th><td>The same view after reopening, with any movement marked</td><td>Two gifts touch, a seal is damaged or the pull has marked a front.</td></tr><tr><th scope=\"row\">Before dispatch</th><td>Carton mark, set count, outside dimensions, net and gross weights</td><td>The measured carton differs from the export paperwork.</td></tr></tbody></table></div><div class=\"mtt-review-sheet\"><p class=\"mtt-sheet-label\">Buyer worksheet</p><h3>Take the drawer map to the packing bench</h3><details><summary>Preview the worksheet fields</summary><ul><li>Front view with four positions and pack counts</li><li>Filled cabinet dimensions, mass and drawer restraint</li><li>Observed shift, photo and change to retest</li><li>Carton mark, outside size, weights and destination</li></ul></details><p><a download=\"mtt-017-gift-box-export-packout.pdf\" href=\"/briefs/mtt-017-gift-box-export-packout.pdf\">Get the fillable PDF</a> &nbsp; <a download=\"mtt-017-gift-box-export-packout.txt\" href=\"/briefs/mtt-017-gift-box-export-packout.txt\">Download plain text</a></p></div>"
       ],
       [
-        "The distinctive decision: separate visual rhythm from internal layout",
-        "<p>Keeping a regular exterior does not require repeating the same internal partition. One drawer might hold a single wrapped item; another might use removable partitions for small accessories. That lets the outside remain ordered while the interior responds to the actual gifts. Do not assume the illustrated partition is suitable for every product. Confirm the usable space after lining, dividers and pull attachments have been installed.</p><figure><img src=\"/products/mtt-r0902-3.webp\" alt=\"Removable partition inside one Christmas gift drawer, design reference\" loading=\"lazy\" width=\"500\" height=\"500\" style=\"max-width:100%;height:auto\"/><figcaption>Interior study: partition positions must follow the selected contents.</figcaption></figure>"
+        "Where does the gift need room?",
+        "<p>In the reference below, wrapped biscuits share the top left drawer. The top right holds individual pieces in cups. Both fronts look alike. Inside, the biscuit wrappers need space at the sealed ends, while the cups need enough support to stay upright.</p><p>Measure a wrapped biscuit at its thickest point and again at the seam. Try the piece in both orientations. If rotating it keeps the seam away from the drawer edge, test that simple change before making the cabinet deeper.</p><figure><img src=\"/products/mtt-r0902-3.webp\" alt=\"Top view of four gift drawers with wrapped biscuits, chocolates in cups, a snowflake biscuit and smaller packs\" loading=\"lazy\" width=\"500\" height=\"500\" style=\"max-width:100%;height:auto\"/><figcaption>Design reference viewed from above. A filled sample is needed to check the wrapper seams and usable space.</figcaption></figure><p>For a mixed food gift, list every layer that could touch the contents. Confirm the primary packs and destination requirements with the responsible product team. The photograph alone cannot establish material suitability.</p>"
       ],
       [
-        "Check a complete opening sequence",
-        "<p>Test each drawer with the cabinet in the intended position. Review pull-tab attachment, drawer travel, clearance from neighbouring fronts and access when the drawer is partly extended. Then repeat with the intended contents. An empty sample cannot establish loaded stability. Ask whether the cabinet needs to be laid flat for use, particularly when several drawers are open. Do not infer safe loading from a render.</p>"
+        "Check the ribbon with the neighboring drawers closed",
+        "<p>A long ribbon is easy to grip when the other drawers are open. Fold it for shipping and close the drawer above it. If that drawer catches the ribbon, the customer may pull two fronts at once. Try a different fold or attachment position before changing the entire drawer fit.</p><ol><li>Load all gifts in the agreed order. Keep the artwork code and matching card with that set.</li><li>Open each drawer using only the pull. Note any lift, snag, rubbing or movement in the neighboring drawer.</li><li>Close the cabinet in its shipping restraint. Reopen the pack after the agreed handling trial and compare it with the first photo.</li></ol><p>A bench review can expose a snag. For a parcel shipment, agree a suitable evaluation for the complete pack with the test provider. The <a href=\"https://ista.org/test_procedures.php\">ISTA test procedure guide</a> distinguishes the purposes of different transport tests.</p>"
       ],
       [
-        "Write the packing instructions before signing off decoration",
-        "<p>Prepare a simple pack-out map identifying drawer position, item, insert and any card. Specify whether each drawer is loaded before being inserted into the cabinet. Ask the people who will pack the goods to trial the sequence and record any snagging, mix-ups or difficult insertions. This produces a more useful approval discussion than judging only the closed hero image.</p><p>Keep the greeting card in a defined location. A decorative ribbon should not unintentionally block the pull tabs or require the recipient to lift a loaded cabinet awkwardly. Agree whether the ribbon is tied during manufacture or during final fulfilment.</p><p class=\"article-table-hint\">Use the same filled contents and artwork revision when comparing sample checks.</p><div class=\"article-table-scroll\" role=\"region\" aria-label=\"Four-drawer Christmas gift box pack-out checklist\" tabindex=\"0\"><table><caption>Four-drawer gift box checks before pack-out approval</caption><thead><tr><th scope=\"col\">Check</th><th scope=\"col\">What to verify</th><th scope=\"col\">Record to keep</th></tr></thead><tbody><tr><th scope=\"row\">Usable drawer space</th><td>Fit the actual primary packs after lining, dividers and pull attachments are installed.</td><td>Item list, maximum dimensions and the identified sample revision.</td></tr><tr><th scope=\"row\">Opening and access</th><td>Open each drawer in the intended position; check neighbouring clearance, pull access and removal without pressing on adjacent contents.</td><td>Observed sequence, snag points and a photo of each agreed configuration.</td></tr><tr><th scope=\"row\">Loading order</th><td>Confirm which gift goes in each drawer and whether drawers are loaded before cabinet assembly.</td><td>A numbered pack-out map that a packing operator can follow.</td></tr><tr><th scope=\"row\">Artwork versions</th><td>Match each message, card and decorated component to the right gift combination.</td><td>Approved artwork revision and quantity by version.</td></tr><tr><th scope=\"row\">Closed set and outer pack</th><td>Check the complete loaded cabinet closes as intended; measure the final shipping carton and gross weight separately.</td><td>Filled-sample ID, carton dimensions, gross weight and any separately agreed transport-test record.</td></tr></tbody></table></div><p>This checklist defines what to review; it does not report that a sample, stability check or transport test has already been completed.</p>"
+        "Reconcile the carton mark and the packing list",
+        "<p>The <a href=\"https://www.trade.gov/common-export-documents\">International Trade Administration guide to export documents</a> describes the export packing list as a record of quantities, package types, marks and weights, with dimensions as applicable. The commercial invoice remains a separate document. Check the requirements of the destination with the shipper.</p><p>Write the carton mark on the packing record before sealing. Count full cartons and the final partial carton separately. Multiply full cartons by sets per full carton, then add the sets in the partial carton. Compare that total with the packed gift sets and the commercial invoice.</p><p>Weigh the closed carton with the dividers and shipping protection in place. If a holiday card or sleeve changes between destinations, mark which carton received which revision. For the outer pack, see the <a href=\"/insights/rigid-gift-box-shipping-outer-carton\">rigid gift box shipping carton guide</a>.</p>"
       ],
       [
-        "Control the Christmas artwork versions",
-        "<p>The emerald example uses small gold stars. If a buyer needs several corporate logos or gift messages, identify which components change: card only, drawer fronts or the entire wrap. Keeping the variable message on a separate card is one option to compare; it does not guarantee a lower total price. The supplier still needs quantities per version and the finishing scope.</p><p>Check artwork orientation on each drawer and the cabinet exterior. Ask for the assembled sample rather than approving loose printed sheets alone. A foil effect visible on screen is not an approved foil tone or registration tolerance.</p>"
-      ],
-      [
-        "Common purchasing questions",
-        "<h3>Can I mix candles, food and small accessories?</h3><p>Review the complete set, including primary packs, odour transfer concerns, weight and removal access. If food is included, specify sealed primary packaging and ask for the material review appropriate to the destination. Do not treat the appearance of a gift box as food-contact approval.</p><h3>Will a drawer format reduce shipping volume?</h3><p>Not necessarily. This assembled rigid cabinet occupies its finished volume. Compare the actual export carton dimensions, count and gross weight against the alternative; no saving is established by its opening style.</p><h3>How far ahead should I order?</h3><p>Give the required delivery date and destination. Ask for a project-specific schedule covering artwork, samples, approval, production and transport. A generic lead time is not a delivery commitment.</p>"
-      ],
-      [
-        "Send a quote brief that can be priced consistently",
-        "<ul><li>Gift list with dimensions and weight for every primary pack.</li><li>Drawer layout and optional divider requirements.</li><li>Total sets and quantities by logo or message version.</li><li>Paper, print and foil direction.</li><li>Optional card, ribbon and matching bag.</li><li>Who packs the gifts and where the complete sets will ship.</li></ul><p>Ask for box, insert, accessory, sample/tooling and freight charges separately. Send a Christmas gift packaging brief or compare the <a href=\"/products/custom-christmas-packaging-set\">book-style Christmas alternative</a>. The comparison is about access and packing sequence, not an assumed price or performance ranking.</p>"
+        "Which changes need another sample?",
+        "<p>A change of greeting may only require an artwork proof. A thicker card inside the cabinet can change the drawer clearance. A heavier gift in a lower drawer may call for another loaded handling check. Give the sample reviewer a short list of what changed and mark the features to check again.</p><p>If a single opening would suit the assortment better, compare the drawer layout with a <a href=\"/products/custom-christmas-packaging-set\">Christmas packaging set</a>. Include assembly, number of loading movements and packed carton size when asking for a comparison.</p>"
       ]
     ],
-    "cta": "Send the gift list, dimensions, weights and quantities by message or logo. MTT can review the drawer layout and packing sequence.",
-    "faq": [],
+    "cta": "Send your gift list, wrapped dimensions, weights, quantities per artwork and shipping route. MTT Packaging can review the drawer layout and mark the checks for a filled sample.",
+    "faq": [
+      [
+        "Can every drawer use the same internal partition?",
+        "Only if the wrapped gifts fit the same supports and remain easy to lift out. Try the deepest wrapper seam and the most fragile item before repeating a partition."
+      ],
+      [
+        "Should the packing list show every drawer position?",
+        "Keep the drawer map with the packing team. Confirm the shipment description and level of detail with the forwarder, then reconcile carton marks and quantities with the export documents."
+      ],
+      [
+        "Can a buyer approve the cabinet from an empty sample?",
+        "An empty sample can establish the exterior and opening direction. Review drawer movement, ribbon clearance and product contact again with the actual gifts and shipping restraint in place."
+      ]
+    ],
     "append": false,
-    "seoTitle": "Christmas Gift Boxes: Four-Drawer Packing Guide | MTT"
+    "seoTitle": "Christmas Gift Boxes | Export Packing Checklist | MTT",
+    "imageAlt": "Green Christmas cabinet with gold stars, four partly open drawers, ribbon pulls and a matching card"
   },
   "perfume-box-and-bag-packaging": {
     "angle": "Fragrance Planning",
@@ -1788,52 +1794,53 @@
   },
   "how-to-write-a-packaging-brief": {
     "angle": "Buyer Guide",
-    "title": "Custom Packaging Brief Checklist: What to Send for a Quote",
-    "summary": "Write a packaging brief with dimensions, quantity, materials, artwork, inserts and delivery scope, plus a copyable checklist for boxes and bags.",
-    "intro": "A useful packaging brief identifies the contents, dimensions, intended use, quantity and approval requirements before listing finishes. Mark provisional decisions rather than asking suppliers to guess. Separate the box, insert, accessories and delivery scope so quotations can be compared. Keep the approved brief linked to the drawing and sample revisions as the project develops.",
-    "dateModified": "2026-09-15",
+    "title": "How to write a custom packaging brief for a factory quote",
+    "summary": "Send the product as packed, dimensions, quantities by design, artwork and delivery scope. A fillable brief helps suppliers quote the same requirements.",
+    "intro": "A custom packaging brief should show what the supplier will pack, how it must fit and what the price should include. Send a marked photo, assembled measurements, filled weight, quantities by artwork and delivery details. Flag open decisions so each supplier prices the same version.",
+    "dateModified": "2026-12-23",
     "faq": [
       [
-        "Can I ask for a quote before I know the material?",
-        "Yes. Share the product, quantity, opening preference and delivery needs, and mark the material undecided. A final price still needs an agreed specification."
+        "Can I ask for a quote before choosing the material?",
+        "Yes. Specify the product, handling route, desired appearance and any weight or size limits. Ask the supplier to name the proposed board and finish and show how the alternative changes the quote."
       ],
       [
-        "Can a reference image replace dimensions?",
-        "No. It communicates appearance and opening direction, but it does not establish the actual product envelope or manufacturing dimensions."
+        "Is a reference photo enough to size the box?",
+        "A photo can show the opening style and arrangement. The supplier also needs assembled measurements, filled weight and the areas where an insert may touch the product."
       ],
       [
-        "Should bags and ribbons use the same order quantity as boxes?",
-        "State quantities separately. Extra bags, multiple ribbon lengths or different artwork versions may change the required quantities and quote."
+        "How should I describe a quantity split?",
+        "List units per design, any shared components and the quantity sent to each destination. Keep spare parts on separate lines and ask how the minimum applies to each design."
       ]
     ],
     "sections": [
       [
-        "Describe the product as it will be packed",
-        "Measure the actual assembled product, including caps and projecting parts, and provide its loaded weight. List the number of pieces in each set. For food already sealed in a tray or pouch, measure that sealed pack rather than the loose contents. For example, the <a href=\"/products/custom-sealed-macarons-window-tuck\">macaron window carton</a> must accommodate the tray rim and cover as well as the food."
+        "Begin with the item the packer will hold",
+        "<p>In the perfume box above, the widest part of the cap, the bottle shoulders and the ribbon lift compete for space. A drawing of the glass alone leaves the supplier guessing where the insert can grip. Show the cap fitted, the label in its final position and the direction the buyer should lift the bottle.</p><p>For a pump bottle, mark the dispatch position of the pump. For a tube, include the sealed end. For a set, photograph everything together and point out any items that must remain apart.</p><div class=\"mtt-review-sheet\"><p class=\"mtt-sheet-label\">Buyer worksheet</p><h3>Send the same brief to each supplier</h3><details><summary>Preview the worksheet fields</summary><ul><li>Product envelope, filled weight and protected areas</li><li>Usable box size, outer limits and packing route</li><li>Units per artwork and current file revision</li><li>Sample scope, one-time costs, delivery basis and target date</li></ul></details><p><a download=\"mtt-009-custom-packaging-brief.pdf\" href=\"/briefs/mtt-009-custom-packaging-brief.pdf\">Get the fillable PDF</a> &nbsp; <a download=\"mtt-009-custom-packaging-brief.txt\" href=\"/briefs/mtt-009-custom-packaging-brief.txt\">Download plain text</a></p></div>"
       ],
       [
-        "Use the right dimension convention",
-        "State finished internal box dimensions as length × width × height, and label product dimensions separately. A shopping bag uses width × side gusset × height and should be sized from the finished outer box with an agreed loading orientation. Do not reuse the bottle dimensions as bag dimensions. Identify the unit of measurement and mark all provisional dimensions."
+        "Which dimensions belong in a packaging brief?",
+        "<p>Use one unit throughout the drawing. The <a href=\"https://ref.gs1.org/standards/ppm\">GS1 Package and Product Measurement Standard</a> describes measuring maximum distances, including projections such as caps and lids, for relevant consumer items. Follow its product-specific convention when supplying trade-item data. Give the box designer a separate drawing of the support surfaces.</p><p>A pump can define the largest width without being a safe place for the insert to grip. Mark the maximum outline and the permitted contact area on the same view. The <a href=\"/tools/box-size-calculator\">box size calculator</a> gives you a starting size. Label it as an estimate until the supplier checks the loaded sample.</p><p class=\"article-table-hint\">On a small screen, scroll across the table to see all columns.</p><div class=\"article-table-scroll\" role=\"region\" aria-label=\"Keep product, box and shipper dimensions separate\" tabindex=\"0\"><table><caption>Keep product, box and shipper dimensions separate</caption><thead><tr><th scope=\"col\">Measurement</th><th scope=\"col\">What to send</th><th scope=\"col\">Decision it supports</th></tr></thead><tbody><tr><th scope=\"row\">Assembled item</th><td>Maximum length, width and height, filled mass and projecting parts</td><td>Where the item could hit the lid or a neighboring pack</td></tr><tr><th scope=\"row\">Contact profile</th><td>Width at the proposed support height and areas to leave clear</td><td>How to locate the product without rubbing the label</td></tr><tr><th scope=\"row\">Usable box interior</th><td>Free space after the lining, insert and accessories are in place</td><td>Whether the buyer can remove the item</td></tr><tr><th scope=\"row\">Outside limit</th><td>Closed retail box or shipping carton size, clearly labeled</td><td>Whether the pack fits a shelf, mailer or freight constraint</td></tr></tbody></table></div>"
       ],
       [
-        "Copy this enquiry checklist",
-        "<ul><li>Product name and current development stage:</li><li>Assembled product dimensions, units and loaded weight:</li><li>Items per set and individual sizes:</li><li>Packaging role: retail / gifting / parcel delivery:</li><li>Preferred structure or two options to compare:</li><li>Material and finish preferences, or undecided:</li><li>Insert, bag, card, ribbon and tissue requirements:</li><li>Quantity by size, artwork version and accessory:</li><li>Artwork files and separate foil / UV / emboss artwork, if ready:</li><li>Destination, target arrival date and delivery terms to discuss:</li><li>Optional budget range and currency:</li><li>Sample, tooling and testing requirements:</li></ul>Mark missing items “to be confirmed” instead of guessing."
+        "How should I brief quantity across several designs?",
+        "<p>Give each artwork its own line. List the design name, quantity, print route, finish and destination. If a sleeve changes by market while the box stays common, give the shared box and each sleeve separate lines. State whether spare inserts or bags need their own quantity.</p><p>A bathroom brand, for example, might pack shampoo and conditioner in matching cartons with different text. Ask which tooling can be shared, which print setups are separate and how the packer will distinguish the two versions.</p><p>Check the <a href=\"/terms\">MTT order terms</a> before splitting the work. MTT Packaging quotes from 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.<!-- kb:MTT-F-0005 --><!-- kb:MTT-F-0006 --></p>"
       ],
       [
-        "Ask for an itemized commercial scope",
-        "Separate the box, insert and accessories, and ask which print and finishing operations are included. Request sample and tooling costs separately, plus freight and any tax or duty assumptions. State whether packing takes place at your facility or elsewhere. A price for an empty box and a price for a packed gift set cover different work. Use the <a href=\"/products/coffee-tasting-flight-drawer\">coffee set</a> to consider whether tasting cards are supplied loose or placed in the box."
+        "Make the supplier assumptions visible",
+        "<ol><li><strong>Structure and sample.</strong> Say which features are fixed. Ask for the sample type, what it will demonstrate and who will approve it. For a <a href=\"/products/double-door-upright-frame-gift-box\">double-door presentation box</a>, ask for a front view with both doors closed. Check the center seam and whether the loaded insert catches either door.</li><li><strong>Unit price.</strong> List the box, insert, accessories, assembly and packing requested. Ask the supplier to identify exclusions.</li><li><strong>One-time charges.</strong> Separate setup, tooling and sample costs. Ask which changes would require another tool.</li><li><strong>Delivery.</strong> Give the delivery basis, named place and required receipt date. Separate the dispatch date from arrival at the destination.</li></ol><p>When the first price comes back, use the <a href=\"/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide\">quotation review checklist</a> to compare assumptions line by line. Keep the brief as the shared starting document.</p>"
       ],
       [
-        "Food and sensitive product details need their own review",
-        "State whether packaging touches the food directly, the storage conditions and the destination. A general “food grade” label is not enough to determine suitability for a particular use. The <a href=\"https://www.fda.gov/food/packaging-food-contact-substances-fcs/determining-regulatory-status-components-food-contact-material\">FDA explains how food-contact component status is assessed</a> for the United States; other destinations need their own review. This guide does not certify any catalogue pack."
+        "Add details for direct product contact",
+        "<p>For a food gift, identify the primary wrapper and any surface that might touch the food. A presentation box around a sealed pack raises different questions from a tray that holds an unwrapped item.</p><p>For the US market, the <a href=\"https://www.fda.gov/food/packaging-food-contact-substances-fcs/determining-regulatory-status-components-food-contact-material\">FDA guidance on food contact substances</a> explains how the status of individual components affects the material. Tell the reviewer the intended use and storage conditions. Request evidence for the specified construction and have the responsible specialist confirm what applies to the destination.</p>"
       ],
       [
-        "Keep one current specification and a clear approval path",
-        "Attach the current artwork revision and identify who approves structure, colour and the physical sample. Do not approve print files while the structure is still changing. Start with the <a href=\"/tools/gift-box-solution-builder\">box planning tool</a> if a visual draft helps, or send the checklist directly. Neither an account nor a completed tool design is required to enquire."
+        "Close the revision before requesting a sample",
+        "<p>Put the same revision on the product drawing, artwork and quote request. If the pump changes after pricing, mark its new outline and ask which costs or dimensions move. Save the previous quote against its original files.</p><p>If the structure is still open, use the <a href=\"/tools/gift-box-solution-builder\">gift box solution builder</a> to describe the intended opening and product arrangement. Ask the supplier to identify the first <a href=\"/insights/custom-packaging-sampling-process\">sample checks</a> that could rule an option out.</p>"
       ]
     ],
-    "seoTitle": "Custom Packaging Brief Checklist for Factory Quotes | MTT",
+    "seoTitle": "Custom Packaging Brief Checklist for Quotes | MTT",
     "append": false,
-    "cta": "Send your product photos, measurements, quantity and draft brief. MTT can identify missing inputs needed for a comparable quotation."
+    "cta": "Send your filled brief, marked photo and any open choices. MTT Packaging can identify missing quote inputs and recommend what to check on a physical sample.",
+    "imageAlt": "Green rigid presentation box with a perfume bottle, cream insert, ribbon lift and separate lid"
   }
 }

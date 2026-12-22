@@ -127,39 +127,48 @@
     "number": "94",
     "angle": "Skincare Packaging Quality",
     "image": "/products/mtt-r0103-0.webp",
-    "imageAlt": "Skincare box design reference with a jar and bottles in separate positions",
-    "title": "Skincare Gift Box Changes: When to Recheck Fit and Shipping",
-    "seoTitle": "Skincare Gift Box Changes: Retest Checklist | MTT",
-    "summary": "Assess bottle, insert, board, and shipping-route changes systematically before reusing a prior skincare gift-box approval sample or transit test result.",
-    "intro": "A change to the jar, serum bottle, insert or packing route can affect a previously approved skincare gift set. Compare the exact old and new configurations before reusing any fit or shipping evidence. The decision depends on what changed, the complete packed product and the agreed acceptance criteria; a visually similar component is not automatically equivalent.",
+    "imageAlt": "Navy hinged skincare box with a low jar, capped bottle and glass dropper bottle seated separately in a dark insert",
+    "title": "Skincare gift box changes that need a fit or shipping retest",
+    "seoTitle": "Skincare Gift Box Changes | Retest Checklist | MTT",
+    "summary": "Compare old and revised skincare sets, identify new contact points and decide which fit, packing and distribution checks to repeat before approval.",
+    "intro": "For skincare gift box changes, compare the revised set with the exact pack that passed the earlier review. Check closure pressure, product movement and removal first. If a change could affect transport performance, ask the test provider which checks must be repeated before relying on the previous report.",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
-    "faq": [],
-    "cta": "Send the previous and proposed product dimensions, packaging revisions, pack-out method, quantity per design and destination. MTT can review the packaging brief for orders starting at 1,000 pieces per design.",
+    "dateModified": "2026-12-23",
+    "faq": [
+      [
+        "Does the same fill volume mean the old insert will fit?",
+        "Compare the actual outside profile, closure height, filled weight and contact surfaces. Containers with the same fill volume can sit differently in a pocket."
+      ],
+      [
+        "Can I keep a previous test report after an artwork change?",
+        "Record what changed in the print and finish. Ask whether the substrate, coating, friction, construction or packing process changed as well. Have the test provider confirm the scope of the earlier evidence."
+      ],
+      [
+        "What if the retail set is unchanged but the shipper changes?",
+        "Reopen the distribution review. Compare the carton construction, pack count, dividers, orientation and route with the configuration in the report. The retail fit approval alone cannot confirm the new shipping arrangement."
+      ]
+    ],
+    "cta": "Send the original and proposed component drawings, filled weights, insert revision, packing route and quantities per design. MTT Packaging can mark the changed contact points and the samples needed for review.",
     "sections": [
       [
-        "Start with a controlled before-and-after record",
-        "<p>List each product and closure, the gift-box shell, wrap, insert, accessories, master carton and packing orientation. Identify the previous approved revision and the proposed revision. Note the product weight when filled, its sensitive finishes, and who assembles and ships the set. A supplier drawing or an approved sample is stronger evidence than a product photograph.</p><p>This guide addresses change control after an initial design has been evaluated. For designing the first insert, use the <a href=\"/insights/skincare-jar-serum-gift-box-insert-fit\">cream jar and serum insert guide</a>. The pictured <a href=\"/products/skincare-ritual-book\">book-style box</a> is a design reference, not a documented MTT test result.</p>"
+        "Which version did the earlier approval cover?",
+        "<p>The navy presentation set shown above has a short jar beside a taller bottle and a dropper. If the dropper supplier changes, the insert can still look correct from above while the bulb reaches the inside of the lid. A photograph of the open set misses that contact. If the new range combines pumps, jars and droppers, compare the <a href=\"/industries/cosmetics-skincare-packaging\">cosmetic and skincare packaging options</a> before reusing one insert across the range.</p><p>Keep a filled reference set with its packing sequence, revision and the outer carton used for the earlier review. Pair it with the proposed replacements. Record the largest outside dimensions, full weight, cap projection and contact surfaces of the parts that changed.</p><p>If the earlier file names only a product range, ask for the tested configuration and report reference before carrying its result across to another SKU.</p>"
       ],
       [
-        "Four changes that require an engineering review",
-        "<div class=\"article-table-scroll\" role=\"region\" aria-label=\"Change review table\" tabindex=\"0\"><table><caption>Compare old and proposed packaged sets</caption><thead><tr><th scope=\"col\">Change</th><th scope=\"col\">Possible effect</th><th scope=\"col\">Check with the new revision</th></tr></thead><tbody><tr><td>Taller dropper or pump</td><td>Closure may contact the lid before the box fully closes</td><td>Loaded lid clearance and normal closing</td></tr><tr><td>Wider jar lid</td><td>Opening can interfere while the body still fits</td><td>Largest permitted lid against smallest opening and removal access</td></tr><tr><td>New insert material or fold</td><td>Support, surface contact and assembly can change</td><td>Loaded fit, contact marks, assembly and removal</td></tr><tr><td>New outer carton or parcel route</td><td>The complete set experiences a different handling environment</td><td>Pack-out, orientation and an appropriate distribution evaluation</td></tr></tbody></table></div><p>The table identifies possible effects for review, not universal test outcomes. Ask the product owner which marks, leaks, breakage or cosmetic changes are unacceptable before judging a sample.</p>"
+        "What to inspect after each change",
+        "<p class=\"article-table-hint\">On a small screen, scroll across the table to see all columns.</p><div class=\"article-table-scroll\" role=\"region\" aria-label=\"Review a change against the approved set\" tabindex=\"0\"><table><caption>Review a change against the approved set</caption><thead><tr><th scope=\"col\">Changed part or operation</th><th scope=\"col\">First check on the bench</th><th scope=\"col\">Reason to reopen the packing review</th></tr></thead><tbody><tr><th scope=\"row\">Jar or bottle</th><td>Compare shoulder, base, widest diameter and filled weight</td><td>A cavity now holds the label or a narrow edge instead of the intended surface.</td></tr><tr><th scope=\"row\">Pump, cap or dropper</th><td>Close the lid slowly with the product seated</td><td>The inside lid bears on a moving part or a protective cap comes loose.</td></tr><tr><th scope=\"row\">Insert or facing</th><td>Check retention and remove the product by the intended grip</td><td>A heavier bottle can move, or the new surface marks the decoration.</td></tr><tr><th scope=\"row\">Packing line or assembly order</th><td>Watch a packer load, close and remove a full set</td><td>A new step folds the liner, changes orientation or leaves a part proud.</td></tr><tr><th scope=\"row\">Shipper or route</th><td>Compare count, orientation, outer carton and handling conditions</td><td>The earlier distribution check used a different packed arrangement.</td></tr></tbody></table></div><p>Use the <a href=\"/insights/skincare-jar-serum-gift-box-insert-fit\">jar and serum insert fit guide</a> to identify the surfaces that restrain each piece. Record the first point at which the new set behaves differently.</p>"
       ],
       [
-        "Fit checks and transport tests answer different questions",
-        "<p>A loaded appearance sample can show whether products fit, are accessible and permit the lid to close. It does not establish performance through a parcel or wholesale distribution network. Define the finished pack, the delivery route and the failure criteria with the party responsible for distribution; select an appropriate evaluation for that packaged product.</p><p>ISTA describes its procedures as tests of a specific packaged-product system, not certification of an individual material.<sup><a href=\"#source-1\">[1]</a></sup> Its guidance also identifies product, packaging and process changes as factors in determining whether testing should be repeated.<sup><a href=\"#source-2\">[2]</a></sup> Whether a particular change affects performance depends on the documented configuration and test requirements.</p>"
+        "A taller dropper in the original insert",
+        "<p>Consider a replacement bottle with the same body diameter and a taller dropper. Keep the old insert in the first trial. Seat both versions the same way, then compare the height above the insert. Bring the lid down without forcing it. Stop at the first sign of pressure on the new dropper.</p><p>A deeper pocket might recover headroom. Check the material left beneath the bottle, how far the label sits below the opening and whether a customer can grip the bottle without pulling on the closure. Repeat the trial with the adjacent products loaded.</p><p>This is a fit example. The commercial decision remains open until the buyer has compared the revised sample, cost and timing with a different bottle or a deeper box.</p>"
       ],
       [
-        "An illustrative change-control example",
-        "<p><strong>Example only:</strong> an approved set contains a cream jar and a capped serum bottle. A new marketing campaign keeps the box artwork but replaces the bottle cap with a taller dropper. The original insert drawing and box image do not establish clearance for the new closure. Measure the actual assembled bottle, review the tallest specified dimension, and close a revised loaded sample with the card and any protective layers in place.</p><p>If the new dropper changes the contact point or the loaded set, discuss the impact on the previous transport evaluation with the responsible test provider. This scenario is invented to show the decision process; it is not an MTT customer case or measured failure.</p>"
+        "When should the transport test be repeated?",
+        "<p>A loaded fit review shows contact and ease of use at the bench. The shipping review concerns the entire packed unit and its route. Keep the two decisions separate on the release sheet.</p><p>For work using an ISTA procedure, <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA guidance on retesting</a> calls for renewed testing when a change to the product, package or process could affect performance. Its exception concerns changes unrelated to performance. Ask the test provider to document the basis for the decision, including the previous configuration and the new one.</p><p>If the delivery method changes, confirm the relevant <a href=\"https://ista.org/test_procedures.php\">distribution test procedure</a> with the provider. A bulk delivery to a retailer and a parcel dispatched to an individual customer can expose the gift set to different handling. Include the <a href=\"/insights/rigid-gift-box-shipping-outer-carton\">actual shipping carton</a> in that discussion.</p>"
       ],
       [
-        "Keep the approval and quotation records separate",
-        "<p>Record the drawing and component revisions, sample owner, fit observations and approved or rejected actions. Maintain any distribution-test report as its own record, with the tested configuration and route. A packaging quotation should separately identify shell, insert, tooling, samples, assembly and freight, along with quantities by design. An approved look does not by itself approve the changed product fit, delivery route or production schedule.</p><p>For a 1,000-piece project, compare the complete assembly route in the <a href=\"/insights/skincare-gift-box-1000-units-flat-vs-assembled\">fold-flat versus assembled packing guide</a>, then review the <a href=\"/packaging/custom-skincare-gift-set-boxes\">skincare gift box options</a> with the actual products.</p>"
-      ],
-      [
-        "Sources",
-        "<ol><li id=\"source-1\"><a href=\"https://support.ista.org/portal/en/kb/articles/can-i\">ISTA: testing a packaged product rather than certifying an individual material</a>, accessed 16 November 2026.</li><li id=\"source-2\"><a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA: when a packaged product should be retested</a>, accessed 16 November 2026.</li></ol>"
+        "Make the release decision traceable",
+        "<p>Name the person who signs off fit, the person who accepts the transport evidence and the buyer who clears the revised quotation. A price approval alone leaves the packing decision open. Keep the report number, photos and a marked sample beside the revised bill of materials.</p><p>If the <a href=\"/packaging/custom-skincare-gift-set-boxes\">skincare gift set</a> ships flat for local assembly, record who performs the final fit check and where the finished set enters distribution.</p><div class=\"mtt-review-sheet\"><p class=\"mtt-sheet-label\">Buyer worksheet</p><h3>Skincare pack change review</h3><details><summary>Preview the worksheet fields</summary><ul><li>Original and revised component measurements</li><li>Pressure, movement and removal observations</li><li>Previous report, new test scope and reviewer decision</li></ul></details><p><a download=\"mtt-094-skincare-change-review.pdf\" href=\"/briefs/mtt-094-skincare-change-review.pdf\">Get the fillable PDF</a> &nbsp; <a download=\"mtt-094-skincare-change-review.txt\" href=\"/briefs/mtt-094-skincare-change-review.txt\">Download plain text</a></p></div>"
       ]
     ]
   }

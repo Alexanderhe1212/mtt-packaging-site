@@ -1,0 +1,57 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    070
+Holiday packaging milestones
+
+Start from the receiving slot. Record a named owner and a confirmed date
+for each handover.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Receiving and delivery
+Check the dock booking separately from the retail launch and the factory
+handover.
+
+Receiving site, time zone and slot  ______________________________________
+
+Goods available for sale by  _____________________________________________
+
+Agreed delivery term and named place  ____________________________________
+
+Forwarder cut-off and cargo-ready date  __________________________________
+
+02   Production release
+Confirm what can proceed and which approval the production slot depends
+on.
+
+Release date and owner  __________________________________________________
+
+Quantity per design / pack-out variant  __________________________________
+
+Final finish trial and artwork sign-off  _________________________________
+
+Finished insert and shipper approval  ____________________________________
+
+03   Sample and fallback
+Keep the last safe date for a revision visible to the team making the
+decision.
+
+Loaded white sample due / reviewer  ______________________________________
+
+Time reserved for rework and review  _____________________________________
+
+Simpler route / recheck required  ________________________________________
+
+Latest decision date and decision owner  _________________________________
+
+DECISION CHECK
+Hold a date if it relies on an unconfirmed booking, omitted approval or
+untested fallback.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/holiday-packaging-production-planning
+
+International Chamber of Commerce  /  Incoterms rules
+https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020

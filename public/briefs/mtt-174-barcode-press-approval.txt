@@ -1,0 +1,57 @@
+MTT PACKAGING    /    BUYER WORKSHEET    /    174
+Barcode print approval
+
+Use one sheet per symbol and print revision. Keep the verifier report with
+the finished sample.
+
+Project  _______________________   Revision  ________   Date  __________
+
+01   Data and artwork
+Compare the encoded value with the approved item record before inspecting
+print quality.
+
+Item ID and approved data reference  _____________________________________
+
+Symbol type and scan location  ___________________________________________
+
+Size and quiet-zone requirement / source  ________________________________
+
+Panel and distance from fold or join  ____________________________________
+
+02   Converted sample
+Inspect the production stock, coating and fold. Run the actual variable
+code if used.
+
+Stock, finish and proof revision  ________________________________________
+
+Tested lot or date print area  ___________________________________________
+
+Report ID and measurement settings  ______________________________________
+
+Required result / measured result  _______________________________________
+
+03   Destination review
+Have the responsible reviewer confirm mark scope, date and approved
+artwork.
+
+Market and packaging layer  ______________________________________________
+
+Required marks and reference version  ____________________________________
+
+Approved file ID and reviewer  ___________________________________________
+
+Change that triggers another check  ______________________________________
+
+DECISION CHECK
+Hold a mismatched item code, a missing verification result or an
+unapproved destination mark.
+
+Decision (hold / revise / accept)  ____________________________________
+
+Next action and evidence required  ____________________________________
+
+GUIDE
+https://mttpackaging.com/insights/packaging-barcodes-compliance-symbols-print-guide
+
+GS1  /  Checks for printed barcode quality
+https://support.gs1.org/support/solutions/articles/43000734141

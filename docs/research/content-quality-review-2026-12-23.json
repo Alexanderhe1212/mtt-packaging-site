@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "christmas-drawer-gift-box-packout-review",
+    "primaryQuery": "christmas gift boxes",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page drew more impressions and fewer clicks. Its position also moved, so the data do not isolate the effect of the previous title.",
+    "customerDecision": "A gift buyer needs to approve the loaded drawer map and reconcile the shipping carton with the export packing list.",
+    "reviewEvidence": [
+      "Compared the visible cabinet, its pull tabs and the drawer arrangement with the product image. The article asks the buyer to supply the contents.",
+      "Checked document fields against the International Trade Administration guide and kept the handling trial separate from transport testing.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "folding-carton-pantone-delta-e-color-matching",
+    "primaryQuery": "color matching for folding cartons",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page had impressions with no clicks. The limited volume supports a reference-based proof review but no conclusion about search preference.",
+    "customerDecision": "A print buyer needs to identify the exact reference surface, measurement method and finish to accept on a repeat run.",
+    "reviewEvidence": [
+      "Reviewed the coated and uncoated suffixes with Pantone and the difference formula with CIE. The printer and buyer agree the acceptance value.",
+      "Checked the distinction between instrument setup and viewing conditions against ISO 13655 and ISO 3664. Inspected the visible carton image and wording.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "how-to-write-a-packaging-brief",
+    "primaryQuery": "custom packaging brief checklist for factory quotes",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page appeared in more than one purchasing context, including an Australian packaging brief query. A sample of queries is too small to generalize across industries.",
+    "customerDecision": "A brand owner needs comparable offers for one set of items with several artwork versions, packing requirements and delivery assumptions.",
+    "reviewEvidence": [
+      "Checked physical and commercial fields in the worksheet against the article. The per-design quantity and order-value conditions use the current order terms.",
+      "Used GS1 measurement terminology and confined the FDA reference to the US food-contact context. No regulatory approval or price is implied.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet.",
+      "Matched the estimating step to the size calculator and the closed-door sample request to the upright frame product. A product picture cannot establish final dimensions."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "void-fill-vs-fitted-inserts",
+    "primaryQuery": "void fill vs custom inserts",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page gained impressions while clicks stayed absent. The comparison focuses on a decision the buyer can repeat on a real pack.",
+    "customerDecision": "A fulfillment buyer needs to compare gap filling with product restraint and decide what to observe in matching packed trials.",
+    "reviewEvidence": [
+      "Checked the scope of the UPS guidance and the ISTA procedure directory. Separated the function of loose material from a shaped seat.",
+      "Compared the proposed alternatives using common contents and route, with packing observations and performance evidence recorded separately.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet.",
+      "Checked Regulation (EU) 2025/40, Articles 10 and 24. Kept the functional design record separate from shipping fill and stated the later-of date. No conformity approval is supplied."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 9,
+      "conversion": 5
+    },
+    "total": 92,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "drawer-box-clearance-ribbon-pull",
+    "primaryQuery": "drawer sleeve clearance and ribbon pull fit",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The two periods had similar page exposure and no clicks. The comparison is a controlled revision of an existing engineering case.",
+    "customerDecision": "A confectionery buyer needs to establish whether a snag comes from the sleeve, loaded height, insert or ribbon before changing the drawing.",
+    "reviewEvidence": [
+      "Cross-checked the published artwork and finish accounts of the October quotation. Outside size, truffle count and paper weights are quote facts. The fit and approval are open.",
+      "Checked the distinction between a total clearance and local rubbing, retained the existing cutaway and separated the RISE material reference from project tolerances.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "holiday-packaging-production-planning",
+    "primaryQuery": "christmas packaging checklist for buyers",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. Impressions rose while the previous period had a single click. Seasonal timing and sparse clicks limit causal conclusions.",
+    "customerDecision": "A seasonal buyer needs a last release date for packaging and a decision point for partial freight or a late language card.",
+    "reviewEvidence": [
+      "Checked the named handover and delivery responsibilities against ICC guidance. No transit, booking or production time is guaranteed.",
+      "Matched the cabinet to the image, reviewed the description of hot foil with Holmen and checked current per-design and per-order terms.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 93,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "packaging-barcodes-compliance-symbols-print-guide",
+    "primaryQuery": "packaging barcodes and compliance symbols",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page appeared at lower average positions with no clicks. Retained the preflight intent while removing a blanket clearance and ink instruction.",
+    "customerDecision": "A retail pack owner needs to distinguish correct encoded content, print verification and responsibility for market marks.",
+    "reviewEvidence": [
+      "Checked GS1 quiet-zone, verifier and packaging guidance. Corrected the standard reference to ISO/IEC 15416 for linear symbols and ISO/IEC 15415 for two-dimensional symbols.",
+      "Checked the Commission packaging overview. Assigned applicability and current artwork to the responsible market reviewer. Rechecked the diagram at narrow widths and corrected the product photograph description.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "rigid-gift-box-shipping-outer-carton",
+    "primaryQuery": "rigid gift box shipping",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. Page impressions increased with no recorded clicks. The revision focuses on sizing a shipper from the closed retail unit and its protection.",
+    "customerDecision": "A distribution buyer needs to request clear internal sizes, compare sealed exterior volume and record damage by layer.",
+    "reviewEvidence": [
+      "Checked the sizing relationship in each axis, including shared dividers, recessed caps and a single unit. The measured outside is used for freight.",
+      "Replaced an unconfirmed carrier citation with identifiable UPS guidance. Checked the scope of the FEFCO design code, ISTA procedures and retest guidance.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet.",
+      "Linked the measurement convention and checked DHL Global Forwarding on W/M and local handling. The four volumes are sensitivity examples for a single linear rate. No rates or universal switch volume are claimed."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 96,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "shoulder-neck-rigid-box-tolerance-reveal-guide",
+    "primaryQuery": "shoulder-neck rigid box",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page appeared close to the first page of results on average. No query-level click pattern justifies a universal reveal height.",
+    "customerDecision": "A buyer needs to distinguish a visible seam problem from lid interference and product contact at closure.",
+    "reviewEvidence": [
+      "Removed unsupported reveal ranges, caliper prescriptions and timing promises. Compared the illustration with the closed seam, visible collar and stop-surface descriptions.",
+      "Checked RISE and ISO 187 for material context. The buyer and supplier set limits from the actual finished sample. Tested the stacked figure on narrow screens.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 19,
+      "technical": 18,
+      "human": 14,
+      "seo": 9,
+      "geo": 9,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 94,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  },
+  {
+    "slug": "skincare-gift-box-change-retest-checklist",
+    "primaryQuery": "skincare gift box changes",
+    "searchEvidence": "Compared Search Console page data for 23 November through 20 December 2026 with the preceding 28 days. The page had limited exposure in both periods. The existing change-control intent remains distinct from first-time insert selection.",
+    "customerDecision": "A skincare set owner needs to decide whether a revised dropper, insert or route is covered by earlier evidence.",
+    "reviewEvidence": [
+      "Checked the change and retest wording against the ISTA support article and procedure directory. The test provider documents applicability and appropriate evaluation.",
+      "Compared the photo with the bottle and jar positions. The taller dropper is an illustrative change. The article makes no claim about a completed test or commercial outcome.",
+      "Compared the visible questions and structured answers at four viewport widths. Checked local PDF form round trips and the plain text worksheet.",
+      "Checked the industry comparison against a change in product mix. The advice asks buyers to recheck the support points."
+    ],
+    "score": {
+      "customer": 10,
+      "insight": 18,
+      "technical": 19,
+      "human": 14,
+      "seo": 9,
+      "geo": 10,
+      "trust": 10,
+      "conversion": 5
+    },
+    "total": 95,
+    "unresolvedFactualIssues": [],
+    "date": "2026-12-23"
+  }
+]
