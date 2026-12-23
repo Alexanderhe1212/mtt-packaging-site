@@ -3,6 +3,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
+import { catalogueForImages } from './product-data.mjs';
+import { productImageIndices } from '../lib/product-images.mjs';
 
 const CONCURRENCY = 8;
 
@@ -28,22 +30,12 @@ async function needsBuild(source, target, expectedWidth = null) {
   return false;
 }
 
-const products = (
-  await Promise.all(
-    [
-      'lib/products.json',
-      'lib/products-expanded.json',
-      'lib/products-november-17.json',
-      'lib/products-november-18.json',
-    ].map(async (p) => JSON.parse(await fs.readFile(p, 'utf8')))
-  )
-).flat();
+const products = catalogueForImages();
 
 await fs.mkdir('public/products/thumbs', { recursive: true });
 const thumbTasks = [];
 for (const p of products) {
-  const views = p.conceptSingleView ? 1 : p.structure === 'fold-flat' ? 6 : 5;
-  for (let view = 0; view < views; view++) {
+  for (const view of productImageIndices(p)) {
     const source = 'public' + p.image.replace('.webp', `-${view}.webp`);
     const target = 'public/products/thumbs/' + path.basename(source);
     thumbTasks.push({ source, target });
@@ -61,9 +53,15 @@ await runPool(thumbTasks, async ({ source, target }) => {
 console.log(`${thumbTasks.length} product thumbnails prepared; full-size originals preserved.`);
 
 await fs.mkdir('public/products/cards', { recursive: true });
+// The catalogue reserves a square display slot. A srcset descriptor must
+// report the actual resource width, which varies with the uploaded artwork.
+const primaryWidths = new Map();
 await runPool(products, async (p) => {
   const source = 'public' + p.image.replace('.webp', '-0.webp');
   const target = 'public/products/cards/' + path.basename(source);
+  const { width } = await sharp(await fs.readFile(source)).metadata();
+  if (!width || width <= 320) throw Error('Missing full-width catalogue original: ' + source);
+  if (width !== 500) primaryWidths.set(p.image, width);
   if (await needsBuild(source, target, 320)) {
     await sharp(await fs.readFile(source))
       .resize({ width: 320, height: 320, fit: 'inside', withoutEnlargement: true })
@@ -71,6 +69,11 @@ await runPool(products, async (p) => {
       .toFile(target);
   }
 });
+const widthFile = 'lib/product-image-widths.json';
+const index = JSON.stringify(Object.fromEntries([...primaryWidths].sort()), null, 2) + '\n';
+if (await fs.readFile(widthFile, 'utf8').catch(() => '') !== index) {
+  await fs.writeFile(widthFile, index);
+}
 console.log(`${products.length} responsive catalogue images prepared.`);
 
 // Small navigation marks retain the full-size source for larger placements.

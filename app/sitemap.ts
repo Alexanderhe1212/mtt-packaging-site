@@ -9,7 +9,7 @@ export const dynamic = 'force-static';
 // Real content/git last-modified dates per static route (never build date for unchanged pages).
 const PAGE_LASTMOD: Record<string, string> = {
   '': '2026-12-22',
-  about: '2026-11-25',
+  about: '2026-12-23',
   author: '2026-12-22',
   reviews: '2026-12-22',
   contact: '2026-12-22',

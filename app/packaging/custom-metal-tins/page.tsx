@@ -94,7 +94,7 @@ export default function Page() {
           <h1>Custom Metal Tins</h1>
           <p>
             Order custom metal tins and tinplate containers from our Changzhou, Jiangsu, China factory in 0.23 to 0.28 mm{' '}
-            <a href="https://www.iso.org/standard/65638.html" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.iso.org/standard/85098.html" target="_blank" rel="noopener noreferrer">
               ISO 11949 electrolytic tinplate
             </a>{' '}
             with coordinated rigid gift boxes and inserts. Bulk production starts at MOQ 1,000 pcs per design and US$2,000 per order, always beginning with an approved physical sample before tooling or mass production.
@@ -199,7 +199,7 @@ export default function Page() {
         <ul>
           <li>
             <strong>Material and gauge:</strong> specify 0.23 to 0.28 mm{' '}
-            <a href="https://www.iso.org/standard/65638.html" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.iso.org/standard/85098.html" target="_blank" rel="noopener noreferrer">
               ISO 11949 tinplate
             </a>{' '}
             grade and separate body, lid, and internal lacquer requirements so quotes remain comparable.
@@ -320,7 +320,7 @@ export default function Page() {
               <p style={{ margin: 0 }}>
                 {a}{' '}
                 {q.includes('tinplate gauge') ? (
-                  <a href="https://www.iso.org/standard/65638.html" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85rem' }}>
+                  <a href="https://www.iso.org/standard/85098.html" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85rem' }}>
                     (ISO 11949 reference)
                   </a>
                 ) : null}

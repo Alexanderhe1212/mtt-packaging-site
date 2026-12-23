@@ -30,6 +30,12 @@ try {
   await page.goto(base + route + '?q=' + encodeURIComponent(query), {waitUntil:'networkidle0'});
   assert.deepEqual(await page.$$eval('.product-card', cards => cards.map(card => new URL(card.href).pathname)), [route + slug]);
  }
+ // Bookmarks using an earlier material label still resolve to the same design.
+ const oldPaper='157 gsm anti-scuff matte-laminated C2S art paper or 120 gsm dyed specialty paper with grain aligned parallel to spine hinge';
+ const hinged=all.find(p=>p.code==='MTT-R1398');
+ await page.goto(base+'/products/?wrap='+encodeURIComponent(oldPaper),{waitUntil:'networkidle0'});
+ assert.deepEqual(await page.$$eval('.product-card',cards=>cards.map(card=>new URL(card.href).pathname)),['/products/'+hinged.slug]);
+ assert.equal(await page.$eval('select[data-filter-action="wrap"]',e=>e.value),hinged.wrap);
  // Jar/tin collection keeps existing product URLs and composes with family filters.
  for(const prefix of ['']){
   await page.goto(base+prefix+'/products/',{waitUntil:'networkidle0'});

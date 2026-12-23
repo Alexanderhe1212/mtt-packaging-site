@@ -154,6 +154,7 @@ stage_build() {
   fi
   step npm run audit:dependencies
   step npm run build
+  step node scripts/check-standard-links.mjs
   step node scripts/check-sample-fit.mjs
   step node --experimental-strip-types scripts/check-ppwr.mjs
   step node --experimental-strip-types scripts/check-insert-cost.mjs

@@ -2,25 +2,38 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
-const products=(await Promise.all(['lib/products.json','lib/products-expanded.json','lib/products-november-17.json','lib/products-november-18.json'].map(async p=>JSON.parse(await fs.readFile(p,'utf8'))))).flat();
-let originalBytes=0,thumbnailBytes=0;
+import { catalogueForImages } from './product-data.mjs';
+import { productImageIndices } from '../lib/product-images.mjs';
+
+const products = catalogueForImages();
+const catalogue = await fs.readFile('dist/client/products.html','utf8');
+const mainGrid = catalogue.split('class="product-grid"')[1];
+assert(mainGrid, 'No product grid');
+const imageSets = new Set([...mainGrid.matchAll(/<img\b[^>]*srcset="([^"]+)"/gi)].map(m => m[1]));
+let originalBytes=0, thumbnailBytes=0, totalViews=0;
 for(const p of products){
- const card='dist/client/products/cards/'+path.basename(p.image.replace('.webp','-0.webp'));
- assert((await sharp(card).metadata()).width===320);
- for(let i=0;i<(p.conceptSingleView?1:p.structure==='fold-flat'?6:5);i++){
-  const name=path.basename(p.image.replace('.webp',`-${i}.webp`));
-  const original='dist/client/products/'+name,thumb='dist/client/products/thumbs/'+name;
-  const meta=await sharp(thumb).metadata();assert(meta.width<=160&&meta.height<=160,name);
-  originalBytes+=(await fs.stat(original)).size;thumbnailBytes+=(await fs.stat(thumb)).size;
- }
- for(const prefix of ['']){
-  const html=await fs.readFile(`dist/client/${prefix}products/${p.slug}.html`,'utf8');
-  for(let i=0;i<(p.conceptSingleView?1:p.structure==='fold-flat'?6:5);i++)assert(html.includes('/products/thumbs/'+path.basename(p.image.replace('.webp',`-${i}.webp`))),p.slug);
-  assert(html.includes('fetchPriority="high"')||html.includes('fetchpriority="high"'),p.slug);
- }
+  const card='dist/client/products/cards/'+path.basename(p.image.replace('.webp','-0.webp'));
+  assert.equal((await sharp(card).metadata()).width,320,card);
+  const originalPath=p.image.replace('.webp','-0.webp');
+  const {width}=await sharp('dist/client'+originalPath).metadata();
+  const expected=`${card.slice('dist/client'.length)} 320w, ${originalPath} ${width}w`;
+  assert(imageSets.has(expected), p.code + ' missing responsive widths: ' + expected);
+  const html=await fs.readFile('dist/client/products/'+p.slug+'.html','utf8');
+  for(const index of productImageIndices(p)){
+    const name=path.basename(p.image.replace('.webp','-'+index+'.webp'));
+    const original='dist/client/products/'+name,thumb='dist/client/products/thumbs/'+name;
+    const meta=await sharp(thumb).metadata();
+    assert(meta.width<=160&&meta.height<=160,name);
+    assert(html.includes('/products/thumbs/'+name),p.slug+' missing '+name);
+    originalBytes+=(await fs.stat(original)).size;
+    thumbnailBytes+=(await fs.stat(thumb)).size;
+    totalViews++;
+  }
+  assert(/fetchpriority="high"/i.test(html),p.slug);
+  if(p.structureModel)assert(html.includes('3D structure illustration'),p.slug);
 }
 assert(thumbnailBytes<originalBytes);
-console.log(`${products.reduce((n,p)=>n+(p.conceptSingleView?1:p.structure==='fold-flat'?6:5),0)} thumbnails and ${products.length} page references pass; ${Math.round(1000*(1-thumbnailBytes/originalBytes))/10}% smaller combined thumbnail payload.`);
+console.log(totalViews+' thumbnails and '+products.length+' product pages pass. Thumbnail payload fell by '+Math.round(1000*(1-thumbnailBytes/originalBytes))/10+'%.');
 
 for(const width of [54,108]){
  const file=`dist/client/brand/responsive/mtt-gold-triangle-${width}.webp`;

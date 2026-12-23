@@ -2,10 +2,10 @@ import RelatedPackagingStudies from "../../components/RelatedPackagingStudies";
 import MttShowcaseVideo from "../../components/MttShowcaseVideo";
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
-import { breadcrumb, organization, siteUrl, businessSummary } from "../../lib/seo";
+import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
 const aboutDescription =
-  "MTT Packaging is a custom packaging partner in Changzhou, China developing rigid boxes, cartons, mailers, bags and inserts from sample to export delivery.";
+  "Check MTT Packaging’s Changzhou factory, sample process and order minimums. See how to brief custom rigid boxes, cartons, mailers, bags and inserts.";
 
 export const metadata: Metadata = {
   title: "About MTT Packaging | Packaging Manufacturing Partner",
@@ -31,8 +31,7 @@ const structuredData = {
     {
       "@type": "AboutPage",
       name: "About MTT Packaging",
-      description:
-        "MTT Packaging develops custom packaging with a factory in Changzhou, Jiangsu, China.",
+      description: aboutDescription,
       url: `${siteUrl}/about`,
       about: {"@id": organization["@id"]},
     },
@@ -83,7 +82,9 @@ export default function AboutPage() {
           <p>About</p>
           <h1>Your Custom Packaging Partner in China</h1>
           <p>
-            {businessSummary}
+            MTT Packaging develops custom boxes, mailers, paper bags and inserts with a factory in Changzhou, Jiangsu, China.
+            Review a physical sample before production. Orders start at 1,000 pieces per design and US$2,000 in product value
+            per order, excluding freight, samples, tooling and other fees.
           </p>
         </div>
         <img
@@ -101,17 +102,22 @@ export default function AboutPage() {
         </div>
         <div>
           <p>
-            MTT Packaging is a packaging development and manufacturing partner
-            with a factory in Changzhou, Jiangsu, China. We work with international brands to develop packaging
-            structures, materials, finishes and inserts as one integrated system.
+            See what to confirm with our <a className="ed-text-link" href="/about/changzhou-rigid-box-factory">Changzhou rigid box factory</a> and
+            compare <a className="ed-text-link" href="/case-studies">packaging case studies</a> before you send a brief.
           </p>
           <p>
-            Every project starts with a real product brief: dimensions, weight,
-            fragility, sales channel, quantity and delivery destination. From
-            that brief, we recommend a structure, select materials, engineer the
-            insert, develop the artwork, coordinate a physical sample and manage
-            production through suitable manufacturing capabilities, export packing and delivery.
+            Start with the product, quantity, sales channel and destination. These three comparisons help us choose
+            the right sample for the decision you need to make.
           </p>
+          <table className="about-brief">
+            <caption>What to send for a packaging sample</caption>
+            <thead><tr><th scope="col">Decision</th><th scope="col">What to share</th><th scope="col">What to check</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Product fit</th><td>Closed dimensions, weight and a photo of the fragile areas</td><td>Load a plain sample. Check the lid clearance and lift the item out.</td></tr>
+              <tr><th scope="row">Print and finish</th><td>Artwork, colour reference and the surfaces that will touch</td><td>Compare a printed proof on the proposed paper. Inspect folds and rub marks.</td></tr>
+              <tr><th scope="row">Freight</th><td>Order quantity, destination and intended shipping method</td><td>Compare the packed carton size, gross weight and units per carton across options.</td></tr>
+            </tbody>
+          </table>
           <p>
             Our primary contact is Hugo He, who coordinates the commercial brief
             and project details from first review through delivery. You can
@@ -124,7 +130,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <MttShowcaseVideo compact />
+      <MttShowcaseVideo compact chapterLinks />
 
       <section className="about-section about-capabilities">
         <div>

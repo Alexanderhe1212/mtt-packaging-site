@@ -243,7 +243,7 @@ export default function MttRigidBoxShowcaseWatchPage() {
           </a>{" "}
           board caliper checks, and pre-shipment quality control under{" "}
           <a
-            href="https://www.iso.org/standard/1141.html"
+            href="https://www.iso.org/standard/2859-1"
             target="_blank"
             rel="noopener noreferrer"
           >

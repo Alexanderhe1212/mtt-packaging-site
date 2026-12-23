@@ -52,8 +52,10 @@ export const mttShowcaseVideoSchema = {
 
 export default function MttShowcaseVideo({
   compact = false,
+  chapterLinks = false,
 }: {
   compact?: boolean;
+  chapterLinks?: boolean;
 }) {
   return (
     <section
@@ -89,7 +91,7 @@ export default function MttShowcaseVideo({
               color: "#d6b470",
             }}
           >
-            41-Second Factory Showcase · EN / 中文双语字幕
+            {chapterLinks ? "Factory Showcase" : "41-Second Factory Showcase"} · EN / 中文双语字幕
           </p>
           <h2
             id="mtt-showcase-heading"
@@ -112,10 +114,12 @@ export default function MttShowcaseVideo({
               color: "#d2dbd5",
             }}
           >
-            From V-grooved magnetic closures and shoulder-neck gift sets to
+            {chapterLinks ? (
+              <>Watch the opening sequence, then compare the blank sample and the fitted insert. Use the chapter links to check what to request for your product.</>
+            ) : <>From V-grooved magnetic closures and shoulder-neck gift sets to
             physical white-dummy fit testing around your real bottle or jar,
             direct from our Changzhou factory with MOQ 1,000 pieces per design
-            and US$2,000 minimum product value per order.
+            and US$2,000 minimum product value per order.</>}
           </p>
           <div
             style={{
@@ -127,7 +131,14 @@ export default function MttShowcaseVideo({
               color: "#ead7ad",
             }}
           >
-            {[
+            {chapterLinks ? (
+              <nav aria-label="Factory video chapters" className="about-chapters">
+                <a href="/videos/mtt-rigid-box-showcase#clip-structures">Box structures</a>
+                <a href="/videos/mtt-rigid-box-showcase#clip-sampling">Plain sample</a>
+                <a href="/videos/mtt-rigid-box-showcase#clip-inserts">Fitted inserts</a>
+                <a href="/videos/mtt-rigid-box-showcase#clip-moq">Export packing</a>
+              </nav>
+            ) : [
               "White-Dummy First",
               "MOQ 1,000 pcs / US$2,000",
               "EU PPWR BOM Ready",
@@ -210,7 +221,7 @@ export default function MttShowcaseVideo({
           >
             <source src="/videos/mtt-rigid-showcase.mp4" type="video/mp4" />
             Your browser does not support HTML5 video.{" "}
-            <a href="/videos/mtt-rigid-showcase.mp4">Download the 41-second MTT showcase video</a>.
+            <a href="/videos/mtt-rigid-showcase.mp4">{chapterLinks ? 'Download the MTT factory video' : 'Download the 41-second MTT showcase video'}</a>.
           </video>
         </div>
       </div>

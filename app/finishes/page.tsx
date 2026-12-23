@@ -368,8 +368,9 @@ export default function FinishesLibraryPage() {
         <h2 id="eu-print-recyclable-finishes">Will the metallic finish match the proof and suit the recycling brief?</h2>
         <p>
           Proof the brand colour and the metallic detail separately. For an offset job, record the stock, print condition and
-          the edition of the agreed standard. Check the publication status of{" "}
-          <a href="https://www.iso.org/standard/93279.html">ISO 12647-2</a> before using a revision in a contract.
+          the edition of the agreed standard. For example, distinguish the published{" "}
+          <a href="https://www.iso.org/standard/57833.html">ISO 12647-2:2013</a> from the{" "}
+          <a href="https://www.iso.org/standard/93279.html">ISO/DIS 12647-2 draft</a>. Confirm the edition with the printer before signing.
           Use an agreed measurement procedure such as{" "}
           <a href="https://www.iso.org/standard/65430.html">ISO 13655</a> for relevant colour measurements.
           Keep a decorated reference and inspect the metallic area from more than one angle.

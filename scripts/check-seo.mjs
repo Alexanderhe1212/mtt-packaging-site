@@ -7,6 +7,8 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { collectProductJsonPaths } from './product-data.mjs';
+import { productImageIndices } from '../lib/product-images.mjs';
 
 const ROOT = process.cwd();
 const BANNED_RE =
@@ -39,13 +41,6 @@ function collectGuideJsonPaths() {
     (m) => m[1],
   );
   return matches.filter((name) => name !== 'buyer-article-updates.json').map((name) => `lib/${name}`);
-}
-
-function collectProductJsonPaths() {
-  const productsSrc = fs.readFileSync(path.join(ROOT, 'lib/products.ts'), 'utf8');
-  return [...productsSrc.matchAll(/from\s+['"]\.\/([^'"]+\.json)['"]/g)].map(
-    (m) => `lib/${m[1]}`,
-  );
 }
 
 function checkGuides(errors, modifiedFiles) {
@@ -156,11 +151,13 @@ function checkProducts(errors) {
         errors.push(`${p.code}: descriptionZh length ${zhDescLen} outside 50..320`);
       }
 
-      const indices = p.conceptSingleView
-        ? [0]
-        : p.structure === 'fold-flat'
-          ? [0, 1, 2, 3, 4, 5]
-          : [0, 1, 2, 3, 4];
+      if (p.image !== '/products/' + p.code.toLowerCase() + '.webp') {
+        errors.push(p.code + ': image prefix does not match the product code');
+      }
+      if (p.conceptSingleView && p.structure === 'fold-flat') {
+        errors.push(p.code + ': a fold-flat gallery needs its unfolded view');
+      }
+      const indices = productImageIndices(p);
       for (const idx of indices) {
         const relImg = String(p.image || '').replace('.webp', `-${idx}.webp`).replace(/^\/+/, '');
         if (!fs.existsSync(path.join(ROOT, 'public', relImg))) {

@@ -2,6 +2,7 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 """Check enquiry-catalogue schema and three expanded buying guides in built HTML."""
 import json
+from runpy import run_path
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -22,9 +23,17 @@ class Page(HTMLParser):
 # Editorial dates follow the site's Shanghai business calendar, regardless of runner timezone.
 business_today = datetime.now(ZoneInfo('Asia/Shanghai')).date()
 root=Path('dist/client')
-products=json.loads(Path('lib/products.json').read_text())+json.loads(Path('lib/products-expanded.json').read_text())+json.loads(Path('lib/products-november-17.json').read_text())+json.loads(Path('lib/products-november-18.json').read_text())
+# Use the preflight catalogue, including batches added after the original gallery launch.
+products=run_path('scripts/preflight-mtt.py')['collect_products']()
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 dates={n.find('s:loc',ns).text:n.findtext('s:lastmod',None,ns) for n in ET.parse(root/'sitemap.xml').getroot()}
+images_ns={**ns, 'i':'http://www.google.com/schemas/sitemap-image/1.1'}
+image_urls={
+    entry.findtext('s:loc', namespaces=images_ns):
+        [node.text for node in entry.findall('i:image/i:loc',images_ns)]
+    for entry in ET.parse(root/'sitemap-products.xml').getroot()
+}
+assert len(image_urls)==len(products), 'Product sitemap and catalogue sizes disagree'
 for p in products:
     for prefix in ('products/',):
         path=prefix+p['slug'];page=Page((root/(path+'.html')).read_text())
@@ -33,6 +42,9 @@ for p in products:
         web=next(n for n in nodes if n.get('@type')=='WebPage' and n.get('identifier')==p['code'])
         assert web['url']=='https://mttpackaging.com/'+path,path
         assert len(web['image'])==(1 if p.get('conceptSingleView') else 6 if p['structure']=='fold-flat' else 5),path
+        expected = ['https://mttpackaging.com/products/'+p['code'].lower()+f'-{i}.webp' for i in range(len(web['image']))]
+        assert web['image']==expected, (path,'Gallery uses artwork assigned to another product')
+        assert image_urls[web['url']]==expected, (path,'Image sitemap and structured gallery disagree')
         if p['structure']=='fold-flat': assert web['image'][-1].endswith('-5.webp'),path
         assert web['inLanguage']==('zh-Hans' if prefix.startswith('zh') else 'en'),path
         trail=next(n for n in nodes if n.get('@type')=='BreadcrumbList')

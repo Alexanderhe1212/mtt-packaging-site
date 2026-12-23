@@ -1,14 +1,20 @@
 import guides from '../lib/product-buyer-guides.json';
 import {fitFields} from '../lib/sample-fit';
 type ProductGuideEntry = {
+  sampleQuestion?: [string, string];
+  guideLabel?: [string, string];
   answer: [string, string];
   selection: [string, string];
   review: [string, string];
   guide: string;
   faqs?: Array<{ q: [string, string]; a: [string, string] }>;
 };
+export function getProductGuide(code:string): ProductGuideEntry | undefined {
+  return (guides as unknown as Record<string,ProductGuideEntry>)[code];
+}
+
 export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boolean}) {
-  const guide=(guides as unknown as Record<string, ProductGuideEntry>)[code];
+  const guide=getProductGuide(code);
   const i=zh?1:0;
   if (!guide) return null;
   const faqs = guide.faqs ?? [];
@@ -23,8 +29,15 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
             <a className="fit-jump" href="#pack-measurements">Enter measurements for this design ↓</a>
           </section>
     )}
+    {guide.sampleQuestion && !fitFields(code) && (
+      <section className="fit-review" id="fit-review" aria-labelledby="fit-question">
+        <h2 id="fit-question">{guide.sampleQuestion[i]}</h2>
+        <p>{guide.selection[i]}</p>
+        <p>{guide.review[i]}</p>
+      </section>
+    )}
     <aside className="product-buying-resources">
-      <p><a href={`/insights/${guide.guide}`}>{zh?'阅读相关选型指南（英文） →':'Read the related selection guide →'}</a></p>
+      <p><a href={`/insights/${guide.guide}`}>{guide.guideLabel?.[i] ?? (zh?'阅读相关选型指南（英文） →':'Read the related selection guide →')}</a></p>
       {code==='MTT-R0612' && <div>
         <h3>{zh?'同一场会议有多种礼品组合，怎样询价？':'How should we brief different attendee kits for the same event?'}</h3>
         <p>{zh?'把普通、嘉宾等每种组合分别列一行，写明两件礼品含零售包装的尺寸和重量、胸牌何时装入，以及各组合数量。若希望共用外套，请用最高的一组检查抽拉净空，再用最小的一组检查礼品是否会窜到胸牌位。尺寸差异较大时，可先比较更换内托与另做一款盒子的方案。':'List each attendee version on a separate line with its quantity, the packed dimensions and weight of both gifts, and the point at which staff add the badge. To share a sleeve, test the tallest combination for drawer clearance and the smallest for movement into the badge well. If one tray cannot hold both securely, compare a version-specific insert with a separate box design.'}</p>
@@ -46,8 +59,8 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
       {code==='MTT-R1203' && <p><a href="/insights/cosmetic-gift-box-paperboard-dividers">{zh?'礼盒分隔与内托指南 →':'Compare cosmetic dividers →'}</a>{' · '}<a href={zh?'/zh/products/skincare-ritual-book':'/products/skincare-ritual-book'}>{zh?'比较书型护肤套盒':'Compare skincare book box'}</a></p>}
       {code==='MTT-R1495' && <div>
         <h2>{zh?'12格与24格双开门倒数日历硬盒如何选型？':'How do 12-day and 24-day rigid advent calendar boxes compare?'}</h2>
-        <p>{zh?guide.answer[1]:guide.answer[0]}</p>
-        <div style={{overflowX:'auto'}}><table className="comparison-table"><thead><tr><th scope="col">{zh?'方案维度':'Decision factor'}</th><th scope="col">{zh?'12格双开门硬盒':'12-Day Cabinet'}</th><th scope="col">{zh?'24格双开门硬盒':'24-Day Cabinet'}</th><th scope="col">{zh?'常州打样确认项':'Changzhou Sample Check'}</th></tr></thead><tbody><tr><th scope="row">{zh?'外柜与抽屉灰板':'Shell & drawer board'}</th><td>{zh?'1,500 gsm外柜 + 800-1,000 gsm抽屉':'1,500 gsm shell + 800-1,000 gsm drawers'}</td><td>{zh?'1,500 gsm承重外柜 + 纵向立板':'1,500 gsm load shell + vertical load walls'}</td><td>{zh?'按ISO 534核验实测板厚与承重':'Verify caliper per ISO 534 and loaded sag'}</td></tr><tr><th scope="row">{zh?'单格抽拉间隙':'Cell clearance'}</th><td>{zh?'1.2-1.5 mm/格':'1.2-1.5 mm per cell'}</td><td>{zh?'1.2-1.5 mm/格防累加卡死':'1.2-1.5 mm per cell across full grid'}</td><td>{zh?'满载逐格抽拉与中缝磁吸对齐':'Loaded pull friction and door seam alignment'}</td></tr><tr><th scope="row">{zh?'适配场景与起订':'Best fit & MOQ'}</th><td>{zh?'轻量旅行装或低CBM控运费；1,000件起':'Travel minis or tighter CBM; MOQ 1,000 pcs'}</td><td>{zh?'旗舰美妆香氛节日礼盒；1,000件起':'Flagship beauty/fragrance sets; MOQ 1,000 pcs'}</td><td>{zh?'实物白样确认后按ISO 2859-1抽检':'White dummy sign-off and ISO 2859-1 AQL'}</td></tr></tbody></table></div>
+        <p>{guide.review[i]}</p>
+        <div style={{overflowX:'auto'}} tabIndex={0} role="region" aria-label={zh?'倒数日历格数对照':'Compare calendar layouts'}><table className="comparison-table"><thead><tr><th scope="col">{zh?'方案维度':'Decision factor'}</th><th scope="col">{zh?'12格双开门硬盒':'12-Day Cabinet'}</th><th scope="col">{zh?'24格双开门硬盒':'24-Day Cabinet'}</th><th scope="col">{zh?'常州打样确认项':'Changzhou Sample Check'}</th></tr></thead><tbody><tr><th scope="row">{zh?'外柜与抽屉灰板':'Shell & drawer board'}</th><td>{zh?'1,500 gsm外柜 + 800-1,000 gsm抽屉':'1,500 gsm shell + 800-1,000 gsm drawers'}</td><td>{zh?'1,500 gsm承重外柜 + 纵向立板':'1,500 gsm load shell + vertical load walls'}</td><td>{zh?'按 ISO 534 量厚度，另测满载下垂':'Measure caliper per ISO 534. Check sag under load separately.'}</td></tr><tr><th scope="row">{zh?'抽屉试配':'Trial drawer fit'}</th><td>{zh?'逐格检查前后角':'Check both ends of each cell'}</td><td>{zh?'另外检查每行末格':'Repeat at the end of every row'}</td><td>{zh?'满载逐格抽拉与中缝磁吸对齐':'Loaded pull friction and door seam alignment'}</td></tr><tr><th scope="row">{zh?'适配场景与起订':'Best fit & MOQ'}</th><td>{zh?'旅行小样，每款 1,000 件起':'Travel minis, 1,000 pcs per design'}</td><td>{zh?'美妆和香氛套装，每款 1,000 件起':'Beauty and fragrance sets, 1,000 pcs per design'}</td><td>{zh?'确认实物样与抽检方案':'Agree on the physical sample and the inspection plan'}</td></tr></tbody></table></div>
         <p>{zh?'倒数日历规划：':'Advent calendar planning: '}<a href="/packaging/custom-advent-calendar-boxes">{zh?'定制倒数日历包装总览':'Custom advent calendar boxes hub'}</a>{' · '}<a href="/insights/custom-advent-calendar-packaging-drawer-grid-guide">{zh?'多抽屉网格公差指南':'Drawer grid tolerance guide'}</a>{' · '}<a href="/tools/freight-cbm-calculator">{zh?'海运 CBM 计算器':'Freight CBM Calculator'}</a>{' · '}<a href="/samples">{zh?'常州工厂实物打样流程':'Physical white-dummy sampling'}</a></p>
       </div>}
       {code==='MTT-B0199' && <div>
@@ -56,7 +69,7 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
         <p>{zh?'手提袋选型规划：':'Euro tote planning: '}<a href="/insights/paper-bag-gsm-thickness-and-handle-load-guide">{zh?'纸袋克重厚度与提手承重指南':'Paper bag GSM thickness & handle load guide'}</a>{' · '}<a href="/packaging/custom-paper-bags">{zh?'定制精品纸袋方案总览':'Custom luxury paper bags hub'}</a>{' · '}<a href="/samples">{zh?'常州工厂实物打样流程':'Physical sample workflow'}</a>{' · '}<a href="/tools/freight-cbm-calculator">{zh?'海运 CBM 计算器':'Freight CBM Calculator'}</a></p>
       </div>}
     </aside>
-    {faqs.length > 0 && <div className="product-faqs">
+    {faqs.length > 0 && <div className="product-faqs" id="faq">
       <h2>{zh?`${code} 买家常见问题`:`${code} Buyer FAQs`}</h2>
       {faqs.map((item) => (
         <div key={item.q[i]}>

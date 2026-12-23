@@ -1003,3 +1003,28 @@ body.mtt-editorial {
   .article-table-scroll.ppwr-measure :is(th,td,caption) { padding: 11px 6px; font-size: 14px; line-height: 1.42; overflow-wrap: anywhere; }
   .article-table-scroll.ppwr-measure caption { padding-inline: 10px; }
 }
+
+/* Supplier brief and product table keyboard access */
+.mtt-editorial .about-page .about-process .section-kicker.light { color: #eadbb5; }
+.mtt-editorial .about-page .about-grid article p { color: #4b5a50; }
+.mtt-editorial .about-page .about-grid article p a { color: #214c39; text-decoration: underline; text-underline-offset: .16em; }
+.about-page .about-brief { width: 100%; margin: 22px 0; text-align: left; border-collapse: collapse; table-layout: fixed; }
+.about-brief caption { text-align: left; margin-bottom: 12px; font-weight: 600; }
+.about-brief :is(th,td) { font-size: 14px; line-height: 1.5; padding: 12px 10px; vertical-align: top; color: #23372e; border-block: 1px solid #c1c9bd; }
+.about-brief th { font-weight: 600; }
+.about-brief thead { background: #dfe5da; }
+.about-brief th:first-child { width: 24%; }
+.about-chapters { display: flex; flex-wrap: wrap; gap: 12px 18px; }
+.about-chapters a { color: #ead7ad; font-size: 14px; text-decoration: underline; text-underline-offset: .25em; }
+.product-spec-scroll:focus-visible { outline: 2px solid #194433; outline-offset: 3px; }
+.product-gallery { container: gallery / inline-size; min-width: 0; }
+.product-thumbs button { min-width: 0; }
+.product-thumbs button span:not(.product-view) { overflow-wrap: anywhere; }
+@container gallery (max-width: 466px) {
+  .product-gallery .product-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .product-thumbs button span:not(.product-view) { line-height: 1.4; padding: 6px 3px; }
+}
+@media (max-width: 540px) {
+  .about-brief :is(th,td) { font-size: 13px; line-height: 1.45; padding: 10px 5px; hyphens: auto; overflow-wrap: anywhere; }
+  .about-brief th:first-child { width: 26%; }
+}

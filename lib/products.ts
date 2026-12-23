@@ -8,7 +8,7 @@ import november28 from './products-november-28.json';
 import november29 from './products-november-29.json';
 import november30 from './products-november-30.json';
 import december01 from './products-december-01.json';
-export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean};
+export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean;structureModel?:boolean};
 export const products: PackagingProduct[]=[...records,...expanded,...concepts,...november18,...november26,...november27,...november28,...november29,...november30,...december01];
 // Real git last-modified date per product data source (deterministic across shallow CI clones).
 const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
@@ -76,15 +76,27 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'three-compartment-skincare-mailer': '2026-12-14',
   'window-bakery-folding-carton': '2026-12-14',
   'custom-perfume-bottle-tuck': '2026-12-14',
-  'custom-eva-foam-insert-rigid-box': '2026-12-15',
-  'custom-v-groove-magnetic-rigid-box': '2026-12-15',
-  'custom-fold-flat-collapsible-rigid-gift-box': '2026-12-15',
+  'custom-eva-foam-insert-rigid-box': '2026-12-23',
+  'custom-v-groove-magnetic-rigid-box': '2026-12-23',
+  'custom-fold-flat-collapsible-rigid-gift-box': '2026-12-23',
   'matcha-kit-collapsible-magnetic-rigid-box': '2026-12-16',
   'chocolate-gift-collapsible-magnetic-rigid-box': '2026-12-22',
-  'custom-round-cylinder-hat-rigid-box': '2026-12-15',
-  'custom-auto-bottom-retail-folding-carton': '2026-12-15',
-  'custom-litho-laminated-corrugated-mailer': '2026-12-17',
-  'custom-euro-tote-luxury-paper-bag': '2026-12-22',
+  'custom-round-cylinder-hat-rigid-box': '2026-12-23',
+  'custom-auto-bottom-retail-folding-carton': '2026-12-23',
+  'custom-litho-laminated-corrugated-mailer': '2026-12-23',
+  'custom-euro-tote-luxury-paper-bag': '2026-12-23',
+  'brooch-keepsake-shoulder': '2026-12-23',
+  'christmas-client-gift-double-door': '2026-12-23',
+  'custom-advent-calendar-drawer-rigid-box': '2026-12-23',
+  'custom-cotton-cord-luxury-retail-paper-bag': '2026-12-23',
+  'custom-foil-stamped-folding-carton': '2026-12-23',
+  'custom-influencer-pr-mailer-rigid-box': '2026-12-23',
+  'custom-molded-pulp-insert-rigid-box': '2026-12-23',
+  'custom-soap-bars-gable': '2026-12-23',
+  'custom-tamper-evident-cosmetic-folding-carton': '2026-12-23',
+  'matted-print-edition-portfolio-box': '2026-12-23',
+  'reference-thermometer-probe-and-readout-box': '2026-12-23',
+  'sleeved-art-print-flat-mailer': '2026-12-23',
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);

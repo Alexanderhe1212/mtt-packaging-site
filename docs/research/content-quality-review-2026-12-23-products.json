@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-23",
+  "products": [
+    {
+      "path": "/products/brooch-keepsake-shoulder",
+      "primaryQuery": "custom brooch packaging",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Choose how to seat a brooch with its clasp shut.",
+      "reviewEvidence": [
+        "The sample check follows the contact points under the clasp and asks the packer to check the lining for snags and clasp marks after removal.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/jewelry-packaging-repeat-use-analysis"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 93,
+      "unresolvedFactualIssues": [],
+      "slug": "brooch-keepsake-shoulder"
+    },
+    {
+      "path": "/products/christmas-client-gift-double-door",
+      "primaryQuery": "custom Christmas corporate gift packaging",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Choose door and tray alignment for a four-piece gift.",
+      "reviewEvidence": [
+        "Check both doors before filling, then compare the centre seam after all four pieces have been inserted.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/double-door-gift-box-sample-approval-checklist"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 93,
+      "unresolvedFactualIssues": [],
+      "slug": "christmas-client-gift-double-door"
+    },
+    {
+      "path": "/products/custom-advent-calendar-drawer-rigid-box",
+      "primaryQuery": "custom advent calendar rigid box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading. This is a factual and illustration correction within the existing observation window.",
+      "customerDecision": "Compare twelve and twenty-four drawer layouts under load.",
+      "reviewEvidence": [
+        "The proposed clearance is a starting value. Test the finished drawers in their own cells. Check the heaviest shelf and both doors after standing.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/custom-advent-calendar-packaging-drawer-grid-guide"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 13,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 92,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-advent-calendar-drawer-rigid-box"
+    },
+    {
+      "path": "/products/custom-auto-bottom-retail-folding-carton",
+      "primaryQuery": "custom crash lock auto bottom carton",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Check that the crash-lock base seats before placing the bottle.",
+      "reviewEvidence": [
+        "The reader can examine bottom overlap at the packing station and inspect two corners under load.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 17,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 90,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-auto-bottom-retail-folding-carton"
+    },
+    {
+      "path": "/products/custom-cotton-cord-luxury-retail-paper-bag",
+      "primaryQuery": "custom cotton cord luxury paper bag",
+      "searchEvidence": "The established product intent guides this update. No query-level demand estimate is available for this page in the review period.",
+      "customerDecision": "Choose a bag opening that clears the cords and the wrapped gift.",
+      "reviewEvidence": [
+        "The relevant measurements are the width between knots and the gusset spread with the base card fitted.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 91,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-cotton-cord-luxury-retail-paper-bag"
+    },
+    {
+      "path": "/products/custom-euro-tote-luxury-paper-bag",
+      "primaryQuery": "euro tote bags wholesale",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading. This is a factual and illustration correction within the existing observation window.",
+      "customerDecision": "Compare flat and knotted handle attachments for a boxed purchase.",
+      "reviewEvidence": [
+        "Test the clear opening and base separately with the widest packed gift. Check the handle fixings after carrying it.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/paper-bag-gsm-thickness-and-handle-load-guide"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 92,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-euro-tote-luxury-paper-bag"
+    },
+    {
+      "path": "/products/custom-eva-foam-insert-rigid-box",
+      "primaryQuery": "custom eva foam insert rigid box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Choose where the foam recess should grip a labelled bottle.",
+      "reviewEvidence": [
+        "Examine contact at the bottle and cap. Hold the other packing variables fixed when comparing cut profiles.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/foam-inserts-eva-vs-epe-vs-pu-packaging-guide"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 94,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-eva-foam-insert-rigid-box"
+    },
+    {
+      "path": "/products/custom-foil-stamped-folding-carton",
+      "primaryQuery": "custom foil stamped folding carton",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Keep the printed code readable when foil and gloss meet.",
+      "reviewEvidence": [
+        "Tilt the printed sample to inspect the finish edges. Fold it and rescan the code before approving the mask.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 17,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 90,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-foil-stamped-folding-carton"
+    },
+    {
+      "path": "/products/custom-fold-flat-collapsible-rigid-gift-box",
+      "primaryQuery": "custom fold flat collapsible rigid gift box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Compare assembled and flat shipment volume for a magnetic box.",
+      "reviewEvidence": [
+        "The calculation includes separate cartons of inserts. A sixth gallery view shows the shell open for assembly.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 19,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 95,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-fold-flat-collapsible-rigid-gift-box"
+    },
+    {
+      "path": "/products/custom-influencer-pr-mailer-rigid-box",
+      "primaryQuery": "custom influencer pr gift box",
+      "searchEvidence": "The established product intent guides this update. No query-level demand estimate is available for this page in the review period.",
+      "customerDecision": "Check the first view of a press kit after shipping.",
+      "reviewEvidence": [
+        "A photograph under the same lighting before and after the trial reveals movement. The lid pocket has a separate fit check.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 91,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-influencer-pr-mailer-rigid-box"
+    },
+    {
+      "path": "/products/custom-litho-laminated-corrugated-mailer",
+      "primaryQuery": "custom litho laminated corrugated mailer",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading. This is a factual and illustration correction within the existing observation window.",
+      "customerDecision": "Choose a board and print route for a filled mailer.",
+      "reviewEvidence": [
+        "Compare the same usable dimensions. A plain sample checks the locks. A folded print reveals laminate behaviour. The complete parcel is needed for transport trials.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/2859-1",
+        "https://www.fefco.org/technical-information/fefco-code",
+        "https://ista.org/test_procedures.php",
+        "https://mttpackaging.com/insights/litho-laminated-vs-direct-flexo-corrugated-boxes"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 93,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-litho-laminated-corrugated-mailer"
+    },
+    {
+      "path": "/products/custom-molded-pulp-insert-rigid-box",
+      "primaryQuery": "custom molded pulp insert rigid box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Decide whether a moulded tray fits the full bottle tolerance range.",
+      "reviewEvidence": [
+        "The narrow and wide labelled bottles test different risks at the shoulder. Tooling cost is separated from unit price.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 92,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-molded-pulp-insert-rigid-box"
+    },
+    {
+      "path": "/products/custom-round-cylinder-hat-rigid-box",
+      "primaryQuery": "custom round cylinder rigid gift box",
+      "searchEvidence": "The established product intent guides this update. No query-level demand estimate is available for this page in the review period.",
+      "customerDecision": "Find where a round cap binds on its paperboard neck.",
+      "reviewEvidence": [
+        "Rotate the cap between trials and inspect the neck. Test the printed barcode on the finished curved surface.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 19,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 92,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-round-cylinder-hat-rigid-box"
+    },
+    {
+      "path": "/products/custom-soap-bars-gable",
+      "primaryQuery": "custom soap bars gable-top carton",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Check how far the top of the wrapped soap sits below the diagonal crease.",
+      "reviewEvidence": [
+        "Loaded bars, wrapper thickness and handle movement inform the roof clearance on the closed sample.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/folding-carton-closure-selection"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 94,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-soap-bars-gable"
+    },
+    {
+      "path": "/products/custom-tamper-evident-cosmetic-folding-carton",
+      "primaryQuery": "custom tamper evident folding carton",
+      "searchEvidence": "The established product intent guides this update. No query-level demand estimate is available for this page in the review period.",
+      "customerDecision": "Choose an opening strip for the intended packing and use conditions.",
+      "reviewEvidence": [
+        "Check for premature tearing on the packing line and test handling with dry hands and with hand cream.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 91,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-tamper-evident-cosmetic-folding-carton"
+    },
+    {
+      "path": "/products/custom-v-groove-magnetic-rigid-box",
+      "primaryQuery": "custom v-groove magnetic rigid box",
+      "searchEvidence": "The established product intent guides this update. No query-level demand estimate is available for this page in the review period.",
+      "customerDecision": "Compare corner finish and magnetic closure with the bottle in place.",
+      "reviewEvidence": [
+        "Close the empty box first, then compare the flap and lid after loading. Account for board and wrap thickness.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 17,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 90,
+      "unresolvedFactualIssues": [],
+      "slug": "custom-v-groove-magnetic-rigid-box"
+    },
+    {
+      "path": "/products/matted-print-edition-portfolio-box",
+      "primaryQuery": "matted print edition portfolio box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Check how to lift out a complete print stack and a single remaining mat.",
+      "reviewEvidence": [
+        "The first and last lifts are separate trials. The portfolio view distinguishes the loose carrier and the certificate pocket.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/matted-print-box-lift-out-carrier"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 19,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 95,
+      "unresolvedFactualIssues": [],
+      "slug": "matted-print-edition-portfolio-box"
+    },
+    {
+      "path": "/products/reference-thermometer-probe-and-readout-box",
+      "primaryQuery": "custom reference thermometer probe and readout box",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Remove the readout while leaving the probe supported.",
+      "reviewEvidence": [
+        "The recess follows the dimensions of the protected assembly. The hand path, tip space and cable routing remain separate checks.",
+        "Validated both visible answers against the structured FAQ entries. Checked the link from the sample question to the on-page fit review.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/53060.html",
+        "https://www.iso.org/standard/2859-1",
+        "https://mttpackaging.com/insights/custom-inserts-product-protection"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 19,
+        "technical": 19,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 95,
+      "unresolvedFactualIssues": [],
+      "slug": "reference-thermometer-probe-and-readout-box"
+    },
+    {
+      "path": "/products/sleeved-art-print-flat-mailer",
+      "primaryQuery": "flat mailer for sleeved art prints",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Check where a mailer could mark a sleeved flat print.",
+      "reviewEvidence": [
+        "Use a dummy print and both support sheets. The sleeve seam changes the loaded thickness near the closing flap.",
+        "Compared the illustrated structure with the stated product. The visible label identifies a 3D illustration. Fit and material performance still require a physical sample.",
+        "Checked the gallery, enlarged view and keyboard dismissal. The product inquiry retains the existing selection route."
+      ],
+      "references": [
+        "https://www.iso.org/standard/2859-1",
+        "https://www.fefco.org/technical-information/fefco-code",
+        "https://ista.org/test_procedures.php"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 8,
+        "trust": 10,
+        "conversion": 4
+      },
+      "total": 91,
+      "unresolvedFactualIssues": [],
+      "slug": "sleeved-art-print-flat-mailer"
+    }
+  ],
+  "pages": [
+    {
+      "path": "/about",
+      "primaryQuery": "MTT Packaging",
+      "searchEvidence": "Review of the existing query and destination through 20 December 2026. Retained the target intent and heading.",
+      "customerDecision": "Decide which drawings, dimensions and print references to send before sampling.",
+      "reviewEvidence": [
+        "The three-row comparison separates the plain sample, printed proof and packed carton. Four links on the video point to individual chapters."
+      ],
+      "references": [
+        "https://mttpackaging.com/request-a-quote",
+        "https://mttpackaging.com/videos/mtt-rigid-box-showcase"
+      ],
+      "score": {
+        "customer": 10,
+        "insight": 18,
+        "technical": 18,
+        "human": 14,
+        "seo": 9,
+        "geo": 9,
+        "trust": 10,
+        "conversion": 5
+      },
+      "total": 93,
+      "unresolvedFactualIssues": []
+    }
+  ],
+  "technicalReview": {
+    "scope": "Checked 612 sitemap destinations. The page paths, canonical URLs, titles and H1 headings remain unchanged.",
+    "illustrations": "28 original 3D views for 15 products. Retested every gallery at 390 and 1440 pixels. Checked layouts at 320 and 768 pixels. These images document proposed structures and show no client projects.",
+    "materialFilters": "The 101 previous material bookmark values led to their original product sets on the rebuilt catalogue.",
+    "standards": "361 links across 336 pages needed a change of edition, status or destination. Matched all 765 final ISO links against 22 catalogue records, including the separately labelled draft. The links define the scope of individual methods. They confer no certification or test result.",
+    "scopeNotes": [
+      "The tissue paper discussion distinguishes extract pH from compatibility.",
+      "The supplementary packaging note identifies the medicinal product scope of ISO 21976.",
+      "The conditioning note separates laboratory comparisons from shipping conditions.",
+      "The finishes reference distinguishes the published offset edition from its draft revision."
+    ],
+    "catalogue": [
+      {
+        "reference": "ISO 11949:2026",
+        "url": "https://www.iso.org/standard/85098.html"
+      },
+      {
+        "reference": "ISO 21976:2018",
+        "url": "https://www.iso.org/standard/72331.html"
+      },
+      {
+        "reference": "ISO 12647-6:2020",
+        "url": "https://www.iso.org/standard/75219.html"
+      },
+      {
+        "reference": "ISO 3037:2022",
+        "url": "https://www.iso.org/standard/80310.html"
+      },
+      {
+        "reference": "ISO 6588-1:2021",
+        "url": "https://www.iso.org/standard/83250.html"
+      },
+      {
+        "reference": "ISO 3394:2012",
+        "url": "https://www.iso.org/standard/50990.html"
+      },
+      {
+        "reference": "ISO 3664:2025",
+        "url": "https://www.iso.org/standard/83759.html"
+      },
+      {
+        "reference": "ISO 12647-2:2013",
+        "url": "https://www.iso.org/standard/57833.html"
+      },
+      {
+        "reference": "ISO/CIE 11664-6:2022",
+        "url": "https://www.iso.org/standard/82662.html"
+      },
+      {
+        "reference": "ISO 187:2022",
+        "url": "https://www.iso.org/standard/80311.html"
+      },
+      {
+        "reference": "ISO 536:2019",
+        "url": "https://www.iso.org/standard/77583.html"
+      },
+      {
+        "reference": "ISO 2859-1:2026",
+        "url": "https://www.iso.org/standard/2859-1"
+      },
+      {
+        "reference": "ISO/DIS 12647-2",
+        "url": "https://www.iso.org/standard/93279.html"
+      },
+      {
+        "reference": "ISO 534:2011",
+        "url": "https://www.iso.org/standard/53060.html"
+      },
+      {
+        "reference": "ISO 11607-1:2019",
+        "url": "https://www.iso.org/standard/70799.html"
+      },
+      {
+        "reference": "ISO 13655:2017",
+        "url": "https://www.iso.org/standard/65430.html"
+      },
+      {
+        "reference": "ISO 668:2020",
+        "url": "https://www.iso.org/standard/76912.html"
+      },
+      {
+        "reference": "ISO 18916:2025",
+        "url": "https://www.iso.org/standard/84731.html"
+      },
+      {
+        "reference": "ISO 105-X12:2016",
+        "url": "https://www.iso.org/standard/65207.html"
+      },
+      {
+        "reference": "ISO 6780:2003",
+        "url": "https://www.iso.org/standard/30524.html"
+      },
+      {
+        "reference": "ISO/IEC 15416:2025",
+        "url": "https://www.iso.org/standard/83390.html"
+      },
+      {
+        "reference": "ISO/IEC 15415:2024",
+        "url": "https://www.iso.org/standard/76876.html"
+      }
+    ]
+  }
+}

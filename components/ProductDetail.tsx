@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react';
 import OptionalFeatureBoundary from './OptionalFeatureBoundary';
 import {breadcrumb, siteUrl} from "../lib/seo";
-import ProductBuyerGuide from './ProductBuyerGuide';
+import ProductBuyerGuide, {getProductGuide} from './ProductBuyerGuide';
 import PackMeasurements from './PackMeasurements';
 import {fitFields} from '../lib/sample-fit';
 import ProductSpecificationBrief from './ProductSpecificationBrief';
@@ -9,18 +9,18 @@ import ProductAccessories, {ProductEnquiryProvider, ProductEnquiryLink} from './
 import {engineeringChecks} from '../lib/product-engineering';
 import {conceptNoticeCodes, productH1, productH1Zh, relatedProducts, type PackagingProduct} from '../lib/products';
 import ProductGallery from './ProductGallery';
-import productGuides from '../lib/product-buyer-guides.json';
+import { productImageIndices } from '../lib/product-images.mjs';
 
 type StandardRef = { label: [string, string]; href: string };
 const FAMILY_STANDARDS: Record<string, StandardRef[]> = {
   corrugated: [
-    { label: ['FEFCO Code', 'FEFCO 瓦楞标准'], href: 'https://www.fefco.org/' },
-    { label: ['ISTA Transit Tests', 'ISTA 运输测试'], href: 'https://ista.org/' },
-    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/1141.html' },
+    { label: ['FEFCO Code', 'FEFCO 瓦楞标准'], href: 'https://www.fefco.org/technical-information/fefco-code' },
+    { label: ['ISTA Transit Tests', 'ISTA 运输测试'], href: 'https://ista.org/test_procedures.php' },
+    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/2859-1' },
   ],
   default: [
     { label: ['ISO 534 Caliper', 'ISO 534 厚度'], href: 'https://www.iso.org/standard/53060.html' },
-    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/1141.html' },
+    { label: ['ISO 2859-1 AQL', 'ISO 2859-1 AQL'], href: 'https://www.iso.org/standard/2859-1' },
     { label: ['EU PPWR 2025/40', 'EU 2025/40 法规'], href: 'https://eur-lex.europa.eu/eli/reg/2025/40/oj' },
   ],
 };
@@ -31,9 +31,11 @@ function shortBoardSpec(board: string): string {
 
 // Keep a server-rendered product view available if an interactive chunk fails.
 export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boolean}){
-  const guideEntry=(productGuides as unknown as Record<string,{answer?:[string,string];faqs?:Array<{q:[string,string];a:[string,string]}>}>)[p.code];
+  const guideEntry=getProductGuide(p.code);
   const sampleSheet=!zh && Boolean(fitFields(p.code));
-  const intro=sampleSheet?guideEntry?.answer?.[0]:null;
+  const fitQuestion=guideEntry?.sampleQuestion;
+  const guided=sampleSheet||fitQuestion||p.structureModel;
+  const intro=guided ? guideEntry?.answer[zh?1:0] ?? (zh?p.descriptionZh:p.description) : null;
   const faqItems=guideEntry?.faqs??[];
   const faqNode=faqItems.length?[{"@type":"FAQPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#faq`,mainEntity:faqItems.map(item=>({"@type":"Question",name:item.q[zh?1:0],acceptedAnswer:{"@type":"Answer",text:item.a[zh?1:0]}}))}]:[];
   const h1Text=zh?productH1Zh(p):productH1(p);
@@ -57,14 +59,16 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
   const matchedGuide=structGuide[p.structure];
   const href=(zh?'/zh':'')+'/request-a-quote?'+new URLSearchParams({product:p.code+' '+(zh?p.nameZh:p.name),product_family:p.family});
   const StaticLink=({children}:{children:ReactNode})=><a className="button" href={href} rel="nofollow">{children}</a>;
+  const illustrationAlt=zh?p.nameZh+'三维结构示意':p.name+' (3D structure illustration)';
   const content=(interactive:boolean)=>{
     const EnquiryLink=interactive?ProductEnquiryLink:StaticLink;
     return <div className="product-detail">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#webpage`,url:`${siteUrl}${zh?'/zh':''}/products/${p.slug}`,name:zh?p.nameZh:p.name,identifier:p.code,description:zh?p.descriptionZh:p.description,inLanguage:zh?'zh-Hans':'en',image:(p.conceptSingleView?[0]:p.structure==='fold-flat'?[0,1,2,3,4,5]:[0,1,2,3,4]).map(i=>siteUrl+p.image.replace(".webp",`-${i}.webp`)),about:{"@type":"Service",name:zh?p.nameZh:p.name,serviceType:zh?p.familyZh:p.familyName,provider:{"@id":`${siteUrl}/#organization`},areaServed:"Worldwide",offers:{"@type":"Offer",priceCurrency:"USD",availability:"https://schema.org/MadeToOrder",eligibleQuantity:{"@type":"QuantitativeValue",minValue:1000,unitCode:"C62",unitText:"pieces per design"},eligibleTransactionVolume:{"@type":"PriceSpecification",minPrice:2000,priceCurrency:"USD"}}},publisher:{"@id":`${siteUrl}/#organization`}},breadcrumb([[zh?'首页':'Home',zh?'/zh':'/'],[zh?'产品目录':'Products',zh?'/zh/products':'/products'],[p.familyName,'/packaging/'+({rigid:'custom-rigid-boxes',carton:'folding-cartons',corrugated:'corrugated-boxes',bag:'custom-paper-bags'}[p.family])],[zh?p.nameZh:p.name,`${zh?'/zh':''}/products/${p.slug}`]]),...faqNode]}).replace(/</g,"\\u003c")}}/>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":`${siteUrl}${zh?'/zh':''}/products/${p.slug}#webpage`,url:`${siteUrl}${zh?'/zh':''}/products/${p.slug}`,name:zh?p.nameZh:p.name,identifier:p.code,description:zh?p.descriptionZh:p.description,inLanguage:zh?'zh-Hans':'en',image:productImageIndices(p).map(i=>siteUrl+p.image.replace(".webp",`-${i}.webp`)),about:{"@type":"Service",name:zh?p.nameZh:p.name,serviceType:zh?p.familyZh:p.familyName,provider:{"@id":`${siteUrl}/#organization`},areaServed:"Worldwide",offers:{"@type":"Offer",priceCurrency:"USD",availability:"https://schema.org/MadeToOrder",eligibleQuantity:{"@type":"QuantitativeValue",minValue:1000,unitCode:"C62",unitText:"pieces per design"},eligibleTransactionVolume:{"@type":"PriceSpecification",minPrice:2000,priceCurrency:"USD"}}},publisher:{"@id":`${siteUrl}/#organization`}},breadcrumb([[zh?'首页':'Home',zh?'/zh':'/'],[zh?'产品目录':'Products',zh?'/zh/products':'/products'],[p.familyName,'/packaging/'+({rigid:'custom-rigid-boxes',carton:'folding-cartons',corrugated:'corrugated-boxes',bag:'custom-paper-bags'}[p.family])],[zh?p.nameZh:p.name,`${zh?'/zh':''}/products/${p.slug}`]]),...faqNode]}).replace(/</g,"\\u003c")}}/>
       <div className="product-summary">
         <p className="section-kicker">{p.code} · {zh?p.categoryZh:p.categoryName}</p>
         <h1>{h1Text}</h1>
         <p className="product-lead">{intro || (zh?`${h1Text}（${p.code}）：${p.colorZh}${p.structureZh}（${p.code}），适配${p.contentsZh}。`:`${h1Text} (${p.code}): ${p.color} ${p.structureName} (${p.code}) built for ${p.contents}.`)}</p>
+        {fitQuestion && <a className="fit-jump" href="#fit-review">{fitQuestion[zh?1:0]} ↓</a>}
         {sampleSheet && <a className="fit-jump" href="#fit-review">Check the layout and prepare a sample brief ↓</a>}
         <aside className="b2b-terms-aside" aria-label={zh?'B2B 工厂核心规格':'B2B Factory Commercial Terms'}>
           <div className="b2b-spec-bar">
@@ -80,12 +84,16 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
           <a className="button-wa" href={`https://wa.me/8617207110964?text=${encodeURIComponent((zh?'你好，我想咨询这款包装的报价：':'Hi Hugo, I would like a factory quote for: ')+p.code+' '+(zh?p.nameZh:p.name))}`} target="_blank" rel="noopener noreferrer">{zh?'WhatsApp 报价':'WhatsApp Direct'}</a>
         </div>
       </div>
-      {interactive?<ProductGallery src={p.image} name={zh?p.nameZh:p.code==='MTT-B0103'?'Emerald and peach paper bag with flat ribbon handles':p.code==='MTT-R1306'?'Concept for a navy hinged box with ivory insert and lower drawer':`Custom ${p.searchUse} packaging — ${p.structureName}`} zh={zh} bag={p.family==='bag'} foldFlat={p.structure==='fold-flat'} singleView={p.conceptSingleView}/>:<div className="product-gallery"><img src={p.image.replace(".webp","-0.webp")} alt={zh?p.nameZh:p.name} width="1200" height="1200" style={{width:"100%",height:"auto"}}/></div>}
-      {conceptNoticeCodes.has(p.code)&&<aside className="product-note product-note-subtle"><p>{zh?'注：以上为多视角结构概念展示，实际公差、纸张纹理、颜色与配件以常州工厂实物白样为准。':'Note: Views above illustrate structural concepts. Final board thickness, paper texture, colour and inserts are confirmed on a Changzhou factory physical sample.'}</p></aside>}
+      {interactive?<ProductGallery src={p.image} name={p.structureModel?illustrationAlt:zh?p.nameZh:p.code==='MTT-B0103'?'Emerald and peach paper bag with flat ribbon handles':p.code==='MTT-R1306'?'Concept for a navy hinged box with ivory insert and lower drawer':`Custom ${p.searchUse} packaging — ${p.structureName}`} zh={zh} bag={p.family==='bag'} foldFlat={p.structure==='fold-flat'} singleView={p.conceptSingleView}/>:<div className="product-gallery"><img src={p.image.replace(".webp","-0.webp")} alt={p.structureModel?illustrationAlt:zh?p.nameZh:p.name} width="1200" height="1200" style={{width:"100%",height:"auto"}}/></div>}
+      {p.structureModel ? (
+        <aside className="product-note product-note-subtle">
+          <p>{zh?'三维结构示意。图中内容物仅供展示。尺寸、材料与工艺以双方确认的实物样品为准。':'3D structure illustration. Artwork and contents show one possible layout. Confirm dimensions, materials and finishes on a physical sample.'}</p>
+        </aside>
+      ) : conceptNoticeCodes.has(p.code)&&<aside className="product-note product-note-subtle"><p>{zh?'注：以上为多视角结构概念展示，实际公差、纸张纹理、颜色与配件以常州工厂实物白样为准。':'Note: Views above illustrate structural concepts. Final board thickness, paper texture, colour and inserts are confirmed on a Changzhou factory physical sample.'}</p></aside>}
       <section className="product-specifications">
         <section className="product-spec-table-wrap" aria-label={zh?'工程规格与定制参数':'Engineering Specification'}>
           <h2>{zh?`${p.code} 工程规格参数`:`${p.code} Engineering Specification`}</h2>
-          <div className="product-spec-scroll">
+          <div className="product-spec-scroll" tabIndex={0} role="region" aria-label={zh?'横向查看工程参数':'Scrollable specification table'}>
             <table className="comparison-table product-spec-table">
               <thead>
                 <tr>
@@ -140,7 +148,7 @@ export default function ProductDetail({p,zh=false}:{p:PackagingProduct;zh?:boole
             <li><a href={'/packaging/'+({rigid:'custom-rigid-boxes',carton:'folding-cartons',corrugated:'corrugated-boxes',bag:'custom-paper-bags'}[p.family]||'custom-rigid-boxes')}>{zh?p.familyZh+'：材料、开合与打样':p.familyName+' — materials, closures and sampling'}</a></li>
             {p.structure==='double-door'&&<li><a href="/packaging/double-door-rigid-boxes">{zh?'双开门硬盒定制方案：对开门结构、磁铁与打样规范':'Custom double-door rigid gift boxes: full OEM specifications and structure hub'}</a></li>}
             {p.family!=='bag'&&<li><a href="/packaging/custom-inserts">{zh?'内托选型：贴合、取放与展示':'Custom inserts — product fit, removal and presentation'}</a></li>}
-            {!zh&&matchedGuide&&<li><a href={matchedGuide[0]}>{matchedGuide[1]}</a></li>}
+            {!zh&&matchedGuide&&(!fitQuestion||matchedGuide[0]!=='/insights/'+guideEntry?.guide)&&<li><a href={matchedGuide[0]}>{matchedGuide[1]}</a></li>}
             {!zh&&p.slug==='custom-influencer-pr-mailer-rigid-box'&&<li><a href="/insights/influencer-pr-gift-box-structure-mailing-guide">Influencer PR gift box guide — camera reveal, inserts and courier protection</a></li>}
             {!zh&&p.slug==='custom-tamper-evident-cosmetic-folding-carton'&&<li><a href="/insights/tamper-evident-folding-carton-seal-tear-strip-guide">Tamper-evident folding carton guide — zipper tear strips and glue-flap knockouts</a></li>}
             {!zh&&p.slug==='signature-perfume-lift-off'&&<li><a href="/insights/perfume-gift-box-shipping-brief">Perfume gift box shipping brief — product, carrier and pack-out</a></li>}

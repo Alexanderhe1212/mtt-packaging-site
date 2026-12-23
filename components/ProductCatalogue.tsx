@@ -19,6 +19,19 @@ const searchTextByCode = new Map(products.map(p => [
   p.finish, p.finishZh, p.contents, p.contentsZh, p.insert, p.insertZh, ...p.searchTerms]
   .join(' ').normalize('NFKC').toLowerCase()
 ]));
+// Old catalogue bookmarks used full material descriptions as query values.
+const oldMaterials = new Map([
+  ['157 gsm anti-scuff matte-laminated C2S art paper or 120 gsm dyed specialty paper with grain aligned parallel to spine hinge', 'MTT-R1398'],
+  ['157 gsm C2S art paper with anti-scratch matte BOPP lamination or 120 gsm dyed specialty paper', 'MTT-R1399'],
+  ['Uncoated FSC-eligible specialty paper or aqueous-varnished art paper for mono-material fiber positioning', 'MTT-R1496'],
+  ['Direct offset printed C1S SBS with aqueous matte varnish and 3–5 mm unvarnished glue-flap knockouts', 'MTT-C0200'],
+]);
+function selectedMaterial(value: string | null) {
+ if (!value) return '';
+ if (wrappingPapers.some(item => item.id === value)) return value;
+ const code = oldMaterials.get(value);
+ return code ? products.find(p => p.code === code)?.wrap ?? '' : '';
+}
 function subscribeSearch(listener:()=>void){
  window.addEventListener('popstate',listener);window.addEventListener('mtt:catalogue-filter',listener);
  return()=>{window.removeEventListener('popstate',listener);window.removeEventListener('mtt:catalogue-filter',listener)}
@@ -81,7 +94,7 @@ export default function ProductCatalogue({zh=false,compact=false}:{zh?:boolean;c
  const family=['rigid','carton','corrugated','bag'].includes(params.get('family')||'')?params.get('family')! : '';
  const structure=structures.some(item=>item.id===params.get('structure'))?params.get('structure')! : '';
  const category=categories.some(item=>item.id===params.get('category'))?params.get('category')! : '';
- const wrap=wrappingPapers.some(item=>item.id===params.get('wrap'))?params.get('wrap')! : '';
+ const wrap=selectedMaterial(params.get('wrap'));
  const query=params.get('q')||'';
  const jarTin=params.get('contents')==='jar-tin';
  const scopedProducts=jarTin?products.filter(p=>jarTinProductCodes.has(p.code)):products;

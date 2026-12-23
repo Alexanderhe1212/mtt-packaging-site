@@ -13,11 +13,11 @@
     "structureZh": "圆筒硬盒",
     "name": "Custom round cylinder rigid gift box with flush-cut neck",
     "nameZh": "定制平口围边圆筒精品硬盒（礼盒圆盒）",
-    "description": "Changzhou OEM flush-cut shoulder-neck round cylinder rigid gift box engineered with a 1.5-2.0 mm spiral-wound paperboard core and damped telescopic lid glide for perfume bottles, luxury candles, and gift sets. Mandrel diameter, inner-neck friction tolerance (+0.3/-0.2 mm after humid conditioning), vertical GS1 barcode orientation, and bottle insert retention are verified on a physical white-dummy sample first; MOQ 1,000 pieces per design and US$2,000 product value per order excluding freight, sample charges, and other fees.",
+    "description": "The cap and base meet at a flush seam around a recessed paperboard neck. Check the fit at several points around the tube with the candle or bottle in its insert. Compare the same sample before and after conditioning for the intended route.",
     "descriptionZh": "定制平口围边圆筒精品硬盒概念，采用螺旋卷管高密度纸筒芯与顺滑阻尼套盖结构，适用于香水瓶、香薰蜡烛及高端礼赠；模具口径、阻尼松紧度与瓶身内托通过实物打样确认。",
     "material": "1.5-2.0 mm spiral-wound rigid paperboard tube wrapped in 157 gsm laminated art paper or specialty paper",
     "materialZh": "1.5–2.0mm 高密度螺旋卷纸筒外裱 157gsm 覆膜铜版纸或触感特种纸",
-    "board": "1.5-2.0 mm spiral-wound rigid paperboard cylinder wall (ISO 534 caliper verified) with recessed inner shoulder neck; diameter confirmed against standard factory mandrels on white-dummy sample",
+    "board": "Spiral-wound paperboard core. Compare available mandrel sizes and measure wall thickness and roundness on a wrapped tube.",
     "boardZh": "1.5–2.0mm 硬质纸筒壁配内嵌围边子口；口径优先匹配现有标准模具并经打样确认",
     "wrap": "157 gsm anti-scuff matte laminated C2S art paper or pulp-dyed textured specialty paper with aligned rear butt seam",
     "wrapZh": "157gsm 防刮哑膜双铜纸或原浆染色触感特种纸",
@@ -27,14 +27,14 @@
     "finishZh": "胶印四色或专色印刷、防刮哑膜、金属烫金Logo，可选配棉绳手提",
     "color": "Deep forest emerald and brushed gold rim concept; customizable",
     "colorZh": "深森绿筒身配哑金围边概念；色彩、口径与高度可定制",
-    "logic": "Flush-cut 90-degree flat-edge circular rigid tube with recessed inner shoulder neck delivering controlled damped telescopic lid slide",
+    "logic": "The cap slides over the exposed neck and seats against the rim of the base.",
     "logicZh": "90度平口直切圆形精品纸筒配内嵌子口，开合带顺滑阻尼质感",
-    "check": "Verify inner-neck friction tolerance after humid conditioning, orient retail GS1 barcodes vertically along the cylinder axis on narrow diameters, confirm anti-rotation insert retention, and review master-carton CBM void on a physical white-dummy sample first.",
-    "checkZh": "核对潮湿环境下子口套盖阻尼松紧度，小口径(<65mm)筒身条码需竖排防曲面扫描失真，并核算外箱装率体积。",
+    "check": "Turn the cap a quarter turn between trials to locate tight spots. Check the neck for rub marks and the jar for movement. Scan the final printed barcode on the curved tube in the intended retail setup.",
+    "checkZh": "每次试合将盖子旋转四分之一圈，检查配合偏紧的位置、子口擦痕和罐体移动。用印好条码的成品圆筒在实际零售场景试扫。",
     "contents": "Perfume flacons, luxury scented candles, botanical skincare bottles, tea caddies, or circular gift hampers",
     "contentsZh": "香水玻璃瓶、高端香薰蜡烛、植萃护肤瓶、精品茶罐或圆形礼盒套装",
     "art": "Custom wrap artwork, lid crest, and vertical barcode layout to customer requirements",
-    "image": "/products/mtt-r0109.webp",
+    "image": "/products/mtt-r1498.webp",
     "conceptSingleView": true,
     "seoTitle": "Custom Round Cylinder Rigid Gift Box | Flush-Cut | MTT",
     "searchTerms": [
@@ -43,6 +43,7 @@
       "luxury round hat box packaging wholesale"
     ],
     "seoDescription": "Changzhou OEM flush-cut round cylinder rigid gift boxes with recessed shoulder necks and removable inserts. White-dummy first. MOQ 1,000 pcs.",
-    "searchUse": "custom round cylinder rigid gift box"
+    "searchUse": "custom round cylinder rigid gift box",
+    "structureModel": true
   }
 ]
