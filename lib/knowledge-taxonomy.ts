@@ -105,6 +105,7 @@ export const knowledgeTopics = [
       "sliding-drawer-rigid-box-vs-book-style-magnetic-rigid-box-guide",
       "magnetic-closure-rigid-box-vs-two-piece-lift-off-lid-box-guide",
       "custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide",
+      "custom-food-grade-metal-tin-boxes-seam-coating-moq-guide",
       "tamper-evident-folding-carton-seal-tear-strip-guide",
       "prevent-rigid-box-warping-grain-direction-humidity",
       "rigid-drawer-box-ribbon-pull-thumb-notch-guide",

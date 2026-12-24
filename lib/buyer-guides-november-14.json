@@ -51,7 +51,7 @@
     "summary": "Stop folding carton crease cracking before mass production: check paperboard caliper, grain direction, dark ink coverage, lamination, and folded samples.",
     "intro": "To prevent folding carton crease cracking before mass production, record the named paperboard grade, caliper, grain direction, ink coverage, and exact fold line on a physical sample. Surface fibre breaks happen when coated or dark-printed board folds across the grain or uses mismatched creasing rule geometry. Because changing paper stock, lamination, or die tooling shifts fold behaviour, approve the complete printed and finished carton together.",
     "datePublished": "2026-11-14",
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-24",
     "faq": [
       [
         "What causes folding carton crease cracking on dark printed boxes?",
@@ -90,7 +90,7 @@
       ],
       [
         "Approval and change control",
-        "<p>Request a sample made with the intended stock, grain direction, print, finish and die process. Assemble it around the actual product, document the accepted appearance and retain its specification and revision. If the board or finish changes, ask whether the crease requires a fresh sample. For structure and closure options, review the <a href=\"/packaging/folding-cartons\">folding carton procurement page</a>. MTT Packaging coordinates production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order.</p>"
+        "<p>Request a sample made with the intended stock, grain direction, print, finish and die process. Assemble it around the actual product, document the accepted appearance and retain its specification and revision. Use this pre-production checklist before signing off:</p><ul><li>Confirm board grade, ISO 534 caliper, and grain direction on the physical folded sample.</li><li>Inspect all dark flood-printed folds under daylight after 24 hours of drying.</li><li>Verify lamination adhesion along every 90-degree crease with zero edge lift.</li><li>Pack the real product inside and re-check tuck closure resistance.</li></ul><p>If the board or finish changes, ask whether the crease requires a fresh sample. For structure and closure options, review the <a href=\"/packaging/folding-cartons\">folding carton procurement page</a> and our <a href=\"/insights/custom-food-grade-metal-tin-boxes-seam-coating-moq-guide\">custom metal tin packaging guide</a> for rigid alternatives. MTT Packaging coordinates production from Changzhou, Jiangsu, China, starting at 1,000 pieces per design and US$2,000 product value per order.</p>"
       ],
       [
         "Sources",
