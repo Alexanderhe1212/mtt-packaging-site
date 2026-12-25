@@ -1085,53 +1085,6 @@
     ],
     "guide": "corrugated-mailer-shipping-box-specification"
   },
-  "MTT-R0415": {
-    "seoTitle": "Custom Brooch Shoulder-Neck Box | MTT Packaging",
-    "seoDescription": "Custom brooch packaging in a shoulder-neck box, with one shallow padded brooch recess. Tailor size, wrapping paper and finishes with MTT. Request a quote.",
-    "answer": [
-      "A shoulder-neck brooch box needs clearance below the clasp as well as above the decorative face. Measure the brooch with its pin fastened. A shallow padded recess can support the outline while a smaller relief under the clasp keeps the metalwork from tipping the piece forward.",
-      "围边胸针盒要同时预留背扣下方和饰面上方的空间。以别针扣好后的尺寸为准。用浅软垫承托胸针轮廓，在背扣下方局部让位，检查饰面是否前倾。"
-    ],
-    "selection": [
-      "Set a sample side-on and compare the tallest stone or raised detail with the underside of the lid. Include the lining in that measurement. Look along the exposed shoulder band for a gap that widens at one corner.",
-      "侧看样品，比较最高的宝石或凸起装饰与盖内的距离，计算时保留内衬。沿外露围边检查是否有某个角的盖缝明显变宽。"
-    ],
-    "review": [
-      "Lift the brooch by the edges a few times and return it to the pad in the same direction. Check whether the lining snags at the hinge or the clasp makes a new mark in the recess.",
-      "从胸针边缘反复取放，按原方向放回软垫。检查内衬是否被别针铰位勾住，背扣有没有在凹槽内留下新压痕。"
-    ],
-    "guide": "jewelry-packaging-repeat-use-analysis",
-    "guideLabel": [
-      "Check a jewellery box for repeat use",
-      "核对首饰盒的重复取放"
-    ],
-    "sampleQuestion": [
-      "Does the brooch sit level with the clasp closed?",
-      "别针扣好后，胸针能平放吗？"
-    ],
-    "faqs": [
-      {
-        "q": [
-          "Can a flat photograph give enough information for the insert?",
-          "一张正面照片够用来做内托吗？"
-        ],
-        "a": [
-          "A front view gives the outline. Add a side view with the pin closed, a back view of the clasp and a scale in the same plane as the feature being measured.",
-          "正面照可用于确认轮廓。还需提供扣好别针的侧面照与背扣照片，标尺要和所测部位放在同一平面。"
-        ]
-      },
-      {
-        "q": [
-          "How can I make the brooch easier to remove?",
-          "怎样让胸针更容易取出？"
-        ],
-        "a": [
-          "Mark two places where fingers can grasp the edge clear of the decoration. Try a small recess at those positions and check the piece still sits level when the box is closed and reopened.",
-          "标出两个手指能避开饰面握住边缘的位置，尝试局部开小缺口。合盖再打开，观察胸针是否仍然平放。"
-        ]
-      }
-    ]
-  },
   "MTT-R0609": {
     "seoTitle": "Custom Candle Gift Round Lift-Off Box | MTT Packaging",
     "seoDescription": "Custom candle gift packaging in a round lift-off box, with one round jar recess. Tailor size, wrapping paper and finishes with MTT. Request a quote.",
@@ -2768,6 +2721,201 @@
         "a": [
           "Show the card and envelope at their folded thickness. Try the intended position with the gift set loaded and check whether an edge enters the centre seam or covers a product when the doors open.",
           "按贺卡和信封折好的总厚度标注。装满礼品后把卡放在拟定位置，观察边缘会不会卡入中缝，或在开门时遮住产品。"
+        ]
+      }
+    ]
+  },
+  "MTT-R0415": {
+    "guide": "shoulder-neck-rigid-box-tolerance-reveal-guide",
+    "guideLabel": [
+      "Review shoulder-neck reveal and lid-fit tolerances →",
+      "查看围边天地盖露边与盒盖配合公差指南 →"
+    ],
+    "sampleQuestion": [
+      "How should custom brooch boxes protect the pin stem, safety catch, and raised stones?",
+      "定制胸针盒如何保护别针杆、保险扣头与高凸宝石？"
+    ],
+    "answer": [
+      "Custom brooch boxes in a shoulder-neck keepsake build protect delicate pin stems, safety catches, and raised gemstones inside a recessed inner collar and padded velour bed. At MTT Packaging in Changzhou, Jiangsu, China, every custom brooch box begins with physical white-dummy sampling before production from 1,000 pieces per design and US$2,000 product value per order.",
+      "围边天地盖定制胸针盒通过内嵌限位围框与带避空槽的绒面软垫，稳固保护胸针别针杆、旋转保险扣与高凸镶嵌宝石。常州工厂坚持先出实物白样确认配合公差再量产，每款 1,000 件起订，每单产品货值 2,000 美元起。"
+    ],
+    "selection": [
+      "Measure the brooch across its widest ornament, total profile height including the closed safety catch, and pin-stem span. Compare a slotted micro-suede foam card mount against a contoured velour well on an ISO 534 caliper-checked shoulder sample so the pin never bends during fastening.",
+      "测量胸针最大外轮廓、闭合针扣后的总厚度及别针跨度。在按 ISO 534 核对灰板厚度的围边样盒上对比开槽超纤卡托与下沉绒面槽，确保别针扣合时不受挤压变形。"
+    ],
+    "review": [
+      "Pin the actual brooch onto the insert, seat the lid over the shoulder stop, and invert the closed box gently. Check that high-relief stones clear the inner lid liner without rubbing and that the lid lifts smoothly without jerking the jewelry.",
+      "将实物胸针固定于内托并合上天地盖，轻翻转礼盒检查稳固度，确认高凸宝石不触碰盖内衬纸，且单手揭盖阻尼平顺。"
+    ],
+    "faqs": [
+      {
+        "q": [
+          "What insert holds a heavy metal brooch without bending the pin stem?",
+          "哪种内托能固定重型金属胸针且不压弯别针杆？"
+        ],
+        "a": [
+          "A rigid die-cut mounting card laminated with micro-suede or velour over a relieved EVA foam pocket lets the pin pass cleanly behind the card face while supporting the brooch backplate evenly.",
+          "采用复合超纤绒面的模切支撑卡配底部避空 EVA 泡棉槽，让别针顺畅穿过卡面并在背面自然扣合，同时均匀承托胸针背板。"
+        ]
+      },
+      {
+        "q": [
+          "How do you prevent silver or gold-plated brooches from tarnishing in storage?",
+          "如何降低银质或镀金胸针在礼盒存放中的氧化变色风险？"
+        ],
+        "a": [
+          "Specify neutral-pH wrapping stocks, low-odor water-based adhesives cured fully before packing, and sulfur-free micro-suede linings, then test your plated jewelry together with the finished sample.",
+          "选用中性无酸纸张、充分固化散味的低气味水性胶及无硫超纤绒布内衬，并用实际电镀胸针配合全套成品样做兼容实测。"
+        ]
+      },
+      {
+        "q": [
+          "Why choose a shoulder-neck rigid structure over a basic lift-off lid for custom brooch boxes?",
+          "定制胸针盒为什么常选围边天地盖而非普通天地盖？"
+        ],
+        "a": [
+          "The raised inner neck creates a mechanical lid stop so the outer lid cannot press down onto high-relief enamel or gemstones, while framing the jewelry with a tailored contrast reveal band.",
+          "凸起的内围框形成明确的物理限位台阶，防止外盖下压触碰高浮雕珐琅或宝石，同时在腰线处呈现精致的撞色露边细节。"
+        ]
+      },
+      {
+        "q": [
+          "What are MTT Packaging's MOQ and sampling terms for custom brooch boxes?",
+          "MTT Packaging 定制胸针盒的起订量与打样条款是什么？"
+        ],
+        "a": [
+          "MTT Packaging manufactures custom brooch boxes in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, tooling, and other fees, with physical sample approval before mass production.",
+          "MTT Packaging 常州工厂定制胸针礼盒起订量为每款 1,000 件且每单产品货值满 2,000 美元（不含运费、打样费及模具费），大货前均须通过实物样签样确认。"
+        ]
+      }
+    ]
+  },
+  "MTT-R1500": {
+    "guide": "piano-lacquer-wooden-gift-box-finish-hardness-compliance-guide",
+    "guideLabel": [
+      "Read the piano-lacquer wooden gift box hardness & hinge guide →",
+      "阅读钢琴烤漆木质礼盒漆面硬度与合页工程指南 →"
+    ],
+    "sampleQuestion": [
+      "How do piano-lacquer MDF and 3.0 mm greyboard compare for double-door metal-plaque gift boxes?",
+      "双开门镶金属铭牌礼盒应选钢琴烤漆 MDF 还是 3.0mm 高密度灰板？"
+    ],
+    "answer": [
+      "This double door lacquer wooden gift box with metal logo plaque pairs a multi-coat piano-lacquered MDF cabinet with concealed quadrant stop hinges and a CNC-routed recessed brushed-silver badge pocket. At MTT Packaging in Changzhou, Jiangsu, China, every custom wooden or rigid box is verified on a physical sample before production from 1,000 pieces per design and US$2,000 product value per order.",
+      "这款双开门钢琴烤漆木质金属铭牌礼盒采用多层抛光 MDF 木质箱体、隐藏式90度限位合页与 CNC 沉槽拉丝银铭牌位。常州工厂在大货前均先制作实物样确认铭牌平整度与酒樽承托，起订量为每款 1,000 件且每单货值满 2,000 美元。"
+    ],
+    "selection": [
+      "Route the front MDF door pocket to a -0.3 mm recess depth below the cured lacquer plane (checked per ISO 534 thickness gauges) so the brushed-silver zinc-alloy or stainless-steel plaque sits slightly sub-flush and cannot snag protective sleeves.",
+      "在固化漆面以下 CNC 铣削 -0.3mm 沉槽深度，使拉丝银锌合金或不锈钢铭牌略低于漆面基准，避免抽拉护套时勾挂起翘。"
+    ],
+    "review": [
+      "Cycle both quadrant-hinged doors 50 times with the filled decanter seated, verify coating adhesion on a companion MDF witness panel per ASTM D3359 and pencil hardness per ASTM D3363, and drop-check the EPE corner-cushioned FEFCO master carton under ISTA 3A.",
+      "装入满载酒樽反复开合限位合页 50 次，使用同批次伴随试板按 ASTM D3359 与 ASTM D3363 核对漆膜附着力及铅笔硬度，并结合 ISTA 3A 核验珍珠棉护角外箱。"
+    ],
+    "faqs": [
+      {
+        "q": [
+          "Why specify a -0.3 mm recess pocket for the brushed-silver metal logo plaque?",
+          "为什么拉丝银金属铭牌沉槽要设定为低于漆面 -0.3mm？"
+        ],
+        "a": [
+          "Multi-layer piano lacquer builds film thickness around routed pocket rims. Milling the CNC pocket 0.3 mm deeper than the metal plaque plus 3M 9448A adhesive stack (checked per ISO 534 thickness methods) keeps metal corners sub-flush so microfiber cloths and protective sleeves never catch a sharp edge.",
+          "多道钢琴烤漆会在沉槽边缘形成漆膜堆厚；将 CNC 槽深设定为比铭牌加 3M 9448A 背胶总厚深 0.3mm，可令金属四角微沉于漆面内，防止擦拭布或外护套勾挂脱胶。"
+        ]
+      },
+      {
+        "q": [
+          "When should a metal plaque use rear locator pins in addition to 3M 9448A adhesive?",
+          "金属铭牌何时需要在 3M 9448A 双面胶之外加装背面定位柱？"
+        ],
+        "a": [
+          "Die-stamped stainless or thin etched brass plaques under 1.2 mm (verified per ISO 534) bond cleanly inside a tight CNC pocket using full-face 3M 9448A double-coated tissue tape. Thick cast zinc-alloy crests over 2.0 mm (ISO 534) or plaques spanning a high-torque finger pull add twin rear locator pins epoxied into blind MDF holes.",
+          "厚度 1.2mm 以内的不锈钢或蚀刻铭牌在精密 CNC 沉槽内满贴 3M 9448A 背胶即可稳固贴合；厚度超 2.0mm 的压铸锌合金厚标或兼作拉手的铭牌，建议加设双背面定位柱点胶嵌入盲孔。"
+        ]
+      },
+      {
+        "q": [
+          "How do you protect high-gloss piano-lacquer wooden corners in ocean export cartons?",
+          "海运出口外箱如何保护高光钢琴烤漆木盒四角免受磕碰？"
+        ],
+        "a": [
+          "Each lacquered cabinet wraps in a non-abrasive spunbond pouch, seats inside molded EPE foam corner blocks within an individual inner carton, and packs into a double-wall FEFCO 0201 master shipper validated against ISTA 3A and ASTM D642 stacking loads.",
+          "每个烤漆木盒先套无纺布防刮袋，四角加装成型 EPE 珍珠棉悬空护角装入独立内盒，再装箱至五层瓦楞 FEFCO 0201 外箱，按 ISTA 3A 与 ASTM D642 核验堆码抗压。"
+        ]
+      },
+      {
+        "q": [
+          "What are MTT Packaging's MOQ and sampling terms for lacquered wooden gift boxes?",
+          "MTT Packaging 钢琴烤漆木质双开门礼盒的起订量与打样流程是什么？"
+        ],
+        "a": [
+          "MTT Packaging coordinates custom lacquered wooden and 3.0 mm rigid greyboard double-door boxes from Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and tooling), always approving a physical sample before mass production.",
+          "MTT Packaging 常州工厂定制钢琴烤漆木盒与 3.0mm 灰板双开门硬盒起订量为每款 1,000 件且每单产品货值满 2,000 美元（不含运费、样品费与模具费），量产前必须先确认实物样。"
+        ]
+      }
+    ]
+  },
+  "MTT-R1501": {
+    "guide": "double-door-gift-box-sample-approval-checklist",
+    "guideLabel": [
+      "Read the symmetrical double-door sample approval checklist →",
+      "阅读对称双开门硬盒打样签样核查清单 →"
+    ],
+    "sampleQuestion": [
+      "How do you keep center-meeting double doors aligned and oil-resistant around dropper bottles?",
+      "对称双开门香氛护发精油盒如何控制中缝间隙并防止精油渗染？"
+    ],
+    "answer": [
+      "This symmetrical double door fragrance and hair oil rigid gift box controls center-seam closure to 0.8 mm or less using paired buried N38 neodymium magnets over an ISO 534 V-grooved greyboard shell, while pairing oil-resistant matte lamination with a high-density flocked EVA dropper cradle. Changzhou physical sample sign-off comes first; MOQ is 1,000 pieces per design and US$2,000 product value per order.",
+      "这款对称双开门香氛与护发精油精品硬盒通过上下成对暗埋 N38 钕铁硼强磁配合 V 槽灰板结构将中缝控制在 0.8mm 以内，并采用耐油哑膜与高密度植绒 EVA 滴管瓶托防止精油污染。常州工厂先出实物样确认，每款 1,000 件且每单货值满 2,000 美元起订。"
+    ],
+    "selection": [
+      "Mill symmetric V-grooves on 2.0 to 2.5 mm high-density greyboard (measured per ISO 534) and bury matched upper-and-lower N38 magnet pairs inside the meeting stiles and base frame so neither door droops or bows outward after wrapping.",
+      "在按 ISO 534 实测厚度的 2.0–2.5mm 高密度灰板上对称开 V 槽，并在门边与底框上下成对暗埋 N38 强磁，防止裱纸干燥后单侧门扇下垂或外翘。"
+    ],
+    "review": [
+      "Load the filled glass perfume spray and amber hair-oil dropper bottle into the 38 to 45 kg/m³ closed-cell flocked EVA tray, check center seam width with a feeler gauge, and apply a 24-hour carrier-oil wipe check on the matte interior liner.",
+      "将满装香水喷雾瓶与护发精油滴管瓶放入 38–45 kg/m³ 闭孔植绒 EVA 内托，用塞尺核验正中门缝，并对门内哑膜裱纸做 24 小时基底油滴擦拭测试。"
+    ],
+    "faqs": [
+      {
+        "q": [
+          "How do you keep the center seam gap at or below 0.8 mm on a symmetrical double-door rigid box?",
+          "如何将对称双开门硬盒的正中门缝控制在 0.8mm 以内？"
+        ],
+        "a": [
+          "Control three tolerances together: CNC V-grooving on dense ISO 534 greyboard with matched paper grain direction, precise wrap turn-in deduction at both meeting edges, and paired buried N38 neodymium magnets pulling both doors flat against the inner insert rim.",
+          "需同步控制三项公差：同纹向高密度灰板精密 V 槽加工、对开中缝折边裱纸厚度预扣减，以及上下成对暗埋 N38 强磁将左右门扇平整吸合于内托边框。"
+        ]
+      },
+      {
+        "q": [
+          "Why use oil-resistant matte lamination and closed-cell flocked EVA for hair-oil gift sets?",
+          "护发精油礼盒为什么要采用耐油哑膜配闭孔植绒 EVA 内托？"
+        ],
+        "a": [
+          "Botanical carrier oils and fragrance esters rapidly leave dark translucent halos on uncoated dyed paperboard. Sealing inside door panels with oil-resistant matte BOPP or anti-smudge film alongside closed-cell 38 to 45 kg/m³ flocked EVA (checked under ISTA 3A handling) prevents trace residue around dropper collars from wicking into the box.",
+          "植物基底油与香精酯类极易在未覆膜特种纸上渗出深色油斑；门衬采用耐油防污哑膜配合不吸液的 38–45 kg/m³ 闭孔植绒 EVA，可隔绝滴管瓶口微量油渍渗透。"
+        ]
+      },
+      {
+        "q": [
+          "Where should the insert grip a glass hair-oil dropper bottle during courier transit?",
+          "快递运输中内托应夹持护发精油滴管瓶的哪个部位？"
+        ],
+        "a": [
+          "Grip the rigid cylindrical glass barrel and support the base heel while leaving a relieved pocket around the threaded collar and compressible elastomer pipette bulb so ISTA 3A transit vibration never squeezes oil past the threads.",
+          "内托应稳固抱紧玻璃瓶身圆柱段并托住瓶底，在螺纹圈与弹性橡胶滴管头周围预留避空区，防止 ISTA 3A 运输震动挤压胶头导致漏油。"
+        ]
+      },
+      {
+        "q": [
+          "What are MTT Packaging's MOQ and sampling terms for fragrance and hair-oil gift boxes?",
+          "MTT Packaging 香氛护发精油双开门礼盒的起订量与打样要求是什么？"
+        ],
+        "a": [
+          "MTT Packaging manufactures custom fragrance and hair-oil rigid gift boxes in Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and tooling), starting with a physical white-dummy sample.",
+          "MTT Packaging 常州工厂定制香氛与护发精油硬盒起订量为每款 1,000 件且每单产品货值满 2,000 美元（不含运费、打样费与模具费），大货前先出实物白样试装确认。"
         ]
       }
     ]

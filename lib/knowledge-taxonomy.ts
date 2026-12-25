@@ -245,9 +245,11 @@ export const knowledgeTopics = [
       "sustainable-luxury-packaging-boxes-approval",
       "ppwr-packaging-requirements",
       "eu-ppwr-empty-space-water-based-coating-rigid-box-guide",
+      "eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation",
       "fsc-certified-custom-packaging-buyers-guide",
       "gmi-printing-certification-packaging-colour-control",
-      "paper-gsm-vs-board-thickness"
+      "paper-gsm-vs-board-thickness",
+      "paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide"
     ]
   },
   {

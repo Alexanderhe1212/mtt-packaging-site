@@ -100,52 +100,52 @@ export default async function IndustryPage({
         <section className="purchase-guide" aria-labelledby="wine-engineering-specs">
           <p className="section-kicker">Heavy-bottle engineering specs</p>
           <h2 id="wine-engineering-specs">
-            Compare wine &amp; spirits box structures by bottle weight and shipping route
+            How do custom wine and spirits packaging structures compare by bottle load?
           </h2>
           <p>
-            A filled 750 ml glass wine or spirits bottle weighs roughly 1.1 to 1.6 kg, and twin-bottle sets exceed 2.5 kg before outer packing. Confirm wall caliper, neck collar support and corrugated outer clearance on a loaded white-dummy sample before production.
+            A filled 750 ml glass wine or spirits bottle weighs roughly 1.1 to 1.6 kg, and twin-bottle or crystal decanter sets exceed 2.5 kg before outer transit packing (<a href="https://ista.org/test_procedures.php" target="_blank" rel="noopener noreferrer">ISTA 3A</a> parcel simulation scope). Confirm structural board caliper under <a href="https://www.iso.org/standard/53060.html" target="_blank" rel="noopener noreferrer">ISO 534</a>, dual neck-and-base insert retention, and outer shipper clearance on a loaded Changzhou physical sample before production from 1,000 pieces per design and US$2,000 product value per order.
           </p>
           <div style={{ overflowX: "auto" }} role="region" aria-label="Wine and spirits packaging specifications" tabIndex={0}>
-            <table>
-              <caption>Engineering specification matrix for custom wine and spirits presentation boxes</caption>
+            <table className="comparison-table">
+              <caption>Engineering specification matrix for custom wine and spirits packaging (Changzhou OEM, MOQ 1,000 pcs/design)</caption>
               <thead>
                 <tr>
-                  <th scope="col">Structure</th>
-                  <th scope="col">Recommended board core</th>
+                  <th scope="col">Packaging structure</th>
+                  <th scope="col">Structural core (<a href="https://www.iso.org/standard/53060.html" target="_blank" rel="noopener noreferrer">ISO 534</a>)</th>
                   <th scope="col">Retention &amp; insert system</th>
-                  <th scope="col">Critical sample check</th>
+                  <th scope="col">MOQ &amp; Changzhou sample check</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <th scope="row">Double-door hinged wine box</th>
-                  <td>2.5–3.0 mm dense greyboard (1,500–1,800 gsm) or MDF for ultra-heavy decanters</td>
-                  <td>Rigid center divider + neck collar &amp; base well (EVA or folded board)</td>
-                  <td>Door seam alignment, dual-hinge flex, magnet pull balance and finger-lift clearance</td>
+                  <td>2.5 to 3.0 mm dense greyboard (1,500 to 1,800 gsm) wrapped in specialty stock</td>
+                  <td>Rigid center divider plus neck collar and base well (EVA or folded board)</td>
+                  <td>1,000 pcs/design (US$2,000/order); check door seam alignment, magnet pull, and finger-lift clearance</td>
                 </tr>
                 <tr>
-                  <th scope="row">Lift-off lid spirits box</th>
-                  <td>2.0–3.0 mm greyboard with V-grooved walls</td>
-                  <td>Die-cut EVA foam, molded fiber or double-wall paperboard cradle</td>
-                  <td>Lid drop friction under bottle weight and base-corner scuff resistance</td>
+                  <th scope="row">Piano-lacquer MDF decanter cabinet</th>
+                  <td>6.0 to 9.0 mm multi-coat MDF with recessed metal plaque and quadrant hinges</td>
+                  <td>Micro-suede lined high-density EVA cradle isolating heavy crystal decanter &amp; stopper</td>
+                  <td>1,000 pcs/design (US$2,000/order); verify hinge torque, plaque recess depth, and corner foam buffers</td>
                 </tr>
                 <tr>
-                  <th scope="row">Collapsible magnetic wine kit</th>
-                  <td>2.0–2.5 mm greyboard with fold-flat corner tabs</td>
-                  <td>Flat-packed paperboard partitions for accessories &amp; tasting tools</td>
-                  <td>Corner magnetic lock rigidity and complete CBM savings including inserts</td>
+                  <th scope="row">Lift-off lid spirits presentation box</th>
+                  <td>2.0 to 3.0 mm V-grooved greyboard with anti-scuff wrap</td>
+                  <td>Die-cut EVA foam, wet-press molded fiber, or double-wall paperboard cradle</td>
+                  <td>1,000 pcs/design (US$2,000/order); test lid drop friction under bottle mass and base scuff resistance</td>
                 </tr>
                 <tr>
-                  <th scope="row">Reinforced bottle paper bag</th>
-                  <td>250–300 gsm art/kraft body + 450 gsm top turnover &amp; base card</td>
-                  <td>Knotted cotton rope or wide ribbon handles</td>
-                  <td>Loaded hang test with filled glass bottle to verify handle eyelet load</td>
+                  <th scope="row">Reinforced bottle carrier bag</th>
+                  <td>250 to 300 gsm art/kraft body (<a href="https://www.iso.org/standard/77583.html" target="_blank" rel="noopener noreferrer">ISO 536</a>) + 450 gsm turnover &amp; base cards</td>
+                  <td>Knotted cotton cord or wide grosgrain ribbon anchored through top card</td>
+                  <td>1,000 pcs/design (US$2,000/order); run loaded hang check with actual filled glass bottle</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Compare structural details on our <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes page</a> or calculate outer shipping volume with the <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
+            Compare flagship collector hardware on our <a href="/products/double-door-lacquer-wooden-silver-plaque-gift-box">double-door lacquer wooden gift box with metal logo plaque</a>, explore <a href="/packaging/double-door-rigid-boxes">custom double-door rigid boxes</a>, review <a href="/insights/paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide">GSM to micron paperboard caliper conversion</a>, or calculate EU-bound master cartons with our <a href="/insights/eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation">EU PPWR Article 24 empty-space calculation guide</a> and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Pre-shipment inspections follow <a href="https://www.iso.org/standard/2859-1" target="_blank" rel="noopener noreferrer">ISO 2859-1</a> AQL plans, <a href="https://www.fefco.org/technical-information/fefco-code" target="_blank" rel="noopener noreferrer">FEFCO</a> outer carton codes, <a href="https://www.astm.org/d0642-20.html" target="_blank" rel="noopener noreferrer">ASTM D642</a> compression testing, and <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 2025/40 (EU PPWR)</a> packaging minimization rules.
           </p>
         </section>
       )}

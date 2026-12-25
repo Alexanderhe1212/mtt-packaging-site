@@ -11,5 +11,31 @@
     },
     "total": 97,
     "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide",
+    "reviewedAt": "2026-12-25",
+    "score": {
+      "factualAccuracy": 20,
+      "engineeringDepth": 20,
+      "buyerActionability": 19,
+      "brandCompliance": 20,
+      "seoGeoStructure": 19
+    },
+    "total": 98,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation",
+    "reviewedAt": "2026-12-25",
+    "score": {
+      "factualAccuracy": 20,
+      "engineeringDepth": 20,
+      "buyerActionability": 19,
+      "brandCompliance": 20,
+      "seoGeoStructure": 19
+    },
+    "total": 98,
+    "unresolvedFactualIssues": []
   }
 ]

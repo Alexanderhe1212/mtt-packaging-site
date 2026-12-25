@@ -41,7 +41,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/custom-inserts': '2026-11-23',
   'packaging/custom-metal-tins': '2026-12-07',
   'packaging/custom-paper-bags': '2026-11-23',
-  'packaging/custom-perfume-discovery-set-boxes': '2026-11-25',
+  'packaging/custom-perfume-discovery-set-boxes': '2026-12-25',
   'packaging/custom-rigid-boxes': '2026-12-22',
   'packaging/double-door-rigid-boxes': '2026-12-22',
   'packaging/double-bottle-wine-gift-boxes': '2026-12-22',
@@ -72,7 +72,7 @@ const INDUSTRY_LASTMOD = '2026-12-05';
 const INDUSTRY_LASTMOD_BY_SLUG: Record<string, string> = {
   'cosmetics-skincare-packaging': '2026-12-22',
   'perfume-fragrance-packaging': '2026-12-22',
-  'wine-spirits-packaging': '2026-12-13',
+  'wine-spirits-packaging': '2026-12-25',
   'tea-coffee-chocolate-packaging': '2026-12-13',
   'bakery-food-packaging': '2026-12-13',
   'corporate-gift-packaging': '2026-12-13',
