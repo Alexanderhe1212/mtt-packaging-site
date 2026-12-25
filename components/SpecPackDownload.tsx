@@ -1,7 +1,6 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
-import { trackEvent } from '../lib/analytics';
 
 const SPEC_PACK_URL = '/downloads/mtt-custom-packaging-dieline-gsm-cbm-spec-sheet.md';
 
@@ -52,10 +51,10 @@ export default function SpecPackDownload({ topic = '' }: { topic?: string }) {
       });
       const data = await res.json().catch(() => null);
       if (res.ok && data && typeof data === 'object' && 'ok' in data && data.ok === true) {
-        trackEvent('generate_lead', {
+        import('../lib/analytics').then(m => m.trackEvent('generate_lead', {
           form_id: 'spec_pack_download',
           ...(category ? { entry_source_category: category } : {}),
-        });
+        })).catch(() => {});
       }
       setStatus('ready');
       triggerDownload();
