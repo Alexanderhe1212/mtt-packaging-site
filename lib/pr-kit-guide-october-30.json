@@ -4,13 +4,30 @@
   "angle": "Design Development",
   "image": "/design/pr-kit-october-30/skincare-packout-concept.webp",
   "imageAlt": "MTT skincare packaging design: forest-green lift-off box, ivory three-part insert and gold logo detail, shown from three angles",
-  "title": "MTT Skincare PR Kit Design",
-  "seoTitle": "PR Kit Packaging Design Checklist | MTT",
-  "summary": "Explore an MTT skincare PR kit design: lift-off box, fitted paperboard insert, gold logo detail and a practical packing checklist.",
-  "intro": "A PR kit packaging design checklist should connect the opening experience with the way the set is packed. This MTT skincare design pairs a forest-green lift-off box with an ivory paperboard insert for a tube, dropper bottle and cream jar. The layout keeps each product visible and gives the packing team a clear position for every component. Review the complete set, including its card and shipping protection, before approving the specification.",
+  "title": "PR Kit Packaging and Pack-Out Checklist for Custom Gift Sets",
+  "seoTitle": "PR Kit Packaging & Pack-Out Checklist | MTT",
+  "summary": "Plan custom PR kit packaging with a step-by-step pack-out checklist: fitted bottle and jar inserts, finger clearance, outer transit cartons, and sample checks.",
+  "intro": "A custom PR kit packaging and pack-out checklist connects unboxing layout with factory kitting and courier transit protection. Pair each bottle, tube, jar, and card with a dedicated insert position and finger-access cut-out, then test the loaded kit inside an outer shipping carton on a physical white-dummy sample before mass production from 1,000 pieces per design and US$2,000 product value per order.",
   "datePublished": "2026-10-30",
-  "dateModified": "2026-10-30",
-  "faq": [],
+  "dateModified": "2026-12-25",
+  "faq": [
+    [
+      "What should a custom PR kit packaging checklist include before mass production?",
+      "Record finished capped dimensions and filled weights for every SKU, insert wall spacing and finger-access cut-outs, welcome-card placement, step-by-step kitting order, and an outer corrugated shipping carton so the presentation box is not scuffed by courier labels."
+    ],
+    [
+      "Which insert material works best for multi-item skincare or beauty PR kits?",
+      "Folded paperboard inserts provide crisp mono-material compartments for light tubes and cartons, wet-press molded pulp cradles contoured bottles without foam, and die-cut EVA foam offers high rebound retention for heavy glass dropper bottles and jars. Confirm label rub and extraction force on a loaded white-dummy sample."
+    ],
+    [
+      "Do influencer PR gift boxes need an outer corrugated shipping carton?",
+      "Yes. Applying courier labels directly to a wrapped rigid gift box risks corner crushing and surface scuffing in parcel networks. Pair each presentation box with a fitted corrugated outer mailer or master shipping carton sized around the closed exterior dimensions."
+    ],
+    [
+      "What is MTT Packaging's minimum order quantity and sampling workflow for custom PR kits?",
+      "MTT Packaging coordinates custom PR kit rigid boxes, fitted inserts, and outer corrugated mailers from Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order, excluding freight, sample charges, and tooling. Every order begins with physical white-dummy sample verification."
+    ]
+  ],
   "cta": "Send product photos, finished dimensions, quantities by kit version, the accessory list and your intended delivery route. MTT can review the layout and define a sample brief for your PR kit.",
   "sections": [
     [
@@ -43,7 +60,11 @@
     ],
     [
       "Prepare the sample brief",
-      "<p>The next useful deliverable is a plain sample with the real products. Confirm finished dimensions and filled weights, choose the card location, and agree the support and removal checks. Only then finalise the green wrap, ivory insert surface and logo decoration on an assembled decorated sample.</p><p>Compare opening structures on the <a href=\"/industries/gift-set-pr-kit-packaging\">gift set and PR kit packaging page</a>. The detachable lid suits a full-set reveal. If the brief calls for a staged opening, review the layout alongside the alternative structure.</p>"
+      "<p>The next useful deliverable is a plain physical white-dummy sample loaded with the real products <!-- kb:MTT-F-0008 -->. Confirm finished dimensions and filled weights, choose the card location, and agree the support and removal checks before approving wrap stock and gold foil on a decorated proof. You can estimate internal cavity allowances in our <a href=\"/tools/box-size-calculator\">box size calculator</a> and check outer shipper volume in the <a href=\"/tools/freight-cbm-calculator\">freight CBM calculator</a>.</p><p>Compare opening structures on the <a href=\"/industries/gift-set-pr-kit-packaging\">gift set and PR kit packaging page</a> and <a href=\"/insights/influencer-pr-gift-box-structure-mailing-guide\">influencer PR gift box mailing guide</a>. MTT Packaging coordinates production from Changzhou, Jiangsu, China starting at 1,000 pieces per design and US$2,000 product value per order <!-- kb:MTT-F-0005 --> <!-- kb:MTT-F-0006 -->.</p>"
+    ],
+    [
+      "Sources",
+      "<p>Prepared by MTT Packaging editorial in Changzhou, Jiangsu, China. External shipping and testing references verified 25 December 2026.</p><ol><li><a href=\"https://www.fedex.com/en-us/shipping/packing/how-to-pack/breakables.html\" target=\"_blank\" rel=\"noopener noreferrer\">FedEx Shipping Guidance: How to Pack Breakables and Fragile Items</a>.</li><li><a href=\"https://www.ista.org/test_procedures.php\" target=\"_blank\" rel=\"noopener noreferrer\">International Safe Transit Association (ISTA): Package Performance Test Procedures</a>.</li><li><a href=\"https://www.iso.org/standard/80310.html\" target=\"_blank\" rel=\"noopener noreferrer\">ISO 3037: Corrugated fibreboard, Determination of edgewise crush resistance (outer shipping carton stacking)</a>.</li></ol>"
     ]
   ]
 }

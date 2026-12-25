@@ -91,6 +91,7 @@ export const knowledgeTopics = [
       "greyboard-vs-mdf-rigid-gift-box-guide",
       "piano-lacquer-wooden-gift-box-finish-hardness-compliance-guide",
       "double-bottle-wine-gift-box-divider-load-cbm-guide",
+      "custom-spirits-bottle-neck-collar-base-insert-fit-guide",
       "custom-confectionery-chocolate-truffle-box-tray-barrier-guide",
       "collapsible-rigid-vs-corrugated-die-cut-us-tariff-landed-cost-guide",
       "two-tier-rigid-sample-box-board-spec-guide",
