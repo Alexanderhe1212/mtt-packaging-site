@@ -10,7 +10,14 @@ export default function ContactAnalytics() {
       if (!link) return;
       const url = new URL(link.href, location.href);
       const path=url.pathname.replace(/\/$/,'');
-      if (url.hostname === 'wa.me' || url.hostname === 'api.whatsapp.com') trackEvent('whatsapp_click');
+      if (url.hostname === 'wa.me' || url.hostname === 'api.whatsapp.com') {
+        trackEvent('whatsapp_click', { landing_page: location.pathname });
+        const curText = url.searchParams.get('text') || '';
+        if (curText && !curText.includes('[Page:')) {
+          url.searchParams.set('text', `${curText} [Page: ${location.pathname}]`);
+          link.href = url.toString();
+        }
+      }
       else if(url.protocol==='mailto:') trackEvent('email_click');
       else if (url.origin === location.origin && path === '/tools/gift-box-solution-builder') trackEvent('gift_builder_entry');
       else if (url.origin === location.origin && ['/request-a-quote','/zh/request-a-quote'].includes(path)) trackEvent('packaging_brief_click');

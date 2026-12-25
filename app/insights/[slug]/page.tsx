@@ -1,3 +1,4 @@
+import SpecPackDownload from '../../../components/SpecPackDownload';
 import InsertComparison from '../../../components/InsertComparison';
 import {knowledgeTopics} from '../../../lib/knowledge-taxonomy';
 import {articleNavigation} from '../../../lib/article-navigation';
@@ -142,6 +143,7 @@ export default async function InsightPage({
           </div>
         </div>
       )}
+      <SpecPackDownload topic={article.slug} />
       <aside aria-label="Packaging brief">
         <p>Next step for this packaging decision</p>
         <h2>Review your packaging brief</h2>
