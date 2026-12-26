@@ -47,24 +47,19 @@ export const knowledgeTopics = [
       "spring-capo-packaging-insert-handle-clearance",
       "guitar-pick-assortment-packaging-gauge-identification",
       "clip-on-tuner-packaging-display-hinge-clearance",
-
       "bayonet-lens-hood-packaging-insert-clearance",
       "camera-filter-kit-drawer-box-slot-sizing",
       "camera-l-bracket-packaging-screw-retention",
       "camera-strap-packaging-tube-buckle-separation",
       "folded-photography-grey-target-mailer-depth",
-
       "digital-caliper-packaging-insert-jaw-clearance",
       "micrometer-drawer-box-setting-standard-retention",
       "dial-indicator-box-insert-rear-lug-clearance",
       "microscope-objective-set-packaging-capped-well-sizing",
       "machinist-level-mailer-vial-clearance",
-
       "six-trial-lens-sample-case-slot-spacing",
-
       "lensmeter-packaging-optical-head-clearance",
       "holter-recorder-kit-packaging-lead-set-identification",
-
       "skincare-insert-label-scuff-sample",
       "shade-assortment-envelope-carton-packing",
       "skincare-gift-kit-filled-weight-quote",
@@ -78,7 +73,8 @@ export const knowledgeTopics = [
       "paper-bag-size-handles-load-check",
       "custom-inserts-product-protection",
       "paper-bag-material-selection",
-      "kraft-paper-recycled-content-strength"
+      "kraft-paper-recycled-content-strength",
+      "eudr-deforestation-free-paper-packaging-bom-traceability-guide"
     ]
   },
   {
