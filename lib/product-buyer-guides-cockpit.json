@@ -1,1 +1,99 @@
-{}
+{
+  "MTT-C3001": {
+    "sampleQuestion": [
+      "What should buyers verify on the first hexagonal double-lid tea metal canister physical sample?",
+      "首件打样需重点核验哪些工程细节？"
+    ],
+    "guideLabel": [
+      "Read the related engineering & sampling guide →",
+      "阅读相关打样与工程选型指南（英文） →"
+    ],
+    "answer": [
+      "A hexagonal double-lid tea metal canister provides precise moisture and aroma barriers for loose-leaf storage by combining 0.23 mm food-grade tinplate with an inner friction-fit plug lid. We manufacture these structural canisters in Changzhou with strict barrier controls to maintain product freshness.",
+      "常州工厂按实物样定制 Custom Hexagonal Double-Lid Tea Metal Canister Specification，起订量每款 1,000 件且每单产品货值满 US$2,000（先出实物样确认尺寸、材质与承重）。"
+    ],
+    "selection": [
+      "Hexagonal canisters require precise bending and seaming along six distinct vertical axes. We specify 0.23 mm food-grade tinplate to provide the necessary structural rigidity and resist denting during transit testing per ISTA Procedure 1A parameters. The six-sided structure increases vertical compression resistance compared to standard cylinder tins. The flat side panels provide optimal surfaces for direct offset lithography printing, allowing exact color registration without the distortion inherent to curved cylindrical printing.",
+      "大货开模前须用装入实物的白样核验开合、堆码与外箱跌落表现。"
+    ],
+    "review": [
+      "The defining feature of this configuration is the dual-lid system. The outer slip lid provides primary structural closure and branding surface area. The inner plug lid sits directly inside the canister neck ring. This inner lid creates a friction fit that minimizes air exchange, trapping essential oils and preventing oxidation of sensitive loose-leaf tea grades. All interior food-contact surfaces are coated with food-safe varnishes compliant with Regulation (EC) No 1935/2004.",
+      "装入实际产品复核内外尺寸、间隙阻尼与外箱装箱率（每款 1,000 件起订，每单满 US$2,000）。"
+    ],
+    "guide": "custom-packaging-sampling-process",
+    "cockpitH2": "Tinplate Thickness and Structural Design",
+    "cockpitTable": {
+      "caption": "Standard Dimensions and Grammage Capacities for Hexagonal Tea Tins",
+      "headers": [
+        "Inner Width (mm)",
+        "Inner Height (mm)",
+        "Base Volume (mL)",
+        "Estimated Loose Leaf Capacity (g)"
+      ],
+      "rows": [
+        [
+          "65",
+          "90",
+          "250",
+          "40 to 60"
+        ],
+        [
+          "75",
+          "110",
+          "420",
+          "80 to 100"
+        ],
+        [
+          "85",
+          "135",
+          "650",
+          "125 to 150"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: master-carton layout & MOQ check for hexagonal double-lid tea metal canister",
+    "cockpitWorkedBody": "The defining feature of this configuration is the dual-lid system. The outer slip lid provides primary structural closure and branding surface area. The inner plug lid sits directly inside the canister neck ring. This inner lid creates a friction fit that minimizes air exchange, trapping essential oils and preventing oxidation of sensitive loose-leaf tea grades. All interior food-contact surfaces are coated with food-safe varnishes compliant with Regulation (EC) No 1935/2004. Minimum order is 1,000 pieces per design and US$2,000 product value per order, verified on a Changzhou physical sample.",
+    "faqs": [
+      {
+        "q": [
+          "Why is an inner lid necessary for loose-leaf tea?",
+          "Why is an inner lid necessary for loose-leaf tea?"
+        ],
+        "a": [
+          "An inner plug lid creates a secondary physical barrier against air and moisture transfer. This friction-fit closure severely limits oxidation, extending the shelf life of the tea and preserving volatile aromatic oils far better than a single external slip lid.",
+          "An inner plug lid creates a secondary physical barrier against air and moisture transfer. This friction-fit closure severely limits oxidation, extending the shelf life of the tea and preserving volatile aromatic oils far better than a single external slip lid."
+        ]
+      },
+      {
+        "q": [
+          "Do I need to pay a custom mold fee?",
+          "Do I need to pay a custom mold fee?"
+        ],
+        "a": [
+          "If your required dimensions match our existing factory tooling, no mold fee applies. If you require a unique width or height combination that we do not currently stock, a dedicated tooling charge is required before sample production.",
+          "If your required dimensions match our existing factory tooling, no mold fee applies. If you require a unique width or height combination that we do not currently stock, a dedicated tooling charge is required before sample production."
+        ]
+      },
+      {
+        "q": [
+          "Can the inner lid be printed or embossed?",
+          "Can the inner lid be printed or embossed?"
+        ],
+        "a": [
+          "Yes. The inner lid is typically stamped from the same 0.23 mm tinplate as the outer body. We can apply simple debossed logos or printed instructions to the top flat surface of the inner plug lid.",
+          "Yes. The inner lid is typically stamped from the same 0.23 mm tinplate as the outer body. We can apply simple debossed logos or printed instructions to the top flat surface of the inner plug lid."
+        ]
+      },
+      {
+        "q": [
+          "Are the canisters shipped assembled?",
+          "Are the canisters shipped assembled?"
+        ],
+        "a": [
+          "Yes. Both lids are nested and installed onto the base canister body before packing. We pack the assembled units into corrugated shipping cartons with standard partition dividers to prevent metal-to-metal abrasion during transit.",
+          "Yes. Both lids are nested and installed onto the base canister body before packing. We pack the assembled units into corrugated shipping cartons with standard partition dividers to prevent metal-to-metal abrasion during transit."
+        ]
+      }
+    ]
+  }
+}
