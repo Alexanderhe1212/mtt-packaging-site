@@ -124,9 +124,24 @@ export default function AboutPage() {
             reach our team directly on our{" "}
             <a className="ed-text-link" href="/contact">
               contact page
+            </a>{" "}
+            or schedule a live Changzhou factory tour and physical sample video walkthrough via{" "}
+            <a className="ed-text-link" href="https://wa.me/8617207110964">
+              WhatsApp (+86 17207110964)
             </a>
             .
           </p>
+          <figure style={{ margin: "18px 0 0" }}>
+            <img
+              src="/videos/mtt-rigid-showcase-poster.jpg"
+              alt="MTT Packaging Changzhou OEM factory showcase and white-dummy sampling workflow"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+              style={{ width: "100%", height: "auto", borderRadius: 10, display: "block" }}
+            />
+          </figure>
         </div>
       </section>
 

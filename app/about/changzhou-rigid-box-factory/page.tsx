@@ -139,7 +139,7 @@ export default function ChangzhouFactoryPage() {
         </ul>
 
         <p style={{ marginTop: 18 }}>
-          Plan your specification before sending an inquiry with our free <a href="/tools/box-size-calculator">box size calculator</a>, <a href="/tools/paper-gsm-thickness-converter">paper GSM to mm converter</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost &amp; tooling estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Review our <a href="/samples">sampling workflow</a>, <a href="/terms">sales terms</a>, <a href="/about">company overview</a>, or <a href="/insights/direct-rigid-box-factory-vs-packaging-broker-china">factory vs. broker audit checklist</a>.
+          Overseas buyers may also schedule a live Changzhou workshop video walkthrough and unprinted white-dummy sample inspection call via <a href="https://wa.me/8617207110964">WhatsApp (+86 17207110964)</a> before cutting production dies. Plan your specification before sending an inquiry with our free <a href="/tools/box-size-calculator">box size calculator</a>, <a href="/tools/paper-gsm-thickness-converter">paper GSM to mm converter</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost &amp; tooling estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Review our <a href="/samples">sampling workflow</a>, <a href="/terms">sales terms</a>, <a href="/about">company overview</a>, or <a href="/insights/direct-rigid-box-factory-vs-packaging-broker-china">factory vs. broker audit checklist</a>.
         </p>
 
         <h2 style={{ marginTop: 36 }}>Frequently Asked Questions</h2>

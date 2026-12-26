@@ -54,6 +54,7 @@ export default function CustomPaperBagsPage() {
           <p>Custom Paper Bags</p>
           <h1>Custom Luxury Paper Bags with Your Logo</h1>
           <p>Choose branded shopping and gift bags with cotton, ribbon or paper handles. Compare paper, printing and reinforcement for your boxed products. MOQ: 1,000 pieces per design.</p>
+          <p><strong>Quick Answer:</strong> Custom luxury paper bags start at 1,000 pieces per design (and US$2,000 product value per order), typically built with 210 to 300 gsm coated art card or kraft paper, reinforced 400+ gsm top turnovers and base inserts; see our <a className="ed-text-link" href="/insights/paper-bag-gsm-thickness-and-handle-load-guide">paper bag thickness guide</a> for caliper and handle load checks.</p>
         </div>
         <img src="/design/customization/handles.webp" alt="Concept: ivory paper bag with green woven ribbon handles" width="900" height="900" />
       </header><section className="catalogue-shell"><a className="button" href="/products?family=bag" rel="nofollow">View designs, materials &amp; details →</a></section>
