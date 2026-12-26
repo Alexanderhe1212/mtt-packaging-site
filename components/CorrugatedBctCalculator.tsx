@@ -1,7 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import CalculatorSpecCapture from './CalculatorSpecCapture';
+import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
+import CalculatorSpecCapture, { ResultAwareCta } from './CalculatorSpecCapture';
 
 type EctUnit = 'knm' | 'lbfin';
 type SafetyFactorId = 'air-3.5' | 'sea-4.5' | 'humid-5.5';
@@ -273,6 +274,40 @@ export default function CorrugatedBctCalculator() {
     ].join('\n');
     return `https://wa.me/8617207110964?text=${encodeURIComponent(msg)}`;
   }, [result, parsed, safetyOption]);
+
+  function handleQuoteHandoff() {
+    if (!result) return;
+    const cbmPerCarton = (parsed.l * parsed.w * parsed.boxH) / 1e9;
+    const handoff: CalcHandoff = {
+      productType: 'other',
+      productLength: String(Math.max(10, parsed.l - 2 * parsed.h)),
+      productWidth: String(Math.max(10, parsed.w - 2 * parsed.h)),
+      productHeight: String(Math.max(10, parsed.boxH - 2 * parsed.h)),
+      unit: 'mm',
+      packagingType: 'corrugated',
+      clearance: '0',
+      boardThickness: String(parsed.h),
+      insert: 'not_sure',
+      quantity: '1,000–2,999 pcs',
+      internalL: String(Math.max(10, parsed.l - 2 * parsed.h)),
+      internalW: String(Math.max(10, parsed.w - 2 * parsed.h)),
+      internalH: String(Math.max(10, parsed.boxH - 2 * parsed.h)),
+      externalL: String(parsed.l),
+      externalW: String(parsed.w),
+      externalH: String(parsed.boxH),
+      volumeDisplay: `BCT ${fmt(result.bctKgf, 1)} kgf vs ${fmt(result.reqKgf, 1)} kgf (${safetyOption.factor}x)`,
+      sheetLayoutUsed: false,
+      cbmUsed: true,
+      cartonL: String(parsed.l),
+      cartonW: String(parsed.w),
+      cartonH: String(parsed.boxH),
+      cartonUnit: 'mm',
+      numCartons: 1000,
+      cbmPerCarton,
+      totalCbm: cbmPerCarton * 1000,
+    };
+    sessionStorage.setItem(CALC_HANDOFF_KEY, JSON.stringify(handoff));
+  }
 
   const demandBarPct = result ? Math.min(100, (result.reqKgf / Math.max(result.bctKgf, result.reqKgf)) * 100) : 0;
   const capacityBarPct = result ? Math.min(100, (result.bctKgf / Math.max(result.bctKgf, result.reqKgf)) * 100) : 0;
@@ -639,29 +674,46 @@ export default function CorrugatedBctCalculator() {
               </figure>
             </div>
 
-            <div className="fcalc-cta-box">
-              <p className="fcalc-kicker">Direct Changzhou OEM Factory · Physical White-Dummy First</p>
-              <h3>Verify Master-Carton ECT &amp; Packout on a Physical Sample</h3>
-              <p>
-                MTT Packaging coordinates custom rigid boxes, folding cartons, corrugated mailers, and matched 5-ply BC-flute export master cartons in Changzhou, Jiangsu, China. Bulk production starts at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges, and other fees).
-              </p>
-              <div className="fcalc-cta-actions">
-                <a className="button fcalc-cta-primary" href="/request-a-quote">
-                  Request Confirmed Carton &amp; Packaging Quote →
-                </a>
-                <a
-                  className="button-wa fcalc-cta-wa"
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  WhatsApp Hugo with BCT Spec →
-                </a>
-              </div>
-              <p className="fcalc-disclaimer">
-                McKee equation applies to standard unperforated FEFCO 0201 regular slotted cartons with H/Z aspect ratios between 1:7 and 1:2. Die-cut hand holes, window cutouts, or interlocked overhang reduce compression strength and should be lab-verified per ISO 12048 / ASTM D642.
-              </p>
-            </div>
+            <ResultAwareCta
+              toolName="corrugated_bct_calculator"
+              resultState={result.isSafe ? 'green' : 'red'}
+              kicker={
+                result.isSafe
+                  ? 'Direct Changzhou OEM Factory · Factory Benchmark & 40HQ CBM'
+                  : 'Changzhou Structural Engineering · Flute Upgrade & Crush Remediation'
+              }
+              badgeLabel={result.isSafe ? `Safe · ${fmt(result.safetyRatioActual, 2)}x` : `Below ${safetyOption.factor}x Limit`}
+              headline={
+                result.isSafe
+                  ? `Compliant structure verified (${fmt(result.safetyRatioActual, 2)}x safety factor)`
+                  : `Bottom carton falls below ${safetyOption.factor}x stacking threshold`
+              }
+              dimensionsTag={`${parsed.l} × ${parsed.w} × ${parsed.boxH} mm · ${parsed.kg} kg × ${parsed.layers} layers`}
+              body={
+                result.isSafe
+                  ? `Compliant structure verified — request a 1,000-pc factory benchmark quote & 40HQ CBM comparison for your ${parsed.l} × ${parsed.w} × ${parsed.boxH} mm corrugated master carton (MOQ 1,000 pieces per design and US$2,000 product value per order).`
+                  : `Your carton falls short by ${fmt(result.reqKgf - result.bctKgf, 1)} kgf (need >= ${fmt(result.minEctKnM, 2)} kN/m ECT) — send these exact dimensions (${parsed.l} × ${parsed.w} × ${parsed.boxH} mm) to our Changzhou structural engineers for a flute upgrade + physical white-dummy crush sample.`
+              }
+              primaryLabel={
+                result.isSafe
+                  ? 'Request 1,000-pc Benchmark Quote & 40HQ CBM →'
+                  : 'Send Specs for Flute Upgrade Sample →'
+              }
+              mobileBarTitle={
+                result.isSafe
+                  ? `BCT Safe (${fmt(result.safetyRatioActual, 2)}x)`
+                  : `Below ${safetyOption.factor}x BCT (${fmt(result.safetyRatioActual, 2)}x)`
+              }
+              mobileBarLabel={result.isSafe ? '1,000-pc Quote →' : 'Upgrade Flute →'}
+              onPrimaryClick={handleQuoteHandoff}
+              whatsappHref={whatsappHref}
+              whatsappLabel={
+                result.isSafe
+                  ? 'WhatsApp Hugo for 40HQ CBM Quote →'
+                  : 'WhatsApp Engineers with BCT Spec →'
+              }
+              disclaimer="McKee equation applies to standard unperforated FEFCO 0201 regular slotted cartons with H/Z aspect ratios between 1:7 and 1:2. Die-cut hand holes, window cutouts, or interlocked overhang reduce compression strength and should be lab-verified per ISO 12048 / ASTM D642."
+            />
           </>
         )}
 
@@ -669,6 +721,22 @@ export default function CorrugatedBctCalculator() {
           <CalculatorSpecCapture
             calculatorId="corrugated_bct_calculator"
             specSummary={buildSpecText()}
+            resultState={result ? (result.isSafe ? 'green' : 'red') : undefined}
+            dynamicHeading={
+              result && !result.isSafe
+                ? 'Send this under-spec carton to Changzhou engineers for flute upgrade'
+                : 'Email this verified BCT spec for a 1,000-pc benchmark quote'
+            }
+            dynamicSubcopy={
+              result && !result.isSafe
+                ? 'Preview your carton dimensions, ECT, and pallet load below, then request a reinforced flute recommendation and physical white-dummy sample.'
+                : 'Preview your verified McKee BCT sheet below, then request 1,000-pc factory pricing and 40HQ CBM packout comparison.'
+            }
+            dynamicCtaLabel={
+              result && !result.isSafe
+                ? 'Request flute upgrade sample by email →'
+                : 'Request 1,000-pc benchmark quote by email →'
+            }
           />
         </div>
       </div>

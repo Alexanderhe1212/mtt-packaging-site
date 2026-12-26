@@ -1,7 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import CalculatorSpecCapture from './CalculatorSpecCapture';
+import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
+import CalculatorSpecCapture, { ResultAwareCta } from './CalculatorSpecCapture';
 
 type PackagingLayerId = 'ecommerce' | 'grouped' | 'transport';
 type VoidFillTypeId = 'foam' | 'pulp' | 'shred' | 'air' | 'none';
@@ -293,6 +294,33 @@ export default function EuPpwrEmptySpaceCalculator() {
     ].join('\n');
     return `https://wa.me/8617207110964?text=${encodeURIComponent(msg)}`;
   }, [calculation]);
+
+  function handleQuoteHandoff() {
+    if (!calculation || calculation.overflow) return;
+    const primaryItem = calculation.parsedItems[0];
+    const handoff: CalcHandoff = {
+      productType: 'other',
+      productLength: String(primaryItem?.l ?? calculation.boxL),
+      productWidth: String(primaryItem?.w ?? calculation.boxW),
+      productHeight: String(primaryItem?.h ?? calculation.boxH),
+      unit: 'mm',
+      packagingType: 'corrugated',
+      clearance: '0',
+      boardThickness: '3',
+      insert: voidFill === 'none' ? 'no' : 'yes',
+      quantity: '1,000–2,999 pcs',
+      internalL: String(calculation.boxL),
+      internalW: String(calculation.boxW),
+      internalH: String(calculation.boxH),
+      externalL: String(calculation.boxL + 6),
+      externalW: String(calculation.boxW + 6),
+      externalH: String(calculation.boxH + 6),
+      volumeDisplay: `${fmt(calculation.boxInternalCm3, 1)} cm³ (${fmt(calculation.emptyRatioPct, 1)}% empty space)`,
+      sheetLayoutUsed: false,
+      cbmUsed: false,
+    };
+    sessionStorage.setItem(CALC_HANDOFF_KEY, JSON.stringify(handoff));
+  }
 
   const productSharePct =
     calculation && calculation.boxInternalCm3 > 0
@@ -666,29 +694,46 @@ export default function EuPpwrEmptySpaceCalculator() {
               </figure>
             </div>
 
-            <div className="fcalc-cta-box">
-              <p className="fcalc-kicker">Changzhou OEM Factory · Mono-Material Paperboard &amp; Pulp Inserts</p>
-              <h3>Need to Shrink Empty Space Without Losing Drop Protection?</h3>
-              <p>
-                MTT Packaging engineers compact die-cut corrugated dividers, folded SBS/kraft cradles, and molded pulp trays in Changzhou, Jiangsu, China (MOQ 1,000 pieces per design and US$2,000 product value per order, verified on a physical white-dummy sample before tooling).
-              </p>
-              <div className="fcalc-cta-actions">
-                <a className="button fcalc-cta-primary" href="/request-a-quote">
-                  Request Right-Sized Dieline &amp; Quote →
-                </a>
-                <a
-                  className="button-wa fcalc-cta-wa"
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  WhatsApp Hugo with PPWR Ratio →
-                </a>
-              </div>
-              <p className="fcalc-disclaimer">
-                Engineering planning tool only, not legal advice. Formal methodology and exemptions are governed by Regulation (EU) 2025/40 Article 24 and future European Commission implementing acts; verify conformity with your qualified EU regulatory reviewer.
-              </p>
-            </div>
+            <ResultAwareCta
+              toolName="eu_ppwr_empty_space_calculator"
+              resultState={calculation.isCompliant ? 'green' : 'red'}
+              kicker={
+                calculation.isCompliant
+                  ? 'Changzhou OEM Factory · Factory Benchmark & 40HQ CBM'
+                  : 'Changzhou Structural Engineering · EU PPWR Art. 24 Remediation'
+              }
+              badgeLabel={calculation.isCompliant ? 'Compliant <= 50%' : 'Action Required > 50%'}
+              headline={
+                calculation.isCompliant
+                  ? `Compliant structure verified (${fmt(calculation.emptyRatioPct, 1)}% empty space)`
+                  : `Your box exceeds EU PPWR 50% limit (${fmt(calculation.emptyRatioPct, 1)}% empty space)`
+              }
+              dimensionsTag={`${calculation.boxL} × ${calculation.boxW} × ${calculation.boxH} mm · ${fmt(calculation.emptyRatioPct, 1)}% empty`}
+              body={
+                calculation.isCompliant
+                  ? `Compliant structure verified — request a 1,000-pc factory benchmark quote & 40HQ CBM comparison for your ${calculation.boxL} × ${calculation.boxW} × ${calculation.boxH} mm packout (MOQ 1,000 pieces per design and US$2,000 product value per order).`
+                  : `Your box exceeds EU PPWR 50% limit — send these exact dimensions (${calculation.boxL} × ${calculation.boxW} × ${calculation.boxH} mm, target height <= ${fmt(Math.floor(calculation.maxCompliantHeightMm), 0)} mm) to our Changzhou structural engineers for a compliant insert + carton resize sample.`
+              }
+              primaryLabel={
+                calculation.isCompliant
+                  ? 'Request 1,000-pc Benchmark Quote & 40HQ CBM →'
+                  : 'Send Dimensions for Compliant Resize Sample →'
+              }
+              mobileBarTitle={
+                calculation.isCompliant
+                  ? `PPWR Compliant (${fmt(calculation.emptyRatioPct, 1)}%)`
+                  : `Exceeds 50% PPWR Limit (${fmt(calculation.emptyRatioPct, 1)}%)`
+              }
+              mobileBarLabel={calculation.isCompliant ? '1,000-pc Quote →' : 'Resize Sample →'}
+              onPrimaryClick={handleQuoteHandoff}
+              whatsappHref={whatsappHref}
+              whatsappLabel={
+                calculation.isCompliant
+                  ? 'WhatsApp Hugo for 40HQ CBM Quote →'
+                  : 'WhatsApp Engineers with Box Dims →'
+              }
+              disclaimer="Engineering planning tool only, not legal advice. Formal methodology and exemptions are governed by Regulation (EU) 2025/40 Article 24 and future European Commission implementing acts; verify conformity with your qualified EU regulatory reviewer."
+            />
           </>
         )}
 
@@ -696,6 +741,22 @@ export default function EuPpwrEmptySpaceCalculator() {
           <CalculatorSpecCapture
             calculatorId="eu_ppwr_empty_space_calculator"
             specSummary={buildSpecText()}
+            resultState={calculation && !calculation.overflow ? (calculation.isCompliant ? 'green' : 'red') : undefined}
+            dynamicHeading={
+              calculation && !calculation.overflow && !calculation.isCompliant
+                ? 'Send these non-compliant dimensions to Changzhou structural engineers'
+                : 'Email this compliant PPWR spec for a 1,000-pc benchmark quote'
+            }
+            dynamicSubcopy={
+              calculation && !calculation.overflow && !calculation.isCompliant
+                ? 'Preview your box cavity and product dimensions below, then request a compliant paperboard/pulp insert + carton resize white-dummy plan.'
+                : 'Preview your verified Article 24 ratio sheet below, then request unit-cost tiers and 40HQ container CBM loading.'
+            }
+            dynamicCtaLabel={
+              calculation && !calculation.overflow && !calculation.isCompliant
+                ? 'Request compliant resize sample by email →'
+                : 'Request 1,000-pc benchmark quote by email →'
+            }
           />
         </div>
       </div>

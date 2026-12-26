@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import VisualCaseLink from "../components/VisualCaseLink";
 import QuoteForm from '../components/QuoteForm';
+import { DISCOVERY_SOURCE_OPTIONS } from '../lib/analytics';
 import HomeImageMotion from '../components/HomeImageMotion';
 import { industries } from '../lib/industries';
 import { articles } from '../lib/articles';
@@ -321,6 +322,15 @@ export default function Home() {
                 <textarea name="message" rows={2} placeholder="Product dimensions, finishes…" className="form-input"/>
               </label>
             </div>
+            <label className="form-full">
+              <span>How did you find us? (optional)</span>
+              <select name="discovery_source" className="form-input">
+                <option value="">Select source (optional)</option>
+                {DISCOVERY_SOURCE_OPTIONS.map((opt) => (
+                  <option key={opt} value={opt}>{opt}</option>
+                ))}
+              </select>
+            </label>
             <button type="submit" className="button inverse hp-quote-submit">Send Brief →</button>
             <small>Prefer WhatsApp? <a href={whatsapp} target="_blank" rel="noreferrer">Message Hugo directly</a> for a quick response.</small>
           </QuoteForm>

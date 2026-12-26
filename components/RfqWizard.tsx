@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { DISCOVERY_SOURCE_OPTIONS } from '../lib/analytics';
 import { FIT_QUANTITIES, quantityLabel } from '../lib/sample-fit';
 import CalcQuoteSummary from './CalcQuoteSummary';
 import QuoteReadinessPreview from './QuoteReadinessPreview';
@@ -31,7 +32,7 @@ const FIELD_STEP_MAP: Record<string, WizardStep> = {
   country: 3,
   company: 3,
   white_dummy_option: 3,
-  how_did_you_hear: 3,
+  discovery_source: 3,
 };
 
 const INPUT_STYLE: React.CSSProperties = {
@@ -425,16 +426,14 @@ export default function RfqWizard() {
             </label>
 
             <label style={LABEL_STYLE}>
-              <span>How did you find MTT Packaging? (optional)</span>
-              <select name="how_did_you_hear" style={SELECT_STYLE}>
+              <span>How did you find us? (optional)</span>
+              <select name="discovery_source" style={SELECT_STYLE}>
                 <option value="">Select source (optional)</option>
-                <option value="ChatGPT">ChatGPT</option>
-                <option value="Google Search">Google Search</option>
-                <option value="Bing Search">Bing Search</option>
-                <option value="Perplexity / Gemini / Claude">Perplexity / Gemini / Claude</option>
-                <option value="YouTube">YouTube</option>
-                <option value="Referral">Referral / Trade Contact</option>
-                <option value="Other">Other</option>
+                {DISCOVERY_SOURCE_OPTIONS.map((opt) => (
+                  <option key={opt} value={opt}>
+                    {opt}
+                  </option>
+                ))}
               </select>
             </label>
           </div>

@@ -3,6 +3,110 @@
 import { useId, useRef, useState, useSyncExternalStore } from 'react';
 import { trackEvent } from '../lib/analytics';
 
+export type CalculatorResultState = 'red' | 'green';
+
+export interface ResultAwareCtaProps {
+  toolName: string;
+  resultState: CalculatorResultState;
+  kicker: string;
+  badgeLabel: string;
+  headline: string;
+  dimensionsTag: string;
+  body: string;
+  primaryLabel: string;
+  mobileBarTitle: string;
+  mobileBarLabel: string;
+  primaryHref?: string;
+  onPrimaryClick?: () => void;
+  whatsappHref: string;
+  whatsappLabel: string;
+  disclaimer: string;
+}
+
+export function ResultAwareCta({
+  toolName,
+  resultState,
+  kicker,
+  badgeLabel,
+  headline,
+  dimensionsTag,
+  body,
+  primaryLabel,
+  mobileBarTitle,
+  mobileBarLabel,
+  primaryHref = '/request-a-quote?source=calculator',
+  onPrimaryClick,
+  whatsappHref,
+  whatsappLabel,
+  disclaimer,
+}: ResultAwareCtaProps) {
+  function fireCtaEvent(deviceVariant: 'card' | 'bar') {
+    trackEvent('tool_cta_click', {
+      tool_name: toolName,
+      result_state: resultState,
+      device_variant: deviceVariant,
+    });
+  }
+
+  function handlePrimary(deviceVariant: 'card' | 'bar') {
+    try {
+      onPrimaryClick?.();
+    } catch { /* Pre-fill storage must never block navigation. */ }
+    fireCtaEvent(deviceVariant);
+  }
+
+  const stateClass = resultState === 'red' ? 'is-red' : 'is-green';
+
+  return (
+    <>
+      {/* Desktop rich CTA card (>= 768px) */}
+      <div className={`fcalc-dynamic-cta-card ${stateClass}`} data-result-state={resultState}>
+        <div className="fcalc-dynamic-cta-head">
+          <p className="fcalc-kicker" style={{ margin: 0 }}>{kicker}</p>
+          <span className={`fcalc-dynamic-cta-badge ${stateClass}`}>{badgeLabel}</span>
+        </div>
+        <h3>{headline}</h3>
+        <div className="fcalc-dynamic-cta-dims">Pre-filled spec: {dimensionsTag}</div>
+        <p>{body}</p>
+        <div className="fcalc-cta-actions">
+          <a
+            className="button fcalc-cta-primary"
+            href={primaryHref}
+            onClick={() => handlePrimary('card')}
+          >
+            {primaryLabel}
+          </a>
+          <a
+            className="button-wa fcalc-cta-wa"
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => fireCtaEvent('card')}
+          >
+            {whatsappLabel}
+          </a>
+        </div>
+        <p className="fcalc-disclaimer">{disclaimer}</p>
+      </div>
+
+      {/* Mobile compact single-row action bar (< 768px) */}
+      <div className={`fcalc-dynamic-cta-bar ${stateClass}`} data-result-state={resultState}>
+        <div className="fcalc-dynamic-cta-bar-text">
+          <strong>{mobileBarTitle}</strong>
+          <span>{dimensionsTag}</span>
+        </div>
+        <a
+          className="fcalc-dynamic-cta-bar-btn"
+          href={primaryHref}
+          onClick={() => handlePrimary('bar')}
+        >
+          {mobileBarLabel}
+        </a>
+      </div>
+    </>
+  );
+}
+
 export interface CalculatorSpecCaptureProps {
   calculatorId:
     | 'box_size_calculator'
@@ -12,6 +116,10 @@ export interface CalculatorSpecCaptureProps {
     | 'corrugated_bct_calculator'
     | 'eu_ppwr_empty_space_calculator';
   specSummary: string;
+  resultState?: CalculatorResultState;
+  dynamicHeading?: string;
+  dynamicSubcopy?: string;
+  dynamicCtaLabel?: string;
 }
 
 type Review = {
@@ -24,7 +132,14 @@ const subscribe = () => () => {};
 const client = () => true;
 const server = () => false;
 
-export default function CalculatorSpecCapture({ calculatorId, specSummary }: CalculatorSpecCaptureProps) {
+export default function CalculatorSpecCapture({
+  calculatorId,
+  specSummary,
+  resultState,
+  dynamicHeading,
+  dynamicSubcopy,
+  dynamicCtaLabel,
+}: CalculatorSpecCaptureProps) {
   const uid = useId();
   const pending = useRef(false);
   const hydrated = useSyncExternalStore(subscribe, client, server);
@@ -78,6 +193,15 @@ export default function CalculatorSpecCapture({ calculatorId, specSummary }: Cal
 
     pending.current = true;
     setLocalError('');
+    if (resultState) {
+      const deviceVariant =
+        typeof window !== 'undefined' && window.matchMedia('(min-width: 768px)').matches ? 'card' : 'bar';
+      trackEvent('tool_cta_click', {
+        tool_name: calculatorId,
+        result_state: resultState,
+        device_variant: deviceVariant,
+      });
+    }
     update({ ...attempt, status: 'pending' });
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 25000);
@@ -106,14 +230,29 @@ export default function CalculatorSpecCapture({ calculatorId, specSummary }: Cal
     }
   }
 
+  const headingText = dynamicHeading || 'Review this specification with MTT';
+  const subcopyText =
+    dynamicSubcopy ||
+    'Preview the details, then request a reply about the specification, dieline or sample. Remove confidential notes before sending.';
+  const ctaLabelText = dynamicCtaLabel || 'Request a review by email →';
+  const accentBorder =
+    resultState === 'red'
+      ? '1px solid rgba(158, 59, 43, 0.4)'
+      : resultState === 'green'
+        ? '1px solid rgba(31, 77, 50, 0.34)'
+        : '1px solid #d5ddcf';
+  const accentBg =
+    resultState === 'red' ? '#fcf6f4' : resultState === 'green' ? '#f3f7f4' : '#f6f4ee';
+
   return (
     <section
       className="calc-spec-capture" aria-labelledby={`${uid}-heading`} data-clarity-mask="true"
-      style={{ padding: '20px 22px', borderRadius: '12px', background: '#f6f4ee', border: '1px solid #d5ddcf', marginTop: '20px', overflowWrap: 'anywhere', minWidth: 0 }}
+      data-result-state={resultState}
+      style={{ padding: '20px 22px', borderRadius: '12px', background: accentBg, border: accentBorder, marginTop: '20px', overflowWrap: 'anywhere', minWidth: 0 }}
     >
-      <h3 id={`${uid}-heading`} style={{ fontSize: '19px', color: '#172e20', margin: '0 0 10px' }}>Review this specification with MTT</h3>
+      <h3 id={`${uid}-heading`} style={{ fontSize: '19px', color: '#172e20', margin: '0 0 10px' }}>{headingText}</h3>
       <p style={{ color: '#344038', fontSize: '14px', lineHeight: 1.6 }}>
-        Preview the details, then request a reply about the specification, dieline or sample. Remove confidential notes before sending.
+        {subcopyText}
       </p>
       <details style={{ margin: '12px 0 16px', color: '#243d31', fontSize: '14px' }}>
         <summary style={{ cursor: 'pointer', fontWeight: 650 }}>Preview the specification</summary>
@@ -252,7 +391,7 @@ export default function CalculatorSpecCapture({ calculatorId, specSummary }: Cal
                   fontSize: '13.5px', whiteSpace: 'normal', maxWidth: '100%',
                 }}
               >
-                {busy ? 'Sending this version…' : 'Request a review by email →'}
+                {busy ? 'Sending this version…' : ctaLabelText}
               </button>
               <span style={{ fontSize: '11.5px', color: '#5c685f' }}>
                 This sends the details above to MTT Packaging.

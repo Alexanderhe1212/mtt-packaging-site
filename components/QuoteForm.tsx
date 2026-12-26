@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore, type ComponentProps } from 'react';
 import {resources} from '../lib/locales/interface.mjs';
 import { FIT_KEY, readFit } from '../lib/sample-fit';
-import { trackEvent } from '../lib/analytics';
+import { DISCOVERY_SOURCE_OPTIONS, trackEvent } from '../lib/analytics';
 import { CALC_HANDOFF_KEY } from '../lib/box-calculator';
 
 function subscribeSearch(listener: () => void) {
@@ -13,7 +13,7 @@ const readSearch = () => window.location.search;
 // Static HTML and its hydration render share an empty URL snapshot.
 const serverSearch = () => '';
 
-export default function QuoteForm({locale='en',...props}: ComponentProps<'form'> & {locale?:'en'|'zh'}) {
+export default function QuoteForm({locale='en',showDiscoverySource=false,...props}: ComponentProps<'form'> & {locale?:'en'|'zh';showDiscoverySource?:boolean}) {
   const formRef = useRef<HTMLFormElement>(null);
   useEffect(()=>{
     const family=new URLSearchParams(location.search).get('product_family')||'';
@@ -73,6 +73,8 @@ export default function QuoteForm({locale='en',...props}: ComponentProps<'form'>
         payload.set('entry_page', attribution.landing_page);
         payload.set('entry_source_category', attribution.source_category);
       }
+      const discoverySource = String(payload.get('discovery_source') || '').trim();
+      if (discoverySource) payload.set('discovery_source', discoverySource);
       const response = await fetch(form.action, { method: 'POST', body: payload, headers: { Accept: 'application/json' } });
       const result = await response.json();
       if (!response.ok || !result || typeof result !== "object" || !("ok" in result) || result.ok !== true) throw new Error('Request not accepted');
@@ -83,7 +85,12 @@ export default function QuoteForm({locale='en',...props}: ComponentProps<'form'>
       } catch { /* Storage failures cannot invalidate channel acceptance. */ }
       setReceived(true);
       try {
-        trackEvent('generate_lead', { ...(imported ? { brief_type: 'sample_fit' } : {}), form_id: location.pathname === '/' ? 'homepage' : 'request_a_quote', ...(attribution ? { entry_source_category: attribution.source_category } : {}) });
+        trackEvent('generate_lead', {
+          ...(imported ? { brief_type: 'sample_fit' } : {}),
+          form_id: location.pathname === '/' ? 'homepage' : 'request_a_quote',
+          ...(attribution ? { entry_source_category: attribution.source_category } : {}),
+          ...(discoverySource ? { discovery_source: discoverySource } : {}),
+        });
         location.assign(locale==='zh'?'/zh/thank-you':'/thank-you');
       } catch { /* A channel acceptance cannot be undone by analytics or navigation. */ }
     } catch {
@@ -95,6 +102,17 @@ export default function QuoteForm({locale='en',...props}: ComponentProps<'form'>
   }}>
     {product && <label>{locale==='zh'?'所选产品':'Selected product'}<input name="selected_product" value={product} readOnly/></label>}
     {hasAccessories && <label>{locale==='zh'?'所选配件（可修改）':'Selected accessories (editable)'}<input name="selected_accessories" value={accessories} onChange={e=>setAccessoryEdit({search,value:e.target.value})}/></label>}
+    {showDiscoverySource && (
+      <label className="form-full">
+        <span>{locale === 'zh' ? '您是如何找到我们的？（选填）' : 'How did you find us? (optional)'}</span>
+        <select name="discovery_source" className="form-input">
+          <option value="">{locale === 'zh' ? '请选择来源（选填）' : 'Select source (optional)'}</option>
+          {DISCOVERY_SOURCE_OPTIONS.map((opt) => (
+            <option key={opt} value={opt}>{opt}</option>
+          ))}
+        </select>
+      </label>
+    )}
 {props.children}
     {received && <p role="status">{locale==='zh'?'表单已接收，请勿重复提交。':'Your form was accepted. Please do not submit it again.'}</p>}
     {busy && !received && <p role="status">{resources[locale].translation.sending}</p>}

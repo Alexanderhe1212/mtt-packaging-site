@@ -1,3 +1,11 @@
+export const DISCOVERY_SOURCE_OPTIONS = [
+  'ChatGPT / Perplexity / AI Search',
+  'Google / Bing Search',
+  'Packaging Directory',
+  'YouTube / LinkedIn',
+  'Referral',
+] as const;
+
 export function trackEvent(name: string, parameters: Record<string, string> = {}) {
   try {
     if (localStorage.getItem('mtt_cookie_consent_v2') !== 'granted') return;
