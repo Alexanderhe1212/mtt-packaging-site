@@ -40,6 +40,8 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Box size calculator](https://mttpackaging.com/tools/box-size-calculator): Plan size and handling clearance before a physical sample.
 - [Freight CBM and chargeable weight calculator](https://mttpackaging.com/tools/freight-cbm-calculator): Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.
 - [Pallet loading and container calculator](https://mttpackaging.com/tools/pallet-loading-calculator): Calculate cartons per layer, stack height, gross pallet weight and 20GP/40GP/40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.
+- [Corrugated box BCT and pallet stacking calculator](https://mttpackaging.com/tools/corrugated-box-bct-stacking-strength-calculator): Compute McKee Box Compression Test strength (kN/m, lbf/in, N, kgf, lbf) and factored bottom-carton pallet stacking strength across 3.5x air, 4.5x sea and 5.5x humid ocean safety factors.
+- [EU PPWR Article 24 empty-space ratio calculator](https://mttpackaging.com/tools/eu-ppwr-empty-space-ratio-calculator): Calculate Regulation (EU) 2025/40 Article 24 packaging empty-space percentage, max permissible internal box volume (2x product volume) and 50% void-fill compliance.
 - [EU PPWR packaging evidence checklist](https://mttpackaging.com/tools/eu-ppwr-compliance-checklist): Record material, space, labelling and documentation questions. Print a worksheet with open items and references for independent review.
 - [Request a quote](https://mttpackaging.com/request-a-quote): Send dimensions, quantity, destination and artwork or reference links.
 - [Contact MTT Packaging](https://mttpackaging.com/contact): Changzhou factory location, direct email, WhatsApp and MOQ terms.
@@ -52,6 +54,26 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [EUDR Paper Packaging Traceability Checklist and BOM Audit Guide](https://mttpackaging.com/insights/eudr-deforestation-free-paper-packaging-bom-traceability-guide)
+- [ECT 32 vs 200 lb Mullen Burst Corrugated Carton Export Guide](https://mttpackaging.com/insights/ect-32-vs-200-lb-mullen-burst-corrugated-export-carton-guide)
+- [Medical Diagnostic Instrument Rigid Box Hinge and EVA Clearance](https://mttpackaging.com/insights/otoscope-display-box-door-clearance)
+- [California SB 54 Recyclable Paper Packaging Coating Rules Checklist](https://mttpackaging.com/insights/california-sb-54-recyclable-paper-gift-box-coating-checklist)
+- [Auto-Bottom vs 1-2-3 Snap-Lock Folding Carton Weight Limit Guide](https://mttpackaging.com/insights/folding-carton-auto-bottom-vs-snap-lock-1-2-3-bottom-load-test)
+- [Lock-Seam vs Welded-Seam Custom Metal Tin Airtightness Guide](https://mttpackaging.com/insights/custom-metal-tin-lock-seam-vs-welded-seam-airtightness-guide)
+- [Twisted Paper Handle vs Knotted Cotton Rope Bag Load Limit Guide](https://mttpackaging.com/insights/kraft-paper-bag-twisted-handle-vs-cotton-rope-pull-strength)
+- [E-Flute vs F-Flute Microflute Litho-Laminated Cosmetic Box Guide](https://mttpackaging.com/insights/corrugated-e-flute-vs-f-flute-microflute-litho-cosmetic-mailer)
+- [Aqueous Coating vs UV Varnish vs BOPP Lamination Scuff Test Guide](https://mttpackaging.com/insights/aqueous-coating-vs-uv-varnish-vs-bopp-lamination-rub-test)
+- [Glassine Paper Liner vs PE-Coated Board for Chocolate Boxes](https://mttpackaging.com/insights/food-contact-glassine-liner-vs-pe-coated-board-chocolate-boxes)
+- [Child-Resistant Push-Tab Folding Carton ISO 8317 Design Guide](https://mttpackaging.com/insights/child-resistant-folding-carton-push-tab-iso-8317-design-guide)
+- [Reed Diffuser Glass Bottle Partition vs Molded Pulp Insert Guide](https://mttpackaging.com/insights/reed-diffuser-bottle-corrugated-partition-vs-molded-pulp-drop-test)
+- [Pantone Metallic Ink vs Hot Foil Stamping Small Text Legibility](https://mttpackaging.com/insights/pantone-metallic-ink-vs-hot-foil-stamping-packaging-legibility)
+- [Export Master Carton Dimensions to Fit 1200x1000 and 1200x800 Pallets](https://mttpackaging.com/insights/master-carton-palletization-40hq-container-overhang-prevention)
+- [DMF-Free Silica Gel Desiccant Calculation for Sea Freight Cartons](https://mttpackaging.com/insights/silica-gel-desiccant-dosage-sea-freight-paper-packaging-mold)
+- [SBS C1S vs FBB GC1 Paperboard Taber Stiffness Comparison Chart](https://mttpackaging.com/insights/sbs-c1s-vs-fbb-gc1-folding-carton-stiffness-taber-chart)
+- [Preventing Folding Carton Glue Seam Pop-Open in Cold Storage](https://mttpackaging.com/insights/hot-melt-glue-vs-water-based-pva-cold-chain-carton-pop-open)
+- [Low-Migration UV Ink vs Soy Vegetable Ink for Secondary Food Boxes](https://mttpackaging.com/insights/soy-ink-vs-uv-curable-ink-low-migration-food-packaging)
+- [Biodegradable Cellulose Diacetate Film vs PET Window Patching](https://mttpackaging.com/insights/die-cut-window-patching-pet-vs-cellulose-acetate-film)
+- [Gang-Run Offset Printing and Shared Dieline Cost Savings for Multi-SKU Cartons](https://mttpackaging.com/insights/multi-sku-shared-dieline-gang-run-printing-cost-optimization)
 - [Packaging Color Tolerance: Delta-E Limits, Proofs & Press Checks](https://mttpackaging.com/insights/packaging-color-tolerance-delta-e-pantone-proof-guide)
 - [Round Cylinder Rigid Boxes: Rolled Edge vs. Flush-Cut Neck](https://mttpackaging.com/insights/custom-cylinder-hat-box-rolled-edge-vs-flush-cut-guide)
 - [Hot Foil Stamping vs. Cold Foil & Metallic Ink on Custom Boxes](https://mttpackaging.com/insights/hot-foil-stamping-vs-cold-foil-packaging-guide)
@@ -100,6 +122,10 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Pre-Shipment AQL QC Inspection Checklist for Rigid & Corrugated Boxes](https://mttpackaging.com/insights/mtt-pre-shipment-aql-qc-inspection-checklist-guide)
 - [EU PPWR Empty Space, Water-Based Coating & Rigid Box CBM Guide](https://mttpackaging.com/insights/eu-ppwr-empty-space-water-based-coating-rigid-box-guide)
 - [LCL vs 20GP vs 40HQ Container Break-Even for Rigid Boxes](https://mttpackaging.com/insights/lcl-vs-20gp-vs-40hq-container-break-even-rigid-boxes-guide)
+- [Custom Food-Grade Metal Tin Boxes: Seam, Coating & MOQ Guide](https://mttpackaging.com/insights/custom-food-grade-metal-tin-boxes-seam-coating-moq-guide)
+- [Custom Spirits & Wine Bottle Box Inserts: Neck Collar & Base Fit Guide](https://mttpackaging.com/insights/custom-spirits-bottle-neck-collar-base-insert-fit-guide)
+- [GSM to Micron, Pt & Mil Paperboard Thickness Conversion Guide](https://mttpackaging.com/insights/paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide)
+- [EU PPWR Article 24: 50 Percent Empty Space Ratio Calculation Guide](https://mttpackaging.com/insights/eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation)
 - [Custom Influencer PR Boxes: Unboxing, Inserts & Parcel Protection](https://mttpackaging.com/insights/influencer-pr-gift-box-structure-mailing-guide)
 - [Tamper-Evident Folding Cartons: Glue Flaps, Perforations & Seals](https://mttpackaging.com/insights/tamper-evident-folding-carton-seal-tear-strip-guide)
 - [Custom Packaging Incoterms: EXW vs. FOB vs. DDP Cost & Risk](https://mttpackaging.com/insights/packaging-incoterms-exw-fob-ddp-buyer-guide)
@@ -228,7 +254,7 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Christmas packaging checklist for buyers with a fixed delivery date](https://mttpackaging.com/insights/holiday-packaging-production-planning)
 - [Blind Debossed Logo Boxes: Paper Stack, Depth and Sample Checks](https://mttpackaging.com/insights/blind-debossed-logo-packaging-boxes)
 - [Stock Boxes vs Custom Tooling Break-Even: Compare Full Cost](https://mttpackaging.com/insights/stock-vs-custom-packaging-total-cost)
-- [Kraft Paper vs Recycled Paper Packaging: What to Specify](https://mttpackaging.com/insights/kraft-paper-recycled-content-strength)
+- [Kraft Paper Packaging Buyers Guide: Virgin Kraft vs Recycled Board](https://mttpackaging.com/insights/kraft-paper-recycled-content-strength)
 - [How to Verify China Packaging Supplier Info Before Sampling](https://mttpackaging.com/insights/verify-custom-packaging-supplier-china)
 - [Discreet Shipping for Luxury Gifts: Cartons, Labels and Packout](https://mttpackaging.com/insights/unbranded-shipping-carton-premium-gift)
 - [EVA Foam vs Paperboard Inserts for a Diffuser Gift Set](https://mttpackaging.com/insights/eva-vs-paperboard-inserts)
@@ -236,7 +262,7 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Collapsible Rigid Box Assembly: An MTT Perfume Duo](https://mttpackaging.com/insights/collapsible-rigid-box-assembly-checklist)
 - [Paper Bag Material Comparison for Perfume Retail Packs](https://mttpackaging.com/insights/paper-bag-material-selection)
 - [Candle Jar Packaging Protection: Inside an MTT Gift Box](https://mttpackaging.com/insights/candle-box-glass-jar-protection)
-- [MTT Skincare PR Kit Design](https://mttpackaging.com/insights/pr-kit-packaging-packout-checklist)
+- [PR Kit Packaging and Pack-Out Checklist for Custom Gift Sets](https://mttpackaging.com/insights/pr-kit-packaging-packout-checklist)
 - [Matte vs Gloss Packaging: What to Approve on a Box](https://mttpackaging.com/insights/matte-vs-gloss-packaging-scuffing)
 - [Packaging Artwork File Checklist: Dielines, Foil and Proofs](https://mttpackaging.com/insights/packaging-artwork-dieline-preflight)
 - [Drawer sleeve clearance and ribbon pull fit for a truffle box](https://mttpackaging.com/insights/drawer-box-clearance-ribbon-pull)

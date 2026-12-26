@@ -68,8 +68,8 @@ try{
  assert.equal(await page.$eval('[name=email]',e=>e.value),'local-test@example.com');
  assert(await page.evaluate(key=>Boolean(sessionStorage.getItem(key)),key));
  accept=true;
- // Click after evaluate returns: a click inside $eval can navigate before the evaluation resolves ("Execution context was destroyed").
- await Promise.all([page.waitForNavigation(),page.$eval('[type=submit]',b=>{setTimeout(()=>b.click(),0)})]);
+ // Click after evaluate returns without ElementHandle disposal racing fast local redirect ("Execution context was destroyed").
+ await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.evaluate(()=>{setTimeout(()=>document.querySelector('[type=submit]').click(),25)})]);
  assert(page.url().includes('/thank-you'));assert.equal(submitted,2);assert.equal(measurements.filter(e=>e[0]==='event'&&e[1]==='generate_lead').length,1);assert.equal(measurements.filter(e=>e[0]==='event'&&e[1]==='quote_start').length,1);
  assert(!JSON.stringify(measurements.filter(e=>e[0]==='event')).includes('local-test@example.com'),'enquiry email must not appear in analytics events');
  assert(await page.evaluate(key=>Boolean(sessionStorage.getItem(key)),key),'unrelated enquiry preserves calculator data');

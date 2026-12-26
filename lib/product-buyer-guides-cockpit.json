@@ -95,5 +95,726 @@
         ]
       }
     ]
+  },
+  "MTT-C3002": {
+    "sampleQuestion": [
+      "What should buyers verify on the first embossed rectangular hinged tin sample?",
+      "首件浮雕长方形铰链铁盒实物样需重点核验哪些工程细节？"
+    ],
+    "guideLabel": [
+      "Read the metal tin seam & airtightness engineering guide →",
+      "阅读定制金属铁盒接缝与气密性工程指南（英文） →"
+    ],
+    "answer": [
+      "A custom embossed rectangular hinged metal tin box uses 0.23 mm electrolytic tinplate (ISO 11949) with rolled safety rims and twin rear wire-less knuckle tabs to keep mints, tea sachets, and lozenges protected during repeated pocket handling.",
+      "常州工厂按实物样定制 0.23mm 食品级马口铁浮雕长方形铰链铁盒，起订量每款 1,000 件且每单产品货值满 US$2,000（先出实物样确认尺寸、浮雕与铰链咬合）。"
+    ],
+    "selection": [
+      "Rectangular hinged tins undergo deep corner drawing and curled-edge forming. Specifying 0.23 mm T1/T2 tinplate resists lid bowing across spans up to 110 mm while allowing crisp 0.6 to 1.0 mm 3D embossing relief without fracturing the protective over-varnish.",
+      "大货开模前须用装入实物的铁盒样品核验百次铰链开合、前扣卡点阻尼与浮雕套印精度。"
+    ],
+    "review": [
+      "Because hinged tins have a small mechanical clearance gap along the rear hinge knuckles, loose-leaf tea powders or moisture-sensitive mints should either use inner heat-sealed foil pouches/sachets or add a food-grade parchment liner. Interior food-contact varnishes are specified to meet FDA 21 CFR 175.300 and Regulation (EC) No 1935/2004 migration limits.",
+      "装入实际茶包或糖果复核铰链缝隙防潮配套与外箱隔板防刮（每款 1,000 件起订，每单满 US$2,000）。"
+    ],
+    "guide": "custom-metal-tin-lock-seam-vs-welded-seam-airtightness-guide",
+    "cockpitH2": "Tinplate Gauge, Hinge Geometry & 3D Embossing Tolerances",
+    "cockpitTable": {
+      "caption": "Engineering Tolerances for Rectangular Hinged Metal Tin Boxes",
+      "headers": [
+        "Format (L × W × H mm)",
+        "Tinplate Gauge",
+        "Max Emboss Relief",
+        "Typical Unit Capacity"
+      ],
+      "rows": [
+        [
+          "80 × 50 × 18 mm",
+          "0.23 mm (ISO 11949)",
+          "0.6 mm single-level",
+          "25 to 35 g pressed mints"
+        ],
+        [
+          "95 × 60 × 22 mm",
+          "0.23 mm (ISO 11949)",
+          "0.8 mm sculpted 3D",
+          "6 to 8 pyramid tea sachets"
+        ],
+        [
+          "115 × 85 × 35 mm",
+          "0.23 to 0.25 mm",
+          "0.9 mm multi-level",
+          "40 to 50 g wrapped tea bags"
+        ],
+        [
+          "140 × 100 × 45 mm",
+          "0.25 mm heavy gauge",
+          "1.0 mm deep crest",
+          "Assorted tea & confection gift tin"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: master-carton packout & MOQ check for 95 × 60 × 22 mm hinged tins",
+    "cockpitWorkedBody": "Packing 95 × 60 × 22 mm hinged tins inside an individual OPP bag and 5-ply BC-flute partitioned master carton (420 × 330 × 260 mm external) fits 4 × 5 = 20 tins per layer across 9 layers = 180 tins per carton. A 1,000-piece minimum run packs into 6 master cartons totaling 0.22 CBM, keeping gross carton weight around 9.4 kg for safe courier or LCL handling. Minimum order is 1,000 pieces per design and US$2,000 product value per order, verified on a Changzhou physical sample.",
+    "faqs": [
+      {
+        "q": [
+          "Is a hinged rectangular tin 100% airtight for unwrapped loose tea powder?",
+          "Is a hinged rectangular tin 100% airtight for unwrapped loose tea powder?"
+        ],
+        "a": [
+          "No. Rear hinge knuckles require a microscopic mechanical gap so the lid swings freely without scraping paint. Pair hinged tins with sealed tea sachets, wrapped mints, or flow-wrapped pouches whenever a hermetic moisture barrier is required.",
+          "No. Rear hinge knuckles require a microscopic mechanical gap so the lid swings freely without scraping paint. Pair hinged tins with sealed tea sachets, wrapped mints, or flow-wrapped pouches whenever a hermetic moisture barrier is required."
+        ]
+      },
+      {
+        "q": [
+          "How do we prevent metal printing ink from cracking over embossed logos?",
+          "How do we prevent metal printing ink from cracking over embossed logos?"
+        ],
+        "a": [
+          "We formulate elastic metal-deco offset inks with deep-draw over-varnish, bake sheets prior to stamping, and cap embossing step radii at >= 0.4 mm with relief height <= 0.9 mm on 0.23 mm tinplate.",
+          "We formulate elastic metal-deco offset inks with deep-draw over-varnish, bake sheets prior to stamping, and cap embossing step radii at >= 0.4 mm with relief height <= 0.9 mm on 0.23 mm tinplate."
+        ]
+      },
+      {
+        "q": [
+          "Can we use an existing factory tin mold to avoid custom tooling charges?",
+          "Can we use an existing factory tin mold to avoid custom tooling charges?"
+        ],
+        "a": [
+          "Yes. Selecting one of our existing rectangular hinged body dies eliminates custom body stamping tooling, leaving only a modest custom embossing brass/steel die if your lid requires raised 3D relief.",
+          "Yes. Selecting one of our existing rectangular hinged body dies eliminates custom body stamping tooling, leaving only a modest custom embossing brass/steel die if your lid requires raised 3D relief."
+        ]
+      },
+      {
+        "q": [
+          "What is the minimum order quantity for custom printed hinged metal tins?",
+          "What is the minimum order quantity for custom printed hinged metal tins?"
+        ],
+        "a": [
+          "Bulk manufacturing at our Changzhou factory starts at 1,000 pieces per design and US$2,000 in total product value per order (excluding freight, samples, and tooling), preceded by physical sample approval.",
+          "Bulk manufacturing at our Changzhou factory starts at 1,000 pieces per design and US$2,000 in total product value per order (excluding freight, samples, and tooling), preceded by physical sample approval."
+        ]
+      }
+    ]
+  },
+  "MTT-C3003": {
+    "sampleQuestion": [
+      "What should buyers test on an auto-bottom window candle carton sample?",
+      "首件自动锁底开窗蜡烛盒白样需测试哪些承重与防撞指标？"
+    ],
+    "guideLabel": [
+      "Read the auto-bottom vs. 1-2-3 snap-lock load test guide →",
+      "阅读自动锁底与 1-2-3 扣底承重对比指南（英文） →"
+    ],
+    "answer": [
+      "A custom auto-bottom glass candle folding carton with corrugated liner combines a pre-glued crash-lock 350 to 400 gsm SBS outer shell with a full-height E-flute inner shock sleeve to hold 350 g to 750 g filled glass candle jars securely.",
+      "常州工厂定制 350-400gsm 单铜卡自动锁底开窗蜡烛彩盒配 E 坑瓦楞防撞内衬，每款 1,000 件起订且每单产品货值满 US$2,000（先出实物白样装满蜡杯实测锁底承重）。"
+    ],
+    "selection": [
+      "Die-cutting a front viewing window removes vertical panel stiffness from the front face of a folding carton. Nesting a U-shaped or four-wall 1.6 mm E-flute corrugated liner inside the SBS carton restores top-to-bottom stacking strength while framing the candle label cleanly behind the window aperture.",
+      "正面开窗会削弱单层白卡立面抗压，内置 1.6mm E 坑瓦楞护圈可同时补强垂直堆码支撑并稳固玻璃杯身。"
+    ],
+    "review": [
+      "Verify two critical zones on your Changzhou white dummy: the pre-glued diagonal auto-bottom seam must not bow more than 2.0 mm when lifted with the filled glass jar, and the window cutout must keep at least 12 mm border margin from vertical corner creases so panels stay square.",
+      "打样须装入实重蜡烛杯复核自动锁底弧垂（<=2.0mm）及窗口距折线边距（>=12mm），每款 1,000 件起订。"
+    ],
+    "guide": "folding-carton-auto-bottom-vs-snap-lock-1-2-3-bottom-load-test",
+    "cockpitH2": "Glass Candle Weight Limits & Window Border Engineering Rules",
+    "cockpitTable": {
+      "caption": "Board & Corrugated Liner Pairing by Filled Glass Candle Jar Weight",
+      "headers": [
+        "Candle Fill Size",
+        "Typical Gross Jar Mass",
+        "Outer SBS Caliper",
+        "Inner Liner Requirement"
+      ],
+      "rows": [
+        [
+          "90 to 120 g votive jar",
+          "220 to 300 g",
+          "350 gsm SBS (0.46 mm)",
+          "350 gsm folded paperboard base ring"
+        ],
+        [
+          "190 to 220 g standard jar",
+          "420 to 540 g",
+          "350 gsm SBS (0.46 mm)",
+          "1.6 mm E-flute 4-wall window-cut liner"
+        ],
+        [
+          "300 to 350 g 2-wick jar",
+          "650 to 820 g",
+          "400 gsm SBS (0.54 mm)",
+          "1.6 mm E-flute liner + double-thick base pad"
+        ],
+        [
+          "500 g+ 3-wick heavy vessel",
+          "950 to 1,350 g",
+          "Upgrade to 2.0 mm rigid box",
+          "Switch from folding carton to rigid box + EVA/pulp"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: sizing outer auto-bottom carton around an 82 mm diameter candle jar",
+    "cockpitWorkedBody": "For a 220 g scented candle in an 82 mm diameter × 96 mm tall glass jar (gross weight 510 g), wrapping a 1.6 mm E-flute corrugated sleeve around four sides adds 2 × 1.6 mm = 3.2 mm plus 1.3 mm insertion clearance = 86.5 mm inner SBS width/depth. Adding 0.46 mm outer 350 gsm SBS walls gives an 88 × 88 × 102 mm external carton footprint. Because auto-bottom cartons ship folded flat (~3.5 mm thick alongside flat-scored E-flute sleeves), 1,000 sets occupy just 0.14 CBM in sea or air freight. MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "Should the candle viewing window be left open or patched with clear film?",
+          "Should the candle viewing window be left open or patched with clear film?"
+        ],
+        "a": [
+          "An open die-cut window lets retail shoppers smell the cold throw of the candle directly without opening the top tuck flap and simplifies mono-material paper recycling under EU PPWR. Add PET or biodegradable cellulose acetate film only if dust ingress on open shelves is a primary concern.",
+          "An open die-cut window lets retail shoppers smell the cold throw of the candle directly without opening the top tuck flap and simplifies mono-material paper recycling under EU PPWR. Add PET or biodegradable cellulose acetate film only if dust ingress on open shelves is a primary concern."
+        ]
+      },
+      {
+        "q": [
+          "How close can a die-cut window sit to the vertical crease lines?",
+          "How close can a die-cut window sit to the vertical crease lines?"
+        ],
+        "a": [
+          "Maintain at least 12 mm to 15 mm of solid SBS paperboard between the window edge and adjacent vertical fold creases so the front panel does not buckle during automated or manual erection.",
+          "Maintain at least 12 mm to 15 mm of solid SBS paperboard between the window edge and adjacent vertical fold creases so the front panel does not buckle during automated or manual erection."
+        ]
+      },
+      {
+        "q": [
+          "Does the inner E-flute corrugated liner ship pre-glued inside the carton?",
+          "Does the inner E-flute corrugated liner ship pre-glued inside the carton?"
+        ],
+        "a": [
+          "Both options are available: shipping flat-scored E-flute liners packed separately minimizes freight CBM, while spot-gluing the E-flute liner inside the flat-folded auto-bottom shell speeds up high-volume candle packing lines.",
+          "Both options are available: shipping flat-scored E-flute liners packed separately minimizes freight CBM, while spot-gluing the E-flute liner inside the flat-folded auto-bottom shell speeds up high-volume candle packing lines."
+        ]
+      },
+      {
+        "q": [
+          "When is a glass candle jar too heavy for an auto-bottom folding carton?",
+          "When is a glass candle jar too heavy for an auto-bottom folding carton?"
+        ],
+        "a": [
+          "Once filled glass mass exceeds roughly 850 g to 900 g, bottom flap creep and corner impact energies warrant upgrading to a 2.0 mm rigid gift box or litho-laminated B-flute box, which we test side-by-side during Changzhou physical sampling.",
+          "Once filled glass mass exceeds roughly 850 g to 900 g, bottom flap creep and corner impact energies warrant upgrading to a 2.0 mm rigid gift box or litho-laminated B-flute box, which we test side-by-side during Changzhou physical sampling."
+        ]
+      }
+    ]
+  },
+  "MTT-C3004": {
+    "sampleQuestion": [
+      "What should beverage brands test on a 6-pack kraft bottle carrier sample?",
+      "首件 6 支装牛皮卡饮品玻璃瓶提篮样品需重点测试哪些项目？"
+    ],
+    "guideLabel": [
+      "Read the SBS vs. FBB vs. kraft board stiffness comparison guide →",
+      "阅读卡纸与牛皮纸板挺度选型指南（英文） →"
+    ],
+    "answer": [
+      "A custom heavy-duty kraft paperboard bottle carrier pack uses 400 to 450 gsm long-fiber unbleached virgin kraft board with vertical fiber grain alignment and fold-down cell partitions to carry 6 filled 250 ml to 330 ml glass bottles safely.",
+      "常州工厂定制 400-450gsm 长纤维本色牛皮卡 6 连装玻璃瓶饮品手提篮，起订量每款 1,000 件且每单产品货值满 US$2,000（先出实物样装满 6 瓶实测提手抗撕裂与冷藏防潮表现）。"
+    ],
+    "selection": [
+      "Recycled short-fiber chipboard tears rapidly at the handle grip holes when subjected to sudden lifting jerks or refrigerator condensation. Virgin long-fiber carrier kraft (CNK/SUS class) oriented with machine grain running up through the central handle beam resists wet tearing and bottom sag.",
+      "短纤维再生灰底板遇冷藏冷凝水易从提手孔撕裂，必须采用纸纹垂直贯通中梁的长纤维原生手提篮牛皮卡。"
+    ],
+    "review": [
+      "Test the physical white dummy with six actual filled and capped bottles: verify zero glass-to-glass contact across all six partition cells, check finger clearance under the handle arch above bottle caps, and cycle 20 brisk vertical lifts after 24 hours at 4 °C / 85% RH.",
+      "用 6 支满液实瓶核验瓶盖与提手握孔净空、隔板防磕碰以及冷藏返潮后 20 次动态提拉强度。"
+    ],
+    "guide": "sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board",
+    "cockpitH2": "6-Pack Carrier Kraft Grammage, Grain Direction & Load Thresholds",
+    "cockpitTable": {
+      "caption": "Engineering Specification Matrix for Multi-Bottle Kraft Paperboard Carriers",
+      "headers": [
+        "Pack Configuration",
+        "Total Loaded Mass",
+        "Board Caliper & Grade",
+        "Base & Handle Reinforcement"
+      ],
+      "rows": [
+        [
+          "4 × 250 ml slim bottles",
+          "1.9 to 2.3 kg",
+          "380 gsm virgin carrier kraft",
+          "2-ply central beam + auto-lock bottom"
+        ],
+        [
+          "6 × 330 ml standard glass",
+          "3.2 to 3.8 kg",
+          "425 gsm wet-strength CNK kraft",
+          "3-ply glued handle arch + interlocking keel"
+        ],
+        [
+          "6 × 355 ml heavy craft bottles",
+          "3.9 to 4.5 kg",
+          "450 gsm wet-strength CNK kraft",
+          "4-ply rolled grip + full crash-lock + base hooks"
+        ],
+        [
+          "4 × 500 ml tall glass bottles",
+          "3.4 to 4.1 kg",
+          "450 gsm kraft or 1.6 mm E-flute",
+          "Deep full-height cell dividers + double-glued spine"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: cell footprint & finger-clearance sizing for 6 × 330 ml bottles",
+    "cockpitWorkedBody": "Suppose each 330 ml glass bottle measures 61 mm body diameter × 226 mm capped height (580 g gross each; 6 bottles = 3.48 kg). Allowing +1.5 mm radial clearance per cell plus 0.55 mm central board dividers yields a 3 × 2 carrier footprint of (3 × 62.5 + 2 × 0.55) = 188.6 mm length by (2 × 62.5 + 0.55) = 125.6 mm width. Setting the handle grip hole bottom 28 mm above the 226 mm bottle crown gives 28 mm knuckle clearance so fingers never strike metal crown caps when lifting 3.48 kg. MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "Can kraft bottle carriers survive cold-chain refrigerator condensation?",
+          "Can kraft bottle carriers survive cold-chain refrigerator condensation?"
+        ],
+        "a": [
+          "Yes, provided you specify wet-strength virgin unbleached carrier kraft (400 to 450 gsm) sealed with water-resistant dispersion varnish and hot-melt or waterproof cross-linked PVA seam adhesive rather than standard dry-retail recycled board.",
+          "Yes, provided you specify wet-strength virgin unbleached carrier kraft (400 to 450 gsm) sealed with water-resistant dispersion varnish and hot-melt or waterproof cross-linked PVA seam adhesive rather than standard dry-retail recycled board."
+        ]
+      },
+      {
+        "q": [
+          "How do you print bright brand colors onto dark brown unbleached kraft board?",
+          "How do you print bright brand colors onto dark brown unbleached kraft board?"
+        ],
+        "a": [
+          "Printing translucent CMYK inks directly onto brown kraft shifts colors muddy and dark. We lay down a double-hit opaque white ink underbase beneath light brand colors or pair black ink with metallic hot-foil stamping for sharp contrast.",
+          "Printing translucent CMYK inks directly onto brown kraft shifts colors muddy and dark. We lay down a double-hit opaque white ink underbase beneath light brand colors or pair black ink with metallic hot-foil stamping for sharp contrast."
+        ]
+      },
+      {
+        "q": [
+          "Do 6-pack beverage carriers ship flat and erect quickly by hand?",
+          "Do 6-pack beverage carriers ship flat and erect quickly by hand?"
+        ],
+        "a": [
+          "Yes. Each carrier ships pre-glued and folded flat in master cartons, popping open into a 6-cell basket in roughly 2 to 3 seconds for manual craft bottling lines or semi-automatic pack stations.",
+          "Yes. Each carrier ships pre-glued and folded flat in master cartons, popping open into a 6-cell basket in roughly 2 to 3 seconds for manual craft bottling lines or semi-automatic pack stations."
+        ]
+      },
+      {
+        "q": [
+          "What minimum order applies to custom 6-pack kraft carriers?",
+          "What minimum order applies to custom 6-pack kraft carriers?"
+        ],
+        "a": [
+          "Custom orders start at 1,000 pieces per design and US$2,000 total product value per order (excluding freight and samples). You can combine carriers with outer gift boxes or labels in one order to reach the US$2,000 threshold.",
+          "Custom orders start at 1,000 pieces per design and US$2,000 total product value per order (excluding freight and samples). You can combine carriers with outer gift boxes or labels in one order to reach the US$2,000 threshold."
+        ]
+      }
+    ]
+  },
+  "MTT-C3005": {
+    "sampleQuestion": [
+      "What should food brands inspect on a foil-stamped gable-top gift carton sample?",
+      "首件烫金屋顶手提烘焙美食礼盒样品需重点检查哪些细节？"
+    ],
+    "guideLabel": [
+      "Read the food-contact barrier & grease-resistance engineering guide →",
+      "阅读烘焙与糖巧礼盒食品接触防油阻隔指南（英文） →"
+    ],
+    "answer": [
+      "A custom foil-stamped gable-top gourmet food gift carton combines 380 to 400 gsm virgin FBB GC1 paperboard, a crash-lock auto-bottom base, and interlocking top carry ears to package wrapped pastries, cookies, and gourmet gift assortments.",
+      "常州工厂定制 380-400gsm 原生食品级白卡烫金屋顶手提美食礼盒，起订量每款 1,000 件且每单产品货值满 US$2,000（先出实物样确认耳扣锁紧力与防油配套）。"
+    ],
+    "selection": [
+      "Gable-top cartons concentrate carry tension at the two side locking ears where the pitched roof panels meet the handle arch. Cutting 380 gsm high-bulk FBB GC1 with tear-resistant radial relief notches at the lock corners prevents ear pop-out during retail transport.",
+      "屋顶盒提重受力集中在两侧斜顶耳扣锁槽，采用 380gsm 高松厚度白卡并在锁角设计防撕裂圆弧止裂孔可有效防止提行弹开。"
+    ],
+    "review": [
+      "Clarify early whether pastries are individually flow-wrapped (secondary packaging) or placed directly inside the carton. For unwrapped buttery baked goods, specify an internal aqueous grease-barrier dispersion coating or removable glassine paper liner rather than plastic PE film to preserve paperboard recyclability.",
+      "打样前须明确糕点是否有独立内袋；若裸装含油点心，建议配水性防油阻隔内涂或格拉辛防油衬纸以兼顾防渗油与环保回收。"
+    ],
+    "guide": "food-contact-glassine-liner-vs-pe-coated-board-chocolate-boxes",
+    "cockpitH2": "Gable-Top Carton Sizing, Grease Barrier & Carry-Load Matrix",
+    "cockpitTable": {
+      "caption": "Gable-Top Gourmet Food Carton Specifications by Fill Weight & Barrier Class",
+      "headers": [
+        "Carton Footprint (L × W × Body H)",
+        "Max Safe Fill Weight",
+        "Recommended Board",
+        "Food-Protection Setup"
+      ],
+      "rows": [
+        [
+          "160 × 100 × 110 mm (+65 mm gable)",
+          "0.6 kg",
+          "350 gsm FBB GC1 (ISO 536)",
+          "Low-odor soy ink; for flow-wrapped treats"
+        ],
+        [
+          "200 × 130 × 130 mm (+75 mm gable)",
+          "1.1 kg",
+          "380 gsm FBB GC1 + auto-bottom",
+          "Aqueous grease barrier or glassine cup liner"
+        ],
+        [
+          "240 × 150 × 150 mm (+85 mm gable)",
+          "1.6 kg",
+          "400 gsm SBS C1S + base card",
+          "350 gsm bottom stiffener pad for glass jars + biscuits"
+        ],
+        [
+          "280 × 180 × 165 mm (+90 mm gable)",
+          "2.4 kg",
+          "1.6 mm litho E-flute gable",
+          "Corrugated microflute upgrade for heavy gourmet hampers"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: usable Rectangular fill height vs. pitched gable roof zone",
+    "cockpitWorkedBody": "Buyers often confuse overall gable-box height with usable rectangular product height. On a 200 × 130 mm gable carton with 205 mm total height and a 75 mm pitched roof/handle arch, only the lower 205 − 75 = 130 mm vertical wall maintains the full 130 mm depth; above 130 mm, the front and back roof panels slope inward at roughly 41 degrees toward the center handle seam. Always size rigid jars or biscuit tins strictly within the 200 × 130 × 130 mm lower cuboid zone. MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "Will hot-foil stamping crack along the sloped gable roof crease lines?",
+          "Will hot-foil stamping crack along the sloped gable roof crease lines?"
+        ],
+        "a": [
+          "Keep solid metallic hot-foil logos and crests at least 6 mm clear of the horizontal roof score line and diagonal gusset creases so folding the gable top never fractures the foil transfer film.",
+          "Keep solid metallic hot-foil logos and crests at least 6 mm clear of the horizontal roof score line and diagonal gusset creases so folding the gable top never fractures the foil transfer film."
+        ]
+      },
+      {
+        "q": [
+          "Can we add a clear window to a foil-stamped gable-top bakery carton?",
+          "Can we add a clear window to a foil-stamped gable-top bakery carton?"
+        ],
+        "a": [
+          "Yes. Front-panel windows can be patched with food-grade PET or home-compostable cellulose diacetate film, keeping at least 15 mm clearance from the bottom and side creases.",
+          "Yes. Front-panel windows can be patched with food-grade PET or home-compostable cellulose diacetate film, keeping at least 15 mm clearance from the bottom and side creases."
+        ]
+      },
+      {
+        "q": [
+          "What ink system is used on secondary gourmet food gift cartons?",
+          "What ink system is used on secondary gourmet food gift cartons?"
+        ],
+        "a": [
+          "We print gourmet food cartons with low-odor vegetable/soy-based offset inks and water-based protective coatings on the exterior only, avoiding high-odor conventional benzophenone UV inks.",
+          "We print gourmet food cartons with low-odor vegetable/soy-based offset inks and water-based protective coatings on the exterior only, avoiding high-odor conventional benzophenone UV inks."
+        ]
+      },
+      {
+        "q": [
+          "How much storage space do 1,000 flat-packed gable cartons require?",
+          "How much storage space do 1,000 flat-packed gable cartons require?"
+        ],
+        "a": [
+          "Pre-glued 200 × 130 × 130 mm gable cartons fold completely flat to about 3 mm per piece, packing 100 units per export carton (10 cartons = ~0.28 CBM total) for compact kitchen or fulfilment storage.",
+          "Pre-glued 200 × 130 × 130 mm gable cartons fold completely flat to about 3 mm per piece, packing 100 units per export carton (10 cartons = ~0.28 CBM total) for compact kitchen or fulfilment storage."
+        ]
+      }
+    ]
+  },
+  "MTT-C3006": {
+    "sampleQuestion": [
+      "What should brand teams verify on an inside-outside printed PR mailer sample?",
+      "首件内外双面彩印瓦楞 PR 媒体飞机盒配纸托样品需核验什么？"
+    ],
+    "guideLabel": [
+      "Read the custom influencer PR gift box & parcel mailing guide →",
+      "阅读网红 PR 媒体礼盒开箱视觉与快递抗摔指南（英文） →"
+    ],
+    "answer": [
+      "A custom inside-outside printed corrugated PR mailer with pulp tray pairs a double-sided litho-laminated FEFCO 0427 roll-end E-flute mailer with a sculpted molded fiber cradle so products stay camera-aligned through parcel courier sorting.",
+      "常州工厂定制内外双面胶印裱 E 坑瓦楞 PR 媒体礼盒配纸浆模塑内托，每款 1,000 件起订且每单产品货值满 US$2,000（先出实物样核验翻转不脱位与镜头开箱视觉）。"
+    ],
+    "selection": [
+      "Creators film PR kits vertically from directly overhead. Double-sided litho lamination lets you print refined protective graphics on the outside and high-resolution editorial brand messaging on the inside lid without corrugated washboarding lines.",
+      "网红开箱多为垂直俯拍镜头，双面胶印对裱 E 坑工艺可消除直印瓦楞搓衣板纹，呈现杂志级内盖色彩与防磨外观。"
+    ],
+    "review": [
+      "During physical sampling, invert and shake the loaded mailer five times to verify bottles cannot pop out of the molded pulp cavities, and confirm whether your run volume justifies custom wet-press pulp aluminum tooling versus a steel-rule die-cut folded corrugated cradle.",
+      "打样时装齐实物倒置摇晃 5 次确认瓶罐不脱离纸托卡位，并对比湿压纸托模具费与免开铝模折叠瓦楞内托的总成本。"
+    ],
+    "guide": "influencer-pr-gift-box-structure-mailing-guide",
+    "cockpitH2": "Double-Sided Litho E-Flute vs. Molded Pulp Tooling Decision Matrix",
+    "cockpitTable": {
+      "caption": "PR Mailer Insert & Outer Shipping Protection Options (MOQ 1,000 pcs/design)",
+      "headers": [
+        "Insert Architecture",
+        "Approx. Tooling Class",
+        "Surface Finish & Draft",
+        "Best PR / DTC Run Volume"
+      ],
+      "rows": [
+        [
+          "Folded E-flute / SBS paperboard cradle",
+          "Low (flat steel-rule cutting die)",
+          "Printed CMYK/Pantone flat walls, 90° edges",
+          "1,000 to 2,500 pcs agile campaign drops"
+        ],
+        [
+          "Dry-press recycled molded pulp tray",
+          "Moderate aluminum forming mold",
+          "Textured fibrous matte exterior, 3° to 5° draft",
+          "2,500 to 5,000+ pcs protective eco mailers"
+        ],
+        [
+          "Wet-press bagasse / bamboo smooth pulp",
+          "Higher precision heated press mold",
+          "Smooth rigid cosmetic finish, 1.5° to 2° draft",
+          "3,000 to 10,000+ pcs flagship PR & retail kits"
+        ],
+        [
+          "Outer clear/kraft protective poly or sleeve",
+          "Standard FEFCO over-box option",
+          "Keeps courier labels off exterior PR artwork",
+          "Recommended whenever outer box is collector art"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: EU PPWR Article 24 empty-space check on a 3-item skincare PR mailer",
+    "cockpitWorkedBody": "Suppose a PR mailer houses one 50 ml serum box (45 × 45 × 125 mm = 253 cm³), one 50 ml cream box (68 × 68 × 65 mm = 301 cm³), and one 100 ml cleanser box (52 × 52 × 155 mm = 419 cm³), giving ΣV_products = 973 cm³. Under EU PPWR Article 24, e-commerce packaging cannot exceed 50% empty space (max internal box volume = 2 × 973 = 1,946 cm³), and pulp/foam tray space counts as empty space. Sizing the FEFCO 0427 mailer cavity at 210 × 175 × 52 mm = 1,911 cm³ yields a 49.1% empty-space ratio (COMPLIANT <= 50%) while giving clean finger notches around all three items. MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "How do we stop courier shipping labels from ruining the exterior PR artwork?",
+          "How do we stop courier shipping labels from ruining the exterior PR artwork?"
+        ],
+        "a": [
+          "If the PR mailer exterior carries foil or collector graphics, pack the decorative mailer inside a snug plain 32 ECT B-flute outer over-carton or tear-strip kraft mailer bag so courier barcodes never touch the presentation box.",
+          "If the PR mailer exterior carries foil or collector graphics, pack the decorative mailer inside a snug plain 32 ECT B-flute outer over-carton or tear-strip kraft mailer bag so courier barcodes never touch the presentation box."
+        ]
+      },
+      {
+        "q": [
+          "Can we get an unprinted 3D prototype of the pulp insert before cutting metal molds?",
+          "Can we get an unprinted 3D prototype of the pulp insert before cutting metal molds?"
+        ],
+        "a": [
+          "Yes. Before machining aluminum pulp tooling, we validate exact bottle retention clearances using a CNC/3D rigid prototype or laser-cut multi-layer board mockup with your actual filled bottles in Changzhou.",
+          "Yes. Before machining aluminum pulp tooling, we validate exact bottle retention clearances using a CNC/3D rigid prototype or laser-cut multi-layer board mockup with your actual filled bottles in Changzhou."
+        ]
+      },
+      {
+        "q": [
+          "Is inside-outside litho-laminated E-flute recyclable in curbside paper streams?",
+          "Is inside-outside litho-laminated E-flute recyclable in curbside paper streams?"
+        ],
+        "a": [
+          "Yes, when finished with water-based matte or gloss dispersion varnish instead of plastic BOPP lamination and paired with a paperboard or molded fiber tray, creating a 100% mono-material fiber pack.",
+          "Yes, when finished with water-based matte or gloss dispersion varnish instead of plastic BOPP lamination and paired with a paperboard or molded fiber tray, creating a 100% mono-material fiber pack."
+        ]
+      },
+      {
+        "q": [
+          "Should we choose 1.6 mm E-flute or 2.8 mm B-flute for an influencer mailer?",
+          "Should we choose 1.6 mm E-flute or 2.8 mm B-flute for an influencer mailer?"
+        ],
+        "a": [
+          "Choose 1.6 mm E-flute for compact cosmetic kits under ~1.2 kg where crisp luxury fold edges matter most; choose 2.8 mm B-flute for larger multi-jar PR kits over 1.5 kg shipped without a secondary outer box.",
+          "Choose 1.6 mm E-flute for compact cosmetic kits under ~1.2 kg where crisp luxury fold edges matter most; choose 2.8 mm B-flute for larger multi-jar PR kits over 1.5 kg shipped without a secondary outer box."
+        ]
+      }
+    ]
+  },
+  "MTT-C3007": {
+    "sampleQuestion": [
+      "What should buyers check on a wide-gusset flat-box euro tote sample?",
+      "首件宽风琴底平放礼盒精品手提袋样品需实测哪些指标？"
+    ],
+    "guideLabel": [
+      "Read the luxury euro tote GSM, gusset & handle load guide →",
+      "阅读精品手提袋克重、风琴侧宽与提手承重指南（英文） →"
+    ],
+    "answer": [
+      "A custom wide-gusset flat-cake and gift box euro tote bag pairs 250 gsm C1S art board with an extra-deep 180 mm to 260 mm square bottom gusset and a 450 to 600 gsm base card so rigid gift boxes and pastry cartons stay horizontal when carried.",
+      "常州工厂定制 250gsm 单铜卡宽侧风琴丝带精品手提袋，加厚 450-600gsm 硬底卡确保平放礼盒与蛋糕盒水平承托不倾斜，每款 1,000 件起订且每单满 US$2,000（先出样袋装盒实测）。"
+    ],
+    "selection": [
+      "Standard narrow retail bags (80 to 110 mm gusset) force buyers to tip square gift boxes or pâtisserie cartons sideways, disturbing multi-item inserts and frosting. Expanding the side gusset to match the box’s horizontal depth plus 20 to 30 mm clearance keeps the entire presentation flat.",
+      "常规窄底纸袋会迫使方形礼盒或甜点盒侧立倾斜导致内件移位；按礼盒平放深度定制加宽侧风琴（预留 20-30mm 余量）可保持全程水平。"
+    ],
+    "review": [
+      "Wide square bases suffer greater bending moment at the center span than narrow bags. Always test the Changzhou physical sample with the fully loaded gift box inside: verify the base board does not sag > 3 mm and confirm the inward-folded top hem clears box corners smoothly without catching on concealed ribbon ends.",
+      "宽方底跨距大更易下弯，打样须放入满载成品盒实测底部下垂（<=3mm）并检查礼盒四角穿过袋口内折边时是否顺滑不挂带。"
+    ],
+    "guide": "euro-tote-bags-wholesale-gsm-handle-load-guide",
+    "cockpitH2": "Wide-Gusset Euro Tote Sizing Formula & Base-Card Stiffness Table",
+    "cockpitTable": {
+      "caption": "Recommended Euro Tote Dimensions & Base Board GSM Around Flat Gift Boxes",
+      "headers": [
+        "Flat Box Outer Size (L × W × H)",
+        "Recommended Bag (Width × Gusset × Height)",
+        "Body & Base Board",
+        "Ribbon Anchor Spec"
+      ],
+      "rows": [
+        [
+          "180 × 180 × 75 mm small square box",
+          "210 × 205 × 200 mm",
+          "230 gsm C1S + 450 gsm base",
+          "20 mm grosgrain slot-glued in 45 mm hem"
+        ],
+        [
+          "220 × 200 × 90 mm rigid gift set",
+          "255 × 230 × 230 mm",
+          "250 gsm C1S + 500 gsm base",
+          "25 mm grosgrain slot-glued in 50 mm hem"
+        ],
+        [
+          "260 × 240 × 110 mm pâtisserie / cake box",
+          "295 × 270 × 260 mm",
+          "250 gsm C1S + 600 gsm greyboard",
+          "25 mm ribbon + full-width reinforced top card"
+        ],
+        [
+          "300 × 260 × 120 mm heavy luxury set",
+          "340 × 290 × 280 mm",
+          "300 gsm C1S + 800 gsm greyboard",
+          "25 mm double-stitched ribbon + T-lace backup"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: calculating bag Width × Gusset × Height for a 220 × 200 × 90 mm flat gift box",
+    "cockpitWorkedBody": "To carry a 220 × 200 × 90 mm assembled rigid gift box completely flat: add +35 mm to box length for hand entry clearance -> Bag Width = 220 + 35 = 255 mm; add +30 mm to box depth so the folded 50 mm top hem and ribbon anchors never snag corners -> Bag Gusset = 200 + 30 = 230 mm; and add half the gusset (115 mm pinch convergence when lifted by handles) plus 25 mm throat headroom above the 90 mm box -> Bag Height = 90 + 115 + 25 = 230 mm. Because wide-gusset bags fold flat along side scores, 1,000 bags pack into 10 export cartons (~0.52 CBM). MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "Why must bag height increase when the side gusset is very wide?",
+          "Why must bag height increase when the side gusset is very wide?"
+        ],
+        "a": [
+          "When a shopper lifts both handles together, the front and back top hems pull inward across the wide gusset like a triangle. Adding roughly half the gusset depth above the box top prevents the handles from pinching against the upper edges of your rigid gift box.",
+          "When a shopper lifts both handles together, the front and back top hems pull inward across the wide gusset like a triangle. Adding roughly half the gusset depth above the box top prevents the handles from pinching against the upper edges of your rigid gift box."
+        ]
+      },
+      {
+        "q": [
+          "Are concealed slot-glued ribbons stronger or weaker than knotted eyelet cords?",
+          "Are concealed slot-glued ribbons stronger or weaker than knotted eyelet cords?"
+        ],
+        "a": [
+          "Slot-glued ribbons bonded across a 450 gsm top turnover reinforcement card comfortably support 3.5 to 5.0 kg boutique gift sets with a clean knot-free interior; for loads above 5.5 kg, add hidden internal T-bar clips or knotted cotton cord.",
+          "Slot-glued ribbons bonded across a 450 gsm top turnover reinforcement card comfortably support 3.5 to 5.0 kg boutique gift sets with a clean knot-free interior; for loads above 5.5 kg, add hidden internal T-bar clips or knotted cotton cord."
+        ]
+      },
+      {
+        "q": [
+          "Can we match the paper bag color and gold foil exactly to our rigid gift box?",
+          "Can we match the paper bag color and gold foil exactly to our rigid gift box?"
+        ],
+        "a": [
+          "Yes. Producing both your rigid box and wide-gusset euro tote under one job order at our Changzhou factory lets us run the exact same Pantone ink drawdown and hot-foil stamping roll across both components under D65 lighting.",
+          "Yes. Producing both your rigid box and wide-gusset euro tote under one job order at our Changzhou factory lets us run the exact same Pantone ink drawdown and hot-foil stamping roll across both components under D65 lighting."
+        ]
+      },
+      {
+        "q": [
+          "Can wide-gusset boutique paper bags be made without plastic lamination?",
+          "Can wide-gusset boutique paper bags be made without plastic lamination?"
+        ],
+        "a": [
+          "Yes. Choose 230 to 250 gsm pulp-dyed uncoated cotton/kraft specialty stock or C1S art board coated with anti-scuff water-based matte varnish and pair with cotton herringbone tape handles for plastic-free recycling.",
+          "Yes. Choose 230 to 250 gsm pulp-dyed uncoated cotton/kraft specialty stock or C1S art board coated with anti-scuff water-based matte varnish and pair with cotton herringbone tape handles for plastic-free recycling."
+        ]
+      }
+    ]
+  },
+  "MTT-C3008": {
+    "sampleQuestion": [
+      "What should wellness brands test on a zipper tear-strip supplement carton sample?",
+      "首件拉链撕拉条防篡改保健品彩盒样品需重点验证哪些指标？"
+    ],
+    "guideLabel": [
+      "Read the tamper-evident folding carton glue-flap & tear-strip guide →",
+      "阅读防篡改折叠卡盒粘口留白与撕拉条设计指南（英文） →"
+    ],
+    "answer": [
+      "A custom zipper tear-strip tamper-evident supplement carton aligns with ISO 21976 tamper-verification principles by bonding both end flaps permanently with 100% fiber-tear adhesive and opening exclusively via an irreversible double-rule zipper perforation.",
+      "常州工厂参照 ISO 21976 规范定制 350gsm 原生单铜卡拉链撕拉条防篡改营养品卡盒，起订量每款 1,000 件且每单产品货值满 US$2,000（先出实物样实测 100% 破纸粘合与撕拉顺畅度）。"
+    ],
+    "selection": [
+      "Standard tuck-end cartons can be opened and reclosed on pharmacy shelves without leaving visible trace. Replacing friction tuck flaps with varnish-free glued end flaps plus an angled 30° to 45° herringbone zipper tear band provides immediate visual proof of first opening without plastic shrink wrap.",
+      "普通插舌盒在零售终端易被无痕拆封；改为粘口留白强力胶封配合斜齿拉链撕拉带，无需外部热缩塑料膜即可实现醒目的一次性防伪开启。"
+    ],
+    "review": [
+      "Two failure modes must be ruled out on your Changzhou sample: if varnish or UV coating accidentally covers the glue flaps, adhesive peels cleanly without tearing paper fibers; conversely, if perforation nicks are too weak, cartons pop open during automated case packing or ISTA parcel drops.",
+      "打样必测两项边界：粘口严禁覆油覆膜确保强撕 100% 带起纸纤维；同时校准拉链刀齿连接点间距，确保既顺畅撕开又不在运输震动中误爆开。"
+    ],
+    "guide": "tamper-evident-folding-carton-seal-tear-strip-guide",
+    "cockpitH2": "ISO 21976 Tamper-Evident Tear-Strip & Glue-Knockout Tolerances",
+    "cockpitTable": {
+      "caption": "Engineering Control Matrix for Zipper Tear-Strip Supplement Cartons",
+      "headers": [
+        "Structural Feature",
+        "Target OEM Specification",
+        "Tamper / Line Failure Prevented",
+        "Changzhou Sample Check"
+      ],
+      "rows": [
+        [
+          "Glue-flap knockout zone",
+          "100% ink-free & varnish-free bare SBS zone (+1.5 mm bleed margin)",
+          "Prevents cold-knife peel-and-reseal tampering",
+          "24h cured pull test verifying >= 90% deep fiber tear"
+        ],
+        [
+          "Herringbone zipper rule",
+          "Angled 35° to 45° cut-tie rule (e.g. 2.0 mm cut / 0.7 mm tie)",
+          "Stops tear strip wandering sideways into carton panel",
+          "10-unit manual thumb-pull & ISTA drop survival test"
+        ],
+        [
+          "Reclosable inner hood",
+          "14 to 18 mm inner dust tongue behind zipper band",
+          "Allows daily home reclosure after tear band removal",
+          "Check dust-lid friction retention over 30 cycles"
+        ],
+        [
+          "Lot/expiry coding window",
+          "18 × 35 mm uncoated base flap area for UV laser or TIJ ink",
+          "Eliminates smudged expiry dates on coated board",
+          "Rub test & ISO/IEC 15415 DataMatrix scan grade >= B"
+        ]
+      ]
+    },
+    "cockpitWorkedTitle": "Worked example: replacing PVC shrink bands & wafer seals with integral zipper cartons",
+    "cockpitWorkedBody": "A supplement brand packing 5,000 bottles (60-capsule HDPE or amber glass jar, 56 mm diameter × 102 mm height) previously applied two clear BOPP tamper-wafer labels per tuck carton (10,000 labels + manual application labor). Switching to a 60 × 60 × 108 mm 350 gsm SBS integral zipper tear-strip carton removes plastic labels for single-stream paper recycling under EU PPWR, guarantees full-panel fiber-tear tamper evidence per ISO 21976 category B/C folding-box closures, and ships flat at 250 cartons per master shipper. MOQ 1,000 pieces per design and US$2,000 product value per order.",
+    "faqs": [
+      {
+        "q": [
+          "Does a zipper tear-strip carton satisfy ISO 21976 tamper-verification requirements?",
+          "Does a zipper tear-strip carton satisfy ISO 21976 tamper-verification requirements?"
+        ],
+        "a": [
+          "Yes. Under ISO 21976:2018 (tamper verification features for medicinal and healthcare packaging), folding boxes closed with fiber-tearing adhesive and opened via a perforated tear strip are an established plastic-free tamper-evident closure class when validated on your filling line.",
+          "Yes. Under ISO 21976:2018 (tamper verification features for medicinal and healthcare packaging), folding boxes closed with fiber-tearing adhesive and opened via a perforated tear strip are an established plastic-free tamper-evident closure class when validated on your filling line."
+        ]
+      },
+      {
+        "q": [
+          "Can the supplement carton still close neatly after the consumer pulls off the tear strip?",
+          "Can the supplement carton still close neatly after the consumer pulls off the tear strip?"
+        ],
+        "a": [
+          "Yes. We engineer a recessed inner reclosure tongue behind the outer zipper panel so once the 10 mm tear ribbon is removed, the top hood hinged lid tucks back inside the front wall to protect blisters or sachets at home.",
+          "Yes. We engineer a recessed inner reclosure tongue behind the outer zipper panel so once the 10 mm tear ribbon is removed, the top hood hinged lid tucks back inside the front wall to protect blisters or sachets at home."
+        ]
+      },
+      {
+        "q": [
+          "How are zipper tear-strip cartons filled if the flaps are glued?",
+          "How are zipper tear-strip cartons filled if the flaps are glued?"
+        ],
+        "a": [
+          "We supply cartons side-seam pre-glued and folded flat with top and bottom flaps open and varnish-knocked-out, ready for your co-packer’s hot-melt cartoner or manual cold-glue/double-sided permanent tape sealing after bottle insertion.",
+          "We supply cartons side-seam pre-glued and folded flat with top and bottom flaps open and varnish-knocked-out, ready for your co-packer’s hot-melt cartoner or manual cold-glue/double-sided permanent tape sealing after bottle insertion."
+        ]
+      },
+      {
+        "q": [
+          "Can we print serialized 2D DataMatrix codes and embossed Braille on this carton?",
+          "Can we print serialized 2D DataMatrix codes and embossed Braille on this carton?"
+        ],
+        "a": [
+          "Yes. 350 gsm high-brightness virgin SBS C1S supports Marburg Medium pharmaceutical Braille embossing dies as well as uncoated laser/inkjet knockout windows for GS1 DataMatrix lot and expiry serialization.",
+          "Yes. 350 gsm high-brightness virgin SBS C1S supports Marburg Medium pharmaceutical Braille embossing dies as well as uncoated laser/inkjet knockout windows for GS1 DataMatrix lot and expiry serialization."
+        ]
+      }
+    ]
   }
 }

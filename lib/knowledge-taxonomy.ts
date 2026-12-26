@@ -74,7 +74,9 @@ export const knowledgeTopics = [
       "custom-inserts-product-protection",
       "paper-bag-material-selection",
       "kraft-paper-recycled-content-strength",
-      "eudr-deforestation-free-paper-packaging-bom-traceability-guide"
+      "eudr-deforestation-free-paper-packaging-bom-traceability-guide",
+      "kraft-paper-bag-twisted-handle-vs-cotton-rope-pull-strength",
+      "corrugated-e-flute-vs-f-flute-microflute-litho-cosmetic-mailer"
     ]
   },
   {
@@ -149,7 +151,11 @@ export const knowledgeTopics = [
       "cosmetic-pump-bottle-gift-box-clearance",
       "watch-box-cushion-sizing",
       "necklace-packaging-chain-management",
-      "collapsible-rigid-box-assembly-checklist"
+      "collapsible-rigid-box-assembly-checklist",
+      "folding-carton-auto-bottom-vs-snap-lock-1-2-3-bottom-load-test",
+      "custom-metal-tin-lock-seam-vs-welded-seam-airtightness-guide",
+      "child-resistant-folding-carton-push-tab-iso-8317-design-guide",
+      "hot-melt-glue-vs-water-based-pva-cold-chain-carton-pop-open"
     ]
   },
   {
@@ -204,7 +210,10 @@ export const knowledgeTopics = [
       "double-door-wine-gift-box-design-review",
       "christmas-drawer-gift-box-packout-review",
       "tea-gift-box-drawer-analysis",
-      "collectors-packaging-story-material-analysis"
+      "collectors-packaging-story-material-analysis",
+      "otoscope-display-box-door-clearance",
+      "food-contact-glassine-liner-vs-pe-coated-board-chocolate-boxes",
+      "reed-diffuser-bottle-corrugated-partition-vs-molded-pulp-drop-test"
     ]
   },
   {
@@ -245,7 +254,14 @@ export const knowledgeTopics = [
       "fsc-certified-custom-packaging-buyers-guide",
       "gmi-printing-certification-packaging-colour-control",
       "paper-gsm-vs-board-thickness",
-      "paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide"
+      "paperboard-gsm-to-micron-pt-mil-caliper-conversion-guide",
+      "ect-32-vs-200-lb-mullen-burst-corrugated-export-carton-guide",
+      "california-sb-54-recyclable-paper-gift-box-coating-checklist",
+      "aqueous-coating-vs-uv-varnish-vs-bopp-lamination-rub-test",
+      "pantone-metallic-ink-vs-hot-foil-stamping-packaging-legibility",
+      "sbs-c1s-vs-fbb-gc1-folding-carton-stiffness-taber-chart",
+      "soy-ink-vs-uv-curable-ink-low-migration-food-packaging",
+      "die-cut-window-patching-pet-vs-cellulose-acetate-film"
     ]
   },
   {
@@ -279,7 +295,10 @@ export const knowledgeTopics = [
       "packaging-reorder-specification-change-control",
       "iso-certification-packaging-supplier-verification",
       "ce-marking-custom-packaging-artwork-guide",
-      "sedex-smeta-packaging-supplier-audit-guide"
+      "sedex-smeta-packaging-supplier-audit-guide",
+      "master-carton-palletization-40hq-container-overhang-prevention",
+      "silica-gel-desiccant-dosage-sea-freight-paper-packaging-mold",
+      "multi-sku-shared-dieline-gang-run-printing-cost-optimization"
     ]
   }
 ];

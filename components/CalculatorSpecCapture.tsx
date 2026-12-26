@@ -8,7 +8,9 @@ export interface CalculatorSpecCaptureProps {
     | 'box_size_calculator'
     | 'freight_cbm_calculator'
     | 'pallet_loading_calculator'
-    | 'eu_ppwr_checklist';
+    | 'eu_ppwr_checklist'
+    | 'corrugated_bct_calculator'
+    | 'eu_ppwr_empty_space_calculator';
   specSummary: string;
 }
 

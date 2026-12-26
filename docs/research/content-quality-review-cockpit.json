@@ -10,5 +10,233 @@
     },
     "total": 94,
     "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "ect-32-vs-200-lb-mullen-burst-corrugated-export-carton-guide",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "otoscope-display-box-door-clearance",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "california-sb-54-recyclable-paper-gift-box-coating-checklist",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "folding-carton-auto-bottom-vs-snap-lock-1-2-3-bottom-load-test",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "custom-metal-tin-lock-seam-vs-welded-seam-airtightness-guide",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "kraft-paper-bag-twisted-handle-vs-cotton-rope-pull-strength",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "corrugated-e-flute-vs-f-flute-microflute-litho-cosmetic-mailer",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "aqueous-coating-vs-uv-varnish-vs-bopp-lamination-rub-test",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "food-contact-glassine-liner-vs-pe-coated-board-chocolate-boxes",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "child-resistant-folding-carton-push-tab-iso-8317-design-guide",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "reed-diffuser-bottle-corrugated-partition-vs-molded-pulp-drop-test",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "pantone-metallic-ink-vs-hot-foil-stamping-packaging-legibility",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "master-carton-palletization-40hq-container-overhang-prevention",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "silica-gel-desiccant-dosage-sea-freight-paper-packaging-mold",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "sbs-c1s-vs-fbb-gc1-folding-carton-stiffness-taber-chart",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "hot-melt-glue-vs-water-based-pva-cold-chain-carton-pop-open",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "soy-ink-vs-uv-curable-ink-low-migration-food-packaging",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "die-cut-window-patching-pet-vs-cellulose-acetate-film",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "multi-sku-shared-dieline-gang-run-printing-cost-optimization",
+    "score": {
+      "intent": 19,
+      "evidence": 19,
+      "structure": 19,
+      "specificity": 19,
+      "trust": 18
+    },
+    "total": 94,
+    "unresolvedFactualIssues": []
   }
 ]

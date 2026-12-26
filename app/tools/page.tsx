@@ -19,6 +19,8 @@ const tools = [
   { title: 'Box Size Calculator', status: 'Available' as const, href: '/tools/box-size-calculator', desc: 'Estimate recommended internal and external box dimensions from product size, clearance and board thickness.' },
   { title: 'Freight CBM & Chargeable Weight Calculator', status: 'Available' as const, href: '/tools/freight-cbm-calculator', desc: 'Estimate export master cartons, total CBM, air express (/5000) and air freight (/6000) chargeable weight, sea container share and collapsible flat-pack volume savings.', cta: 'Calculate CBM →' },
   { title: 'Pallet Loading & Container Calculator', status: 'Available' as const, href: '/tools/pallet-loading-calculator', desc: 'Calculate cartons per layer, stack height, gross pallet weight and 20GP, 40GP and 40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.', cta: 'Calculate Pallet Load →' },
+  { title: 'Corrugated Box BCT & Stacking Calculator', status: 'Available' as const, href: '/tools/corrugated-box-bct-stacking-strength-calculator', desc: 'Compute McKee Box Compression Test strength (kN/m, lbf/in, N, kgf, lbf) and required bottom-carton pallet stacking capacity across 3.5x air, 4.5x sea and 5.5x humid ocean safety factors.', cta: 'Check Carton BCT →' },
+  { title: 'EU PPWR Article 24 Empty-Space Calculator', status: 'Available' as const, href: '/tools/eu-ppwr-empty-space-ratio-calculator', desc: 'Calculate Regulation (EU) 2025/40 Article 24 empty-space percentage, max permissible internal box volume (2x product volume) and 50% void-fill compliance for EU shippers.', cta: 'Check Empty Space →' },
   { title: 'Paper GSM to mm Thickness Converter', status: 'Available' as const, href: '/tools/paper-gsm-thickness-converter', desc: 'Convert 1 mm to gsm or paperboard basis weight to millimeter caliper and US points (pt) across rigid greyboard, C1S SBS and kraft board.', cta: 'Open Converter →' },
   { title: 'Rigid Box Cost & Tooling Estimator', status: 'Available' as const, href: '/tools/rigid-box-cost-estimator', desc: 'Check MOQ eligibility (1,000 pcs / US$2,000 min), map cutting/foil/insert tooling items, and compare volume tier cost drivers before quoting.', cta: 'Estimate Tooling →' },
   { title: 'EU PPWR packaging evidence checklist', status: 'Available' as const, href: '/tools/eu-ppwr-compliance-checklist', desc: 'Record material, space, labelling and documentation questions. Print a worksheet with open items and references for independent review.', cta: 'Open worksheet →' },
@@ -103,6 +105,18 @@ export default function ToolsPage() {
                 <td>Master carton L × W × H, weight &amp; US/EU pallet base</td>
                 <td>Cartons per layer, stack height, gross pallet weight &amp; 20GP/40GP/40HQ pallet counts</td>
                 <td>US &amp; EU packaging buyers planning zero-overhang ISO 6780 export palletization.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/corrugated-box-bct-stacking-strength-calculator">Corrugated Box BCT Calculator</a></th>
+                <td>Flute preset / ECT, caliper, carton L × W × H, weight &amp; layers</td>
+                <td>McKee BCT (kgf, N, lbf), factored bottom-layer load &amp; SAFE / UPGRADE FLUTE verdict</td>
+                <td>Export teams verifying E, B, C or BC double-wall master carton crush strength for air and sea freight.</td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="/tools/eu-ppwr-empty-space-ratio-calculator">EU PPWR Empty-Space Ratio Calculator</a></th>
+                <td>Internal box L × W × H, product dimensions/qty &amp; void-fill type</td>
+                <td>Internal vs. net product cm³, empty-space %, 2× max box volume &amp; 50% Art. 24 verdict</td>
+                <td>Brands right-sizing e-commerce mailers, grouped packs and master cartons under Regulation (EU) 2025/40.</td>
               </tr>
               <tr>
                 <th scope="row"><a href="/tools/paper-gsm-thickness-converter">Paper GSM to mm Thickness Converter</a></th>
