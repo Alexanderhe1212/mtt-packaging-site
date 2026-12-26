@@ -233,8 +233,10 @@ const specificProducts: Record<string,string[]> = {
 };
 export function articleNavigation(slug:string) {
   const matched=topics.filter(topic=>topic.articles.includes(slug));
-  const relatedSlugs=[...new Set(matched.flatMap(topic=>topic.articles))].filter(s=>s!==slug).slice(0,3);
-  const productSlugs=specificProducts[slug] || matched[0]?.products || [];
+  const fallbackRelated = ['custom-packaging-sampling-process', 'custom-rigid-box-greyboard-v-groove-guide', 'eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation'].filter(s=>s!==slug).slice(0,3);
+  const rawRel=[...new Set(matched.flatMap(topic=>topic.articles))].filter(s=>s!==slug).slice(0,3);
+  const relatedSlugs=rawRel.length?rawRel:fallbackRelated;
+  const productSlugs=specificProducts[slug] || matched[0]?.products || ['custom-v-groove-magnetic-rigid-box', 'custom-fold-flat-collapsible-rigid-gift-box', 'signature-perfume-lift-off'];
   return {
     related:relatedSlugs.flatMap(s=>articles.filter(a=>a.slug===s)),
     designs:productSlugs.flatMap(s=>products.filter(p=>p.slug===s)),
