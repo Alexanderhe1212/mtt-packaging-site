@@ -1,3 +1,4 @@
+import cockpitProductGuides from '../lib/product-buyer-guides-cockpit.json';
 import guides from '../lib/product-buyer-guides.json';
 import {fitFields} from '../lib/sample-fit';
 type ProductGuideEntry = {
@@ -10,7 +11,7 @@ type ProductGuideEntry = {
   faqs?: Array<{ q: [string, string]; a: [string, string] }>;
 };
 export function getProductGuide(code:string): ProductGuideEntry | undefined {
-  return (guides as unknown as Record<string,ProductGuideEntry>)[code];
+  return ((cockpitProductGuides as unknown as Record<string,ProductGuideEntry>)[code]) ?? (guides as unknown as Record<string,ProductGuideEntry>)[code];
 }
 
 export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boolean}) {
@@ -88,6 +89,7 @@ export default function ProductBuyerGuide({code,zh=false}:{code:string;zh?:boole
         <p>{zh?'假设礼盒内并排放置一支 50 ml 香水喷雾方瓶（宽 48 mm × 厚 48 mm × 带盖高 96 mm）与一支 30 ml 琥珀玻璃滴管护发精油瓶（直径 35 mm × 含胶头高 104 mm）：左右外边距各留 16 mm 植绒 EVA 防撞边墙，两瓶之间留 18 mm 隔断桥（含两侧各 9 mm 半圆取放指扣），则内腔净宽 = 16 + 48 + 18 + 35 + 16 = 133 mm；内腔净高按较高滴管瓶 104 mm 加 16 mm 上下缓冲墙 = 120 mm；内腔净深按较厚香水瓶 48 mm 加 6 mm 底垫与 4 mm 门内净空 = 58 mm。此为几何排版算例，实际模具尺寸须以常州工厂收到实物样瓶实测为准（起订量每款 1,000 件且每单满 US$2,000）。':'Suppose a duo gift box pairs one 50 ml square eau de parfum flacon (48 mm wide x 48 mm deep x 96 mm capped height) beside one 30 ml amber glass dropper hair-oil bottle (35 mm diameter x 104 mm overall pipette height). Leaving 16 mm perimeter EVA shock walls on left and right plus an 18 mm center bridge (accommodating twin 9 mm finger-lift notches), internal cavity width = 16 + 48 + 18 + 35 + 16 = 133 mm. Internal cavity length uses the taller 104 mm dropper bottle plus 8 mm top and 8 mm bottom buffers = 120 mm, while internal depth uses the 48 mm flacon depth plus a 6 mm base floor and 4 mm inner-door clearance = 58 mm. Always confirm final cavity tolerances on a Changzhou physical sample loaded with actual filled bottles (MOQ 1,000 pieces per design and US$2,000 product value per order).'}</p>
         <p>{zh?'香氛与护肤礼盒规划：':'Fragrance & oil set planning: '}<a href="/packaging/double-door-rigid-boxes">{zh?'定制双开门硬盒中心':'Double-door rigid boxes hub'}</a>{' · '}<a href="/packaging/custom-perfume-discovery-set-boxes">{zh?'定制香水探索礼盒':'Custom-made perfume discovery set boxes'}</a>{' · '}<a href="/insights/dropper-serum-shoulder-neck-box-fit">{zh?'滴管精华瓶胶头净空指南':'Dropper bottle bulb clearance guide'}</a>{' · '}<a href="/insights/eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation">{zh?'欧盟 PPWR 第24条空隙率计算':'EU PPWR Article 24 empty-space calculation'}</a>{' · '}<a href="/tools/box-size-calculator">{zh?'盒型尺寸计算器':'Box Size Calculator'}</a></p>
       </div>}
+      {(guide as unknown as {cockpitTable?:{caption:string;headers:string[];rows:string[][]};cockpitH2?:string;cockpitWorkedTitle?:string;cockpitWorkedBody?:string}).cockpitTable && <div><h2>{(guide as unknown as {cockpitH2?:string}).cockpitH2}</h2><div style={{overflowX:'auto'}} tabIndex={0} role="region" aria-label="Engineering matrix"><table className="comparison-table"><caption>{(guide as unknown as {cockpitTable:{caption:string}}).cockpitTable.caption}</caption><thead><tr>{(guide as unknown as {cockpitTable:{headers:string[]}}).cockpitTable.headers.map((h)=><th key={h} scope="col">{h}</th>)}</tr></thead><tbody>{(guide as unknown as {cockpitTable:{rows:string[][]}}).cockpitTable.rows.map((r,ri)=><tr key={ri}>{r.map((c,ci)=><td key={ci}>{c}</td>)}</tr>)}</tbody></table></div>{(guide as unknown as {cockpitWorkedTitle?:string}).cockpitWorkedTitle && <h3>{(guide as unknown as {cockpitWorkedTitle?:string}).cockpitWorkedTitle}</h3>}{(guide as unknown as {cockpitWorkedBody?:string}).cockpitWorkedBody && <p>{(guide as unknown as {cockpitWorkedBody?:string}).cockpitWorkedBody}</p>}</div>}
     </aside>
     {faqs.length > 0 && <div className="product-faqs" id="faq">
       <h2>{zh?`${code} 买家常见问题`:`${code} Buyer FAQs`}</h2>

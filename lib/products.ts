@@ -1,3 +1,4 @@
+import cockpitProducts from './products-cockpit.json';
 import records from './products.json';
 import expanded from './products-expanded.json';
 import concepts from './products-november-17.json';
@@ -9,7 +10,7 @@ import november29 from './products-november-29.json';
 import november30 from './products-november-30.json';
 import december01 from './products-december-01.json';
 export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean;structureModel?:boolean};
-export const products: PackagingProduct[]=[...records,...expanded,...concepts,...november18,...november26,...november27,...november28,...november29,...november30,...december01];
+export const products: PackagingProduct[]=[...records,...expanded,...concepts,...november18,...november26,...november27,...november28,...november29,...november30,...december01,...(cockpitProducts as unknown as PackagingProduct[])];
 // Real git last-modified date per product data source (deterministic across shallow CI clones).
 const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
   [records, '2026-12-06'],
@@ -22,6 +23,7 @@ const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
   [november29, '2026-12-05'],
   [november30, '2026-12-05'],
   [december01, '2026-12-01'],
+  [cockpitProducts, '2026-12-26'],
 ];
 export const productLastModifiedBySlug: Record<string, string> = {
   ...Object.fromEntries(
@@ -98,7 +100,7 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'reference-thermometer-probe-and-readout-box': '2026-12-23',
   'sleeved-art-print-flat-mailer': '2026-12-23',
 };
-export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01].map(p => p.code));
+export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01, ...cockpitProducts].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
 export const categories=[...new Map(products.map(p=>[p.category,{id:p.category,en:p.categoryName,zh:p.categoryZh}])).values()];
 export const structures=[...new Map(products.map(p=>[p.structure,{id:p.structure,en:p.structure==='stacked-drawers'?'Multi-drawer box':p.structure==='tuck'?'Tuck-end carton':p.structure==='mailer'?'Roll-end mailer':p.structureName,zh:p.structure==='stacked-drawers'?'多抽屉盒':p.structure==='tuck'?'插口卡纸盒':p.structure==='mailer'?'飞机盒':p.structureZh}])).values()];
