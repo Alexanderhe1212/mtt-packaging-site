@@ -11,7 +11,7 @@
 - Family images now use brand-palette visuals that show each structure clearly; 480/800 variants added. Home image transfer on first load: 372 KB → 211 KB (Lighthouse mobile, local build).
 - Thank-you page: next steps, file hand-off routes (WhatsApp/email, since the form does not upload files), guides and catalogue links.
 - RFQ page: brand-green submit button and serif heading.
-- Organization schema: Shenzhen/Guangdong/CN address, telephone, areaServed, knowsAbout, OfferCatalog of five packaging families.
+- Organization schema: Changzhou, Jiangsu, CN factory address (superseded legacy October draft note), telephone, areaServed, knowsAbout, OfferCatalog of five packaging families.
 - llms.txt: "Key facts" block (what, who for, where, MOQ, sampling, lead time, quality, payment, response time).
 - Sitemap lastmod 2026-10-10 for `/` and `/request-a-quote`.
 

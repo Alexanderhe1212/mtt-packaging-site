@@ -54,6 +54,15 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Container Desiccant Math and Cobb Moisture Uptake](https://mttpackaging.com/insights/cobb-moisture-uptake-tropical-transshipment-container-desiccant-math)
+- [RPET vs Bagasse Tray Tooling Amortization Guide](https://mttpackaging.com/insights/thermoformed-rpet-vs-wet-pressed-bagasse-tray-tooling-amortization)
+- [Rotary vs Flatbed Die Cutting: Creasing Rule Depth 400gsm Cartons](https://mttpackaging.com/insights/rotary-vs-flatbed-die-cutting-creasing-rule-depth-400gsm-cartons)
+- [How to Proof a Continuous Motif Across Meeting Doors](https://mttpackaging.com/insights/how-to-proof-a-continuous-motif-across-meeting-doors)
+- [France AGIEC Law Triman Logo Info Tri Sorting Panel Specifications](https://mttpackaging.com/insights/french-triman-sorting-info-tri-pictograms-export-consumer-packaging)
+- [Tabletop Board Game Punchboard Tray and Telescopic Box](https://mttpackaging.com/insights/custom-board-game-token-punchboard-telescopic-box-engineering-guide)
+- [TAPPI T839 Clamp ECT vs TAPPI T811 Waxed Edge Crush Variance](https://mttpackaging.com/insights/tappi-t839-clamp-pressure-edge-crush-vs-waxed-end-t811-variance)
+- [Offset Plate Makeready and Foil Die Amortization](https://mttpackaging.com/insights/offset-plate-makeready-foil-die-amortization-1000-vs-3000-moq)
+- [Structural Engineering for a Fountain Pen Presentation Kit](https://mttpackaging.com/insights/school-graduation-fountain-pen-refill-pocket-presentation-engineering-guide)
 - [EUDR Paper Packaging Traceability Checklist and BOM Audit Guide](https://mttpackaging.com/insights/eudr-deforestation-free-paper-packaging-bom-traceability-guide)
 - [ECT 32 vs 200 lb Mullen Burst Corrugated Carton Export Guide](https://mttpackaging.com/insights/ect-32-vs-200-lb-mullen-burst-corrugated-export-carton-guide)
 - [Medical Diagnostic Instrument Rigid Box Hinge and EVA Clearance](https://mttpackaging.com/insights/otoscope-display-box-door-clearance)

@@ -238,5 +238,95 @@
     },
     "total": 94,
     "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "school-graduation-fountain-pen-refill-pocket-presentation-engineering-guide",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "470305c9c86d76bd",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "offset-plate-makeready-foil-die-amortization-1000-vs-3000-moq",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "a576e9c6b408dae8",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "tappi-t839-clamp-pressure-edge-crush-vs-waxed-end-t811-variance",
+    "score": {
+      "sga_final_html": 97.654941
+    },
+    "total": 97.654941,
+    "content_sha": "de40fab6e9599c00",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "custom-board-game-token-punchboard-telescopic-box-engineering-guide",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "8438eac095ce34f0",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "french-triman-sorting-info-tri-pictograms-export-consumer-packaging",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "76f27a5a3b041a07",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "how-to-proof-a-continuous-motif-across-meeting-doors",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "12c0e70ce9429716",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "rotary-vs-flatbed-die-cutting-creasing-rule-depth-400gsm-cartons",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "8eb4d8c54aa9d439",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "thermoformed-rpet-vs-wet-pressed-bagasse-tray-tooling-amortization",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "2501c3a8174ece9c",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "cobb-moisture-uptake-tropical-transshipment-container-desiccant-math",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "740c56b88ed01970",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
   }
 ]

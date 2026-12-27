@@ -76,7 +76,16 @@ export const knowledgeTopics = [
       "kraft-paper-recycled-content-strength",
       "eudr-deforestation-free-paper-packaging-bom-traceability-guide",
       "kraft-paper-bag-twisted-handle-vs-cotton-rope-pull-strength",
-      "corrugated-e-flute-vs-f-flute-microflute-litho-cosmetic-mailer"
+      "corrugated-e-flute-vs-f-flute-microflute-litho-cosmetic-mailer",
+      "school-graduation-fountain-pen-refill-pocket-presentation-engineering-guide",
+      "offset-plate-makeready-foil-die-amortization-1000-vs-3000-moq",
+      "tappi-t839-clamp-pressure-edge-crush-vs-waxed-end-t811-variance",
+      "custom-board-game-token-punchboard-telescopic-box-engineering-guide",
+      "french-triman-sorting-info-tri-pictograms-export-consumer-packaging",
+      "how-to-proof-a-continuous-motif-across-meeting-doors",
+      "rotary-vs-flatbed-die-cutting-creasing-rule-depth-400gsm-cartons",
+      "thermoformed-rpet-vs-wet-pressed-bagasse-tray-tooling-amortization",
+      "cobb-moisture-uptake-tropical-transshipment-container-desiccant-math"
     ]
   },
   {

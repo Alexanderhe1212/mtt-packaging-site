@@ -13,7 +13,7 @@ First phase is the public technical foundation and company/capability consistenc
 
 ## Identity and evidence ledger
 Retain the established site positioning: MTT Packaging, custom packaging development and manufacturing partner in China; Hugo He; info@mttpackaging.com; +86 17207110964; English and Chinese contact.
-Existing About states Shenzhen. This phase does not independently verify incorporation or premises and adds no new address.
+Verified manufacturing facility is in Changzhou, Jiangsu, China (superseded early unverified city note).
 Before making stronger claims, obtain owner evidence for legal company name, registration, factory ownership/partner arrangements, capacity, certificates and certificate scope, actual sample/order records, customer permissions and measured test results. Do not publish invented client names, deliveries, reviews, years of experience or performance improvements.
 Catalogue images remain design illustrations; physical samples establish final fit and finish. Do not describe generated imagery as a photographed completed order.
 
