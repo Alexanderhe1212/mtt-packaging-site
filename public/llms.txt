@@ -54,6 +54,19 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Engineering the Vinyl LP Variable Depth Mailer](https://mttpackaging.com/insights/custom-vinyl-record-lp-frustration-free-mailer-engineering-guide)
+- [Engineering Guide: How To Test Paired Jewellery Retention](https://mttpackaging.com/insights/how-to-test-paired-jewellery-retention-without-prong)
+- [Engineering Guide for Orthodontic Aligner Case Magnetic Box](https://mttpackaging.com/insights/custom-dental-aligner-kit-clean-ixpe-magnetic-box-engineering-guide)
+- [Engineering a Member Induction Stationery Kit](https://mttpackaging.com/insights/member-induction-stationery-kit-with-removable-badge-tray-engineering-guide)
+- [Ceramic Votive Keepsake Tube with Removable Wax Care Card](https://mttpackaging.com/insights/ceramic-votive-keepsake-tube-with-removable-wax-care-card-engineering-guide)
+- [Packaging Design Guide: How to Stop Paired Soft Tubes Rubbing](https://mttpackaging.com/insights/how-to-stop-paired-soft-tubes-rubbing-at-the-crimp-seam)
+- [Double Wall BC Flute Pallet Column vs Interlocked Stacking](https://mttpackaging.com/insights/double-wall-bc-flute-pallet-column-vs-interlocked-stacking-loss)
+- [Engineering a Bakery Takeaway Carrier for Individually Wrapped Assorted Portions](https://mttpackaging.com/insights/bakery-takeaway-carrier-for-individually-wrapped-assorted-engineering-guide)
+- [Drawcord Keepsake Pouch Retail Wrap with Rear Knot Relief](https://mttpackaging.com/insights/drawcord-keepsake-pouch-retail-wrap-with-rear-knot-relief-engineering-guide)
+- [Spiral Wound Kraft Core Wall Caliper Compression Cylindrical Tubes](https://mttpackaging.com/insights/spiral-wound-kraft-core-wall-caliper-compression-cylindrical-tubes)
+- [How to Control Pen Clip Snagging During End Flap Insertion](https://mttpackaging.com/insights/how-to-control-pen-clip-snagging-during-end-flap-insertion)
+- [Food Carton Barriers and Low Migration Offset Ink](https://mttpackaging.com/insights/vegetable-oil-low-migration-offset-ink-food-gift-carton-barrier)
+- [Engineering Hand Lotion Cap Down Transit Sleeve Systems](https://mttpackaging.com/insights/hand-lotion-cap-down-transit-sleeve-for-twin-tubes-engineering-guide)
 - [Container Desiccant Math and Cobb Moisture Uptake](https://mttpackaging.com/insights/cobb-moisture-uptake-tropical-transshipment-container-desiccant-math)
 - [RPET vs Bagasse Tray Tooling Amortization Guide](https://mttpackaging.com/insights/thermoformed-rpet-vs-wet-pressed-bagasse-tray-tooling-amortization)
 - [Rotary vs Flatbed Die Cutting: Creasing Rule Depth 400gsm Cartons](https://mttpackaging.com/insights/rotary-vs-flatbed-die-cutting-creasing-rule-depth-400gsm-cartons)

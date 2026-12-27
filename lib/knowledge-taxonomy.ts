@@ -85,7 +85,20 @@ export const knowledgeTopics = [
       "how-to-proof-a-continuous-motif-across-meeting-doors",
       "rotary-vs-flatbed-die-cutting-creasing-rule-depth-400gsm-cartons",
       "thermoformed-rpet-vs-wet-pressed-bagasse-tray-tooling-amortization",
-      "cobb-moisture-uptake-tropical-transshipment-container-desiccant-math"
+      "cobb-moisture-uptake-tropical-transshipment-container-desiccant-math",
+      "hand-lotion-cap-down-transit-sleeve-for-twin-tubes-engineering-guide",
+      "vegetable-oil-low-migration-offset-ink-food-gift-carton-barrier",
+      "how-to-control-pen-clip-snagging-during-end-flap-insertion",
+      "spiral-wound-kraft-core-wall-caliper-compression-cylindrical-tubes",
+      "drawcord-keepsake-pouch-retail-wrap-with-rear-knot-relief-engineering-guide",
+      "bakery-takeaway-carrier-for-individually-wrapped-assorted-engineering-guide",
+      "double-wall-bc-flute-pallet-column-vs-interlocked-stacking-loss",
+      "how-to-stop-paired-soft-tubes-rubbing-at-the-crimp-seam",
+      "ceramic-votive-keepsake-tube-with-removable-wax-care-card-engineering-guide",
+      "member-induction-stationery-kit-with-removable-badge-tray-engineering-guide",
+      "custom-dental-aligner-kit-clean-ixpe-magnetic-box-engineering-guide",
+      "how-to-test-paired-jewellery-retention-without-prong",
+      "custom-vinyl-record-lp-frustration-free-mailer-engineering-guide"
     ]
   },
   {
