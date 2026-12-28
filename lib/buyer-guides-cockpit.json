@@ -352,6 +352,10 @@
       [
         "References and related guides",
         "<p><strong>Changzhou Factory Prototyping &amp; Export Verification:</strong> Manufactured at our Changzhou, Jiangsu, China facility (minimum 1,000 pieces per design and US$2,000 product value per order, with physical white-dummy sampling before bulk tooling and export consolidation via FOB Shanghai Port or Ningbo Port).</p><p>Related tools and structure guides: <a href=\"/insights/master-carton-palletization-40hq-container-overhang-prevention\">export master carton dimensions</a> · <a href=\"/tools/corrugated-box-bct-stacking-strength-calculator\">BCT stacking strength calculator</a> · <a href=\"/insights/ect-32-vs-200-lb-mullen-burst-corrugated-export-carton-guide\">ECT vs Mullen burst guide</a> · <a href=\"/packaging/custom-rigid-boxes\">custom rigid gift box structures</a>.</p><ul><li>[1] <a href=\"https://www.astm.org/d0642-20.html\">ASTM D642, compressive resistance of shipping containers</a></li><li>[2] <a href=\"https://www.iso.org/standard/53060.html\">ISO 534:2011, paper and board thickness and density</a></li><li>[3] <a href=\"https://ista.org/test_procedures.php\">ISTA selection of package test procedures</a></li></ul>"
+      ],
+      [
+        "Interactive BCT, CBM, and Incoterms verification tools",
+        "<p>Before locking export master-carton flute grades from our Changzhou factory, model compression safety factors in our <a href=\"/tools/corrugated-box-bct-stacking-strength-calculator\">corrugated box BCT and pallet stacking calculator</a>, check void compliance in the <a href=\"/tools/eu-ppwr-empty-space-ratio-calculator\">EU PPWR Article 24 empty-space ratio calculator</a>, and compare freight responsibility in our <a href=\"/insights/packaging-incoterms-exw-fob-ddp-buyer-guide\">packaging Incoterms EXW, FOB, and DDP buyer guide</a>.</p>"
       ]
     ],
     "source": "autopilot"
@@ -673,7 +677,7 @@
     "summary": "Evaluate Cobb moisture uptake to define export packaging criteria. Calculate desiccant requirements for rigid boxes shipped in ocean freight containers.",
     "intro": "Managing Cobb moisture uptake ensures rigid gift boxes survive tropical transshipment without warping. Factories cure boxes using jelly glue to achieve optimal board moisture before packing. Sealing silica-gel desiccants inside export cartons mitigates condensation inside the ocean container during transit, protecting the structural integrity of the packaging.",
     "datePublished": "2026-12-27",
-    "dateModified": "2026-12-27",
+    "dateModified": "2026-12-28",
     "faq": [
       [
         "How do factories prevent glue odor in high-humidity shipping containers?",
@@ -709,6 +713,10 @@
       [
         "References and related guides",
         "<p><strong>Changzhou Factory Prototyping &amp; Export Verification:</strong> Manufactured at our Changzhou, Jiangsu, China facility (minimum 1,000 pieces per design and US$2,000 product value per order, with physical white-dummy sampling before bulk tooling and export consolidation via FOB Shanghai Port or Ningbo Port).</p><p>Related tools and structure guides: <a href=\"/insights/custom-packaging-rfq-specification-checklist-accurate-quote-guide\">custom packaging quotation checklist</a> · <a href=\"/about/changzhou-rigid-box-factory\">Changzhou custom rigid box packaging factory</a> · <a href=\"/insights/custom-gift-box-freight-cbm-eu-ppwr-benchmark-data\">custom gift box freight cbm</a> · <a href=\"/insights/corrugated-mailer-shipping-box-specification\">corrugated mailer &amp; shipping carton specs</a>.</p><ul><li>[1] <a href=\"https://www.iso.org/standard/80311.html\">ISO 187:2022, conditioning and testing paper samples</a></li><li>[2] <a href=\"https://ista.org/test_procedures.php\">ISTA selection of package test procedures</a></li><li>[3] <a href=\"https://eur-lex.europa.eu/eli/reg/2004/1935/oj\">EC Regulation 1935/2004, food-contact materials</a></li></ul>"
+      ],
+      [
+        "Export freight terms and compression calculator cross-check",
+        "<p>Pair container desiccant sizing with our <a href=\"/tools/corrugated-box-bct-stacking-strength-calculator\">McKee BCT humid ocean stacking calculator</a> and verify port handover risk between FOB Shanghai Port and CIF or DDP delivery in the <a href=\"/insights/packaging-incoterms-exw-fob-ddp-buyer-guide\">custom packaging Incoterms EXW, FOB, and DDP guide</a>.</p>"
       ]
     ],
     "source": "autopilot"
@@ -724,7 +732,7 @@
     "summary": "Compare thermoformed rPET and wet pressed bagasse tray tooling amortization. Calculate setup costs and material variables for custom packaging inserts.",
     "intro": "Calculating bagasse tray tooling amortization requires comparing upfront CNC aluminum mold costs against lower-volume thermoformed rPET water-cooled dies. While rPET tooling amortizes efficiently across smaller runs, wet pressed pulp demands higher initial investment offset by compliance with EU PPWR [1] mandates for plastic-free packaging inserts.",
     "datePublished": "2026-12-27",
-    "dateModified": "2026-12-27",
+    "dateModified": "2026-12-28",
     "faq": [
       [
         "Does the tooling for bagasse inserts require separate drying molds?",
@@ -760,6 +768,10 @@
       [
         "References and related guides",
         "<p><strong>Changzhou Factory Prototyping &amp; Export Verification:</strong> Manufactured at our Changzhou, Jiangsu, China facility (minimum 1,000 pieces per design and US$2,000 product value per order, with physical white-dummy sampling before bulk tooling and export consolidation via FOB Shanghai Port or Ningbo Port).</p><p>Related tools and structure guides: <a href=\"/insights/best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes\">Eco-friendly insert alternatives</a> · <a href=\"/insights/custom-packaging-tooling-die-plate-charges-guide\">Tooling die charges</a> · <a href=\"/insights/custom-inserts-product-protection\">Packaging insert selection</a> · <a href=\"/packaging/custom-rigid-boxes\">custom rigid gift box structures</a>.</p><ul><li>[1] <a href=\"https://eur-lex.europa.eu/eli/reg/2025/40/oj\">EU Regulation 2025/40, packaging and packaging waste</a></li><li>[2] <a href=\"https://www.iso.org/standard/53060.html\">ISO 534:2011, paper and board thickness and density</a></li><li>[3] <a href=\"https://www.iso.org/standard/77583.html\">ISO 536:2019, measuring paper and board grammage</a></li></ul>"
+      ],
+      [
+        "EU PPWR void-ratio verification and tamper-evident carton pairing",
+        "<p>Validate tray headspace against the 50 percent statutory threshold using our <a href=\"/tools/eu-ppwr-empty-space-ratio-calculator\">EU PPWR empty-space ratio calculator</a>, or review outer paperboard sealing options such as our <a href=\"/products/custom-tear-strip-tamper-evident-supplement-carton\">custom tear-strip tamper-evident supplement folding carton</a>.</p>"
       ]
     ],
     "source": "autopilot"
