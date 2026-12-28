@@ -458,5 +458,75 @@
     "content_sha": "5ac9e9c5c720aef6",
     "review_method": "automatic_sga",
     "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "custom-watercolor-paint-pan-hinged-travel-tin-engineering-guide",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "e6eeba0d0b51a5d8",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "custom-peppermint-lozenge-slide-top-pocket-tin-engineering-guide",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "cdb2e96439702827",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "how-to-accommodate-drawstring-knots-without-bulging",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "770cdc0ea7947808",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "uk-plastic-packaging-tax-ppt-30-percent-recycled-content-evidence",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "db4835b7e311676c",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "wedding-favour-curved-pillow-pack-for-individually-engineering-guide",
+    "score": {
+      "sga_final_html": 100.0
+    },
+    "total": 100.0,
+    "content_sha": "5365261c0b59d065",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "bridal-scent-invitation-duo-with-ceremony-stationery-engineering-guide",
+    "score": {
+      "sga_final_html": 98.324958
+    },
+    "total": 98.324958,
+    "content_sha": "bbb35e4f46c4e207",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
+  },
+  {
+    "slug": "italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels",
+    "score": {
+      "sga_final_html": 99.329983
+    },
+    "total": 99.329983,
+    "content_sha": "58c07517f78101f4",
+    "review_method": "automatic_sga",
+    "unresolvedFactualIssues": []
   }
 ]

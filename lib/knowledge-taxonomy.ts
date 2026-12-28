@@ -98,7 +98,14 @@ export const knowledgeTopics = [
       "member-induction-stationery-kit-with-removable-badge-tray-engineering-guide",
       "custom-dental-aligner-kit-clean-ixpe-magnetic-box-engineering-guide",
       "how-to-test-paired-jewellery-retention-without-prong",
-      "custom-vinyl-record-lp-frustration-free-mailer-engineering-guide"
+      "custom-vinyl-record-lp-frustration-free-mailer-engineering-guide",
+      "custom-watercolor-paint-pan-hinged-travel-tin-engineering-guide",
+      "custom-peppermint-lozenge-slide-top-pocket-tin-engineering-guide",
+      "how-to-accommodate-drawstring-knots-without-bulging",
+      "uk-plastic-packaging-tax-ppt-30-percent-recycled-content-evidence",
+      "wedding-favour-curved-pillow-pack-for-individually-engineering-guide",
+      "bridal-scent-invitation-duo-with-ceremony-stationery-engineering-guide",
+      "italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels"
     ]
   },
   {

@@ -54,6 +54,13 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Italy Legislative Decree 116 Packaging Codes](https://mttpackaging.com/insights/italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels)
+- [Engineering a Bridal Scent Invitation Duo with Ceremony Stationery Compartment](https://mttpackaging.com/insights/bridal-scent-invitation-duo-with-ceremony-stationery-engineering-guide)
+- [Engineering a Curved Pillow Pack for Truffles](https://mttpackaging.com/insights/wedding-favour-curved-pillow-pack-for-individually-engineering-guide)
+- [UK Plastic Packaging Tax Compliance and rPET Audit Ledger Structure](https://mttpackaging.com/insights/uk-plastic-packaging-tax-ppt-30-percent-recycled-content-evidence)
+- [How to Accommodate Drawstring Knots Without Bulging Retail Sleeves](https://mttpackaging.com/insights/how-to-accommodate-drawstring-knots-without-bulging)
+- [Pocket Mint Lozenge Sliding Lid Embossed Tinplate Container Engineering Guide](https://mttpackaging.com/insights/custom-peppermint-lozenge-slide-top-pocket-tin-engineering-guide)
+- [Procuring an Artist Watercolor Half Pan Metal Tin](https://mttpackaging.com/insights/custom-watercolor-paint-pan-hinged-travel-tin-engineering-guide)
 - [Engineering the Vinyl LP Variable Depth Mailer](https://mttpackaging.com/insights/custom-vinyl-record-lp-frustration-free-mailer-engineering-guide)
 - [Engineering Guide: How To Test Paired Jewellery Retention](https://mttpackaging.com/insights/how-to-test-paired-jewellery-retention-without-prong)
 - [Engineering Guide for Orthodontic Aligner Case Magnetic Box](https://mttpackaging.com/insights/custom-dental-aligner-kit-clean-ixpe-magnetic-box-engineering-guide)
