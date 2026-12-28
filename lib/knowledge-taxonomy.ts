@@ -105,7 +105,20 @@ export const knowledgeTopics = [
       "uk-plastic-packaging-tax-ppt-30-percent-recycled-content-evidence",
       "wedding-favour-curved-pillow-pack-for-individually-engineering-guide",
       "bridal-scent-invitation-duo-with-ceremony-stationery-engineering-guide",
-      "italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels"
+      "italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels",
+      "checking-end-crease-cracking-around-convex-confectionery",
+      "custom-spice-grinder-trio-window-kraft-gift-carton-engineering-guide",
+      "radial-die-cut-sector-layout-and-finger-access-tolerances",
+      "custom-pet-supplement-chew-sachet-counter-display-carton-engineering-guide",
+      "upc-ean13-gs1-barcode-bar-width-reduction-bwr-flexo-kraft-boxes",
+      "sequencing-routine-kits-to-minimise-repeated-tray-removal",
+      "starch-corrugating-adhesive-borax-gel-temperature-high-humidity-delamination",
+      "how-to-restrain-spring-loaded-music-accessories-without",
+      "j-hook-vs-euro-slot-header-card-tear-load-retail-blister",
+      "how-to-isolate-precision-gauge-stems-from-impact-transfer",
+      "tappi-t489-taber-stiffness-ratio-grain-direction-folding",
+      "how-to-specify-localized-reinforcement-around-rope-handle",
+      "seasonal-gift-kit-assembly-labour-planning-for-pop-up"
     ]
   },
   {

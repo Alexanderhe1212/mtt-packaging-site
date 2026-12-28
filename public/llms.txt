@@ -54,6 +54,19 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Sustainability](https://mttpackaging.com/sustainability): Project-specific material and environmental claim review.
 
 ## Packaging guides
+- [Seasonal Gift Kit Assembly Labour Planning for Pop-Up Stores](https://mttpackaging.com/insights/seasonal-gift-kit-assembly-labour-planning-for-pop-up)
+- [How to Specify Rope Handle Hole Reinforcement on Paper Bags](https://mttpackaging.com/insights/how-to-specify-localized-reinforcement-around-rope-handle)
+- [Taber Stiffness Ratio and Grain Direction Folding Cartons Guide](https://mttpackaging.com/insights/tappi-t489-taber-stiffness-ratio-grain-direction-folding)
+- [How to Engineer Precision Gauge Stem Isolation in Export Cases](https://mttpackaging.com/insights/how-to-isolate-precision-gauge-stems-from-impact-transfer)
+- [J-Hook vs Euro Slot Header Card Tear Load in Retail Cartons](https://mttpackaging.com/insights/j-hook-vs-euro-slot-header-card-tear-load-retail-blister)
+- [How to Engineer Spring Loaded Accessory Restraint Without Scuffing](https://mttpackaging.com/insights/how-to-restrain-spring-loaded-music-accessories-without)
+- [Preventing Tropic Delamination with Resin Modified Starch Glue](https://mttpackaging.com/insights/starch-corrugating-adhesive-borax-gel-temperature-high-humidity-delamination)
+- [Routine Kit Tray Sequencing to Minimize Repeated Tray Removal](https://mttpackaging.com/insights/sequencing-routine-kits-to-minimise-repeated-tray-removal)
+- [Printing a Scannable GS1 Barcode Kraft Corrugated Carton](https://mttpackaging.com/insights/upc-ean13-gs1-barcode-bar-width-reduction-bwr-flexo-kraft-boxes)
+- [Engineering a Pet Supplement Counter Display Carton That Tears Cleanly](https://mttpackaging.com/insights/custom-pet-supplement-chew-sachet-counter-display-carton-engineering-guide)
+- [Radial Die Cut Sector Layout and Finger Access Tolerances](https://mttpackaging.com/insights/radial-die-cut-sector-layout-and-finger-access-tolerances)
+- [Engineering an Acetate-Free Kraft Spice Mill Trio Carton](https://mttpackaging.com/insights/custom-spice-grinder-trio-window-kraft-gift-carton-engineering-guide)
+- [Checking End Crease and Convex Confectionery Panel Cracking](https://mttpackaging.com/insights/checking-end-crease-cracking-around-convex-confectionery)
 - [Italy Legislative Decree 116 Packaging Codes](https://mttpackaging.com/insights/italian-conai-alphanumeric-material-coding-pap20-pap21-pap22-labels)
 - [Engineering a Bridal Scent Invitation Duo with Ceremony Stationery Compartment](https://mttpackaging.com/insights/bridal-scent-invitation-duo-with-ceremony-stationery-engineering-guide)
 - [Engineering a Curved Pillow Pack for Truffles](https://mttpackaging.com/insights/wedding-favour-curved-pillow-pack-for-individually-engineering-guide)
