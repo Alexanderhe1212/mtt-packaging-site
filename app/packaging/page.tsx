@@ -127,6 +127,57 @@ export default function PackagingPage() {
       {/* Packaging Customization Options */}
       <PackagingCustomization />
 
+      {/* Quick Answer + End-to-End OEM Workflow & Format Comparison (GEO + Buyer Decision Table) */}
+      <section className="solutions" aria-labelledby="oem-workflow-heading">
+        <div className="section-head">
+          <div>
+            <p className="section-kicker">Quick answer</p>
+            <h2 id="oem-workflow-heading">Design, testing, kitting &amp; export shipping in one workflow</h2>
+          </div>
+          <p>
+            <strong>Short answer:</strong> MTT Packaging coordinates structural dieline design, physical white-dummy sampling, transit screening, protective insert kitting, and export-carton shipping from our Changzhou, China factory starting at 1,000 pieces per design (US$2,000 minimum product value per order). Confirm dimensions, board caliper, and loaded closure fit on a physical sample before mass tooling.
+          </p>
+        </div>
+        <div style={{ overflowX: "auto", marginTop: "18px" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
+            <thead>
+              <tr style={{ borderBottom: "2px solid currentColor", textAlign: "left" }}>
+                <th style={{ padding: "10px 12px" }}>Packaging Route</th>
+                <th style={{ padding: "10px 12px" }}>Core Structure &amp; Material</th>
+                <th style={{ padding: "10px 12px" }}>Testing, Inserts &amp; Kitting</th>
+                <th style={{ padding: "10px 12px" }}>MOQ &amp; Reference Guide</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>Rigid gift boxes</strong></td>
+                <td style={{ padding: "10px 12px" }}>1,000 to 1,500 gsm wrapped greyboard (magnetic book, lift-off lid, drawer, shoulder-neck, collapsible)</td>
+                <td style={{ padding: "10px 12px" }}>Loaded white-dummy fit, <a href="/insights/molded-pulp-vs-paperboard-vs-eva-inserts-rigid-box-guide">alternatives to foam packaging inserts</a>, and <a href="/insights/ista-screening-vs-distribution-simulation-gift-box">distribution simulation testing</a></td>
+                <td style={{ padding: "10px 12px" }}>1,000 pcs · <a href="/packaging/custom-rigid-boxes">Rigid boxes</a></td>
+              </tr>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>Custom metal tins</strong></td>
+                <td style={{ padding: "10px 12px" }}>Food-contact lacquered tinplate in round, square, hinged, and custom-embossed shapes</td>
+                <td style={{ padding: "10px 12px" }}>Tooling mould check, seamless lid tolerance, and custom EVA or paperboard inner trays</td>
+                <td style={{ padding: "10px 12px" }}>1,000+ pcs · <a href="/packaging/custom-food-grade-metal-tins">Food-grade metal tins</a></td>
+              </tr>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>Folding cartons &amp; mailers</strong></td>
+                <td style={{ padding: "10px 12px" }}>300 to 400 gsm SBS/kraft retail cartons and E-flute / B-flute corrugated DTC mailers</td>
+                <td style={{ padding: "10px 12px" }}>Crease-cracking review, flat-pack master carton optimization, and pallet stacking checks</td>
+                <td style={{ padding: "10px 12px" }}>1,000 pcs · <a href="/packaging/folding-cartons">Folding cartons</a></td>
+              </tr>
+              <tr>
+                <td style={{ padding: "10px 12px" }}><strong>Luxury paper bags &amp; kitting</strong></td>
+                <td style={{ padding: "10px 12px" }}>190 to 300 gsm art/kraft stock with reinforced turn-top, base board, and cotton/ribbon handles</td>
+                <td style={{ padding: "10px 12px" }}>Handle load verification per our <a href="/insights/paper-bag-gsm-thickness-and-handle-load-guide">paper bag GSM thickness guide</a> and multi-SKU gift kitting</td>
+                <td style={{ padding: "10px 12px" }}>1,000 pcs · <a href="/packaging/custom-paper-bags">Custom paper bags</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       {/* Buyer specifications section */}
       <section className="decision">
         <div>
