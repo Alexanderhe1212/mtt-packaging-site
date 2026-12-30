@@ -54,6 +54,7 @@ const latestBuyerGuides = [...articles]
 const buyerGuides = [
   ['Custom Packaging Brief Checklist: What to Send for a Quote', '/insights/how-to-write-a-packaging-brief'],
   ['Custom Packaging Costs: How to Compare a Box Quotation', '/insights/custom-packaging-cost-guide'],
+  ['Packaging Incoterms Explained: EXW, FOB & DDP Buyer Guide', '/insights/packaging-incoterms-exw-fob-ddp-buyer-guide'],
   ['Packaging Sample Approval: What to Check Before Production', '/insights/custom-packaging-sampling-process'],
   ['Custom Box Structures: Lift-Off, Magnetic, Drawer or Carton?', '/insights/custom-box-structure-guide'],
   ['Choosing Board and Wrapping Paper for a Premium Box', '/insights/packaging-material-selection'],
@@ -109,6 +110,9 @@ export default function Home() {
       <a href="/packaging/custom-paper-bags">Retail paper bags</a>
       <a href="/products?contents=jar-tin" rel="nofollow">Gift boxes for filled jars and tins</a>
       <a href="/packaging/custom-metal-tins">Custom metal tins</a>
+      <a href="/tools/eu-ppwr-empty-space-ratio-calculator">EU PPWR empty-space calculator</a>
+      <a href="/products/custom-tear-strip-tamper-evident-supplement-carton">Tamper-evident supplement cartons</a>
+      <a href="/products/reusable-cylindrical-travel-supplement-keeper-with-batch">Travel supplement tins</a>
     </nav>
     <section className="ed-collection">
       <header className="ed-section-heading"><h2>Custom packaging we develop.</h2><p>Four packaging families, each sized around your product and matched with inserts, finishes and bags. Compare dedicated hubs for <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, <a href="/packaging/anti-tarnish-jewelry-gift-boxes">anti-tarnish jewelry gift boxes</a>, <a href="/packaging/custom-watch-boxes">custom luxury watch boxes</a>, <a href="/packaging/double-bottle-wine-gift-boxes">double-bottle wine gift boxes</a>, <a href="/packaging/custom-chocolate-confectionery-boxes">custom chocolate &amp; confectionery boxes</a> and <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness packaging</a>, or start with our <a href="/samples">white-dummy sampling service</a>.</p></header>
