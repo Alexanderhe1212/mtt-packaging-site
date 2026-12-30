@@ -1,3 +1,8 @@
+# Consolidated packaging cost cluster -> canonical Rigid Box Cost Estimator (301)
+/insights/packaging-cost-calculator-guide /tools/rigid-box-cost-estimator 301
+/tools/packaging-cost-calculator /tools/rigid-box-cost-estimator 301
+/insights/how-to-calculate-packaging-cost-guide /tools/rigid-box-cost-estimator 301
+
 # Consolidated medical device packaging guides -> canonical product pages (301)
 /insights/audiometer-headset-mailer-partition-sizing /products/portable-audiometer-headset-roll-end-mailer 301
 /insights/paired-eyepiece-drum-box-insert-rotation /products/slit-lamp-eyepiece-pair-drum-box 301

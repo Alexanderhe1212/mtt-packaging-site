@@ -395,6 +395,46 @@ export default function RoundHexagonalBoxesPage() {
         </div>
       </section>
 
+      <section className="solutions" aria-labelledby="round-hex-commercial-terms">
+        <div className="section-head">
+          <div>
+            <p className="section-kicker">Commercial &amp; trade terms</p>
+            <h2 id="round-hex-commercial-terms">MOQ tiers, sampling, lead time &amp; EXW / FOB / DDP scope</h2>
+          </div>
+          <p>
+            All quotes are calculated from confirmed physical dimensions, board caliper, finish count, and destination carton CBM. Incomplete briefs receive an engineering follow-up checklist rather than blind placeholder pricing.
+          </p>
+        </div>
+        <div style={{ overflowX: "auto", marginTop: "16px" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
+            <thead>
+              <tr style={{ borderBottom: "2px solid currentColor", textAlign: "left" }}>
+                <th style={{ padding: "10px 12px" }}>Specification</th>
+                <th style={{ padding: "10px 12px" }}>Standard Factory Basis (Changzhou, China)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>MOQ &amp; Quantity Tiers</strong></td>
+                <td style={{ padding: "10px 12px" }}>1,000 pieces per design and US$2,000 minimum product value per order; tiered pricing quoted upon inquiry for 1,000 / 3,000 / 5,000+ pcs.</td>
+              </tr>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>Sampling &amp; Production Lead Time</strong></td>
+                <td style={{ padding: "10px 12px" }}>Physical white-dummy or printed sample confirmed before mass tooling; exact sample and bulk production schedules confirmed on inquiry according to mandrel tooling and finish complexity.</td>
+              </tr>
+              <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
+                <td style={{ padding: "10px 12px" }}><strong>Trade Terms (EXW / FOB / DDP)</strong></td>
+                <td style={{ padding: "10px 12px" }}>EXW Changzhou factory, FOB Shanghai/Ningbo port, or DDP door-to-door quoted separately once master carton count, gross weight, and destination address are verified.</td>
+              </tr>
+              <tr>
+                <td style={{ padding: "10px 12px" }}><strong>Related Structures &amp; Tools</strong></td>
+                <td style={{ padding: "10px 12px" }}>Compare <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, or run our <a href="/tools/rigid-box-cost-estimator">rigid box cost estimator</a> and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <aside className="page-cta">
         <p>Custom round or hexagonal project · MTT Packaging</p>
         <h2>

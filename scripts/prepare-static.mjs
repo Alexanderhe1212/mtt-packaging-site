@@ -57,3 +57,18 @@ if (await exists(errorFile)) {
     .replace('</head>', '<meta name="robots" content="noindex, follow"/></head>');
   await writeFile(errorFile, cleaned);
 }
+
+// Static HTML redirect stubs for consolidated packaging-cost URLs (GitHub Pages ignores _redirects)
+const STATIC_REDIRECTS = [
+  ['/insights/packaging-cost-calculator-guide', '/tools/rigid-box-cost-estimator'],
+  ['/tools/packaging-cost-calculator', '/tools/rigid-box-cost-estimator'],
+  ['/insights/how-to-calculate-packaging-cost-guide', '/tools/rigid-box-cost-estimator'],
+];
+for (const [fromPath, toPath] of STATIC_REDIRECTS) {
+  const destUrl = `https://mttpackaging.com${toPath}`;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="${destUrl}"><meta http-equiv="refresh" content="0;url=${toPath}"><title>Redirecting to ${toPath}</title><script>location.replace(${JSON.stringify(toPath)});</script></head><body><p>Moved permanently to <a href="${toPath}">${destUrl}</a>.</p></body></html>\n`;
+  const rel = fromPath.replace(/^\/+/, '');
+  await mkdir(path.join('dist/client', rel), { recursive: true });
+  await writeFile(path.join('dist/client', rel, 'index.html'), html);
+  await writeFile(path.join('dist/client', `${rel}.html`), html);
+}
