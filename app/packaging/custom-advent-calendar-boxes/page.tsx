@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/custom-advent-calendar-boxes",
-    images: [{ url: "/products/mtt-r1223.webp", width: 900, height: 900, alt: "Custom 24-day advent calendar rigid drawer gift box for seasonal launches" }],
+    images: [{ url: "/products/mtt-r1223.webp", width: 720, height: 720, alt: "Custom 24-day advent calendar rigid drawer gift box for seasonal launches" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function CustomAdventCalendarBoxesPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Advent Calendar Structural Engineering Matrix</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>12-Day &amp; 24-Day Advent Calendar Box Formats</caption>
+            <caption id="buying-table-caption">12-Day &amp; 24-Day Advent Calendar Box Formats</caption>
             <thead>
               <tr>
                 <th scope="col">Calendar Format</th>

@@ -1,3 +1,6 @@
+import OpeningReview from '../../../components/OpeningReview';
+import DesignLabel from '../../../components/DesignLabel';
+import {StructureExample} from '../../../components/RigidStudy';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { ProductView } from "../../../components/ProductGallery";
@@ -8,7 +11,7 @@ import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 const pageTitle = "Double-Door Rigid Gift Box Manufacturer | Custom OEM | MTT";
 const pageDescription =
-  "Direct double-door rigid gift box manufacturer in Changzhou. Symmetrical hinged doors, fitted inserts, physical white sample first. MOQ 1,000 pcs.";
+  "Compare double doors, a hinged lid and a lift-off lid for a presentation box. Review frame stability, seam alignment and the loaded opening path.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -23,8 +26,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r1307-0.webp",
-        width: 900,
-        height: 900,
+        width: 500,
+        height: 500,
         alt: "Custom upright double-door rigid gift box with central support frame",
       },
     ],
@@ -42,23 +45,23 @@ const doubleDoorProducts = products.filter((p) => p.structure === "double-door")
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom double-door rigid boxes?",
-    "Custom double-door rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share finished product dimensions, filled weight and target delivery country for a factory review. We aim to reply within 24 hours.",
+    "MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order. Freight, sample charges and other fees are separate. Send the quantity for each design and the destination for a project quote.",
   ],
   [
     "Can a brand logo or foil crest cross the center seam of a double-door box?",
-    "Split graphics across a center seam amplify even small wrap and hinge shifts. Most projects place the primary mark on one door, bridge the seam with a ribbon or belly band, or verify split-foil alignment on a decorated physical sample before approving bulk tooling.",
+    "A split mark can cross the seam, but small alignment changes become easier to see. Trial the actual two leaves and the decorated wrap. Keep fine lettering on one panel if movement would interrupt the word.",
   ],
   [
     "How do you keep both hinged doors flat and flush when closed?",
-    "Door symmetry depends on matching board caliper (typically 2.0 to 3.0 mm rigid greyboard), controlled V-groove spine allowances on both left and right hinges, and balanced concealed magnets or ribbon closures tested on a loaded white-dummy sample.",
+    "Start with a level frame, compare the two wrapped hinges and close the doors in the intended order. Measure the seam at several heights, empty and loaded. Trace any difference to the support, wrap or closure before revising the joint.",
   ],
   [
     "Do double-door rigid boxes require a separate outer shipping carton?",
-    "Yes. A wrapped double-door rigid presentation box is a display and gifting structure rather than a parcel shipper. For courier or export delivery, pair the closed gift box with a fitted corrugated outer shipper or master carton planned around external dimensions.",
+    "Plan a separate shipping arrangement for parcel delivery. Ask the testing provider to assess the loaded presentation pack, protective material and transport carton together for the intended route.",
   ],
   [
     "Why is a physical white-dummy sample required before mass production?",
-    "A physical white-dummy sample verifies left-and-right door symmetry, center seam gap, hinge flex, upright stability, magnet pull balance and finger-lift product removal using your actual product before committing to cutting dies and print runs.",
+    "Use a plain sample to check the door arcs, standing stability and product removal. A subsequent printed trial shows how artwork meets across the seam. Record both versions before release.",
   ],
 ];
 
@@ -106,16 +109,12 @@ export default function DoubleDoorRigidBoxesPage() {
           <p>Double-door rigid boxes</p>
           <h1>Custom Double-Door Rigid Boxes with Symmetrical Hinged Reveal</h1>
           <p>
-            MTT Packaging manufactures custom double-door rigid gift boxes at our
-            Changzhou factory for twin wine bottles, fragrance libraries, tea
-            collections, watches and corporate presentation sets. Every project
-            confirms door symmetry, center seam clearance, hinge allowance and
-            insert fit on a physical white-dummy sample before mass production.
-            Minimum order is 1,000 pieces per design and US$2,000 product value
-            per order (excluding freight, sampling and third-party fees).
+            A double-door rigid box presents the item upright between two moving panels. Check whether both doors can swing past the product, the display stand and the adjacent shelf. Then look at the centre seam with the filled product in place. Keep small type away from this seam until you approve the printed sample.
+            Review a physical sample before production. The order minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.
           </p>
+          <small className="mtt-design-credit">Hero image · Design concept</small>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+            <a className="button" href="/request-a-quote?product_family=rigid&structure=double-door&via=structure" rel="nofollow">
               Request a Double-Door Quote →
             </a>
             <a
@@ -139,106 +138,43 @@ export default function DoubleDoorRigidBoxesPage() {
           height="900"
         />
       </header>
+      <StructureExample opening="double-door"/>
 
-      <section className="purchase-guide" aria-labelledby="double-door-comparison">
-        <p className="section-kicker">Structural comparison</p>
-        <h2 id="double-door-comparison">
-          Double-door rigid boxes vs. magnetic book, lift-off and drawer boxes
-        </h2>
-        <p>
-          Choose a double-door (cabinet or French-door) rigid structure when a
-          symmetrical front opening or upright display frame is central to the
-          product reveal. Compare the mechanical trade-offs below before locking
-          the dieline and export carton plan.
-        </p>
-        <div
-          style={{ overflowX: "auto" }}
-          role="region"
-          aria-label="Rigid box structural comparison"
-          tabIndex={0}
-        >
-          <table>
-            <caption>
-              Engineering comparison of four custom rigid box structures at 1,000+ pcs MOQ
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Structure</th>
-                <th scope="col">Opening geometry</th>
-                <th scope="col">Key engineering check</th>
-                <th scope="col">Best-fit applications</th>
-                <th scope="col">Export packing profile</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Double-door rigid box</th>
-                <td>Two side-hinged doors meeting at a vertical center seam</td>
-                <td>Left/right door symmetry, center seam gap, dual-hinge allowance and upright balance</td>
-                <td>Twin wine bottles, fragrance libraries, watch sets, ceremonial tea and executive gifts</td>
-                <td>Pre-assembled set-up carton; plan master carton CBM early</td>
-              </tr>
-              <tr>
-                <th scope="row">Book-style magnetic box</th>
-                <td>Single rear spine hinge with front magnetic flap</td>
-                <td>Single spine flex, magnet air gap and lid headroom over tall caps</td>
-                <td>Perfume and travel spray sets, skincare launch kits, PR mailers</td>
-                <td>Available as rigid set-up or collapsible fold-flat shell</td>
-              </tr>
-              <tr>
-                <th scope="row">Lift-off lid (two-piece)</th>
-                <td>Removable top lid telescoping over inner base</td>
-                <td>Controlled lid drop friction (wrap caliper + air release)</td>
-                <td>Single glass bottles, confectionery assortments, apparel gifts</td>
-                <td>Rigid set-up; efficient kitting speed on packing lines</td>
-              </tr>
-              <tr>
-                <th scope="row">Drawer (sleeve &amp; tray)</th>
-                <td>Sliding inner tray pulled from outer rigid sleeve</td>
-                <td>Tray slide clearance, ribbon pull anchoring and stop friction</td>
-                <td>Jewelry, discovery vials, multi-tier advent or tea drawers</td>
-                <td>Rigid set-up; compact rectangular stacking footprint</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Need to estimate external box dimensions or export carton volume before
-          sampling? Run your closed dimensions in the{" "}
-          <a href="/tools/box-size-calculator">box size calculator</a> or the{" "}
-          <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>, or
-          compare{" "}
-          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>,{" "}
-          <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>{" "}
-          and <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>.
-        </p>
-      </section>
+      <OpeningReview slug="double-door-rigid-boxes" id="double-door-comparison"
+        title="Which opening needs the most space on the counter?"
+        observations={[
+          ["Double doors", "Mark each opening arc and return the product to its support before closing.", "Side space, contact at the base and seam alignment under load."],
+          ["Single book lid", "Open the lid fully with the back edge near the shelf.", "Space behind the hinge, forward lift and the reach to the grip."],
+          ["Separate lid", "Lift vertically and put the lid down next to the product.", "Height above the box, parking space and whether the base lifts."],
+          ["Sliding drawer", "Pull out far enough to remove the largest item safely.", "Space in front of the sleeve and support for the extended tray."]
+        ]}
+        note="For paired doors, start with the frame level. Record the visible seam at the top, centre and base, then repeat with the filled product. Rotate the product only if it can be packed in more than one direction. The readings belong to that sample revision and position.">
+        <a href="/insights/double-door-gift-box-sample-approval-checklist">Prepare a door alignment record →</a>
+        <a href="/packaging/drawer-boxes">Compare a sliding drawer →</a>
+      </OpeningReview>
 
       <section className="industry-catalogue" aria-labelledby="double-door-catalogue">
-        <p className="section-kicker">
-          {doubleDoorProducts.length} real catalog designs
-        </p>
+        <p className="section-kicker">Design library · Concept references</p>
         <h2 id="double-door-catalogue">
           Explore custom double-door rigid box designs by application.
         </h2>
         <p>
-          Every reference below uses a double-door hinged construction and can be
-          re-engineered to your exact product L × W × H, weight, board caliper,
-          wrap paper and fitted insert on a physical white-dummy sample.
+          Compare a central support, an inset tray and a frame with a card inside one door. The extra layer can change how the two leaves meet.
         </p>
         <div className="product-grid">
           {doubleDoorProducts.map((p) => (
             <a className="product-card" key={p.code} href={`/products/${p.slug}`}>
               <ProductView src={p.image} alt={p.name} />
               <div>
+                <DesignLabel item={p}/>
                 <small>
                   {p.categoryName} · {p.code}
                 </small>
                 <h3>{p.name}</h3>
                 <p>
-                  {p.wrap} · {p.finish}
+                  Fit review · {p.contents}
                 </p>
-                <b>View design &amp; specifications →</b>
+                <b>View design and sample checks →</b>
               </div>
             </a>
           ))}
@@ -249,38 +185,23 @@ export default function DoubleDoorRigidBoxesPage() {
         <div>
           <p className="section-kicker light">Engineering tolerances</p>
           <h2 id="double-door-tolerances">
-            Five tolerances to verify on your white-dummy sample.
+            What to record with the doors open and closed.
           </h2>
         </div>
-        <div>
+        <div><ol className="mtt-sample-steps">
           {[
-            [
-              "Board caliper & V-groove corners",
-              "Select 2.0 to 3.0 mm greyboard (roughly 1,200 to 1,800 gsm) based on box height and filled weight. Crisp 90-degree V-grooved walls keep tall doors square without bowing outward.",
-            ],
-            [
-              "Dual-hinge spine allowance",
-              "Both left and right paper-wrapped hinges must account for board thickness plus wrap paper caliper so doors open smoothly to 180 degrees without tearing coated or dark-dyed wrap fibers.",
-            ],
-            [
-              "Center seam & split-artwork alignment",
-              "Check the vertical meeting line with the box loaded. Avoid fine typography crossing the seam unless verified on a decorated sample, or pair with a ribbon tie, belly band or centered clasp.",
-            ],
-            [
-              "Concealed magnet balance & upright stability",
-              "Match magnet pair placement and pull force across top and bottom edges so doors seat evenly. For upright frame boxes, test the loaded center of gravity on a flat surface so the open doors do not tip the box forward.",
-            ],
-            [
-              "Insert clearance & outer shipping carton",
-              "Leave finger-lift notches for heavy bottles or tins inside the central frame, and verify closed external dimensions inside an E-flute or B-flute corrugated outer shipper before bulk production.",
-            ],
+            ["Check the base", "Stand the loaded sample on the intended surface and confirm the support does not tilt."],
+            ["Trace both doors", "Open left first and right first. Note any contact with the frame or product."],
+            ["Compare the seam", "Use the same reference edge with the tray empty and loaded."],
+            ["Assess the artwork", "Check the closed mark at shelf distance and again at hand distance."],
+            ["Review removal", "Lift and replace the product without pushing either door beyond the intended position."],
           ].map(([title, copy]) => (
-            <article key={title}>
+            <li key={title}><article>
               <h3>{title}</h3>
               <p>{copy}</p>
-            </article>
+            </article></li>
           ))}
-        </div>
+        </ol></div>
       </section>
 
       <section className="buyer-planning" aria-labelledby="double-door-guides">
@@ -340,8 +261,8 @@ export default function DoubleDoorRigidBoxesPage() {
             All quotes are calculated from confirmed physical dimensions, greyboard caliper, door-closure hardware, insert material, and destination carton CBM. Incomplete briefs receive an engineering follow-up checklist rather than blind placeholder pricing.
           </p>
         </div>
-        <div style={{ overflowX: "auto", marginTop: "16px" }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
+        <div role="region" tabIndex={0} aria-label="Double-door box order terms table" style={{ overflowX: "auto", marginTop: "16px" }}>
+          <table aria-labelledby="double-door-commercial-terms" style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
             <thead>
               <tr style={{ borderBottom: "2px solid currentColor", textAlign: "left" }}>
                 <th style={{ padding: "10px 12px" }}>Specification</th>
@@ -351,7 +272,7 @@ export default function DoubleDoorRigidBoxesPage() {
             <tbody>
               <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
                 <td style={{ padding: "10px 12px" }}><strong>MOQ &amp; Quantity Tiers</strong></td>
-                <td style={{ padding: "10px 12px" }}>1,000 pieces per design and US$2,000 minimum product value per order; tiered pricing quoted upon inquiry for 1,000 / 3,000 / 5,000+ pcs.</td>
+                <td style={{ padding: "10px 12px" }}>1,000 pieces per design and US$2,000 product value per order. Freight, sample charges and other fees are excluded.</td>
               </tr>
               <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
                 <td style={{ padding: "10px 12px" }}><strong>Sampling &amp; Production Lead Time</strong></td>
@@ -359,7 +280,7 @@ export default function DoubleDoorRigidBoxesPage() {
               </tr>
               <tr style={{ borderBottom: "1px solid rgba(128,128,128,0.28)" }}>
                 <td style={{ padding: "10px 12px" }}><strong>Trade Terms (EXW / FOB / DDP)</strong></td>
-                <td style={{ padding: "10px 12px" }}>EXW Changzhou factory, FOB Shanghai/Ningbo port, or DDP door-to-door quoted separately once master carton count, gross weight, and destination address are confirmed.</td>
+                <td style={{ padding: "10px 12px" }}>Confirm the delivery point and which freight, insurance, clearance and local charges are included for the route.</td>
               </tr>
               <tr>
                 <td style={{ padding: "10px 12px" }}><strong>Related Structures &amp; Tools</strong></td>
@@ -376,7 +297,7 @@ export default function DoubleDoorRigidBoxesPage() {
           Send your product dimensions and filled weight for a white-dummy plan.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+          <a className="button" href="/request-a-quote?product_family=rigid&structure=double-door&via=structure" rel="nofollow">
             Request a Quote →
           </a>
           <a

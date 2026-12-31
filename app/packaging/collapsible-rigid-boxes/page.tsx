@@ -1,3 +1,6 @@
+import OpeningReview from '../../../components/OpeningReview';
+import DesignLabel from '../../../components/DesignLabel';
+import {StructureExample} from '../../../components/RigidStudy';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { ProductView } from "../../../components/ProductGallery";
@@ -8,7 +11,7 @@ import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 const pageTitle = "Custom Collapsible Rigid Boxes | Fold-Flat Gift Boxes | MTT";
 const pageDescription =
-  "Custom collapsible magnetic rigid boxes that ship flat to cut empty-shell FEFCO 0201 freight CBM by up to 80.8% in worked models. Physical sample first. MOQ 1,000 pcs.";
+  "Compare collapsible rigid boxes with assembled sets. Count loose insert cartons, local assembly and freight before approving a fold-flat magnetic box.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -23,8 +26,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r1201-0.webp",
-        width: 900,
-        height: 900,
+        width: 720,
+        height: 720,
         alt: "Custom collapsible magnetic rigid gift box engineered to ship flat",
       },
     ],
@@ -42,23 +45,23 @@ const collapsibleProducts = products.filter((p) => p.structure === "fold-flat");
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom collapsible rigid boxes?",
-    "Custom collapsible magnetic rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, insert type and destination country for a factory review. We aim to reply within 24 hours.",
+    "MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order. Freight, sample charges and other fees are separate. Send the quantity for each design and the destination for a project quote.",
   ],
   [
     "How much freight CBM can collapsible rigid boxes save compared with set-up rigid boxes?",
-    "In our worked FEFCO 0201 BC-flute model for 1,000 empty shells built around a 160 × 120 × 70 mm internal cavity, two-piece set-up rigid boxes occupy 1.995 m³ (50 master cartons), whereas fold-flat collapsible rigid shells occupy 0.383 m³ (10 master cartons)—an 80.8% reduction on empty shells. Actual shipment savings depend on whether your inserts also pack flat.",
+    "Use both actual packing lists. Add the outside volumes of every carton, then subtract the flat shipment total from the assembled one. The difference can be small or negative, especially for bulky loose trays.",
   ],
   [
     "Do interior inserts cancel out the flat-pack freight savings of collapsible boxes?",
-    "Moulded pulp and die-cut EVA foam trays do not fold flat and must ship in separate master cartons, reducing total-shipment CBM savings. Pairing collapsible rigid shells with flat-packed die-cut paperboard dividers preserves most of the freight advantage.",
+    "They can. Compare how many trays nest in a carton and whether any dividers ship flat. Count loose accessories as well as the shells and compare equal numbers of finished sets.",
   ],
   [
     "How do collapsible rigid boxes lock into shape during fulfillment kitting?",
-    "Collapsible rigid boxes use die-cut corner folding hinges secured either by factory-applied peel-and-stick corner adhesive tabs (for permanent one-time erection) or concealed corner magnets (for tool-free, repeatable folding). Verify erection speed and corner squareness on a physical white-dummy sample.",
+    "The design can use adhesive corner tabs, magnets or a folding lock. Confirm the exact joint and whether it is intended for a single assembly or repeated use. Trial it at the packing station.",
   ],
   [
     "Why is a physical white-dummy sample required before bulk tooling?",
-    "A physical white-dummy sample verifies flat-pack stack height, corner-adhesive or corner-magnet holding strength, front magnetic flap alignment, hinge paper durability after folding, and actual kitting time with your product and insert before cutting dies are produced.",
+    "An actual trial reveals whether the corner can be formed cleanly, whether the divider fits afterwards and whether the lid meets the front when loaded. Confirm the final wrap after the plain trial.",
   ],
 ];
 
@@ -106,23 +109,17 @@ export default function CollapsibleRigidBoxesPage() {
           <p>Fold-flat collapsible rigid boxes</p>
           <h1>Custom Collapsible Rigid Boxes Engineered for Lower Freight CBM</h1>
           <p>
-            MTT Packaging manufactures custom fold-flat collapsible magnetic
-            rigid boxes at our Changzhou factory for fragrance sets, skincare
-            kits, corporate onboarding programs, bakery hampers and wellness
-            gifts. Collapsible shells ship flat in compact FEFCO 0201 export
-            cartons and assemble into crisp rigid boxes at your fulfillment
-            hub—verified on a physical white-dummy sample before mass
-            production. Minimum order is 1,000 pieces per design and US$2,000
-            product value per order (excluding freight, sampling and third-party
-            fees).
+            A collapsible rigid box can save space when the receiver has room and staff to assemble it. Compare the same number of complete sets. Include cartons of inserts, cards and accessories alongside the flat shells. Ask the packing team to time assembly before you choose a shipping format.
+            Review a physical sample before production. The order minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.
           </p>
+          <small className="mtt-design-credit">Hero image · Design concept</small>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/tools/freight-cbm-calculator">
-              Estimate Freight CBM Savings →
+            <a className="button" href="/tools/rigid-box-cost-estimator#shipment-comparison">
+              Compare both packing lists →
             </a>
             <a
               className="button"
-              href="/request-a-quote?product_family=rigid"
+              href="/request-a-quote?product_family=rigid&structure=fold-flat&via=structure"
               style={{
                 background: "#fff",
                 color: "#253c2e",
@@ -141,109 +138,43 @@ export default function CollapsibleRigidBoxesPage() {
           height="900"
         />
       </header>
+      <StructureExample opening="fold-flat"/>
 
-      <section className="purchase-guide" aria-labelledby="collapsible-cbm-table">
-        <p className="section-kicker">Worked FEFCO 0201 CBM benchmark</p>
-        <h2 id="collapsible-cbm-table">
-          Flat-pack collapsible rigid shells vs. set-up rigid boxes (1,000-unit model)
-        </h2>
-        <p>
-          The table below reproduces our worked geometric engineering model from{" "}
-          <a href="/insights/custom-gift-box-freight-cbm-eu-ppwr-benchmark-data">
-            Custom Gift Box Freight CBM &amp; EU PPWR Benchmark Data
-          </a>{" "}
-          for 1,000 empty shells sized to an identical{" "}
-          <strong>160 × 120 × 70 mm</strong> clear internal cavity in uniform
-          FEFCO 0201 BC-flute master cartons (+14 mm L/W, +26 mm H). Actual
-          carton dimensions and pallet loads are confirmed on your approved
-          physical sample.
-        </p>
-        <div
-          style={{ overflowX: "auto" }}
-          role="region"
-          aria-label="Flat-pack collapsible vs set-up rigid box freight CBM comparison"
-          tabIndex={0}
-        >
-          <table>
-            <caption>
-              Illustrative worked model: 1,000 empty shells around a 160 × 120 × 70 mm cavity (excluding moulded/foam inserts)
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Packaging structure</th>
-                <th scope="col">Modeled unit size (mm)</th>
-                <th scope="col">Pack grid &amp; cartons (1,000 pcs)</th>
-                <th scope="col">FEFCO 0201 BC-flute carton (mm)</th>
-                <th scope="col">1,000-unit volume (m³)</th>
-                <th scope="col">Volume delta vs. set-up rigid</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Two-piece set-up rigid box</th>
-                <td>171 × 131 × 76</td>
-                <td>2 × 2 × 5 = 20 pcs/ctn (50 ctns)</td>
-                <td>356 × 276 × 406 (0.0399 m³/ctn)</td>
-                <td>1.995 m³</td>
-                <td>Baseline (100%)</td>
-              </tr>
-              <tr>
-                <th scope="row">Fold-flat collapsible rigid shell (shells only)</th>
-                <td>238 × 166 × 8.0 (folded flat)</td>
-                <td>2 × 2 × 25 = 100 pcs/ctn (10 ctns)</td>
-                <td>490 × 346 × 226 (0.0383 m³/ctn)</td>
-                <td>0.383 m³</td>
-                <td>-80.8% (shells only)</td>
-              </tr>
-              <tr>
-                <th scope="row">350 gsm SBS folding carton (glued flat, shells only)</th>
-                <td>292 × 236 × 1.2 (flat blank)</td>
-                <td>2 × 2 × 125 = 500 pcs/ctn (2 ctns)</td>
-                <td>598 × 486 × 176 (0.0512 m³/ctn)</td>
-                <td>0.102 m³</td>
-                <td>-94.9% (shells only)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Model your own box dimensions, insert carton allowance and air vs. sea
-          chargeable weight in our{" "}
-          <a href="/tools/freight-cbm-calculator">
-            interactive freight CBM calculator
-          </a>
-          , or compare standard set-up{" "}
-          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
-          <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>.
-        </p>
-      </section>
+      <OpeningReview slug="collapsible-rigid-boxes" id="collapsible-cbm-table"
+        title="What must be added to the flat-shell packing list?"
+        observations={[
+          ["Assembled set", "Count sealed master cartons, including a part-filled one. Measure each outside size.", "Carton dimensions, gross weight, sets per carton and pallet pattern."],
+          ["Flat shell", "Count shells in each carton and check the folded thickness at the corners.", "Carton count, hinge marks and packaging needed to prevent scuffing."],
+          ["Separate insert", "Measure the tray cartons after nesting, with any separators in place.", "Usable trays per carton and volume of all the loose parts."],
+          ["Local assembly", "Time the operator forming corners, fitting a tray and closing a loaded box.", "Labour, bench space, rejected pieces and the cost of rework."]
+        ]}
+        note="Compare the volume of the assembled shipment with the sum of the shell and insert cartons. If the trays use all the space gained, check whether assembling at destination still makes sense. A smaller carton total may not change a weight-based freight charge.">
+        <a href="/tools/rigid-box-cost-estimator#shipment-comparison">Compare two packing lists →</a>
+        <a href="/tools/freight-cbm-calculator">Check carrier weight →</a>
+      </OpeningReview>
 
       <section className="industry-catalogue" aria-labelledby="collapsible-catalogue">
-        <p className="section-kicker">
-          {collapsibleProducts.length} real catalog designs
-        </p>
+        <p className="section-kicker">Design library · Concept references</p>
         <h2 id="collapsible-catalogue">
           Explore custom collapsible magnetic rigid box designs by industry.
         </h2>
         <p>
-          Every reference below uses a fold-flat collapsible magnetic rigid
-          structure and can be engineered to your exact product L × W × H,
-          greyboard caliper, corner locking method and flat-packed insert on a
-          physical white-dummy sample.
+          Review how the flat shell becomes a rigid box. Ask for the corner fixing and the packed insert arrangement for the option you shortlist.
         </p>
         <div className="product-grid">
           {collapsibleProducts.map((p) => (
             <a className="product-card" key={p.code} href={`/products/${p.slug}`}>
               <ProductView src={p.image} alt={p.name} />
               <div>
+                <DesignLabel item={p}/>
                 <small>
                   {p.categoryName} · {p.code}
                 </small>
                 <h3>{p.name}</h3>
                 <p>
-                  {p.wrap} · {p.finish}
+                  Fit review · {p.contents}
                 </p>
-                <b>View design &amp; specifications →</b>
+                <b>View design and sample checks →</b>
               </div>
             </a>
           ))}
@@ -257,41 +188,26 @@ export default function CollapsibleRigidBoxesPage() {
             Five checks to confirm on your collapsible rigid box sample.
           </h2>
         </div>
-        <div>
+        <div><ol className="mtt-sample-steps">
           {[
-            [
-              "Corner peel-and-stick tape vs. corner magnets",
-              "Peel-and-stick corner adhesive tabs lock walls permanently for retail fulfillment at lower unit cost; corner magnets allow tool-free repeatable folding. Test both erection speed and corner squareness.",
-            ],
-            [
-              "Total shipment CBM with inserts included",
-              "Verify whether your insert folds flat (die-cut paperboard or corrugated divider) or ships rigid (EVA foam or thick molded pulp) so you compare complete door-to-door freight volume accurately.",
-            ],
-            [
-              "Triangular gusset & hinge paper durability",
-              "Fold and erect the white-dummy sample several times to verify that wrapped triangular corner folds do not crack dark matte lamination or textured specialty wraps.",
-            ],
-            [
-              "Front flap magnet alignment after erection",
-              "Once the side walls are erected, confirm the concealed front magnets engage cleanly without side-wall bowing or skewed corner seams.",
-            ],
-            [
-              "Pack-out labor & outer parcel protection",
-              "Time one operator assembling the box, dropping in the divider and loading the product so your fulfillment warehouse can plan kitting labor alongside freight savings.",
-            ],
+            ["Open a flat carton", "Inspect the first and last shells for rubbing at the folds."],
+            ["Build the corners", "Try the planned fixing with the paper and adhesive proposed for the order."],
+            ["Load loose parts", "Follow the packing sequence and mark any divider that bows the side wall."],
+            ["Time a complete set", "Include setup, inspection and rework when checking local labour."],
+            ["Quote both routes", "Ask for rates on the same quantity, destination and delivery terms."],
           ].map(([title, copy]) => (
-            <article key={title}>
+            <li key={title}><article>
               <h3>{title}</h3>
               <p>{copy}</p>
-            </article>
+            </article></li>
           ))}
-        </div>
+        </ol></div>
       </section>
 
       <section className="buyer-planning" aria-labelledby="collapsible-guides">
         <p className="section-kicker">Engineering &amp; freight guides</p>
         <h2 id="collapsible-guides">
-          Validate flat-pack CBM savings and assembly details before tooling.
+          Compare carton volume and local assembly before tooling.
         </h2>
         <nav className="buyer-guides" aria-label="Collapsible rigid box guides">
           <a href="/insights/collapsible-fold-flat-rigid-box-cbm-freight-guide">
@@ -346,7 +262,7 @@ export default function CollapsibleRigidBoxesPage() {
           </a>
           <a
             className="button"
-            href="/request-a-quote?product_family=rigid"
+            href="/request-a-quote?product_family=rigid&structure=fold-flat&via=structure"
             style={{
               background: "#fff",
               color: "#253c2e",

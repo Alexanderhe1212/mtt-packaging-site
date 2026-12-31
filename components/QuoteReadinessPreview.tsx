@@ -42,43 +42,19 @@ function readFormSnapshot(form: HTMLFormElement): FormSnapshot {
 }
 
 function getMoqGuidance(quantity: string): { label: string; detail: string } {
-  switch (quantity) {
-    case '1,000-2,999':
-      return {
-        label: 'Meets 1,000 pcs/design MOQ',
-        detail:
-          'Fits our 1,000 pcs/design & US$2,000 product value/order MOQ (excl. freight, samples & third-party fees). Ask about shared dielines for multi-SKU runs.',
-      };
-    case '3,000-4,999':
-      return {
-        label: 'Production-ready volume',
-        detail:
-          'Qualifies for custom dieline, fitted insert tooling, and tiered unit-cost quoting under EXW, FOB, or DDP (excl. freight & sample fees).',
-      };
-    case '5,000-9,999':
-    case '10,000+':
-      return {
-        label: 'High-volume production tier',
-        detail:
-          'Well suited for dedicated tooling, multi-SKU consolidation, and itemized EXW / FOB / DDP sea-freight comparison.',
-      };
-    case 'Not sure - planning stage':
-      return {
-        label: 'Planning stage welcome',
-        detail:
-          'MOQ starts at 1,000 pcs/design & US$2,000 product value/order (excl. freight, samples & fees). Hugo can suggest shared-dieline options.',
-      };
-    default:
-      return {
-        label: '1,000 pcs/design · US$2,000/order',
-        detail:
-          'Select an estimated quantity above to check MOQ fit (product value per order, excluding freight, samples, and third-party fees).',
-      };
-  }
+  if(quantity==='Below 1,000')return {label:'Below the normal quantity minimum',detail:'Keep the requested quantity. We can discuss alternatives before you commit to any run.'};
+  if(quantity==='Not sure - planning stage')return {label:'Planning stage welcome',detail:'Include your target launch date and the number of designs if you know them.'};
+  return {
+    label:quantity?'Quantity bracket starts at 1,000 pieces or more':'Confirm the quantity per design',
+    detail:'Minimum 1,000 pieces per design and US$2,000 in product value per order. Only an itemised quote can confirm the value threshold. Freight, samples and other fees are excluded.',
+  };
 }
 
 function getSamplingGuidance(packagingType: string): { label: string; detail: string } {
   switch (packagingType) {
+    case 'Lift-off Lid Box':
+    case 'Fold-flat Magnetic Box':
+    case 'Double Door Box':
     case 'Rigid Box':
     case 'Magnetic Closure Box':
     case 'Drawer Box':
@@ -213,6 +189,7 @@ export default function QuoteReadinessPreview() {
     <div
       ref={panelRef}
       className="rfq-readiness"
+      role="group"
       aria-label="Instant Project Readiness and Sampling Preview"
     >
       <div className="rfq-readiness-head">

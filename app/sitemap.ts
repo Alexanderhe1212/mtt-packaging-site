@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import buyerIntros from '../lib/product-intros.json';
 import { products, productLastModifiedBySlug } from '../lib/products';
 import { articles } from '../lib/articles';
 import { industries } from '../lib/industries';
@@ -8,23 +9,23 @@ export const dynamic = 'force-static';
 
 // Real content/git last-modified dates per static route (never build date for unchanged pages).
 const PAGE_LASTMOD: Record<string, string> = {
-  '': '2026-12-22',
+  '': '2026-12-30',
   about: '2026-12-23',
   author: '2026-12-22',
   reviews: '2026-12-22',
   contact: '2026-12-22',
-  faq: '2026-12-22',
+  faq: '2026-12-30',
   glossary: '2026-12-22',
-  'about/changzhou-rigid-box-factory': '2026-12-22',
+  'about/changzhou-rigid-box-factory': '2026-12-30',
   materials: '2026-12-13',
   finishes: '2026-12-22',
   'how-we-work': '2026-12-13',
-  samples: '2026-12-13',
+  samples: '2026-12-30',
   terms: '2026-12-13',
-  'quality-control': '2026-12-13',
+  'quality-control': '2026-12-30',
   sustainability: '2026-11-23',
-  'case-studies': '2026-12-23',
-  'request-a-quote': '2026-12-22',
+  'case-studies': '2026-12-30',
+  'request-a-quote': '2026-12-30',
   'ppwr-compliant-packaging': '2026-12-22',
   'privacy-policy': '2026-11-23',
   'cookie-policy': '2026-11-23',
@@ -36,28 +37,28 @@ const PAGE_LASTMOD: Record<string, string> = {
   'tools/corrugated-box-bct-stacking-strength-calculator': '2026-12-26',
   'tools/eu-ppwr-empty-space-ratio-calculator': '2026-12-26',
   'tools/paper-gsm-thickness-converter': '2026-12-22',
-  'tools/rigid-box-cost-estimator': '2026-12-22',
+  'tools/rigid-box-cost-estimator': '2026-12-30',
   'tools/eu-ppwr-compliance-checklist': '2026-12-22',
-  packaging: '2026-12-13',
+  packaging: '2026-12-30',
   'packaging/corrugated-boxes': '2026-12-22',
   'packaging/custom-inserts': '2026-11-23',
-  'packaging/custom-metal-tins': '2026-12-07',
+  'packaging/custom-metal-tins': '2026-12-30',
   'packaging/custom-paper-bags': '2026-11-23',
   'packaging/custom-perfume-discovery-set-boxes': '2026-12-25',
-  'packaging/custom-rigid-boxes': '2026-12-22',
-  'packaging/double-door-rigid-boxes': '2026-12-22',
+  'packaging/custom-rigid-boxes': '2026-12-30',
+  'packaging/double-door-rigid-boxes': '2026-12-30',
   'packaging/double-bottle-wine-gift-boxes': '2026-12-22',
-  'packaging/custom-food-grade-metal-tins': '2026-12-22',
+  'packaging/custom-food-grade-metal-tins': '2026-12-30',
   'packaging/eco-friendly-packaging-inserts': '2026-12-22',
   'packaging/custom-chocolate-confectionery-boxes': '2026-12-22',
   'packaging/custom-candle-gift-boxes': '2026-12-22',
   'packaging/custom-advent-calendar-boxes': '2026-12-15',
   'packaging/custom-wooden-lacquer-gift-boxes': '2026-12-15',
-  'packaging/drawer-boxes': '2026-12-22',
-  'packaging/magnetic-book-boxes': '2026-12-22',
-  'packaging/collapsible-rigid-boxes': '2026-12-22',
-  'packaging/lift-off-lid-boxes': '2026-12-22',
-  'packaging/shoulder-neck-boxes': '2026-12-22',
+  'packaging/drawer-boxes': '2026-12-30',
+  'packaging/magnetic-book-boxes': '2026-12-30',
+  'packaging/collapsible-rigid-boxes': '2026-12-30',
+  'packaging/lift-off-lid-boxes': '2026-12-30',
+  'packaging/shoulder-neck-boxes': '2026-12-30',
   'packaging/round-hexagonal-boxes': '2026-12-22',
   'packaging/mailer-boxes': '2026-12-22',
   'packaging/custom-skincare-gift-set-boxes': '2026-12-22',
@@ -66,22 +67,24 @@ const PAGE_LASTMOD: Record<string, string> = {
   'packaging/anti-tarnish-jewelry-gift-boxes': '2026-12-22',
   'packaging/custom-watch-boxes': '2026-12-22',
   industries: '2026-12-13',
-  products: '2026-12-06',
-  'videos/mtt-rigid-box-showcase': '2026-12-19',
+  products: '2026-12-30',
+  'videos/mtt-rigid-box-showcase': '2026-12-30',
 };
 
 const INDUSTRY_LASTMOD = '2026-12-05';
 const INDUSTRY_LASTMOD_BY_SLUG: Record<string, string> = {
-  'cosmetics-skincare-packaging': '2026-12-22',
-  'perfume-fragrance-packaging': '2026-12-22',
-  'wine-spirits-packaging': '2026-12-25',
-  'tea-coffee-chocolate-packaging': '2026-12-13',
-  'bakery-food-packaging': '2026-12-13',
-  'corporate-gift-packaging': '2026-12-13',
-  'supplement-wellness-packaging': '2026-12-13',
-  'candle-home-fragrance-packaging': '2026-12-13',
-  'christmas-seasonal-gift-packaging': '2026-12-13',
-  'medical-precision-instrument-packaging': '2026-12-13',
+  'cosmetics-skincare-packaging': '2026-12-30',
+  'jewelry-watch-packaging': '2026-12-30',
+  'perfume-fragrance-packaging': '2026-12-30',
+  'wine-spirits-packaging': '2026-12-30',
+  'tea-coffee-chocolate-packaging': '2026-12-30',
+  'bakery-food-packaging': '2026-12-30',
+  'gift-set-pr-kit-packaging': '2026-12-30',
+  'corporate-gift-packaging': '2026-12-30',
+  'supplement-wellness-packaging': '2026-12-30',
+  'candle-home-fragrance-packaging': '2026-12-30',
+  'christmas-seasonal-gift-packaging': '2026-12-30',
+  'medical-precision-instrument-packaging': '2026-12-30',
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -167,7 +170,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const productEntries: MetadataRoute.Sitemap = products.map((product) => {
-    const lastModified = productLastModifiedBySlug[product.slug] ?? '2026-11-25';
+    const recorded = productLastModifiedBySlug[product.slug] ?? '2026-11-25';
+    // Date of the buyer-answer rewrite. Preserve later per-product dates.
+    const lastModified = Object.hasOwn(buyerIntros,product.code) && recorded < '2026-12-30'
+      ? '2026-12-30' : recorded;
     return { url: `${siteUrl}/products/${product.slug}`, lastModified };
   });
 

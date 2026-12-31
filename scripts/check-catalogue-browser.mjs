@@ -5,9 +5,13 @@ import puppeteer from 'puppeteer-core';
 import {Launcher} from 'chrome-launcher';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
+// A single run on a clean checkout must not depend on the guide check.
+fs.mkdirSync('work/growth',{recursive:true});
 const base=process.env.MTT_TEST_ORIGIN||'http://127.0.0.1:4217';
 assert(['localhost','127.0.0.1'].includes(new URL(base).hostname));
-const all=[...JSON.parse(fs.readFileSync('lib/products.json')),...JSON.parse(fs.readFileSync('lib/products-expanded.json')),...JSON.parse(fs.readFileSync('lib/products-november-17.json')),...JSON.parse(fs.readFileSync('lib/products-november-18.json')),...JSON.parse(fs.readFileSync('lib/products-november-26.json')),...JSON.parse(fs.readFileSync('lib/products-november-27.json')),...JSON.parse(fs.readFileSync('lib/products-november-28.json')),...JSON.parse(fs.readFileSync('lib/products-november-29.json')),...JSON.parse(fs.readFileSync('lib/products-november-30.json')),...JSON.parse(fs.readFileSync('lib/products-december-01.json')),...(fs.existsSync('lib/products-cockpit.json')?JSON.parse(fs.readFileSync('lib/products-cockpit.json')):[])];
+import {catalogueForImages} from './product-data.mjs';
+const normalizedCategory=id=>id==='perfume-fragrance'?'fragrance-perfume':id;
+const all=catalogueForImages().map(p=>({...p,category:normalizedCategory(p.category)}));
 const browser=await puppeteer.launch({executablePath:Launcher.getInstallations()[0],headless:true});
 const results=[],errors=[];
 try {
@@ -21,8 +25,15 @@ try {
  await page.waitForFunction(()=>!document.querySelector('.cookie-btn-reject'));
  const familyLinks=await page.$$eval('.solution-card',es=>es.map(e=>[e.querySelector('h3').textContent,new URL(e.href).pathname]));
  assert.deepEqual(familyLinks,[['Luxury Rigid Boxes','/packaging/custom-rigid-boxes'],['Premium Folding Cartons','/packaging/folding-cartons'],['Bespoke Paper Bags','/packaging/custom-paper-bags'],['Custom Inserts','/packaging/custom-inserts']]);
- assert(await page.$('.page-hero a[href="/request-a-quote"]'));
- assert(await page.$('.page-hero a[href="/products"]'));
+ // The overview uses a scoped CSS module. Check stable markup and the
+ // rendered links, including the comparison path introduced in this layout.
+ for(const [href,name] of [['/request-a-quote','Request a quote'],['/products','Browse all designs'],['/packaging/custom-rigid-boxes#compare-rigid','Compare 6 rigid box styles']]){
+  const link=await page.$eval(`header[data-format-overview] a[href="${href}"]`,a=>{
+   const rect=a.getBoundingClientRect();
+   return {title:a.innerText.trim(),width:rect.width,height:rect.height};
+  });
+  assert(link.title.startsWith(name)&&link.height>=44&&link.width>0,JSON.stringify({href,link}));
+ }
  // Buyers can combine a model code with a specification.
  for (const [route, query, slug] of [
   ['/products/', 'scoop MTT-R1312', 'two-tea-tins-scoop-book-gift-box'],
@@ -42,7 +53,7 @@ try {
   assert(await page.$('[data-testid="jar-tin-filter"]'),'Jar/tin discovery control is present');
   await page.locator('[data-testid="jar-tin-filter"]').click();
   await page.waitForFunction(()=>location.search.includes('contents=jar-tin'));
-  const expected=all.filter(p=>p.family!=='bag'&&/\b(tins?|jars?)\b/i.test([p.name,p.contents,p.insert].join(' '))).map(p=>prefix+'/products/'+p.slug).sort();
+  const expected=all.filter(p=>p.family!=='bag'&&p.family!=='metal'&&/\b(tins?|jars?)\b/i.test([p.name,p.contents,p.insert].join(' '))).map(p=>prefix+'/products/'+p.slug).sort();
   await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},expected.length);
   assert.deepEqual(await page.$$eval('.product-card',es=>es.map(e=>new URL(e.href).pathname).sort()),expected);
   assert.equal(await page.$$eval('.product-application-tabs button span',es=>es.reduce((n,e)=>n+parseInt(e.textContent,10),0)),expected.length);
@@ -52,7 +63,7 @@ try {
   await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.filter(p=>expected.includes(prefix+'/products/'+p.slug)&&p.family==='rigid').length);
   assert.equal(await page.$eval('link[rel=canonical]',e=>new URL(e.href).pathname),prefix+'/products');
   assert.equal(await page.$eval('[data-testid="jar-tin-filter"]',e=>e.getAttribute('aria-pressed')),'true');
-  await page.locator('.product-results button').click();
+  await page.locator('.product-results [data-filter-action=clear]').click();
   await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.length);
  }
  await page.goto(base+'/packaging/custom-metal-tins/',{waitUntil:'networkidle0'});
@@ -68,8 +79,11 @@ try {
  await page.setViewport({width:390,height:844});
  await page.goto(base+'/',{waitUntil:'networkidle0'});
  if(await page.$('.cookie-btn-reject'))await page.click('.cookie-btn-reject');
- assert(await page.$eval('.ed-actions a[href="/products"]',e=>e.getBoundingClientRect().height>=44),'Home browse touch target');
- await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.ed-actions a[href="/products"]')]);
+ for (const route of ['/packaging/custom-rigid-boxes#compare-rigid','/samples#choose-sample','/request-a-quote']) {
+   assert(await page.$eval(`.ed-actions a[href="${route}"]`,e=>e.getBoundingClientRect().height>=44),'Home choice '+route);
+ }
+ assert(await page.$eval('.hp-paths a[href="/products"]',e=>e.getBoundingClientRect().height>=44),'Home browse touch target');
+ await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.hp-paths a[href="/products"]')]);
  await page.type('input[type=search]','MTT-R0111');
  await page.waitForFunction(()=>document.querySelectorAll('.product-card').length===1);
  await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.product-card')]);
@@ -114,7 +128,21 @@ try {
   await page.goto(base+links[0],{waitUntil:'networkidle0'});
   await page.goBack({waitUntil:'networkidle0'});
   assert.deepEqual(await page.$$eval('.product-card',es=>es.map(e=>e.getAttribute('href'))),links);
-  await page.locator('.product-results button').click();
+  await page.evaluate(()=>{
+    window.__clearClicks=0;
+    document.addEventListener('click',e=>{
+      if(e.target.closest('.product-results [data-filter-action=clear]'))window.__clearClicks++;
+    },true);
+  });
+  await page.locator('.product-results [data-filter-action=clear]').click();
+  // A late CDP navigation event cannot stand in for a real click and rendered results.
+  const cleared=await page.waitForFunction(n=>window.__clearClicks===1&&location.search===''&&
+    document.querySelectorAll('.product-card').length===n&&document.querySelector('input[type=search]').value==='',
+    {timeout:4500},all.length).catch(()=>false);
+  if(!cleared)assert.fail('Clear after Back: '+JSON.stringify(await page.evaluate(()=>({
+    clicks:window.__clearClicks,query:location.search,count:document.querySelectorAll('.product-card').length,
+    value:document.querySelector('input[type=search]').value,
+  }))));
   assert.equal(new URL(page.url()).searchParams.size,0);
   await page.type('input[type=search]','no-such-packaging-000');
   const enquiry=await page.$eval('.catalogue-empty a',e=>e.getAttribute('href'));
@@ -133,7 +161,7 @@ try {
    if(await page.$('.cookie-btn-reject'))await page.click('.cookie-btn-reject');
    assert.equal(await page.$eval('.packaging-comparison',e=>e.open),false);
    await page.click('.packaging-comparison summary');
-   assert.equal(await page.$$eval('.packaging-comparison article',e=>e.length),4);
+   assert.equal(await page.$$eval('.packaging-comparison article',e=>e.length),5);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
    const audit=await page.evaluate(()=>axe.run());
@@ -153,41 +181,51 @@ try {
     }else await (await page.$$('.product-application-tabs button'))[i].click();
     await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.filter(p=>p.category===category).length);
     const categoryTabs=await page.$$('.product-family-tabs button');
-    for(const [j,family] of ['rigid','carton','corrugated','bag'].entries()){
+    for(const [j,family] of ['rigid','carton','corrugated','bag','metal'].entries()){
      await categoryTabs[j+1].click();
      await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.filter(p=>p.category===category&&p.family===family).length);
     }
-    await page.locator('.product-results button').click();
+    await page.locator('.product-results [data-filter-action=clear]').click();
    }
    await page.type('input[type=search]','candle jar');
    await page.waitForFunction(()=>document.querySelectorAll('.product-card').length>0);
    const jarLinks=await page.$$eval('.product-card',es=>es.map(e=>e.getAttribute('href')));
    assert(jarLinks.some(x=>x.includes('/products/')));
-   await page.locator('.product-results button').click();
+   await page.locator('.product-results [data-filter-action=clear]').click();
    const tabs=await page.$$('.product-family-tabs button');
-   for(const [i,family] of ['','rigid','carton','corrugated','bag'].entries()) {
+   for(const [i,family] of ['','rigid','carton','corrugated','bag','metal'].entries()) {
     await tabs[i].click();
     await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.filter(p=>!family||p.family===family).length);
    }
    await page.type('input[type=search]','no-such-packaging-000');
    assert.equal(await page.$$eval('.product-card',e=>e.length),0);
-   await page.locator('.product-results button').click();
+   await page.locator('.product-results [data-filter-action=clear]').click();
    await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.length);
   }
  }
  // Clearing a URL-provided filter must override the initial snapshot, not reapply it.
  await page.goto(base+'/products/?family=bag',{waitUntil:'networkidle0'});
  await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.filter(p=>p.family==='bag').length);
- await page.locator('.product-results button').click();
+ await page.locator('.product-results [data-filter-action=clear]').click();
  await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.length);
  await page.goto(base+'/products/?family=unknown&structure=unknown',{waitUntil:'networkidle0'});
  await page.waitForFunction(n=>document.querySelectorAll('.product-card').length===n,{},all.length);
+ // Bare tins have one illustration. Their RFQ must not select a paper outer.
+ for(const tin of all.filter(p=>p.family==='metal')){
+   await page.goto(base+'/products/'+tin.slug+'/',{waitUntil:'networkidle0'});
+   const link=await page.$eval('a[href*="product_family=metal"]',a=>a.href);
+   assert.equal(new URL(link).searchParams.get('product').split(' ')[0],tin.code);
+   await page.goto(link,{waitUntil:'networkidle0'});
+   assert.equal(await page.$eval('[name=packagingType]',s=>s.value),'Metal Tin');
+ }
  // Exercise all five gallery views and selected-product quote handoff for each family.
  for(const family of ['rigid','carton','corrugated','bag']) {
   const p=all.find(p=>p.family===family);
   await page.goto(base+'/products/'+p.slug+'/',{waitUntil:'networkidle0'});
   for(let i=0;i<5;i++){
    await (await page.$$('.product-thumbs button'))[i].click();
+   const caption=await page.$eval('.gallery-caption-aside .mtt-image-kind',e=>e.textContent);
+   assert.equal(await page.$eval('.product-gallery [data-current-visual]',e=>e.textContent),caption);
    await page.$eval('.product-gallery>.product-view img',async img=>{await img.decode();if(!img.naturalWidth)throw Error('Missing gallery image')});
    assert((await page.$eval('.product-gallery>.product-view img',e=>e.src)).endsWith(`-${i}.webp`));
   }
@@ -219,5 +257,5 @@ try {
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  }
  assert.deepEqual(errors,[]);
-} finally {await browser.close();fs.mkdirSync('work/growth',{recursive:true});fs.writeFileSync('work/growth/v12-browser.json',JSON.stringify({results,errors},null,2));}
+} finally {await browser.close();fs.writeFileSync('work/growth/v12-browser.json',JSON.stringify({results,errors},null,2));}
 console.log('Catalogue EN at 390/1440: comparison, all family filters, no-results/reset; four product galleries and quote links; axe checks passed.');

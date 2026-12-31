@@ -1,3 +1,4 @@
+import RigidComparison from '../../../components/RigidComparison';
 import FamilyProductDirectory from "../../../components/FamilyProductDirectory";
 import PackagingDetailNotes from "../../../components/PackagingDetailNotes";
 import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies";
@@ -22,12 +23,12 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  ["What is a custom rigid box?", "A rigid box is a thick, hand-assembled box made from greyboard (typically 1.5 to 3 mm) wrapped with printed or specialty paper. Conventional rigid boxes hold their shape; purpose-designed fold-flat versions can collapse for transport. Rigid boxes are used for luxury gifting, product launches and premium retail presentation."],
+  ["What is a custom rigid box?", "A rigid box has a board shell wrapped in printed or specialty paper. Select board thickness against the packed weight, panel span and opening. Conventional rigid boxes hold their shape; purpose-designed fold-flat versions can collapse for transport. Rigid boxes are used for luxury gifting, product launches and premium retail presentation."],
   ["What structures are available for rigid boxes?", "MTT Packaging coordinates production of magnetic closure boxes, lift-off lid boxes, drawer boxes, shoulder-neck boxes, fold-flat rigid boxes and custom presentation cases. Each structure offers a different opening experience and level of protection."],
   ["What is the MOQ for custom rigid boxes?", "The minimum order quantity for custom rigid boxes is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees). The final specification and quotation depend on the structure, materials, finishes and production method."],
   ["How much does a custom rigid box cost?", "Unit cost depends on size, board thickness, wrapping paper, printing, finishes, insert material and order quantity. Send your specification and quantity for a project-specific quotation; sample charges, tooling and shipping are confirmed separately."],
   ["Can I order a sample before production?", "Yes. Confirm the physical sample before mass production. Ask for the cost and timing of a plain structural sample or a decorated sample against the agreed drawing."],
-  ["How do EU PPWR Article 10 and Article 24 apply to rigid gift boxes?", "Article 10 addresses packaging weight and volume. Article 24 gives sales packaging a separate minimisation requirement by 12 February 2028. The 50% empty-space ceiling for grouped, transport and e-commerce packs in scope applies by the later of 1 January 2030 and three years after the relevant implementing acts enter into force."],
+  ["Does a gift box have the same EU empty-space limit as a shipping carton?", "Classify each layer by its actual use. For sales packaging, keep the space needed for protection and handling. Check grouped, transport and e-commerce packaging separately against the applicable threshold and exceptions. Confirm the assessment with your EU compliance adviser."],
   ["When should rigid box buyers compare LCL with a 20GP or 40HQ container?", "As soon as the packed carton count, gross weight and dimensions are available. Compare quotes covering the same route, dates, delivery and handling. Check pallet and weight limits before relying on a volume estimate."],
 ];
 
@@ -67,11 +68,11 @@ export default function CustomRigidBoxesPage() {
           <p>Custom Rigid Boxes</p>
           <h1>Custom Rigid Boxes for Premium Brands</h1>
           <p>
-            Custom rigid boxes from MTT Packaging in Changzhou, Jiangsu, China use 1.5 to 3 mm
-            greyboard wrapped in printed or specialty paper for magnetic, drawer, lift-off and
-            fold-flat formats. Every run starts with a physical white sample first, from 1,000
-            pieces per design and US$2,000 product value per order.
+            MTT Packaging develops custom rigid boxes in Changzhou, Jiangsu, China. Compare how a lid lifts, a tray slides or a pair of doors meets around your product. Approve the fit on a physical sample before production. Orders start at 1,000 pieces per design and US$2,000 product value per order, excluding freight, samples and other fees.
           </p>
+          <div className="mtt-action-row"><a className="button" href="#compare-rigid">Compare opening styles ↓</a>
+          <a href="#rigid-designs">Browse by structure</a></div>
+          <small className="mtt-design-credit">Image · Lift-off lid concept</small>
         </div>
         <img
           src="/design/rigid-editorial.webp" srcSet="/design/rigid-editorial-480.webp 480w, /design/rigid-editorial-800.webp 800w, /design/rigid-editorial.webp 1440w" sizes="(max-width: 850px) calc(100vw - 48px), 53vw"
@@ -79,45 +80,27 @@ export default function CustomRigidBoxesPage() {
           width="900"
           height="900"
         />
-      </header><section className="catalogue-shell"><a className="button" href="/products?family=rigid" rel="nofollow">View designs, materials &amp; details →</a></section>
-
+      </header>
+      <RigidComparison />
+      <section className="catalogue-shell mtt-extra-boxes">
+        <a href="/products?family=rigid" rel="nofollow">Filter designs by material or use →</a>
+        <a href="/products/boutique-accessory-gift-shoulder">Shoulder box with a padded insert →</a>
+        <a href="/products?structure=stacked-drawers" rel="nofollow">View multi-drawer sets →</a>
+      </section>
       <MttShowcaseVideo compact />
 
-      <section className="industry-section">
-        <div>
-          <p className="section-kicker">Structures</p>
-          <h2>Rigid box structures for every presentation need.</h2>
-        </div>
-        <div className="structure-list">
-          {[
-            ["Magnetic closure", "Hidden magnets create a controlled, satisfying opening. Suited to gift sets, launches and premium retail.", "magnetic"],
-            ["Lift-off lid", "A clean two-piece structure. Versatile, efficient to pack and suitable for single products and collections.", "lift-off"],
-            ["Drawer box", "A sleeve-and-tray format that creates a deliberate sliding reveal. Works well with ribbon pulls.", "drawer"],
-            ["Shoulder-neck", "A raised inner neck seats the removable lid and can leave a visible band. Check lid fit, insert clearance and product removal on the assembled sample.", "shoulder-neck"],
-            ["Fold-flat rigid", "Ships flat and assembles at destination. Compare storage and freight volume using the final carton plan; savings vary by structure and packing method.", "fold-flat"],
-            ["Presentation case", "A hinged or multi-part structure for high-value items, collectibles and luxury accessories.", "presentation"],
-          ].map(([title, desc, image], i) => (
-            <article key={title}>
-              <img src={`/design/rigid-structures/${image}.webp`} alt={`${title} packaging illustration`} width="720" height="720" loading="lazy" style={{display:"block",width:"100%",height:"auto",marginBottom:20}} />
-              <b>0{i + 1}</b>
-              <h3>{title}</h3>
-              <p>{desc}</p>{image==="magnetic"&&<a href="/packaging/magnetic-book-boxes">Explore custom magnetic book boxes →</a>}{image==="lift-off"&&<a href="/packaging/lift-off-lid-boxes">Explore custom lift-off lid boxes →</a>}{image==="drawer"&&<a href="/packaging/drawer-boxes">Explore custom drawer &amp; two-drawer boxes →</a>}{image==="fold-flat"&&<a href="/packaging/collapsible-rigid-boxes">Explore collapsible rigid boxes &amp; CBM savings →</a>}{image==="shoulder-neck"&&<a href="/products/boutique-accessory-gift-shoulder">See a shoulder-neck box with a padded insert →</a>}
-            </article>
-          ))}
-        </div>
-      </section>
 
       <section className="industry-priorities">
         <div>
           <p className="section-kicker light">Materials & finishes</p>
-          <h2>Premium materials and controlled finishing.</h2>
+          <h2>What to specify on the sample.</h2>
           <p style={{ marginTop: "12px", fontSize: "14px" }}>
             Compare board calipers in our <a href="/materials" style={{ color: "#fff", textDecoration: "underline" }}>materials library &amp; GSM converter</a>, review <a href="/finishes" style={{ color: "#fff", textDecoration: "underline" }}>surface finishes</a>, check our <a href="/samples" style={{ color: "#fff", textDecoration: "underline" }}>white-dummy sampling service</a>, or explore <a href="/industries/supplement-wellness-packaging" style={{ color: "#fff", textDecoration: "underline" }}>supplement &amp; wellness packaging</a> and <a href="/industries/corporate-gift-packaging" style={{ color: "#fff", textDecoration: "underline" }}>corporate gift boxes</a>.
           </p>
         </div>
         <div>
           {[
-            ["Greyboard core", "1.5–3mm greyboard selected by density and stiffness for the structure and product weight."],
+            ["Greyboard core", "Agree board weight and measured thickness separately. Trial the longest unsupported panel with the product loaded."],
             ["Wrapping papers", "Coated, uncoated, textured and specialty papers. Each changes print behavior, foil adhesion and tactile feel."],
             ["Foil & embossing", "Metallic, pigment and holographic foils. Embossing and debossing for tactile brand marks."],
           ].map(([title, desc]) => (
@@ -139,7 +122,7 @@ export default function CustomRigidBoxesPage() {
         <p><strong>Double-door rigid boxes:</strong> verify left-and-right door symmetry, center seam gap, dual-hinge allowance and upright balance before approving tooling. Explore our dedicated <a href="/packaging/double-door-rigid-boxes">custom double-door rigid boxes hub</a> or <a href="/industries/wine-spirits-packaging">wine and spirits presentation boxes</a> for twin-bottle and upright display examples.</p>
         <p><strong>Shaped rigid boxes:</strong> provide a drawing or reference with the internal dimensions and product weight. Angled corners, separate lids and inserts need a physical fit check before the shape and wrapping details are approved.</p>
         <p>When comparing rigid box manufacturers, give each the same contents list and use our <a href="/insights/compare-custom-packaging-supplier-quotes">supplier quotation audit checklist</a> to confirm whether board gsm, insert assembly, sample fees, tooling and Incoterms match. For example, the <a href="/products/facial-oil-and-stone-book">face oil bottle and stone gift box</a> needs two fitted wells. A quote for the outer box alone leaves that part of the cost open.</p>
-        <p>For wholesale orders and new brands alike, the minimum is 1,000 pieces per design. Send the quantity per design, product dimensions and destination for a <a href="/request-a-quote?product_family=rigid" rel="nofollow">project-specific quote</a>; sample, tooling and shipping terms are confirmed separately.</p>
+        <p>For wholesale orders and new brands alike, the minimum is 1,000 pieces per design and US$2,000 in product value per order. Send the quantity per design, product dimensions and destination for a <a href="/request-a-quote?product_family=rigid" rel="nofollow">project-specific quote</a>; sample, tooling and shipping terms are confirmed separately.</p>
       </section>
       <FamilyProductDirectory family="rigid" />
       <BuyerPlanning kind="rigid" />
@@ -170,7 +153,7 @@ export default function CustomRigidBoxesPage() {
               </tr>
               <tr>
                 <th scope="row">03 · Box &amp; wrap unit cost</th>
-                <td>Internal dimensions (L × W × H), 1.5–3 mm greyboard grade, specialty/coated wrap paper and finish count.</td>
+                <td>Internal dimensions (L × W × H), board grade and measured thickness, specialty/coated wrap paper and finish count.</td>
                 <td>Unit price tier at 1,000+ pcs per design; verified against the signed sample specification.</td>
               </tr>
               <tr>
@@ -190,7 +173,7 @@ export default function CustomRigidBoxesPage() {
       </section>
 
       <section className="purchase-guide" aria-labelledby="ppwr-art10-art24-guide">
-        <p className="section-kicker">EU PPWR Design &amp; Freight Planning · Updated 2026-12-22</p>
+        <p className="section-kicker">EU PPWR Design &amp; Freight Planning · Updated 2026-12-30</p>
         <h2 id="ppwr-art10-art24-guide">How do EU PPWR Article 10 and Article 24 affect custom rigid box design and shipping?</h2>
         <p>
           Under <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng">Regulation (EU) 2025/40</a>, identify the function of each layer first.
@@ -198,7 +181,7 @@ export default function CustomRigidBoxesPage() {
           Document the function of raised platforms and double walls. Check features serving only to increase perceived size against Article 10(2) and its exceptions.
           Under Article 24(4), minimise empty space in sales packaging by 12 February 2028 while preserving necessary functions.
           For grouped, transport and e-commerce packaging in scope, Article 24 sets a maximum empty-space ratio of 50% by the later of 1 January 2030 and three years after the relevant implementing acts enter into force.
-          Filling materials such as air cushions count as empty space. Confirm the method, role and applicable exemptions for the actual pack.
+          Filling materials such as air cushions count as empty space. Confirm the method, role and applicable exemptions for the actual pack. Check the <a href="https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52026XC03084">European Commission guidance on minimisation</a> with the party responsible for each layer.
         </p>
         <div style={{ overflowX: "auto" }} role="region" aria-label="EU PPWR Article 10 vs Article 24 and rigid box freight matrix" tabIndex={0}>
           <table>
@@ -293,6 +276,7 @@ export default function CustomRigidBoxesPage() {
                 {q}<span style={{ fontSize: "24px" }}>+</span>
               </summary>
               <p style={{ maxWidth: "650px", lineHeight: 1.7, color: "#667168", fontSize: "14px", marginTop: "12px" }}>{a}</p>
+              {q.startsWith('Does a gift box')&&<a href="#ppwr-art10-art24-guide">See the layer-by-layer guidance and primary sources</a>}
             </details>
           ))}
         </div>

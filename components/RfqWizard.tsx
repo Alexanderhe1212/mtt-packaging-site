@@ -3,6 +3,8 @@
 import { useRef, useState } from 'react';
 import { DISCOVERY_SOURCE_OPTIONS } from '../lib/analytics';
 import { FIT_QUANTITIES, quantityLabel } from '../lib/sample-fit';
+import ProjectReadback, {type BriefCheck} from './ProjectReadback';
+import {industries,rigidTypes,samples,type BuyerIntent,type readPlan} from '../lib/buyer-brief';
 import CalcQuoteSummary from './CalcQuoteSummary';
 import QuoteReadinessPreview from './QuoteReadinessPreview';
 
@@ -19,6 +21,11 @@ const STEPS: Array<{ id: WizardStep; short: string; title: string }> = [
 ];
 
 const FIELD_STEP_MAP: Record<string, WizardStep> = {
+  compare_structure: 1,
+  project_code: 1,
+  project_revision: 1,
+  estimate_preferences: 1,
+  exact_quantity: 2,
   packagingType: 1,
   industry: 1,
   message: 1,
@@ -57,11 +64,13 @@ const LABEL_STYLE: React.CSSProperties = {
   color: '#5f6961',
 };
 
-export default function RfqWizard() {
+export default function RfqWizard({intent,plan}:{intent:BuyerIntent;plan:ReturnType<typeof readPlan>}) {
+  const [hints,setHints]=useState<BriefCheck>({quantity:'',box:'',product:''});
   const [step, setStep] = useState<WizardStep>(1);
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
   const containerRef = useRef<HTMLDivElement>(null);
 
+  const firstProblem = useRef<HTMLElement | null>(null);
   const currentMeta = STEPS[step - 1];
   const progressPct = showAll ? 100 : Math.round((step / STEPS.length) * 100);
 
@@ -93,21 +102,51 @@ export default function RfqWizard() {
     const target = event.target as HTMLElement | null;
     const name = target?.getAttribute('name') || '';
     const owningStep = FIELD_STEP_MAP[name];
-    if (!showAll && owningStep && owningStep !== step) {
+    if (showAll || !target || !owningStep) return;
+    // Browser constraint validation can signal every invalid control in one pass.
+    // Bring forward just the first invalid panel and expose it before focusing.
+    if (firstProblem.current) {
+      event.preventDefault();
+      return;
+    }
+    firstProblem.current = target;
+    const hidden = owningStep !== step;
+    if (hidden) {
+      event.preventDefault();
       setStep(owningStep);
     }
+    requestAnimationFrame(() => {
+      if (hidden && target.isConnected && !target.closest?.('[inert]')) {
+        target.focus();
+        (target as HTMLInputElement).reportValidity?.();
+      }
+      firstProblem.current = null;
+    });
   };
 
   const stepClassName = (stepNum: WizardStep) =>
     showAll || step === stepNum ? 'rfq-wizard-step is-active' : 'rfq-wizard-step is-collapsed';
 
   return (
-    <div ref={containerRef} className="rfq-wizard" onInvalidCapture={handleInvalidCapture}>
-      <div className="rfq-wizard-header" aria-label="Quote form progress">
+    <div ref={containerRef} className="rfq-wizard mtt-project" onInvalidCapture={handleInvalidCapture}>
+      <input type="hidden" name="buyer_entry" value={intent.via}/>
+      {intent.code&&<>
+        <input type="hidden" name="reference_sku" value={intent.code}/>
+        <input type="hidden" name="reference_structure" value={intent.originStructure}/>
+        <div className="mtt-reference">
+          <strong>Design reference · {intent.code} · {intent.reference}</strong>
+          <p>{intent.action||'Use this concept as a starting point. Confirm the actual contents, size and assembly on a physical sample.'}</p>
+          <a href="/request-a-quote">Start a separate brief without this design</a>
+        </div>
+      </>}
+      {intent.via==='estimator'&&<p className="mtt-reference" role="status">{plan?
+        'Estimator choices copied from this tab. Check the editable settings below. The cost index is not a quote.':
+        'Only the box style is available. Re-enter quantities, board and finish below or reopen the estimator in this tab.'}</p>}
+      <div className="rfq-wizard-header" role="group" aria-label="Quote form progress">
         <div className="rfq-wizard-top">
           <div>
             <p className="rfq-wizard-step-label">
-              {showAll ? 'All 3 Steps Expanded' : currentMeta.title}
+              {showAll ? 'Your packaging brief' : currentMeta.title}
             </p>
             <p className="rfq-wizard-step-hint">
               Changzhou OEM factory · MOQ 1,000 pieces per design and US$2,000 product value per order
@@ -123,7 +162,7 @@ export default function RfqWizard() {
           </button>
         </div>
 
-        <div
+        {!showAll&&<div
           className="rfq-wizard-bar-track"
           role="progressbar"
           aria-valuenow={progressPct}
@@ -132,23 +171,16 @@ export default function RfqWizard() {
           aria-label="Quote wizard progress"
         >
           <div className="rfq-wizard-bar-fill" style={{ width: `${progressPct}%` }} />
-        </div>
+        </div>}
 
         <ol className="rfq-wizard-tabs">
           {STEPS.map((item) => {
             const isCurrent = !showAll && step === item.id;
-            const isCompleted = showAll || step > item.id;
             return (
               <li key={item.id}>
                 <button
                   type="button"
-                  className={
-                    isCurrent
-                      ? 'rfq-wizard-tab is-current'
-                      : isCompleted
-                        ? 'rfq-wizard-tab is-done'
-                        : 'rfq-wizard-tab'
-                  }
+                  className={isCurrent ? 'rfq-wizard-tab is-current' : 'rfq-wizard-tab'}
                   aria-current={isCurrent ? 'step' : undefined}
                   onClick={() => {
                     if (showAll) setShowAll(false);
@@ -156,7 +188,7 @@ export default function RfqWizard() {
                   }}
                 >
                   <span className="rfq-wizard-tab-num" aria-hidden="true">
-                    {isCompleted && !isCurrent ? '✓' : item.id}
+                    {item.id}
                   </span>
                   <span className="rfq-wizard-tab-text">{item.short}</span>
                 </button>
@@ -170,6 +202,7 @@ export default function RfqWizard() {
       <div
         data-wizard-step="1"
         className={stepClassName(1)}
+        inert={!showAll && step !== 1}
         onFocusCapture={() => {
           if (!showAll && step !== 1) setStep(1);
         }}
@@ -181,12 +214,10 @@ export default function RfqWizard() {
               <span>
                 Packaging Type <span style={{ color: '#cc4444' }}>*</span>
               </span>
-              <select name="packagingType" required style={SELECT_STYLE}>
+              <select name="packagingType" defaultValue={intent.primary} required style={SELECT_STYLE}>
                 <option value="">Select type</option>
                 <option value="Rigid Box">Rigid Box</option>
-                <option value="Magnetic Closure Box">Magnetic Closure Box</option>
-                <option value="Drawer Box">Drawer Box</option>
-                <option value="Shoulder-Neck Box">Shoulder-Neck Box</option>
+                {Object.values(rigidTypes).map(type=><option key={type} value={type}>{type}</option>)}
                 <option value="Folding Carton">Folding Carton</option>
                 <option value="Corrugated Box">Corrugated Box</option>
                 <option value="Paper Bag">Paper Bag</option>
@@ -202,19 +233,32 @@ export default function RfqWizard() {
 
             <label style={LABEL_STYLE}>
               <span>Product Industry (optional)</span>
-              <select name="industry" style={SELECT_STYLE}>
+              <select name="industry" defaultValue={intent.industry} style={SELECT_STYLE}>
                 <option value="">Select industry (optional)</option>
-                <option value="Fragrance & Perfume">Fragrance &amp; Perfume</option>
-                <option value="Cosmetics & Skincare">Cosmetics &amp; Skincare</option>
-                <option value="Jewelry & Watches">Jewelry &amp; Watches</option>
-                <option value="Luxury Gifting & Spirits">Luxury Gifting &amp; Spirits</option>
-                <option value="Consumer Electronics & Retail">Consumer Electronics &amp; Retail</option>
-                <option value="Confectionery & Specialty Food">Confectionery &amp; Specialty Food</option>
+                {Object.values(industries).sort().map(name=><option key={name} value={name}>{name}</option>)}
                 <option value="Other">Other</option>
               </select>
             </label>
           </div>
 
+          <label style={LABEL_STYLE}>
+            <span>Compare a second rigid box (optional)</span>
+            <select name="compare_structure" defaultValue={intent.secondary} style={SELECT_STYLE}>
+              <option value="">No second option</option>
+              {Object.values(rigidTypes).map(type=><option key={type} value={type}>{type}</option>)}
+            </select>
+          </label>
+          {intent.via==='estimator'&&<label style={LABEL_STYLE}>
+            <span>Board, insert and finishes (editable)</span>
+            <input name="estimate_preferences" maxLength={280} defaultValue={plan?.spec||''} style={INPUT_STYLE}/>
+          </label>}
+          <details className="mtt-job-reference">
+            <summary>Add your project ID or revision <small>Optional</small></summary>
+            <div className="rfq-grid-2">
+              <label style={LABEL_STYLE}>Project ID<input name="project_code" maxLength={64} style={INPUT_STYLE} placeholder="e.g. GIFT-04"/></label>
+              <label style={LABEL_STYLE}>Artwork or sample revision<input name="project_revision" maxLength={32} style={INPUT_STYLE} placeholder="e.g. B2"/></label>
+            </div>
+          </details>
           <label style={LABEL_STYLE}>
             <span>What are you packing? (optional)</span>
             <textarea
@@ -243,6 +287,7 @@ export default function RfqWizard() {
       <div
         data-wizard-step="2"
         className={stepClassName(2)}
+        inert={!showAll && step !== 2}
         onFocusCapture={() => {
           if (!showAll && step !== 2) setStep(2);
         }}
@@ -252,14 +297,30 @@ export default function RfqWizard() {
           <div className="rfq-grid-2">
             <label style={LABEL_STYLE}>
               <span>
-                Estimated Quantity <span style={{ color: '#cc4444' }}>*</span>
+                Estimated pieces per design <span style={{ color: '#cc4444' }}>*</span>
               </span>
-              <select name="quantity" required style={SELECT_STYLE}>
+              <select name="quantity" defaultValue={plan?.quantity||""} required style={SELECT_STYLE}>
                 <option value="">Select quantity</option>
+                <option value="Below 1,000">Below 1,000 pieces · review options</option>
                 {FIT_QUANTITIES.map(q => <option value={q} key={q}>{quantityLabel(q)}</option>)}
               </select>
             </label>
 
+            <label style={LABEL_STYLE}>
+              <span>Exact pieces per design (optional)</span>
+              <input type="text" inputMode="numeric" maxLength={11} name="exact_quantity" aria-describedby="mtt-qty-hint" placeholder="e.g. 2,500" defaultValue={plan?.pieces||''} style={INPUT_STYLE}/>
+            </label>
+          </div>
+          <p id="mtt-qty-hint" className="mtt-input-hint" role="status">{hints.quantity}</p>
+          <div className="rfq-grid-2">
+            <label style={LABEL_STYLE}>
+              <span>Box measurement refers to</span>
+              <select name="box_dimension_basis" style={SELECT_STYLE}>
+                <option value="Inside box">Inside the box</option>
+                <option value="Outside box">Outside the closed box</option>
+                <option value="Box size to confirm">To be confirmed</option>
+              </select>
+            </label>
             <label style={LABEL_STYLE}>
               <span>Reference image or artwork link (optional)</span>
               <input
@@ -274,22 +335,24 @@ export default function RfqWizard() {
 
           <div className="rfq-grid-2">
             <label style={LABEL_STYLE}>
-              <span>Finished Internal Box Dimensions (L x W x H)</span>
+              <span>Box size · L × W × H and unit</span>
               <input
-                name="boxDimensions"
+                aria-describedby="mtt-hint-box" maxLength={500} name="boxDimensions"
                 type="text"
                 placeholder="e.g. 200 x 150 x 80 mm"
                 style={INPUT_STYLE}
               />
+              <small id="mtt-hint-box" className="mtt-input-hint">{hints.box}</small>
             </label>
             <label style={LABEL_STYLE}>
-              <span>Product Dimensions</span>
+              <span>Product size · include caps and fittings</span>
               <input
-                name="productDimensions"
+                aria-describedby="mtt-hint-product" maxLength={500} name="productDimensions"
                 type="text"
                 placeholder="e.g. 180 x 130 x 60 mm"
                 style={INPUT_STYLE}
               />
+              <small id="mtt-hint-product" className="mtt-input-hint">{hints.product}</small>
             </label>
           </div>
 
@@ -348,6 +411,7 @@ export default function RfqWizard() {
       <div
         data-wizard-step="3"
         className={stepClassName(3)}
+        inert={!showAll && step !== 3}
         onFocusCapture={() => {
           if (!showAll && step !== 3) setStep(3);
         }}
@@ -361,6 +425,7 @@ export default function RfqWizard() {
               </span>
               <input
                 name="name"
+                pattern=".*\S.*"
                 autoComplete="name"
                 type="text"
                 required
@@ -390,6 +455,7 @@ export default function RfqWizard() {
               </span>
               <input
                 name="country"
+                pattern=".*\S.*"
                 autoComplete="country-name"
                 type="text"
                 required
@@ -411,14 +477,15 @@ export default function RfqWizard() {
 
           <div className="rfq-grid-2">
             <label style={LABEL_STYLE}>
-              <span>White-Dummy Sampling Preference (optional)</span>
-              <select name="white_dummy_option" style={SELECT_STYLE}>
+              <span>Next step for this project</span>
+              <select name="white_dummy_option" defaultValue={intent.stage||samples.white} style={SELECT_STYLE}>
                 <option value="Physical white dummy before decorated proof (Recommended)">
                   Physical white dummy before decorated proof (Recommended)
                 </option>
                 <option value="White dummy + printed pre-production sample">
                   White dummy + printed pre-production sample
                 </option>
+                <option value={samples.signoff}>{samples.signoff}</option>
                 <option value="Itemized budget quote first, sample after review">
                   Itemized budget quote first, sample after review
                 </option>
@@ -438,6 +505,7 @@ export default function RfqWizard() {
             </label>
           </div>
 
+          <ProjectReadback onHints={setHints}/>
           <div className="rfq-wizard-submit-wrap">
             {!showAll && (
               <div className="rfq-wizard-nav rfq-wizard-nav-submit">

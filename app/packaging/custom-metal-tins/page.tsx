@@ -1,16 +1,19 @@
+import { products } from '../../../lib/products';
+import DesignLabel from '../../../components/DesignLabel';
+import { ProductView } from '../../../components/ProductGallery';
 import { SiteNav, SiteFooter } from '../../../components/SiteNav';
 import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
 
 export const metadata = {
   title: 'Custom Metal Tins & Metal Containers | MTT Packaging',
   description:
-    'Custom metal tins in 0.23 to 0.28 mm tinplate with food-grade lacquer and matched gift boxes. Physical sample first, MOQ 1,000 pcs & US$2,000/order.',
+    'Compare custom metal tins, lid options, tooling and matching paper gift boxes. Agree the coating, fill method and sample checks before bulk production.',
   alternates: { canonical: '/packaging/custom-metal-tins' },
   openGraph: {
     type: 'website' as const,
     title: 'Custom Metal Tins & Metal Containers | MTT Packaging',
     description:
-      'Custom metal tins in 0.23 to 0.28 mm tinplate with food-grade lacquer and matched gift boxes. Physical sample first, MOQ 1,000 pcs & US$2,000/order.',
+      'Compare custom metal tins, lid options, tooling and matching paper gift boxes. Agree the coating, fill method and sample checks before bulk production.',
     url: '/packaging/custom-metal-tins',
     images: ['/products/mtt-r0201-3.webp'],
   },
@@ -18,7 +21,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Custom Metal Tins & Metal Containers | MTT Packaging',
     description:
-      'Custom metal tins in 0.23 to 0.28 mm tinplate with food-grade lacquer and matched gift boxes. Physical sample first, MOQ 1,000 pcs & US$2,000/order.',
+      'Compare custom metal tins, lid options, tooling and matching paper gift boxes. Agree the coating, fill method and sample checks before bulk production.',
     images: ['/products/mtt-r0201-3.webp'],
   },
 };
@@ -93,11 +96,7 @@ export default function Page() {
           <p>Changzhou Factory · MOQ 1,000 pcs &amp; US$2,000/order</p>
           <h1>Custom Metal Tins</h1>
           <p>
-            Order custom metal tins and tinplate containers from our Changzhou, Jiangsu, China factory in 0.23 to 0.28 mm{' '}
-            <a href="https://www.iso.org/standard/85098.html" target="_blank" rel="noopener noreferrer">
-              ISO 11949 electrolytic tinplate
-            </a>{' '}
-            with coordinated rigid gift boxes and inserts. Bulk production starts at MOQ 1,000 pcs per design and US$2,000 per order, always beginning with an approved physical sample before tooling or mass production.
+            Start with the container, the paper outer box or both. Our team in Changzhou, Jiangsu, China can review each item separately. Send the filled size, lid style and intended use so we can check tooling, coating requirements and physical sampling. Minimum 1,000 pieces per design and US$2,000 in product value per order, excluding freight, samples and other fees.
           </p>
           <a
             className="button"
@@ -121,7 +120,7 @@ export default function Page() {
             height="500"
           />
           <figcaption>
-            Two-tin gift-set design reference from MTT Packaging (Changzhou, Jiangsu, China). Confirm tinplate gauge, internal lacquer, and outer-box fit on physical samples.
+            Design concept · Paper presentation box for two tins from MTT Packaging (Changzhou, Jiangsu, China). Confirm tinplate gauge, internal lacquer, and outer-box fit on physical samples.
           </figcaption>
         </figure>
       </header>
@@ -277,6 +276,14 @@ export default function Page() {
           For direct-contact applications, specify the contents and request the relevant material and internal-coating documentation for the intended use. A gift-set image cannot establish those properties.
         </p>
 
+        <h2>Compare three metal containers</h2>
+        <p>Choose a body and lid here. If you already have filled tins, use the separate paper packaging list below.</p>
+        <div className="product-grid">
+          {products.filter(p=>p.family==='metal').map(p=><a className="product-card" key={p.code} href={`/products/${p.slug}`}>
+            <ProductView src={p.image} alt={p.structureName} card/>
+            <div><DesignLabel item={p}/><h3>{p.structureName}</h3><p>{p.logic}</p></div>
+          </a>)}
+        </div>
         <h2>Coordinate an existing paper-box design</h2>
         <p>
           Explore the <a href="/products/tea-tin-pairing-lift-off">two-tin lift-off gift box</a>,{' '}

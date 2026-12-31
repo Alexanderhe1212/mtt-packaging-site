@@ -1,3 +1,4 @@
+import {IndustryPair} from '../../../components/RigidStudy';
 import CosmeticsPlanning from '../../../components/CosmeticsPlanning';
 import IndustryProducts from '../../../components/IndustryProducts';
 import PackagingDetailNotes from "../../../components/PackagingDetailNotes";
@@ -94,6 +95,24 @@ export default async function IndustryPage({
         </div>
         <img src={item.image} alt={item.imageAlt} width="900" height="900" />
       </header>
+      <IndustryPair slug={item.slug} quoteIndustry={item.quoteIndustry}/>
+      {item.slug==='gift-set-pr-kit-packaging'&&
+       <section className="mtt-action-guide" aria-labelledby="gift-pack-sequence">
+         <p className="mtt-overline">PR kit packing trial</p>
+         <h2 id="gift-pack-sequence">Will the recipient see the intended gift first?</h2>
+         <p>Request one complete set with the mailing protection, campaign card, gifts and any bag. Give the packer the same version of the packing sequence used for the sample.</p>
+         <div className="mtt-table-wrap" tabIndex={0} role="region" aria-labelledby="kit-trial"><table className="mtt-buy-table">
+           <caption id="kit-trial">Plan the trial in the order the recipient opens the kit</caption>
+           <thead><tr><th scope="col">Moment</th><th scope="col">Trial action</th><th scope="col">Revision to request</th></tr></thead>
+           <tbody>
+             <tr><th scope="row">Unpacking</th><td>Lift the gift box out of the mailer by hand.</td><td>Add hand clearance where a tight outer wall scuffs the printed wrap.</td></tr>
+             <tr><th scope="row">First view</th><td>Open with the card and tissue in place.</td><td>Relocate the card if it hides the main gift or presses on a cap.</td></tr>
+             <tr><th scope="row">Removal</th><td>Take out the smallest item before the largest.</td><td>Change a finger recess or pull direction if a neighbouring item shifts.</td></tr>
+             <tr><th scope="row">Second version</th><td>Pack the heaviest variant using the same insert.</td><td>Separate the insert drawings if one version leaves an unsupported gap.</td></tr>
+           </tbody>
+         </table></div>
+         <p>Flag each version and quantity in the <a href="/request-a-quote?via=industry&amp;industry=gift&amp;product_family=rigid" rel="nofollow">gift set brief</a>. Include the actual delivery route before specifying the transit pack.</p>
+       </section>}
       {item.slug === "perfume-fragrance-packaging" && <FragrancePlanning />}
       {item.slug === "cosmetics-skincare-packaging" && <CosmeticsPlanning />}
       {item.slug === "wine-spirits-packaging" && (
@@ -537,15 +556,20 @@ export default async function IndustryPage({
           <a className="button" href="/insights/perfume-box-insert-design">Read the Perfume Insert Guide →</a>
         </aside>
       )}
-      <aside>
+      <aside data-application-brief={item.slug} aria-labelledby="industry-brief-heading">
         <p>Custom project · MTT Packaging</p>
-        <h2>
+        <h2 id="industry-brief-heading">
           Share the product size, quantity and presentation target with Hugo.
         </h2>
-        <a className="button" href={`https://wa.me/8617207110964?text=${encodeURIComponent(`Hi Hugo! I'm looking for custom ${item.eyebrow.toLowerCase()} packaging. I have a project to discuss.`)}`} target="_blank" rel="noreferrer">
-          WhatsApp Hugo ↗
-        </a>
-        <p style={{ marginTop: '12px', fontSize: '12px', color: '#8a9a8d' }}>Message Hugo on WhatsApp for a quick response about your project.</p>
+        <div className="industry-brief-actions">
+          <a className="button" href={`/request-a-quote?via=industry&industry=${item.quoteIndustry}`} rel="nofollow">
+            Request a quote →
+          </a>
+          <a href={`https://wa.me/8617207110964?text=${encodeURIComponent(`Hi Hugo! I'm looking for custom ${item.eyebrow.toLowerCase()} packaging. I have a project to discuss.`)}`} target="_blank" rel="noreferrer">
+            WhatsApp Hugo ↗
+          </a>
+        </div>
+        <p className="industry-brief-hint">You can change the industry on the quote form.</p>
       </aside>
       {item.slug === "perfume-fragrance-packaging" && <BuyerPlanning kind="perfume" />}
       <PackagingDetailNotes kind={item.slug.startsWith("perfume") ? "fragrance" : item.slug.startsWith("cosmetics") ? "skincare" : item.slug.startsWith("jewelry") ? "jewelry" : "gift"}/><RelatedPackagingStudies ids={item.slug.startsWith("perfume") ? ["fragrance","modular"] : item.slug.startsWith("cosmetics") ? ["skincare"] : item.slug.startsWith("jewelry") ? ["jewelry"] : item.slug.startsWith("wine") ? ["glass","collector"] : item.slug.startsWith("tea") ? ["tea","collector"] : ["collector","tea"]}/><SiteFooter />

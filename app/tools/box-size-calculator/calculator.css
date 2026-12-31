@@ -72,3 +72,5 @@
 @media(max-width:900px){.calc-page .calc-v2-layout,.calc-page .calc-content-grid{grid-template-columns:1fr}.calc-page .calc-related-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.calc-page .calc-v2-quote-actions,.calc-page .calc-related-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.calc-page .calc-v2-hero,.calc-page .calc-v2-section,.calc-page .calc-content-section,.calc-page .calc-faq-section,.calc-page .calc-related-section{padding:28px 20px}.calc-page .calc-v2-step,.calc-page .calc-v2-results{padding:16px}.calc-page .calc-v2-grid-2{grid-template-columns:1fr}}
+.calc-page .calc-v2-manual{display:grid;gap:.55rem;margin-block:1rem;line-height:1.5}
+.calc-page .calc-v2-manual textarea{width:100%;min-width:0;box-sizing:border-box;resize:vertical;padding:.8rem;color:#112a27;background:white;border:1px solid #829d94;border-radius:8px;font:inherit}

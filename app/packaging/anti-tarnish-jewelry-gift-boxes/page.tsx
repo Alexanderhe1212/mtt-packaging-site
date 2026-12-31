@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r0402-0.webp",
-        width: 900,
-        height: 900,
+        width: 500,
+        height: 500,
         alt: "Custom anti-tarnish suede-lined jewelry drawer gift box for sterling silver pendants",
       },
     ],

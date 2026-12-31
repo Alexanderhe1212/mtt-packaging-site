@@ -1,10 +1,11 @@
+import FaqPermalinks from '../../components/FaqPermalinks';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 
 const pageTitle = "Custom Packaging FAQ: MOQ, Sampling & Freight | MTT";
 const pageDescription =
-  "Verified B2B answers on MTT Packaging MOQ (1,000 pcs / US$2,000), white-dummy sampling, greyboard vs. MDF, Pantone Delta E, lead time, EU PPWR and CBM.";
+  "Plan a rigid box order with MTT Packaging. Check minimums, dimensions, sample approval, materials, colour proofs, inspection and shipping volume.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -19,9 +20,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/design/development-worktable.webp",
-        width: 1200,
-        height: 900,
-        alt: "MTT Packaging development worktable with custom rigid box samples and board swatches",
+        width: 1440,
+        height: 1080,
+        alt: "Concept view of boxes and paper swatches on a packaging worktable",
       },
     ],
   },
@@ -38,6 +39,7 @@ type FaqGroup = {
   kicker: string;
   heading: string;
   items: Array<{
+    id: string;
     q: string;
     a: string;
     linkHref?: string;
@@ -53,19 +55,22 @@ const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "What is MTT Packaging's minimum order quantity (MOQ) and minimum order value?",
-        a: "Custom packaging orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Each unique size, structure or print version is treated as a separate design for die-cutting and press setup.",
+        id: "ask-order-minimum",
+        a: "MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees. List the quantity for each design. If several versions use one structure, show what changes in size, artwork or insert so we can review the split.",
         linkHref: "/request-a-quote",
         linkLabel: "Request a project quote →",
       },
       {
         q: "What cost items are included or separated in a custom packaging quotation?",
-        a: "MTT separates five cost drivers so you can compare quotes like-for-like: physical sample charges, one-time cutting or foil/emboss tooling dies, unit box and wrap price, fitted insert and accessory cost, and export carton packing plus freight under agreed Incoterms.",
+        id: "ask-price-breakdown",
+        a: "Ask for a unit price covering the box, wrap and fitted parts, then list sampling, tooling, packing and freight separately. Check which tools can be reused if you reorder. Compare quotes using the same delivery point, artwork revision and quantity per design.",
         linkHref: "/insights/compare-custom-packaging-supplier-quotes",
         linkLabel: "Read the supplier quote comparison guide →",
       },
       {
         q: "Which details do you need to prepare a factory quote?",
-        a: "Share product dimensions (Length × Width × Height in mm), filled product weight, target structure or opening style, quantity per design, insert preference, artwork or finish references, delivery country and target schedule. Flag any undecided items so our Changzhou team can recommend practical options.",
+        id: "ask-dimensions",
+        a: "Send the maximum product length, width and height in its packing position, including cap and decoration. Label the units and add filled weight, quantity by design, destination and target date. If you have a box drawing, mark each size as internal or external. A photo helps us check orientation.",
         linkHref: "/contact",
         linkLabel: "Contact our Changzhou team →",
       },
@@ -78,19 +83,22 @@ const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "Why does MTT require a physical white-dummy sample before mass production?",
-        a: "A structural white-dummy sample uses unprinted production-grade board to verify internal cavity clearance, lid friction, magnet pull balance, hinge flex and finger-lift product removal with your actual item before committing to printing plates and bulk tooling. A decorated sample then confirms artwork registration and finishes.",
+        id: "ask-sample-approval",
+        a: "Use an unprinted sample with the actual product to check support, lid movement and grip access. Use a decorated sample for print, wrap, foil and surface appearance. Identify the approved version and record any differences between the proof and the intended bulk materials before production.",
         linkHref: "/samples",
         linkLabel: "Explore our white-dummy & printed sampling service →",
       },
       {
         q: "How long do physical sampling and bulk production take?",
-        a: "Physical sampling typically takes 7 to 14 days depending on structural complexity and finish requirements. Bulk production typically takes 20 to 35 days after written approval of the physical sample and final artwork, before export transit.",
+        id: "ask-schedule",
+        a: "Ask for a sample date after the drawing, materials and product reference are ready. Agree a separate bulk schedule after approval of the physical sample and artwork. Include time for revisions, transit and the receiving appointment when planning a launch.",
         linkHref: "/how-we-work",
         linkLabel: "See our four-stage production workflow →",
       },
       {
         q: "How is quality checked before goods leave the Changzhou factory?",
-        a: "Production runs are checked against the signed physical sample and specification sheet covering structure, closure feel, insert fit, print registration, surface scuffing and export carton packing, using agreed AQL sampling inspection criteria.",
+        id: "ask-inspection",
+        a: "Agree the reference sample, dimensions and defect criteria for your project. Review material and print, then fit and closure on the packed item. Specify the inspection method, report and release conditions in the order. Arrange any third-party inspection before confirming the dispatch schedule.",
         linkHref: "/quality-control",
         linkLabel: "Review our quality control standards →",
       },
@@ -103,19 +111,22 @@ const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "When should I choose rigid greyboard versus MDF for a custom gift box?",
-        a: "Most luxury rigid gift boxes use 1.5 to 3.0 mm high-density greyboard (roughly 950 to 1,800 gsm) wrapped in coated or specialty paper because it delivers sharp V-grooved edges at lower unit weight and simpler fiber recyclability. MDF is reserved for ultra-heavy spirits decanters or hardware-hinged keepsake cases where extra wall mass justifies higher weight, cost and disposal trade-offs.",
+        id: "ask-board-choice",
+        a: "Start with wrapped greyboard for a paper-covered gift box. Consider MDF if hardware or the intended load calls for a different support. Compare the finished weight, corner detail, fastening method and freight for both options before choosing. Confirm the board specification on a loaded sample.",
         linkHref: "/insights/greyboard-vs-mdf-rigid-gift-box-guide",
         linkLabel: "Compare greyboard vs. MDF rigid boxes →",
       },
       {
         q: "How do you control Pantone spot colors and Delta E across boxes, inserts and bags?",
-        a: "Because coated art paper, uncoated specialty paper and textured wraps absorb ink differently, specify Pantone PMS references alongside physical color masters, target substrate, protective lamination and acceptable Delta E2000 tolerance before press sign-off. Review paired components side by side under consistent lighting during physical sampling.",
+        id: "ask-colour-proof",
+        a: "Supply the colour reference and identify each paper, fabric and coating. Approve proofs on the intended surfaces under agreed lighting. If the order uses Delta E, specify the measurement method, reference, instrument settings and acceptance limit in writing. Check foil and textured finishes visually as well.",
         linkHref: "/insights/packaging-color-tolerance-delta-e-pantone-proof-guide",
         linkLabel: "Read the Delta E & Pantone proof guide →",
       },
       {
         q: "Does a paperboard rigid box protect loose-leaf tea, coffee or chocolate from moisture?",
-        a: "No. Paperboard rigid boxes and folding cartons are secondary outer packaging. Moisture-sensitive products require a sealed primary barrier such as a food-grade metal tin, laminated foil pouch or certified food-contact liner placed inside the fitted custom box.",
+        id: "ask-food-barrier",
+        a: "Treat the gift box as secondary packaging. Specify the sealed primary pack and its barrier requirements with your food packaging team. Identify any direct-contact component and request evidence for the intended use and destination. Check the fit with the final sealed product.",
         linkHref: "/industries/tea-coffee-chocolate-packaging",
         linkLabel: "Explore tea, coffee & chocolate packaging →",
       },
@@ -128,19 +139,22 @@ const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "How can MTT support brands preparing for EU PPWR packaging requirements?",
-        a: "MTT supports EU-bound projects by engineering mono-material paperboard structures, folded paperboard or wet-press molded pulp inserts instead of mixed-material foam, minimizing unnecessary void space in box geometry, and coordinating project-specific material declarations and FSC documentation when requested at the brief stage.",
+        id: "ask-material-record",
+        a: "Specify the market, pack format and party responsible for the assessment. Request a component list with material names, weights, dimensions and available supplier records. Identify any missing data before approval. A material list by itself does not establish EU PPWR compliance.",
         linkHref: "/ppwr-compliant-packaging",
         linkLabel: "Review EU PPWR packaging support →",
       },
       {
         q: "How do I estimate export freight CBM and decide between set-up and collapsible rigid boxes?",
-        a: "Freight cost depends on closed external box dimensions, units per master carton, total cubic meters (CBM) and air volumetric chargeable weight versus sea LCL/FCL volume. Collapsible fold-flat rigid boxes can cut empty carton volume substantially—provided interior inserts also ship flat rather than as rigid foam trays.",
-        linkHref: "/tools/freight-cbm-calculator",
-        linkLabel: "Open the freight CBM calculator →",
+        id: "ask-freight-volume",
+        a: "Measure each closed master carton in metres and multiply length by width, height and carton count. Sum all carton sizes, including separate trays shipped with flat shells. Use the same number of finished sets. Compare the carrier quote with receiving labour and available assembly space.",
+        linkHref: "/tools/rigid-box-cost-estimator#shipment-comparison",
+        linkLabel: "Compare assembled and flat carton volume →",
       },
       {
         q: "Which shipping Incoterms do you support for international B2B orders?",
-        a: "MTT coordinates EXW, FOB and DDP export deliveries worldwide depending on destination country, order volume and customs requirements. Final freight charges are confirmed once closed external dimensions, carton count and gross weight are locked.",
+        id: "ask-delivery-terms",
+        a: "Give the destination and preferred named place. Ask which terms are available for that route and request a written breakdown of transport, insurance, clearance, duties and taxes. Confirm the term and named place in the order before comparing delivered prices.",
         linkHref: "/terms",
         linkLabel: "Review our B2B sales terms & EXW/FOB/CIF/DDP overview →",
       },
@@ -185,15 +199,16 @@ export default function FaqPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <SiteNav />
+      <FaqPermalinks />
 
       <header className="page-hero">
         <div>
           <p>Frequently asked questions</p>
           <h1>Custom Packaging B2B Buyer FAQ</h1>
           <p>
-            Direct answers from our Changzhou packaging factory covering MOQ
+            MTT Packaging develops custom packaging in Changzhou, Jiangsu, China. Check our order minimums
             (1,000 pieces per design and US$2,000 product value per order,
-            excluding freight, sampling and third-party fees), physical
+            excluding freight, sample charges and other fees), physical
             white-dummy sampling, greyboard vs. MDF, Pantone Delta E color
             control, lead times, EU PPWR readiness and export freight CBM.
           </p>
@@ -218,7 +233,7 @@ export default function FaqPage() {
           src="/design/development-worktable.webp"
           srcSet="/design/development-worktable-800.webp 800w, /design/development-worktable.webp 1440w"
           sizes="(max-width: 850px) 91vw, 46vw"
-          alt="MTT Packaging development worktable with custom rigid box samples and board swatches"
+          alt="Illustration of a packaging development table with rigid box designs and board swatches"
           width="1200"
           height="900"
         />
@@ -255,12 +270,13 @@ export default function FaqPage() {
           </div>
           <div>
             {group.items.map((item, idx) => (
-              <details key={item.q} open={idx === 0}>
+              <details id={item.id} key={item.q} open={idx === 0}>
                 <summary>
                   {item.q}
                   <span>+</span>
                 </summary>
                 <p>{item.a}</p>
+                <a className="mtt-faq-link" href={'#'+item.id} aria-label={'Link to answer · '+item.q}>Link to this answer</a>
                 {item.linkHref && item.linkLabel && (
                   <p style={{ marginTop: "8px" }}>
                     <a className="ed-text-link" href={item.linkHref}>
@@ -274,6 +290,22 @@ export default function FaqPage() {
         </section>
       ))}
 
+      <section className="mtt-action-guide" aria-labelledby="faq-proof">
+        <p className="mtt-overline">Buying decisions</p>
+        <h2 id="faq-proof">What can I approve from each piece of evidence?</h2>
+        <p>Keep the same project code and revision on the drawing, sample record and request. Record any change before reusing an approval.</p>
+        <div className="mtt-table-wrap" tabIndex={0} role="region" aria-labelledby="proof-options"><table className="mtt-buy-table">
+          <caption id="proof-options">From a catalogue idea to a production instruction</caption>
+          <thead><tr><th scope="col">What you have</th><th scope="col">What to check</th><th scope="col">What is still open</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Concept</th><td>Select the opening and reference code.</td><td>Product fit, materials and actual colour.</td></tr>
+            <tr><th scope="row">Loaded white sample</th><td>Try removal, closure and return with the actual item.</td><td>Printed finish and behaviour after decoration.</td></tr>
+            <tr><th scope="row">Decorated sample</th><td>Check artwork position, wrap, contact marks and finish against the agreed reference.</td><td>Any later material or tooling revision.</td></tr>
+            <tr><th scope="row">Signed sample</th><td>Match the code and revision to the production instructions.</td><td>Batch inspection and transit performance on the intended route.</td></tr>
+          </tbody>
+        </table></div>
+        <p><a href="/samples#choose-sample">Choose the next sample</a> · <a href="/briefs/mtt-rigid-review-record.csv" download>Download the review record (CSV)</a></p>
+      </section>
       <section className="about-section" aria-labelledby="faq-related-hubs">
         <div>
           <p className="section-kicker">Explore packaging hubs</p>
@@ -294,7 +326,7 @@ export default function FaqPage() {
             <h3>Wine &amp; Spirits Packaging</h3>
             <p>
               Heavy-bottle hinged wine boxes, spirits presentation cases and
-              load-tested inserts.
+              insert checks under load.
             </p>
             <span className="about-card-link">Explore wine &amp; spirits →</span>
           </a>
@@ -314,24 +346,21 @@ export default function FaqPage() {
           <a className="about-card" href="/packaging/collapsible-rigid-boxes">
             <h3>Collapsible Rigid Boxes</h3>
             <p>
-              Compare fold-flat vs. set-up FEFCO 0201 freight CBM and 24
-              collapsible magnetic catalog designs.
+              Review flat shipping, loose insert cartons and assembly at your warehouse.
             </p>
             <span className="about-card-link">Explore collapsible boxes →</span>
           </a>
           <a className="about-card" href="/packaging/magnetic-book-boxes">
             <h3>Magnetic Book Boxes</h3>
             <p>
-              Review magnet pull-force, board caliper specs and 28 hinged
-              book-style rigid box designs.
+              Check hinge position and the closure with your tallest item in place.
             </p>
             <span className="about-card-link">Explore magnetic book boxes →</span>
           </a>
           <a className="about-card" href="/packaging/lift-off-lid-boxes">
             <h3>Lift-Off Lid Boxes</h3>
             <p>
-              Compare friction-drop clearance, thumb cuts and 34 two-piece and
-              two-tier lift-off designs.
+              Compare lid depth, grip access and the clearance around your product.
             </p>
             <span className="about-card-link">Explore lift-off lid boxes →</span>
           </a>

@@ -4,10 +4,13 @@ import {analyticsBootstrap} from '../lib/analytics-bootstrap.mjs';
 import ContactAnalytics from '../components/ContactAnalytics';
 import OptionalFeatureBoundary from '../components/OptionalFeatureBoundary';
 import CookieConsent from '../components/CookieConsent';
+import {ContactBar} from '../components/SiteNav';
 import './globals.css';
 import './editorial.css';
 import './portfolio-preview.css';
 import './buyer-visual.css';
+import './rigid-review.css';
+import './catalogue-frames.css';
 import LeadQualificationChatbot from '../components/LeadQualificationChatbot';
 
 
@@ -42,8 +45,11 @@ export default function RootLayout({
       </head>
       <body className="mtt-editorial">
         <a href="#main-content" className="skip-link">Skip to main content</a>
+        <header className="contact-ribbon" aria-label="Factory contact">
+          <ContactBar/>
+          <div className="contact-entry"><OptionalFeatureBoundary><LeadQualificationChatbot hasIntroVideo={true} /></OptionalFeatureBoundary></div>
+        </header>
         {children}
-        <OptionalFeatureBoundary><LeadQualificationChatbot hasIntroVideo={true} /></OptionalFeatureBoundary>
         <OptionalFeatureBoundary><CookieConsent /></OptionalFeatureBoundary>
         <OptionalFeatureBoundary><ContactAnalytics /></OptionalFeatureBoundary>
       </body>

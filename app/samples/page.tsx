@@ -1,3 +1,4 @@
+import {SampleSteps} from '../../components/SampleSteps';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../components/SiteNav";
 import { breadcrumb, organization, siteUrl } from "../../lib/seo";
@@ -19,9 +20,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/design/development-worktable.webp",
-        width: 1200,
-        height: 900,
-        alt: "MTT Packaging development worktable with custom rigid box white-dummy samples and paper swatches",
+        width: 1440,
+        height: 1080,
+        alt: "Concept view of boxes and paper swatches on a packaging worktable",
       },
     ],
   },
@@ -44,11 +45,11 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "How long does custom packaging sampling take?",
-    "A typical physical sample takes 7 to 14 days depending on structural complexity, material availability and finishing processes. Requesting 1 to 2 rounds of revisions (such as tuning insert cavity size, lid friction or artwork placement) is normal and adds a few days per revision.",
+    "The schedule depends on the approved drawing, material availability and the work on the insert and finish. Give us a date for receiving the sample and a separate launch date. Ask for production time, time for your review and courier transit as separate lines.",
   ],
   [
     "How are sample charges and MOQ handled?",
-    "Sample and tooling charges depend on the box structure, board materials, inserts and surface finishes, and are confirmed separately in your quotation before sampling begins. Bulk custom orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).",
+    "Sample and tooling charges depend on the box structure, board materials, inserts and surface finishes, and are confirmed separately in your quotation before sampling begins. Bulk custom orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sample charges and other fees).",
   ],
   [
     "What should I send to start a white-dummy or printed sample?",
@@ -101,13 +102,10 @@ export default function SamplesPage() {
           <p>Pre-production sampling · Changzhou factory</p>
           <h1>Physical White-Dummy &amp; Printed Packaging Samples</h1>
           <p>
-            Every custom packaging production run at MTT Packaging starts with
-            physical sample verification before cutting dies and bulk press
-            runs. Test actual product fit, lid friction, insert retention and
-            surface finishes in your hands—then approve in writing to lock the
-            production master. Custom orders start at 1,000 pieces per design
-            and US$2,000 product value per order (excluding freight, sampling
-            and third-party fees).
+            Start with an unprinted white dummy to check how the product fits, lifts out and travels
+            inside the box. Order a printed proof when the structure works. Keep the approved sample
+            ID with the artwork revision. Bulk orders start at 1,000 pieces per design and US$2,000
+            in product value per order, excluding freight, sample charges and third-party fees.
           </p>
           <div
             style={{
@@ -117,7 +115,7 @@ export default function SamplesPage() {
               marginTop: "20px",
             }}
           >
-            <a className="button" href="/request-a-quote">
+            <a className="button" href="/request-a-quote?via=samples" rel="nofollow">
               Request a Sample Quote →
             </a>
             <a
@@ -133,16 +131,17 @@ export default function SamplesPage() {
             </a>
           </div>
         </div>
-        <img
+        <figure className="mtt-hero-figure"><img
           src="/design/development-worktable.webp"
           srcSet="/design/development-worktable-800.webp 800w, /design/development-worktable.webp 1440w"
           sizes="(max-width: 850px) 91vw, 46vw"
           fetchPriority="high"
-          alt="MTT Packaging development worktable with custom rigid box white-dummy samples and paper swatches"
+          alt="Concept view of sample boxes and paper swatches on a worktable"
           width="1200"
           height="900"
-        />
+        /><figcaption>Illustrative worktable · Ask for a dated view of your own sample.</figcaption></figure>
       </header>
+      <SampleSteps/>
 
       <section className="purchase-guide" aria-labelledby="sample-types-table">
         <p className="section-kicker">Two sampling stages</p>
@@ -189,9 +188,9 @@ export default function SamplesPage() {
                 <td>Does not replace outer shipping-carton transit checks if parcel delivery is required</td>
               </tr>
               <tr>
-                <th scope="row">Typical turnaround</th>
-                <td>7–14 days depending on structural complexity and material availability</td>
-                <td>7–14 days depending on printing, foil/emboss tooling and specialty wrap lead time</td>
+                <th scope="row">What sets the schedule</th>
+                <td>Product reference, drawing, board stock and insert trial</td>
+                <td>Final files, print proof, tooling and the selected paper</td>
               </tr>
               <tr>
                 <th scope="row">Pricing &amp; scope</th>
@@ -206,45 +205,40 @@ export default function SamplesPage() {
 
       <section className="about-section" aria-labelledby="sampling-workflow">
         <div>
-          <p className="section-kicker">Step-by-step approval</p>
-          <h2 id="sampling-workflow">
-            How our Changzhou sampling workflow works.
-          </h2>
+          <p className="section-kicker">From a brief to a signed sample</p>
+          <h2 id="sampling-workflow">What do I need to approve before production?</h2>
         </div>
-        <div className="about-grid">
-          <article className="about-card">
-            <h3>01 · Product &amp; brief review</h3>
+        <ol className="about-grid sample-workflow" role="list">
+          <li className="about-card">
+            <h3>01 · Send a packing brief</h3>
             <p>
-              Send capped product L × W × H (mm), filled weight, structure
-              preference, quantity (1,000+ pcs/design) and destination. We flag
-              any clearance or material trade-offs before cutting board.
+              Measure each product with the cap fitted. Include its length, width and height in mm,
+              filled weight, quantity per design and destination. Mark any parts that must stay clear
+              of the lid or insert.
             </p>
-          </article>
-          <article className="about-card">
-            <h3>02 · White-dummy construction</h3>
+          </li>
+          <li className="about-card">
+            <h3>02 · Test the white dummy</h3>
             <p>
-              Our sample bench builds a physical white dummy to verify internal
-              dimensions, lid drop or drawer slide friction, magnet snap, hinge
-              flex and finger-lift access around your actual product.
+              Load the actual contents. Close the lid or slide the drawer, then lift out each item.
+              Mark tight corners and loose cavities on a photo. Ask for a revised sample if the fit changes.
             </p>
-          </article>
-          <article className="about-card">
-            <h3>03 · Printed &amp; finish proof</h3>
+          </li>
+          <li className="about-card">
+            <h3>03 · Review the printed proof</h3>
             <p>
-              Once structure is locked, a decorated proof confirms artwork
-              registration, Pantone references, foil adhesion, emboss depth,
-              edge wrapping and surface lamination.
+              Compare the wrap, colour and foil position with the agreed paper and artwork.
+              Ask which finishes differ from the planned production process and how they will be checked.
             </p>
-          </article>
-          <article className="about-card">
-            <h3>04 · Written production sign-off</h3>
+          </li>
+          <li className="about-card">
+            <h3>04 · Record the approval</h3>
             <p>
-              After 1–2 normal refinement rounds if needed, your written sample
-              approval becomes the shared production master for bulk
-              manufacturing (20–35 days typical) and AQL inspection.
+              Record the sample ID, artwork revision and agreed limits on the <a href="/briefs/mtt-rigid-review-record.csv" download>sample review sheet (CSV)</a>.
+              Resolve open points before signing. Keep the signed reference for production inspection.
             </p>
-          </article>
-        </div>
+          </li>
+        </ol>
       </section>
 
       <section className="about-section" aria-labelledby="sampling-checklist">
@@ -324,7 +318,7 @@ export default function SamplesPage() {
           Share your product dimensions and target structure for a sampling quotation.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote">
+          <a className="button" href="/request-a-quote?via=samples" rel="nofollow">
             Request a Sample Quote →
           </a>
           <a

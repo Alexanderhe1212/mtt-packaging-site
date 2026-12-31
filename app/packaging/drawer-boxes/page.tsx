@@ -1,3 +1,6 @@
+import OpeningReview from '../../../components/OpeningReview';
+import DesignLabel from '../../../components/DesignLabel';
+import {StructureExample} from '../../../components/RigidStudy';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { ProductView } from "../../../components/ProductGallery";
@@ -8,7 +11,7 @@ import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 const pageTitle = "Custom Drawer Boxes | Rigid Slide & Two-Drawer Boxes | MTT";
 const pageDescription =
-  "Custom rigid drawer boxes and multi-drawer cabinets with calibrated sleeve friction, ribbon pulls or thumb notches. Physical white-dummy sample first. MOQ 1,000 pcs.";
+  "Compare a pull tab, thumb cut and stacked rigid drawers. Test the sleeve with products, cards and the final wrap in place before signing off the sample.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -23,8 +26,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r1313-0.webp",
-        width: 900,
-        height: 900,
+        width: 800,
+        height: 800,
         alt: "Custom rigid drawer gift box with divider tray and ribbon pull",
       },
     ],
@@ -40,29 +43,26 @@ export const metadata: Metadata = {
 const drawerProducts = products.filter(
   (p) => p.structure === "drawer" || p.structure === "stacked-drawers",
 );
-const singleDrawerCount = drawerProducts.filter((p) => p.structure === "drawer").length;
-const multiDrawerCount = drawerProducts.filter((p) => p.structure === "stacked-drawers").length;
-
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom rigid drawer boxes?",
-    "Custom rigid drawer and two-drawer box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target pull style for a factory review. We aim to reply within 24 hours.",
+    "MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order. Freight, sample charges and other fees are separate. Send the quantity for each design and the destination for a project quote.",
   ],
   [
     "Should I choose a ribbon pull or a thumb notch for a rigid drawer box?",
-    "Choose a satin or grosgrain ribbon pull when the box is heavy, deep or uses a flush-front minimalist sleeve. Choose a die-cut thumb notch for compact jewelry, cosmetic or flat postal drawers where a single-material, ribbon-free silhouette or lower assembly labor is preferred.",
+    "Try a ribbon when you want an obvious pull point. A notch avoids a loose part but needs clear space behind it. Use the real sleeve depth, artwork and packed weight for the decision.",
   ],
   [
     "How much clearance is needed between the outer sleeve and the sliding inner tray?",
-    "Typical rigid drawer boxes use roughly 1.0 to 1.5 mm total width and height clearance between the inner tray and outer sleeve, adjusted for wrap paper caliper, soft-touch lamination drag and humidity. Because coated, linen and flocked papers create different sliding friction, always approve slide feel on a loaded white-dummy sample.",
+    "Compare the wrapped tray with the finished sleeve at the mouth, middle and rear. Set the clearance from the sample that slides cleanly under load without unwanted movement. Allow for the seam and paper returns.",
   ],
   [
     "Can a two-drawer or stacked-drawer rigid box hold heavy jars or bottles?",
-    "Yes, provided the outer cabinet uses 2.0 to 3.0 mm high-density greyboard with a reinforced horizontal shelf divider between upper and lower trays so the upper tray weight does not pinch the lower drawer.",
+    "A stacked layout is possible for jars or bottles, subject to support and stability. Load the actual pieces and check movement with one drawer extended. Plan transport protection separately.",
   ],
   [
     "Why is a loaded physical white-dummy sample required before bulk tooling?",
-    "An empty drawer slides differently from a loaded drawer. A physical white-dummy sample loaded with your actual product verifies sleeve-to-tray friction, ribbon-pull anchoring strength, thumb-notch finger clearance, divider rigidity and stop-tab behavior before cutting dies are made.",
+    "The tray may glide when empty yet bind with a folded card or loaded insert. A physical trial shows where the interference starts and whether the user can grip the front.",
   ],
 ];
 
@@ -110,18 +110,12 @@ export default function DrawerBoxesPage() {
           <p>Rigid drawer &amp; multi-drawer boxes</p>
           <h1>Custom Rigid Drawer Boxes with Calibrated Slide Fit</h1>
           <p>
-            MTT Packaging manufactures custom single-drawer and multi-drawer
-            rigid boxes at our Changzhou factory for perfume discovery vials,
-            jewelry, cosmetics, drip coffee sachets, bakery assortments and
-            corporate gift sets. Every drawer box is engineered around
-            sleeve-to-tray friction, thumb-notch vs. ribbon-pull ergonomics and
-            loaded divider support—verified on a physical white-dummy sample
-            before mass production. Minimum order is 1,000 pieces per design and
-            US$2,000 product value per order (excluding freight, sampling and
-            third-party fees).
+            A rigid drawer suits a discovery set or a gift opened in sequence. Allow space in front of the sleeve for the complete tray. Compare the slide empty, with the products and with the folded card. This separates a tight wrap from an obstruction inside the drawer.
+            Review a physical sample before production. The order minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.
           </p>
+          <small className="mtt-design-credit">Hero image · Design concept</small>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+            <a className="button" href="/request-a-quote?product_family=rigid&structure=drawer&via=structure" rel="nofollow">
               Request a Drawer Box Quote →
             </a>
             <a
@@ -145,107 +139,43 @@ export default function DrawerBoxesPage() {
           height="900"
         />
       </header>
+      <StructureExample opening="drawer"/>
 
-      <section className="purchase-guide" aria-labelledby="drawer-clearance-table">
-        <p className="section-kicker">Friction-fit &amp; pull tolerances</p>
-        <h2 id="drawer-clearance-table">
-          Thumb-notch vs. ribbon-pull tolerances and friction-fit clearances
-        </h2>
-        <p>
-          A luxury sliding drawer box succeeds or fails on opening resistance:
-          too tight and the tray binds or scuffs dark wraps; too loose and the
-          tray slides out during handling. Use the reference parameters below to
-          brief your white-dummy sample.
-        </p>
-        <div
-          style={{ overflowX: "auto" }}
-          role="region"
-          aria-label="Drawer box friction-fit clearance and pull tolerance table"
-          tabIndex={0}
-        >
-          <table>
-            <caption>
-              Engineering reference for rigid drawer box clearances, pull mechanisms and board specs
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Parameter</th>
-                <th scope="col">Thumb-notch drawer</th>
-                <th scope="col">Ribbon-pull drawer</th>
-                <th scope="col">Two-drawer / stacked cabinet</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Total sleeve-to-tray clearance</th>
-                <td>1.0–1.5 mm width &amp; height (adjusted for wrap caliper)</td>
-                <td>1.0–1.5 mm width &amp; height; add 0.3–0.5 mm for soft-touch or linen wraps</td>
-                <td>1.5–2.0 mm per tier plus rigid center shelf divider to prevent upper-tier sag</td>
-              </tr>
-              <tr>
-                <th scope="row">Pull ergonomics &amp; hardware</th>
-                <td>Half-circle notch (16–22 mm diameter) on one or both sleeve sides</td>
-                <td>10–15 mm grosgrain or satin ribbon anchored behind the front wall liner</td>
-                <td>Matched ribbon pulls, metal knobs or stepped thumb notches per drawer tier</td>
-              </tr>
-              <tr>
-                <th scope="row">Recommended greyboard core</th>
-                <td>1.5–2.0 mm greyboard (compact jewelry, vials, flat mailers)</td>
-                <td>2.0–2.5 mm greyboard (candles, coffee flights, cosmetics, gifts)</td>
-                <td>2.0–3.0 mm outer cabinet + 1.5–2.0 mm individual sliding trays</td>
-              </tr>
-              <tr>
-                <th scope="row">Scuff &amp; stop-feature check</th>
-                <td>Check finger-edge wrap turnover along curved notch radius</td>
-                <td>Pull-test ribbon anchor under loaded weight; optional internal ribbon stop</td>
-                <td>Verify loaded top tray does not pinch bottom tray during repeated sliding</td>
-              </tr>
-              <tr>
-                <th scope="row">Mono-material recyclability</th>
-                <td>High — 100% paperboard when paired with paper dividers and uncoated wrap</td>
-                <td>Requires ribbon removal where strict paper-only recycling rules apply</td>
-                <td>Paper-only possible using die-cut thumb notches and folded board shelves</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Compare greyboard weights and calipers in our{" "}
-          <a href="/materials">packaging materials library</a>, review anti-scuff
-          coatings in the <a href="/finishes">surface finishes library</a>, compare{" "}
-          <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
-          <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, or
-          check flat-pack vs. set-up shipping volume in the{" "}
-          <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.
-        </p>
-      </section>
+      <OpeningReview slug="drawer-boxes" id="drawer-clearance-table"
+        title="How do I distinguish a tight sleeve from a trapped card?"
+        observations={[
+          ["Resists at the mouth", "Remove the card and pull in line with the drawer. Inspect the folded return at the sleeve mouth.", "Exact position of the catch, paper edge and pull direction."],
+          ["Runs freely then sticks", "Mark how far the tray extends before resistance starts. Repeat without the tallest vial.", "Travel at first contact, loaded height and any mark on the lining."],
+          ["Tray tilts during the pull", "Load the heaviest item on the intended side and hold the sleeve in the intended position.", "Balance, grip direction and clearance to the neighbouring tray."],
+          ["Pull disappears inside", "Close the packed drawer with the ribbon in the proposed resting position.", "Length exposed, anchoring and whether a finger can start the pull."]
+        ]}
+        note="Specify the finished inside of the wrapped sleeve and the outside of the loaded tray at the same points. A board thickness on its own leaves out the paper returns, seams and any local bulge. Mark the first rub point on the sample and change one detail at a time.">
+        <a href="/insights/perfume-discovery-set-packout-scent-identification">Map the vial and card order →</a>
+        <a href="/packaging/magnetic-book-boxes">Compare an attached lid →</a>
+      </OpeningReview>
 
       <section className="industry-catalogue" aria-labelledby="drawer-catalogue">
-        <p className="section-kicker">
-          {drawerProducts.length} real catalog designs ({singleDrawerCount} single-drawer · {multiDrawerCount} multi-drawer)
-        </p>
+        <p className="section-kicker">Design library · Concept references</p>
         <h2 id="drawer-catalogue">
           Explore custom single-drawer and multi-drawer rigid box designs.
         </h2>
         <p>
-          Every reference below uses a sliding drawer or stacked multi-drawer
-          construction and can be re-engineered to your exact product L × W × H,
-          compartment count, wrap paper and pull style on a physical white-dummy
-          sample.
+          A single drawer gives the whole tray a common direction of travel. For stacked drawers, open each one separately and check how the weight shifts.
         </p>
         <div className="product-grid">
           {drawerProducts.map((p) => (
             <a className="product-card" key={p.code} href={`/products/${p.slug}`}>
               <ProductView src={p.image} alt={p.name} />
               <div>
+                <DesignLabel item={p}/>
                 <small>
                   {p.categoryName} · {p.structureName} · {p.code}
                 </small>
                 <h3>{p.name}</h3>
                 <p>
-                  {p.wrap} · {p.finish}
+                  Fit review · {p.contents}
                 </p>
-                <b>View design &amp; specifications →</b>
+                <b>View design and sample checks →</b>
               </div>
             </a>
           ))}
@@ -259,35 +189,20 @@ export default function DrawerBoxesPage() {
             Five checks to confirm on your loaded drawer box sample.
           </h2>
         </div>
-        <div>
+        <div><ol className="mtt-sample-steps">
           {[
-            [
-              "Loaded slide friction vs. empty slide",
-              "Load the tray with your actual jars, vials, pastries or corporate items and slide it 10+ times. Added weight increases bottom-wall friction against the sleeve.",
-            ],
-            [
-              "Wrap caliper & lamination drag",
-              "Soft-touch BOPP lamination and coarse linen wraps create higher sliding resistance than smooth coated art paper. Lock the final wrap stock before finalizing sleeve internal width.",
-            ],
-            [
-              "Ribbon anchoring or thumb-notch cleanly wrapped",
-              "Confirm that ribbon tails are sandwiched securely beneath the inner wall liner (not merely surface-glued) or that die-cut thumb notches show zero exposed greyboard.",
-            ],
-            [
-              "Partition slot fit & finger-lift access",
-              "For multi-cell coffee, cookie or discovery-vial drawers, verify that internal paperboard partitions sit flush below the top rim so dividers never catch on the outer sleeve.",
-            ],
-            [
-              "Multi-drawer shelf deflection",
-              "On two-drawer and four-drawer cabinets, verify that the horizontal shelf separating upper and lower drawers stays flat under full load so lower drawers never bind.",
-            ],
+            ["Measure after wrapping", "Compare each end of the sleeve and the loaded tray at matching reference points."],
+            ["Test the accessory", "Place the ribbon or pull tab where a packer will leave it and close the drawer."],
+            ["Check side pressure", "Remove a vial and inspect the tray wall for a change in shape."],
+            ["Allow full travel", "Check opening in the intended retail display and leave space to remove the contents."],
+            ["Record the revision", "Mark the affected surface and repeat with the same items after a change."],
           ].map(([title, copy]) => (
-            <article key={title}>
+            <li key={title}><article>
               <h3>{title}</h3>
               <p>{copy}</p>
-            </article>
+            </article></li>
           ))}
-        </div>
+        </ol></div>
       </section>
 
       <section className="buyer-planning" aria-labelledby="drawer-guides">
@@ -341,7 +256,7 @@ export default function DrawerBoxesPage() {
           Share your product dimensions, compartment count and pull preference for a white-dummy plan.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+          <a className="button" href="/request-a-quote?product_family=rigid&structure=drawer&via=structure" rel="nofollow">
             Request a Quote →
           </a>
           <a

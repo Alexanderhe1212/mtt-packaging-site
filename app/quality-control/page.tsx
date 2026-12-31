@@ -6,14 +6,14 @@ import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 export const metadata: Metadata = {
   title: "Packaging Quality Control & AQL Inspection | MTT Packaging",
   description:
-    "How MTT Packaging inspects custom boxes from board caliper and Pantone color to golden-sample fit, AQL defect checks (Critical/Major/Minor), and export packing.",
+    "Compare empty and loaded rigid boxes, inspect board and finishes, and agree on an AQL sampling plan and defect categories before production.",
   alternates: { canonical: "/quality-control" },
   openGraph: { type: 'website' as const,
     title: "Packaging Quality Control & AQL Inspection | MTT Packaging",
     description:
-      "How MTT Packaging inspects custom boxes from board caliper and Pantone color to golden-sample fit, AQL defect checks, and export packing.",
+      "Compare empty and loaded rigid boxes, inspect board and finishes, and agree on an AQL sampling plan and defect categories before production.",
     url: "/quality-control",
-    images: ["/design/development-worktable.webp"],
+    images: [{url:"/design/customization/greyboard.webp",alt:"Greyboard material illustration for planning a packaging inspection"}],
   },
 };
 
@@ -63,37 +63,67 @@ export default function QualityControlPage() {
       <header className="page-hero">
         <div>
           <p>Quality Control</p>
-          <h1>Packaging Quality Inspected at Every Stage</h1>
+          <h1>Packaging quality control &amp; AQL inspection</h1>
           <p>
-            MTT Packaging enforces three-stage quality control at our Changzhou
-            factory—Incoming Quality Control (IQC) on greyboard and wrap paper,
-            In-Process Quality Control (IPQC) on Pantone color and finishing,
-            and Pre-Shipment AQL inspection against your approved physical
-            white-dummy and printed golden sample before export packing.
+            Which sample sets the standard for your order? Agree on a signed sample, a drawing revision and a packing method with our Changzhou team. Record what to measure, how to classify a defect and who can release the shipment.
           </p>
         </div>
-        <img
-          src="/design/customization/greyboard.webp"
-          alt="Illustration: exposed greyboard edges for material inspection"
-          width="1200"
-          height="900"
-        />
+        <figure className="qc-material">
+          <img src="/design/customization/greyboard.webp" alt="Exposed greyboard edges" width="1440" height="1080"/>
+          <figcaption>Material illustration · Check the board grade and thickness against the approved specification.</figcaption>
+        </figure>
       </header>
+      <nav className="mtt-panel mtt-action-row" aria-label="Review a sample with the factory">
+        <a href="#door-gap-example">See the loaded box check ↓</a>
+        <a href="/about/changzhou-rigid-box-factory#review-stations">View the factory evidence checklist →</a>
+        <a href="/briefs/mtt-rigid-review-record.csv" download>Download a blank inspection record</a>
+      </nav>
+
+      <section className="mtt-panel qc-door-check" id="door-gap-example" aria-labelledby="door-gap-heading">
+        <div>
+          <p className="mtt-overline">Double-door rigid box</p>
+          <h2 id="door-gap-heading">Worked example of a door gap under load</h2>
+          <p>The doors can meet evenly on an empty box, then shift when the product presses against its support. The average gap can stay the same. Check three positions on the same sample before you change the hinges.</p>
+          <p><a href="/products/double-door-upright-frame-gift-box">View the MTT-R1307 support frame concept →</a></p>
+        </div>
+        <div className="qc-reading">
+          <p id="qc-units">Illustrative readings in millimetres</p>
+          <span id="qc-scroll">Scroll sideways to compare the readings.</span>
+          <div role="region" aria-labelledby="qc-units" className="qc-read-scroll" tabIndex={0}>
+          <table aria-labelledby="qc-units">
+            <thead>
+              <tr><th scope="col">Box</th><th scope="col">Top</th><th scope="col">Middle</th><th scope="col">Base</th><th scope="col">Range</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Empty</th><td>1.0</td><td>1.0</td><td>1.0</td><td>0.0</td></tr>
+              <tr><th scope="row">Loaded</th><td>0.6</td><td>1.0</td><td>1.4</td><td>0.8</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>Both rows average <strong>1.0 mm</strong>. For the loaded box, subtract the smallest reading from the largest. The range is <strong>1.4 − 0.6 = 0.8 mm</strong>. These hypothetical values set no pass or fail limit. Agree the allowable variation on your signed sample.</p>
+          <ol>
+            <li>Mark the three points and photograph the empty seam with a scale.</li>
+            <li>Seat the actual product and any accessories. Close both doors without squeezing and measure at the same marks.</li>
+            <li>If one edge rubs, record where it first touches. Change one detail at a time and repeat with the same load.</li>
+          </ol>
+          <a className="button" href="/briefs/trials/MTT-R1307.csv" download>Download the door check sheet (CSV)</a>
+        </div>
+      </section>
 
       <section className="qc-section">
         <div>
           <p className="section-kicker">Quality checkpoints</p>
-          <h2>Inspection from material to delivery.</h2>
+          <h2>What should the inspection plan cover?</h2>
         </div>
-        <div className="knowledge-table" tabIndex={0} style={{ gridColumn: "1 / -1", marginBottom: 28 }}>
+        <div className="knowledge-table" role="region" aria-label="Quality checks by stage" tabIndex={0} style={{ gridColumn: "1 / -1", marginBottom: 28 }}>
           <table>
-            <caption>MTT Packaging Three-Stage Quality Control Inspection Summary</caption>
+            <caption>Three inspection stages to agree before production</caption>
             <thead>
               <tr>
                 <th scope="col">QC Stage</th>
                 <th scope="col">Timing</th>
-                <th scope="col">Key Parameters Verified</th>
-                <th scope="col">Reference Standard</th>
+                <th scope="col">Checks to specify</th>
+                <th scope="col">Agreed reference</th>
               </tr>
             </thead>
             <tbody>
@@ -113,113 +143,60 @@ export default function QualityControlPage() {
                 <th scope="row">Pre-Shipment AQL Inspection</th>
                 <td>After finished assembly &amp; export packing</td>
                 <td>Visual defects (Critical / Major / Minor), dimensional fit with product or mock-up, master carton count, shipping marks and transit protection.</td>
-                <td>Agreed AQL sampling plan (buyer-appointed third-party inspection supported)</td>
+                <td>Lot definition, sampling plan, defect classes and release authority agreed with the buyer</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div className="qc-grid">
           <article>
-            <b>01</b>
-            <h3>Material Inspection</h3>
-            <p>
-              Board thickness, density, paper weight and surface quality are
-              checked against specifications before production begins.
-            </p>
+            <b>01</b><h3>Board and wrap</h3>
+            <p>Check the board thickness and paper weight separately. A matching paper weight alone cannot tell you how a wrapped lid will fit.</p>
           </article>
           <article>
-            <b>02</b>
-            <h3>Color Control</h3>
-            <p>
-              Print colors are compared against Pantone references and approved
-              proofs. Substrate, coating and ink batch are considered.
-            </p>
+            <b>02</b><h3>Colour reference</h3>
+            <p>Compare the proof on the specified paper under agreed lighting. Keep a finished swatch for comparison if the coating changes the colour.</p>
           </article>
           <article>
-            <b>03</b>
-            <h3>Printing Inspection</h3>
-            <p>
-              Registration, ink coverage, dot sharpness, text clarity and
-              alignment are checked during and after print runs.
-            </p>
+            <b>03</b><h3>Printed details</h3>
+            <p>Read the smallest text at actual size. Check alignment across folds and scan the final barcode on the finished surface if the pack uses one.</p>
           </article>
           <article>
-            <b>04</b>
-            <h3>Surface Finishing</h3>
-            <p>
-              Foil adhesion, emboss depth, deboss clarity, spot UV registration
-              and lamination quality are inspected per specification.
-            </p>
+            <b>04</b><h3>Surface finish</h3>
+            <p>Inspect foil edges, fine details in the emboss and the position of spot UV against the print. Record the first visible lift or crack with a close-up.</p>
           </article>
           <article>
-            <b>05</b>
-            <h3>Die Cutting & Creasing</h3>
-            <p>
-              Cut accuracy, crease depth, fold alignment and edge quality are
-              checked to ensure clean assembly.
-            </p>
+            <b>05</b><h3>Cut and crease</h3>
+            <p>Match the flat sheet to the approved drawing. Fold a sample and check for exposed edges, a shifted crease or cracking along the score.</p>
           </article>
           <article>
-            <b>06</b>
-            <h3>Assembly</h3>
-            <p>
-              Box assembly is checked for corner alignment, wrap adhesion,
-              opening/closing feel and overall construction quality.
-            </p>
+            <b>06</b><h3>Box assembly</h3>
+            <p>Set the empty box on a level surface. Look for rocking corners, lifted wrap and uneven reveals, then open and close it with the product inside.</p>
           </article>
           <article>
-            <b>07</b>
-            <h3>Insert Fit</h3>
-            <p>
-              Product insertion, retention, shake movement and removal are
-              tested with actual product or approved mock-up.
-            </p>
+            <b>07</b><h3>Insert fit</h3>
+            <p>Include caps, cards and accessories. Check whether items move, mark the lining or require excessive force to remove. Note any substitute load.</p>
           </article>
           <article>
-            <b>08</b>
-            <h3>Final Inspection</h3>
-            <p>
-              Finished units are inspected for visual defects, dimensional
-              accuracy, functional performance and specification compliance.
-              Review our{" "}
-              <a href="/insights/packaging-aql-sampling-plan-defect-classification-guide">
-                AQL sampling &amp; defect classification guide
-              </a>{" "}
-              before locking lot acceptance criteria.
-            </p>
+            <b>08</b><h3>Lot decision</h3>
+            <p>Agree which defects are critical, major or minor. Use the <a href="/insights/packaging-aql-sampling-plan-defect-classification-guide">AQL sampling and defect classification guide</a> to discuss how many units to inspect and when to hold a lot.</p>
           </article>
           <article>
-            <b>09</b>
-            <h3>Packing Inspection</h3>
-            <p>
-              Inner packing, carton count, labeling, export packing and
-              shipping marks are verified before dispatch.
-            </p>
+            <b>09</b><h3>Export packing</h3>
+            <p>Count units in the packed carton. Record its outer dimensions, gross weight, internal protection and shipping marks against the packing list.</p>
           </article>
         </div>
       </section>
 
       <section className="qc-section qc-approach">
         <div>
-          <p className="section-kicker">Approach</p>
-          <h2>Quality is built into the process.</h2>
+          <p className="section-kicker">Approval record</p>
+          <h2>Who can release the shipment?</h2>
         </div>
         <div>
-          <p>
-            Quality control starts before production. The physical sample
-            establishes the approved standard for structure, material, print,
-            finishing and insert fit. Production follows the approved sample
-            specification.
-          </p>
-          <p>
-            During production, inspection is applied at each stage—material,
-            printing, finishing, assembly and packing—not only at the end.
-            Issues found early are easier and less costly to correct.
-          </p>
-          <p>
-            For projects requiring third-party inspection, MTT Packaging can
-            coordinate with inspection services selected by the buyer.
-          </p>
+          <p>Identify the person who can accept the lot, ask for rework or request a new inspection. Keep the lot number, sample ID, artwork version and drawing revision on the same record.</p>
+          <p>If a check falls outside the agreed limits, record the affected quantity, attach the evidence and agree on the next action. Keep the original readings when you add the recheck.</p>
+          <p>If you plan to use an independent inspector, share the scope, location and timing before placing the order. Confirm access, fees and reporting arrangements in writing.</p>
         </div>
       </section>
 
@@ -245,8 +222,8 @@ export default function QualityControlPage() {
        */}
 
       <aside className="page-cta">
-        <p>Have a packaging project?</p>
-        <h2>Send your product details for a packaging recommendation.</h2>
+        <p>Planning a production order?</p>
+        <h2>Share the sample revision and the checks that matter for your order.</h2>
         <a className="button" href="/request-a-quote">
           Request a Quote →
         </a>

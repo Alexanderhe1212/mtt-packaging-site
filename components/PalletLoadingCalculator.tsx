@@ -1,5 +1,6 @@
 'use client';
 
+import DiagramZoom from './DiagramZoom';
 import { useMemo, useState } from 'react';
 import CalculatorSpecCapture from './CalculatorSpecCapture';
 
@@ -753,69 +754,71 @@ export default function PalletLoadingCalculator() {
             <div className="fcalc-block">
               <h3 className="fcalc-block-title">Top-Down Layer Blueprint (Zero Overhang)</h3>
               <div className="pcalc-svg-wrap">
-                <svg
-                  viewBox={`0 0 ${svgTotalW} ${svgTotalH}`}
-                  role="img"
-                  aria-label={`Top-down pallet layout showing ${result.layer.count} cartons per layer on a ${pallet.lengthMm} by ${pallet.widthMm} mm pallet`}
-                >
-                  <rect
-                    x={svgPad}
-                    y={svgPad}
-                    width={svgInnerW}
-                    height={svgInnerH}
-                    rx={4}
-                    fill="#ebe5d5"
-                    stroke="#253c2e"
-                    strokeWidth={2}
-                  />
-                  {result.layer.rects.map((rect, idx) => (
-                    <g key={`${rect.x}-${rect.y}-${idx}`}>
-                      <rect
-                        x={svgPad + rect.x * svgScale + 1.5}
-                        y={svgPad + rect.y * svgScale + 1.5}
-                        width={Math.max(4, rect.w * svgScale - 3)}
-                        height={Math.max(4, rect.h * svgScale - 3)}
-                        rx={3}
-                        fill={rect.rotated ? '#dce8df' : '#ffffff'}
-                        stroke="#253c2e"
-                        strokeWidth={1.25}
-                      />
-                      {rect.w * svgScale > 34 && rect.h * svgScale > 20 ? (
-                        <text
-                          x={svgPad + (rect.x + rect.w / 2) * svgScale}
-                          y={svgPad + (rect.y + rect.h / 2) * svgScale + 4}
-                          textAnchor="middle"
-                          fontSize="10"
-                          fontFamily="system-ui, sans-serif"
-                          fill="#172019"
-                        >
-                          {rect.rotated ? '90°' : '0°'}
-                        </text>
-                      ) : null}
-                    </g>
-                  ))}
-                  <text
-                    x={svgPad + svgInnerW / 2}
-                    y={15}
-                    textAnchor="middle"
-                    fontSize="11"
-                    fontFamily="system-ui, sans-serif"
-                    fontWeight="600"
-                    fill="#253c2e"
+                <DiagramZoom label="Pallet layout" compact>
+                  <svg
+                    viewBox={`0 0 ${svgTotalW} ${svgTotalH}`}
+                    role="img"
+                    aria-label={`Top-down pallet layout showing ${result.layer.count} cartons per layer on a ${pallet.lengthMm} by ${pallet.widthMm} mm pallet`}
                   >
-                    Pallet Length: {pallet.lengthMm} mm
-                  </text>
-                  <text
-                    x={svgPad + svgInnerW / 2}
-                    y={svgTotalH - 6}
-                    textAnchor="middle"
-                    fontSize="11"
-                    fontFamily="system-ui, sans-serif"
-                    fill="#4a524b"
-                  >
-                    Pallet Width: {pallet.widthMm} mm · White = 0° · Sage = 90° rotated
-                  </text>
-                </svg>
+                    <rect
+                      x={svgPad}
+                      y={svgPad}
+                      width={svgInnerW}
+                      height={svgInnerH}
+                      rx={4}
+                      fill="#ebe5d5"
+                      stroke="#253c2e"
+                      strokeWidth={2}
+                    />
+                    {result.layer.rects.map((rect, idx) => (
+                      <g key={`${rect.x}-${rect.y}-${idx}`}>
+                        <rect
+                          x={svgPad + rect.x * svgScale + 1.5}
+                          y={svgPad + rect.y * svgScale + 1.5}
+                          width={Math.max(4, rect.w * svgScale - 3)}
+                          height={Math.max(4, rect.h * svgScale - 3)}
+                          rx={3}
+                          fill={rect.rotated ? '#dce8df' : '#ffffff'}
+                          stroke="#253c2e"
+                          strokeWidth={1.25}
+                        />
+                        {rect.w * svgScale > 34 && rect.h * svgScale > 20 ? (
+                          <text
+                            x={svgPad + (rect.x + rect.w / 2) * svgScale}
+                            y={svgPad + (rect.y + rect.h / 2) * svgScale + 4}
+                            textAnchor="middle"
+                            fontSize="10"
+                            fontFamily="system-ui, sans-serif"
+                            fill="#172019"
+                          >
+                            {rect.rotated ? '90°' : '0°'}
+                          </text>
+                        ) : null}
+                      </g>
+                    ))}
+                    <text
+                      x={svgPad + svgInnerW / 2}
+                      y={15}
+                      textAnchor="middle"
+                      fontSize="11"
+                      fontFamily="system-ui, sans-serif"
+                      fontWeight="600"
+                      fill="#253c2e"
+                    >
+                      Pallet Length: {pallet.lengthMm} mm
+                    </text>
+                    <text
+                      x={svgPad + svgInnerW / 2}
+                      y={svgTotalH - 6}
+                      textAnchor="middle"
+                      fontSize="11"
+                      fontFamily="system-ui, sans-serif"
+                      fill="#4a524b"
+                    >
+                      Pallet Width: {pallet.widthMm} mm · White = 0° · Sage = 90° rotated
+                    </text>
+                  </svg>
+                </DiagramZoom>
                 <p className="pcalc-svg-caption">
                   Column-stacked corners preserve corrugated ECT compression strength during multi-week sea freight.
                 </p>

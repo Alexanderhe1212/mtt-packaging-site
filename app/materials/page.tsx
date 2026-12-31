@@ -21,8 +21,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/design/customization/greyboard.webp",
-        width: 900,
-        height: 900,
+        width: 1440,
+        height: 1080,
         alt: "Rigid greyboard, paperboard, corrugated and specialty packaging materials",
       },
     ],

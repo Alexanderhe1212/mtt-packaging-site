@@ -1,5 +1,5 @@
-import { products } from '../lib/products';
-import { siteUrl } from '../lib/seo';
+import {catalogueProducts as products} from '../lib/catalogue-order';
+import { siteUrl, breadcrumb } from '../lib/seo';
 
 export default function CatalogueStructuredData({ zh = false }: { zh?: boolean }) {
   const url = `${siteUrl}${zh ? '/zh' : ''}/products`;
@@ -16,5 +16,10 @@ export default function CatalogueStructuredData({ zh = false }: { zh?: boolean }
       url: `${url}/${product.slug}`,
     })),
   };
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />;
+  const list = {
+    '@context':'https://schema.org',
+    ...breadcrumb([[zh?'首页':'Home',zh?'/zh':'/'],[zh?'定制包装产品':'Custom packaging products',zh?'/zh/products':'/products']]),
+  };
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(list)}}/>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} /></>;
 }

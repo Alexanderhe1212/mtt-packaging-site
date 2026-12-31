@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/eco-friendly-packaging-inserts",
-    images: [{ url: "/products/mtt-r0101-0.webp", width: 900, height: 900, alt: "Custom rigid presentation box with eco-friendly plastic-free fiber packaging insert" }],
+    images: [{ url: "/products/mtt-r0101-0.webp", width: 500, height: 500, alt: "Custom rigid presentation box with eco-friendly plastic-free fiber packaging insert" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function EcoFriendlyPackagingInsertsPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Plastic-Free Insert Engineering Comparison</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>Recyclable Fiber Packaging Insert Trade-Offs (MOQ 1,000 pcs/design)</caption>
+            <caption id="buying-table-caption">Recyclable Fiber Packaging Insert Trade-Offs (MOQ 1,000 pcs/design)</caption>
             <thead>
               <tr>
                 <th scope="col">Eco Insert Type</th>

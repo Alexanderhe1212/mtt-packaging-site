@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r0403-0.webp",
-        width: 900,
-        height: 900,
+        width: 500,
+        height: 500,
         alt: "Custom luxury magnetic book watch box with fitted suede cushion and spare strap channel",
       },
     ],

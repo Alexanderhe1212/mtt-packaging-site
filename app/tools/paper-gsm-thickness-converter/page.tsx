@@ -97,9 +97,9 @@ export default function PaperGsmThicknessConverterPage() {
           <article>
             <h2>ISO 534 Basis Weight (gsm) vs. Caliper (mm &amp; pt) Reference</h2>
             <p>Because mill density varies across recycled greyboard, virgin C1S SBS ivory board, and unbleached kraft, a single universal multiplier does not apply to every substrate. Use the factory reference ranges below to estimate wall caliper before requesting a physical white-dummy sample.</p>
-            <div style={{ overflowX: 'auto', marginTop: 14 }}>
+            <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: 'auto', marginTop: 14 }}>
               <table className="comparison-table">
-                <caption>Typical Packaging Paperboard GSM to mm &amp; US pt Reference Ranges</caption>
+                <caption id="buying-table-caption">Typical Packaging Paperboard GSM to mm &amp; US pt Reference Ranges</caption>
                 <thead>
                   <tr>
                     <th scope="col">Substrate family</th>

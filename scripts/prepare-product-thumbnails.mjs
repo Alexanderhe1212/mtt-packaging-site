@@ -33,6 +33,9 @@ async function needsBuild(source, target, expectedWidth = null) {
 const products = catalogueForImages();
 
 await fs.mkdir('public/products/thumbs', { recursive: true });
+// Record intrinsic sizes for non-standard gallery images. Most are 500² / 160².
+// Use the actual thumbnail to handle pixel rounding in very wide source frames.
+const galleryOverrides = new Map();
 const thumbTasks = [];
 for (const p of products) {
   for (const view of productImageIndices(p)) {
@@ -49,7 +52,15 @@ await runPool(thumbTasks, async ({ source, target }) => {
       .webp({ quality: 82 })
       .toFile(target);
   }
+  for (const [filename, fallback] of [[source, 500], [target, 160]]) {
+    const {width, height} = await sharp(filename).metadata();
+    if (!width || !height) throw Error('Unknown dimensions: ' + filename);
+    if (width !== fallback || height !== fallback) galleryOverrides.set(filename.slice('public/products/'.length),[width,height]);
+  }
 });
+const sizeIndex='lib/product-gallery-dimensions.json';
+const encodedSizes=JSON.stringify(Object.fromEntries([...galleryOverrides].sort()),null,0)+'\n';
+if (await fs.readFile(sizeIndex,'utf8').catch(()=>'')!==encodedSizes) await fs.writeFile(sizeIndex, encodedSizes);
 console.log(`${thumbTasks.length} product thumbnails prepared; full-size originals preserved.`);
 
 await fs.mkdir('public/products/cards', { recursive: true });

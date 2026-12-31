@@ -187,7 +187,7 @@
     "image": "/products/mtt-r0101-0.webp",
     "imageAlt": "Rigid presentation box reference for checking a reorder against an approved configuration",
     "datePublished": "2026-09-28",
-    "dateModified": "2026-09-28",
+    "dateModified": "2026-12-30",
     "faq": [],
     "sections": [
       [
@@ -208,7 +208,7 @@
       ],
       [
         "Revisit transport evidence when the system changes",
-        "<p><a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA guidance on retesting</a> identifies changes to the product, packaging and distribution system as reasons to review retesting. Keep the evaluated configuration identifiable so a report is not assumed to cover an altered pack.</p><p>Discuss the effect of the change with the testing provider or responsible customer team. A different insert, product weight or pack-out can matter even when the outer box dimensions are unchanged. Record the decision and its basis; do not describe a changed configuration as tested unless the supporting evidence applies to it.</p>"
+        "<p>A new cap can change the contact point inside a pack even when the outside box dimensions stay the same. Compare the old and new capped product in the same tray. Measure lid clearance and check whether the closure now bears weight. Keep both findings with the revised drawing.</p><p>For a pack evaluated under an ISTA protocol, review product, packaging and process changes with the test provider. <a href=\"https://support.ista.org/portal/en/kb/articles/when-should-a-packaged-product-be-retested\">ISTA guidance on retesting</a> calls for repeat testing where performance could be affected, including when the effect is uncertain. Specify which configuration each report covers and who made the retest decision.</p>"
       ],
       [
         "Use a pre-production reorder checklist",
@@ -219,6 +219,6 @@
         "<p>If the sample, drawing and order disagree, stop treating any one of them as automatically authoritative. Identify the discrepancy, obtain a clear written decision and update the affected references. Archive the previous revision so it remains traceable but cannot be mistaken for the current production instruction.</p><p>This is a purchasing control framework, not a claim about a completed customer reorder. It helps a buyer decide what must be reconfirmed and what evidence belongs with the next order.</p>"
       ]
     ],
-    "cta": "Send the previous approved specification, sample reference, current product details and a list of proposed changes. MTT can review which components need reconfirmation before a reorder specification is released."
+    "cta": "Send the last signed sample reference, component revisions and proposed changes. Flag which packed-product tests the earlier order used. MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees."
   }
 ]

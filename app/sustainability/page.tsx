@@ -74,12 +74,13 @@ export default function SustainabilityPage() {
             MTT Packaging helps brands right-size rigid boxes and folding
             cartons, specify FSC-documented paper stocks, compare molded pulp or
             paperboard inserts against foam, and review recyclability per order.
-            Every material change is verified on a physical white-dummy sample
-            at our Changzhou factory, starting at 1,000 pieces per design and
+            After any material change, check fit and board stiffness on a new
+            physical white dummy. Orders start at 1,000 pieces per design and
             US$2,000 product value per order (excluding freight, samples and
             fees).
           </p>
         </div>
+        <h2 className="mtt-sr-only">Sourcing and material choices</h2>
         <div className="sustainability-grid">
           {topics.map(([n, t, c, image, alt]) => (
             <article key={n}>
@@ -101,9 +102,9 @@ export default function SustainabilityPage() {
             production and before any certification mark is used.
           </p>
           <a href="https://wa.me/8617207110964?text=Hi%20Hugo!%20I%27d%20like%20to%20discuss%20sustainable%20packaging%20options." target="_blank" rel="noreferrer">Ask for documentation →</a>
-          <p style={{ marginTop: "16px", fontSize: "13px", color: "#6b746d" }}>
+          <p style={{ marginTop: "16px", fontSize: "15px", color: "#e7eadf" }}>
             Shipping to the EU? See our{" "}
-            <a href="/ppwr-compliant-packaging" style={{ fontWeight: 700, color: "#172019", textDecoration: "underline" }}>
+            <a href="/ppwr-compliant-packaging" style={{ fontWeight: 700, color: "#ffe4aa", textDecoration: "underline" }}>
               PPWR-ready packaging support
             </a>
             {" "}for EU market requirements.

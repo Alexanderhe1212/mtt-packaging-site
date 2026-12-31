@@ -3,11 +3,14 @@
 import { useMemo, useSyncExternalStore } from 'react';
 import {
   CALC_HANDOFF_KEY,
+  cbmText,
+  isCalculatorRoute,
+  sheetCountLabel,
   formatHandoffText,
   getProductTypeLabel,
   getPackagingTypeLabel,
   getInsertLabel,
-  type CalcHandoff,
+  readCalcHandoff,
 } from '../lib/box-calculator';
 
 /**
@@ -25,17 +28,12 @@ import {
 const subscribeHandoff = () => () => {};
 const serverHandoff = () => '';
 function readHandoff() {
-  if (new URLSearchParams(location.search).get('source') !== 'calculator') return '';
+  if (!isCalculatorRoute(location.search)) return '';
   try { return sessionStorage.getItem(CALC_HANDOFF_KEY) || ''; } catch { return ''; }
 }
 export default function CalcQuoteSummary() {
   const raw = useSyncExternalStore(subscribeHandoff, readHandoff, serverHandoff);
-  const data = useMemo(() => {
-    try {
-      const parsed = JSON.parse(raw) as CalcHandoff | null;
-      return parsed?.internalL && parsed.unit ? parsed : null;
-    } catch { return null; }
-  }, [raw]);
+  const data = useMemo(() => raw ? readCalcHandoff(raw,location.hash) : null, [raw]);
   // QuoteForm clears storage only after the server accepts a submission.
 
   if (!data) return null;
@@ -48,7 +46,8 @@ export default function CalcQuoteSummary() {
       {/* Visible summary for the user */}
       <div className="calc-quote-header">
         <span className="calc-quote-badge">Packaging Calculator Result Attached</span>
-        <h3>MTT Packaging Calculator Result</h3>
+        <h3>Initial sizing reference</h3>
+        <p>These are the original calculator inputs. Use the edited sizes above and the final specification summary for your request.</p>
       </div>
       <dl className="calc-quote-dl">
         {data.productType && (
@@ -85,6 +84,16 @@ export default function CalcQuoteSummary() {
             <dd>{data.quantity}</dd>
           </>
         )}
+        {data.sheetLayoutUsed && <>
+          <dt>Parent sheet / die</dt><dd>{data.sheetParentW} × {data.sheetParentH} / {data.sheetDieW} × {data.sheetDieH} {data.sheetUnit??data.unit}</dd>
+          <dt>Single-orientation layout</dt><dd>{data.bestUps} per sheet · {data.bestOrientation}</dd>
+          <dt>Sheets for the quantity range</dt><dd>{sheetCountLabel(data.quantity,data.bestUps)} before margins and spoilage</dd>
+        </>}
+        {data.cbmUsed && <>
+          <dt>Master cartons</dt><dd>{data.numCartons} × ({data.cartonL} × {data.cartonW} × {data.cartonH} {data.cartonUnit})</dd>
+          <dt>Volume per carton</dt><dd>{cbmText(data.cbmPerCarton!)} m³</dd>
+          <dt>Total carton volume</dt><dd>{cbmText(data.totalCbm!)} m³</dd>
+        </>}
       </dl>
 
       {/* Hidden Formspree fields — calculator-only technical data */}
@@ -101,13 +110,13 @@ export default function CalcQuoteSummary() {
       {/* Sheet layout hidden fields */}
       {data.sheetLayoutUsed && (
         <>
-          <input type="hidden" name="calculator_sheet_parent" value={`${data.sheetParentW} × ${data.sheetParentH} ${data.unit}`} />
-          <input type="hidden" name="calculator_sheet_dieline" value={`${data.sheetDieW} × ${data.sheetDieH} ${data.unit}`} />
+          <input type="hidden" name="calculator_sheet_parent" value={`${data.sheetParentW} × ${data.sheetParentH} ${data.sheetUnit??data.unit}`} />
+          <input type="hidden" name="calculator_sheet_dieline" value={`${data.sheetDieW} × ${data.sheetDieH} ${data.sheetUnit??data.unit}`} />
           <input type="hidden" name="calculator_sheet_ups" value={String(data.bestUps)} />
           <input type="hidden" name="calculator_sheet_orientation" value={data.bestOrientation} />
-          <input type="hidden" name="calculator_sheet_utilization" value={data.utilization ? `${data.utilization.toFixed(1)}%` : ''} />
-          <input type="hidden" name="calculator_sheet_waste" value={data.waste ? `${data.waste.toFixed(1)}%` : ''} />
-          <input type="hidden" name="calculator_sheet_count" value={String(data.sheetsRequired)} />
+          <input type="hidden" name="calculator_sheet_utilization" value={data.utilization !== undefined ? `${data.utilization.toFixed(1)}%` : ''} />
+          <input type="hidden" name="calculator_sheet_waste" value={data.waste !== undefined ? `${data.waste.toFixed(1)}%` : ''} />
+          <input type="hidden" name="calculator_sheet_count" value={sheetCountLabel(data.quantity,data.bestUps)} />
         </>
       )}
 
@@ -116,8 +125,8 @@ export default function CalcQuoteSummary() {
         <>
           <input type="hidden" name="calculator_carton_size" value={`${data.cartonL} × ${data.cartonW} × ${data.cartonH} ${data.cartonUnit}`} />
           <input type="hidden" name="calculator_num_cartons" value={String(data.numCartons)} />
-          <input type="hidden" name="calculator_cbm_per_carton" value={data.cbmPerCarton ? `${data.cbmPerCarton.toFixed(4)} m³` : ''} />
-          <input type="hidden" name="calculator_total_cbm" value={data.totalCbm ? `${data.totalCbm.toFixed(4)} m³` : ''} />
+          <input type="hidden" name="calculator_cbm_per_carton" value={data.cbmPerCarton ? `${cbmText(data.cbmPerCarton)} m³` : ''} />
+          <input type="hidden" name="calculator_total_cbm" value={data.totalCbm ? `${cbmText(data.totalCbm)} m³` : ''} />
         </>
       )}
 

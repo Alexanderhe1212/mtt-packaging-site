@@ -1,0 +1,5 @@
+﻿MTT Packaging review,Sample ID,Revision,Check,Method,Record,Observed value / unit,Photo or document ID,Decision / action,Reviewer,Date
+Carton volume,,,Assembled sets,Count cartons of finished packs including inserts. Measure each closed carton outside.,"Cartons, sets per carton and dimensions with units",,,,,
+Carton volume,,,Flat shells,"Count closed cartons of flat boxes for the same order, including the part-filled carton.",Shells per carton and outside dimensions,,,,,
+Carton volume,,,Insert cartons,Count every separate tray carton. Include loose parts that ship separately.,Tray units and separate carton volumes,,,,,
+Carton volume,,,Handling,"Time setup, insert fitting and rework at the receiving site.",Labour basis and exclusions from the freight comparison,,,,,

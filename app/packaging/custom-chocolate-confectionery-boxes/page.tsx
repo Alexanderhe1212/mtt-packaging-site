@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/custom-chocolate-confectionery-boxes",
-    images: [{ url: "/products/mtt-r1205.webp", width: 900, height: 900, alt: "Custom luxury chocolate and confectionery rigid gift box with fitted trays" }],
+    images: [{ url: "/products/mtt-r1205.webp", width: 720, height: 720, alt: "Custom luxury chocolate and confectionery rigid gift box with fitted trays" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function CustomChocolateConfectioneryBoxesPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Confectionery Tray &amp; Grease-Barrier Specification Matrix</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>Custom Chocolate Rigid Box &amp; Insert Tray Options</caption>
+            <caption id="buying-table-caption">Custom Chocolate Rigid Box &amp; Insert Tray Options</caption>
             <thead>
               <tr>
                 <th scope="col">Assortment Format</th>

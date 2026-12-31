@@ -28,7 +28,9 @@ export default function HugoContactWidget({
       return false;
     }
   });
-  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [emailState, setEmailState] = useState<'idle'|'copied'|'manual'>('idle');
+  const copyRun = useRef(0);
+  const copiedEmail = emailState === 'copied';
   const [pageContext, setPageContext] = useState<{ path: string; title: string }>({
     path: '/',
     title: '',
@@ -39,6 +41,8 @@ export default function HugoContactWidget({
   const closeButton = useRef<HTMLButtonElement>(null);
 
   const close = () => {
+    ++copyRun.current;
+    setEmailState('idle');
     setOpen(false);
     launcher.current?.focus();
   };
@@ -59,14 +63,14 @@ export default function HugoContactWidget({
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(() => {
-        setScrolled(window.scrollY > 160);
+        setScrolled(window.scrollY > 160 && !!document.querySelector(".studio-page"));
         ticking = false;
       });
     };
 
     const initFrame = window.requestAnimationFrame(() => {
       updateContext();
-      setScrolled(window.scrollY > 160);
+      setScrolled(window.scrollY > 160 && !!document.querySelector(".studio-page"));
     });
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('popstate', updateContext);
@@ -82,8 +86,7 @@ export default function HugoContactWidget({
     if (document.activeElement === launcher.current) closeButton.current?.focus();
     const escape = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
-        setOpen(false);
-        launcher.current?.focus();
+        close();
       }
     };
     window.addEventListener('keydown', escape);
@@ -91,18 +94,19 @@ export default function HugoContactWidget({
   }, [open]);
 
   const copyEmail = async () => {
+    const run = ++copyRun.current;
     try {
       await navigator.clipboard.writeText(CONTACT_EMAIL);
+      if (run !== copyRun.current) return;
+      setEmailState('copied');
+      window.setTimeout(() => {
+        if (run === copyRun.current) setEmailState('idle');
+      }, 2000);
     } catch {
-      const input = document.createElement('input');
-      input.value = CONTACT_EMAIL;
-      document.body.appendChild(input);
-      input.select();
-      document.execCommand('copy');
-      document.body.removeChild(input);
+      if (run !== copyRun.current) return;
+      setEmailState('manual');
+      setOpen(true);
     }
-    setCopiedEmail(true);
-    window.setTimeout(() => setCopiedEmail(false), 2000);
   };
 
   const dismissRail = () => {
@@ -128,6 +132,7 @@ export default function HugoContactWidget({
 
   return (
     <aside className="hugo-widget" aria-label="Quick contact">
+      <span className="mtt-sr-only" role="status">{copiedEmail?'Email address copied.':''}</span>
       {open && (
         <section
           id="hugo-contact-panel"
@@ -160,7 +165,9 @@ export default function HugoContactWidget({
                   onPause={() => setPaused(true)}
                   onPlay={() => setPaused(false)}
                   aria-label="Hugo introduction"
-                />
+                >
+                  <track kind="captions" src="/video/hugo-intro.en.vtt" srcLang="en" label="English" default />
+                </video>
                 <div className="hugo-video-controls">
                   <button
                     type="button"
@@ -190,7 +197,7 @@ export default function HugoContactWidget({
                 </div>
               </>
             ) : (
-              <div className="hugo-fallback" aria-label="MTT Packaging">
+              <div className="hugo-fallback">
                 <MTTMonogram size={80} />
                 <span>MTT Packaging</span>
               </div>
@@ -204,6 +211,12 @@ export default function HugoContactWidget({
                 Sample first · 24h reply target · 1,000 per design
               </span>
             </p>
+            {hasIntroVideo && (
+              <details className="hugo-transcript">
+                <summary>Read Hugo’s introduction</summary>
+                <p>Hi, I’m Hugo from MTT Packaging. If you’re working on custom packaging, send me your product photo, dimensions, or idea. I can help you review the structure, insert, and production options in China.</p>
+              </details>
+            )}
             <div className="hugo-actions">
               <a className="hugo-action hugo-primary" href="/request-a-quote">
                 Send your brief <span aria-hidden="true">→</span>
@@ -226,6 +239,10 @@ export default function HugoContactWidget({
                 <span>{copiedEmail ? 'Copied ✓' : 'Copy'}</span>
               </button>
             </div>
+            {emailState === 'manual' && <label className="hugo-copy-fallback">
+              <span role="status">Automatic copy is unavailable. Select the email below and copy it.</span>
+              <input readOnly type="text" value={CONTACT_EMAIL} onFocus={e=>e.target.select()}/>
+            </label>}
             <button type="button" className="hugo-project" onClick={onProjectCheck}>
               Help me get started →
             </button>
@@ -276,7 +293,8 @@ export default function HugoContactWidget({
           className="hugo-launcher"
           aria-label="Talk to Hugo"
           aria-expanded={open}
-          aria-controls="hugo-contact-panel"
+          aria-controls={open?'hugo-contact-panel':undefined}
+          aria-haspopup="dialog"
           onClick={() => {
             if (open) close();
             else {

@@ -80,7 +80,22 @@ try {
     // The grams value can match part of an SKU such as R0104. Compare full parameters.
     const catalogueLink = new URL(await page.$eval('.product-cta-row a[href*="request-a-quote"]',a=>a.href));
     const before = sent.length;
+    // An element can be inside the viewport and still be underneath the consent panel.
+    // Leave the choice untouched, scroll like a buyer, and verify a single unblocked click.
+    const hit=await page.$eval(submit,async button=>{
+      button.scrollIntoView({block:'center',behavior:'instant'});
+      await document.fonts.ready;
+      const frame=()=>new Promise(done=>requestAnimationFrame(done));
+      await frame();
+      const first=button.getBoundingClientRect();
+      await frame();
+      const r=button.getBoundingClientRect();
+      return Math.abs(first.y-r.y)<1&&button.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+    });
+    assert(hit,code+' handoff button must be stable and unobstructed');
+    assert.equal(await page.evaluate(()=>localStorage.getItem('mtt_cookie_consent_v2')),null);
     await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click(submit)]);
+    assert.equal(await page.evaluate(()=>localStorage.getItem('mtt_cookie_consent_v2')),null);
     const target=new URL(page.url());
     assert.equal(target.searchParams.get('source'),'sample-fit');
     assert.equal(sent.length,before);

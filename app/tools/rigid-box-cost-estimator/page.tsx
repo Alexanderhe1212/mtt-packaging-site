@@ -1,17 +1,18 @@
 import '../box-size-calculator/calculator.css';
 import type { Metadata } from 'next';
 import { SiteFooter, SiteNav } from '../../../components/SiteNav';
+import ShipmentComparison from '../../../components/ShipmentComparison';
 import RigidBoxCostEstimator from '../../../components/RigidBoxCostEstimator';
 import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
 
 export const metadata: Metadata = {
   title: 'Custom Rigid Box Cost & Tooling Estimator | MTT',
-  description: 'Estimate custom rigid box tooling items, MOQ eligibility (1,000 pcs / US$2,000 min), volume amortization, and freight drivers before requesting a factory quote.',
+  description: 'Compare six rigid box structures, list likely tooling and divide your own setup quote across a run. Check quantity and product value separately.',
   alternates: { canonical: '/tools/rigid-box-cost-estimator' },
   openGraph: {
     type: 'website' as const,
     title: 'Custom Rigid Box Cost & Tooling Estimator | MTT',
-    description: 'Plan custom rigid gift box tooling setup, volume tier unit-cost drivers, and flat-pack sea freight savings before requesting an itemised factory quote.',
+    description: 'Compare opening styles, split a quoted setup fee per piece and check assembled versus flat shipping volume with your own carton plan.',
     url: '/tools/rigid-box-cost-estimator',
     images: ['/og.jpg'],
   },
@@ -23,16 +24,16 @@ const faqs: Array<[string, string]> = [
     'Custom rigid box orders at our Changzhou, Jiangsu factory start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). Every custom structure is confirmed on a physical white-dummy sample before production tooling.',
   ],
   [
-    'Why does moving from 1,000 to 3,000 pieces lower rigid box unit cost?',
-    'Offset printing plates, machine makeready, V-grooving calibration, and die setup are fixed costs per run. Spreading fixed setup across 3,000 or 5,000 units lowers per-box amortized cost even when paper and greyboard consumption stay proportional.',
+    'How does a larger run affect setup cost per box?',
+    'Divide each fixed setup fee by the accepted pieces in that run. Check whether a different run requires a new plate, cutting tool or colour approval. Keep production costs separate from setup.',
   ],
   [
-    'Which custom insert has the lowest tooling cost at 1,000 pieces?',
-    'Die-cut folded paperboard cradles (350 to 400 gsm SBS or kraft) and die-cut EVA foam inserts use flat steel-rule cutting dies with modest setup cost. Wet-press molded pulp requires a custom aluminum forming mold (typically US$3,000+ depending on complexity) and is best reserved for higher repeat volumes.',
+    'How do I compare tooling for different inserts?',
+    'Ask the supplier to separate the cutting and creasing tools for a paper tray, cavity tooling for foam and a forming mould for pulp. Compare the same loaded item and presentation. Ask who owns each tool and what a repeat order will require.',
   ],
   [
     'Can collapsible rigid boxes lower total landed cost compared with assembled boxes?',
-    'Although a collapsible fold-flat magnetic box has slightly higher unit assembly work than a simple lift-off lid box, shipping flat cuts ocean freight volume by roughly 65 to 80 percent, often delivering a lower total landed cost to US and European warehouses.',
+    'Flat shells may take up less space. Include cartons of separate inserts, assembly labour and any protective sleeves. Ask the forwarder to compare both packing lists on the same route and delivery basis.',
   ],
 ];
 
@@ -44,7 +45,7 @@ const structuredData = {
       '@id': `${siteUrl}/tools/rigid-box-cost-estimator#app`,
       name: 'Custom Rigid Box Cost & Tooling Estimator',
       url: `${siteUrl}/tools/rigid-box-cost-estimator`,
-      description: 'Interactive pre-RFQ estimator for custom rigid box tooling setup, MOQ eligibility, volume tier cost drivers, and freight mode trade-offs.',
+      description: 'Interactive custom box tooling checklist, buyer-entered cost allocation and packing volume comparison.',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Any',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -84,7 +85,7 @@ export default function RigidBoxCostEstimatorPage() {
         <div className="calc-v2-hero-inner">
           <p className="calc-v2-hero-kicker">Free Pre-RFQ Engineering Tool</p>
           <h1 className="calc-v2-hero-title">Custom Rigid Box Cost &amp; Tooling Estimator</h1>
-          <p className="calc-v2-hero-subtitle">Check MOQ eligibility, map one-off cutting dies and foil plates, compare volume amortization across 1,000 to 10,000 pieces, and prepare a clean structural brief for an itemised factory quote.</p>
+          <p className="calc-v2-hero-subtitle">Choose an opening and insert to see which costs to ask for. Enter quoted costs to see the setup fee per box. Compare the packed volume on the same quantity before requesting freight rates.</p>
         </div>
       </header>
 
@@ -92,17 +93,23 @@ export default function RigidBoxCostEstimatorPage() {
         <RigidBoxCostEstimator />
       </section>
 
+      <ShipmentComparison />
       <section className="calc-content-section">
         <div className="calc-content-grid">
           <article>
             <h2>What Actually Drives Custom Rigid Box Unit Price</h2>
-            <p>Online instant pricing tables often mislead buyers because two boxes of the same volume can vary sharply in press sheet yield, manual wrapping time, and shipping carton density. Four engineering levers control real factory pricing:</p>
-            <ul>
-              <li><strong>Structure and wrapping steps:</strong> Two-piece lift-off lids wrap fastest; shoulder-neck and collapsible magnetic boxes add components and manual taping steps.</li>
-              <li><strong>Greyboard caliper and wrap stock:</strong> Moving from 1,200 gsm (2.0 mm) to 1,800 gsm (3.0 mm) greyboard or dyed uncoated specialty paper changes both material cost and shipping weight.</li>
-              <li><strong>Insert tooling class:</strong> Steel-rule dies for folded paperboard or EVA foam stay affordable at 1,000 pieces, whereas wet-press molded pulp requires custom aluminum molds (typically US$3,000+).</li>
-              <li><strong>Landed freight CBM:</strong> Shipping empty air inside assembled rigid boxes can outweigh box manufacturing cost; compare assembled vs. flat-pack volume in our <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</li>
-            </ul>
+            <p>A supplier can quote the wrap, board and assembly together and list a cutting tool separately. Before comparing the unit prices, check which charges repeat and what will be packed in each carton.</p>
+            <div className="mtt-table-wrap" tabIndex={0} role="region" aria-labelledby="supplier-costs"><table className="mtt-buy-table">
+              <caption id="supplier-costs">What to request on a supplier quotation</caption>
+              <thead><tr><th scope="col">Cost item</th><th scope="col">Check on both offers</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Structure</th><td>Confirm the same inside dimensions, item count, insert, wrap and assembly location.</td></tr>
+                <tr><th scope="row">Board</th><td>Specify weight per area and measured thickness separately. Ask for the material sheet and sample reading.</td></tr>
+                <tr><th scope="row">Tooling</th><td>Check the first order and repeat order charges for the insert, printing plates, foil dies and forming tools.</td></tr>
+                <tr><th scope="row">Transport</th><td>Record outer carton size, gross weight and count. Compare the <a href="/tools/freight-cbm-calculator">shipping volume</a> and obtain a separate freight quote.</td></tr>
+              </tbody>
+            </table></div>
+            <p>Product value equals the unit price multiplied by the pieces ordered. Setup is allocated across those pieces separately. The minimum product value excludes freight, samples and other fees. A buyer-entered estimate still needs a written quote.</p>
           </article>
 
           <article>
@@ -127,8 +134,8 @@ export default function RigidBoxCostEstimatorPage() {
 
       <aside className="page-cta">
         <p className="section-kicker light">Changzhou OEM Factory · MOQ 1,000 pcs / US$2,000 Min</p>
-        <h2>Ready for an Exact EXW, FOB Shanghai, or DDP Quote?</h2>
-        <p>Send your box dimensions, structure, quantity per design, and destination address for an itemised factory quotation.</p>
+        <h2>Request a quote on the delivery terms you need</h2>
+        <p>Give the box dimensions, quantity per design, destination postal code and required delivery terms. Confirm what freight and taxes the offer covers.</p>
         <div className="tools-cta-row">
           <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
         </div>

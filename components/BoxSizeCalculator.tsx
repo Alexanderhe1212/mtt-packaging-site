@@ -1,15 +1,20 @@
 'use client';
 
-import { useState, useCallback, type FormEvent } from 'react';
+import { useState, useCallback, useRef, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import CalculatorSpecCapture from './CalculatorSpecCapture';
 import {
   calculate,
-  toMm,
   fromMm,
   validateInput,
   fmt,
   buildHandoff,
+  cbmText,
+  convertMeasurement,
+  planMeasureMm,
+  sheetCountLabel,
+  type InputMemory,
+  readCalcHandoff,
   formatHandoffText,
   calculateSheetLayout,
   calculateCbm,
@@ -47,13 +52,15 @@ const EMPTY_FIELDS = {
 
 export default function BoxSizeCalculator() {
   const router = useRouter();
+  const measures = useRef<InputMemory>({});
   const [fields, setFields] = useState(EMPTY_FIELDS);
   const [unit, setUnit] = useState<Unit>('mm');
   const [customDefaults, setCustomDefaults] = useState({clearance:false,boardThickness:false});
   const [result, setResult] = useState<CalcResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [warnings, setWarnings] = useState<CalcWarning[]>([]);
-  const [copied, setCopied] = useState(false);
+  const [copyFeedback, setCopyFeedback] = useState<{ text:string; manual:boolean } | null>(null);
+  const copyAttempt = useRef(0);
 
   // Advanced: Sheet Layout
   const [sheetW, setSheetW] = useState('');
@@ -75,17 +82,19 @@ export default function BoxSizeCalculator() {
   const set = (key: keyof typeof EMPTY_FIELDS) => (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>,
   ) => {
-    setFields((f) => ({ ...f, [key]: e.target.value }));
+    const value = e.target.value;
+    delete measures.current[key];
+    setFields((f) => ({ ...f, [key]: value }));
     if (key === "clearance" || key === "boardThickness") setCustomDefaults(v => ({...v,[key]:true}));
     setError(null);
     setResult(null);
     setWarnings([]);
-    setCopied(false);
-    if (key === "quantity") setSheetResult(null);
+    setCopyFeedback(null);
+    if (key === 'quantity') { setSheetResult(null); setSheetError(null); }
   };
 
   const num = (v: string) => {
-    const n = parseFloat(v);
+    const n = v.trim() ? Number(v) : NaN;
     return Number.isFinite(n) ? n : NaN;
   };
 
@@ -93,14 +102,16 @@ export default function BoxSizeCalculator() {
   const handlePackagingChange = useCallback(
     (e: React.ChangeEvent<HTMLSelectElement>) => {
       const val = e.target.value as PackagingType;
+      if(!customDefaults.clearance) delete measures.current.clearance;
+      if(!customDefaults.boardThickness) delete measures.current.boardThickness;
       setFields((f) => {
         const defaults = PACKAGING_DEFAULTS[val] || PACKAGING_DEFAULTS.not_sure;
         return {
           ...f,
           packagingType: val,
           // Only set defaults if the user hasn't already customized
-          clearance: !customDefaults.clearance ? String(Number(fromMm(Number(defaults.clearance),unit).toFixed(6))) : f.clearance,
-          boardThickness: !customDefaults.boardThickness ? String(Number(fromMm(Number(defaults.boardThickness),unit).toFixed(6))) : f.boardThickness,
+          clearance: !customDefaults.clearance ? String(Number(fromMm(Number(defaults.clearance),unit).toPrecision(14))) : f.clearance,
+          boardThickness: !customDefaults.boardThickness ? String(Number(fromMm(Number(defaults.boardThickness),unit).toPrecision(14))) : f.boardThickness,
         };
       });
       setError(null);
@@ -112,13 +123,14 @@ export default function BoxSizeCalculator() {
 
   const changeUnit = (next: Unit) => {
     if (next === unit) return;
-    setFields(f => ({...f, ...Object.fromEntries(['length', 'width', 'height', 'clearance', 'boardThickness'].map(k => {
-      const value = f[k as keyof typeof f];
-      return [k, value !== '' && Number.isFinite(Number(value)) ? String(Number(fromMm(toMm(Number(value), unit), next).toFixed(6))) : value];
-    }))}));
-    const convert = (value: string) => value !== '' && Number.isFinite(Number(value)) ? String(Number(fromMm(toMm(Number(value), unit), next).toFixed(6))) : value;
-    setSheetW(convert); setSheetH(convert); setDieW(convert); setDieH(convert);
-    setUnit(next); setResult(null); setSheetResult(null); setWarnings([]); setCopied(false);
+    const convert = (key:string, value:string) => convertMeasurement(measures.current,key,value,unit,next);
+    const changed={...fields};
+    for(const key of ['length','width','height','clearance','boardThickness'] as const)changed[key]=convert(key,fields[key]);
+    setFields(changed);
+    setSheetW(convert('sheetW',sheetW)); setSheetH(convert('sheetH',sheetH));
+    setDieW(convert('dieW',dieW)); setDieH(convert('dieH',dieH));
+    setSheetError(null); setError(null);
+    setUnit(next); setResult(null); setSheetResult(null); setWarnings([]); setCopyFeedback(null);
   };
   const handleDesignerCta = () => {
     if (!result) return;
@@ -133,7 +145,7 @@ export default function BoxSizeCalculator() {
   const handleCalc = useCallback(
     (e: FormEvent) => {
       e.preventDefault();
-      setCopied(false);
+      setCopyFeedback(null);
       const input: Partial<CalcInput> = {
         length: num(fields.length),
         width: num(fields.width),
@@ -157,13 +169,14 @@ export default function BoxSizeCalculator() {
   );
 
   const handleReset = useCallback(() => {
+    measures.current={};
     setFields(EMPTY_FIELDS);
     setCustomDefaults({clearance:false,boardThickness:false});
     setUnit('mm');
     setResult(null);
     setError(null);
     setWarnings([]);
-    setCopied(false);
+    setCopyFeedback(null);
     // Reset advanced
     setSheetW(''); setSheetH(''); setDieW(''); setDieH('');
     setSheetResult(null); setSheetError(null);
@@ -171,15 +184,21 @@ export default function BoxSizeCalculator() {
     setCbmResult(null); setCbmError(null);
   }, []);
 
+  function sheetInMm(){
+    const mm=(key:string,value:string)=>planMeasureMm(measures.current,key,value,unit);
+    return {sheetW:mm('sheetW',sheetW),sheetH:mm('sheetH',sheetH),dieW:mm('dieW',dieW),dieH:mm('dieH',dieH)};
+  }
   function buildHandoffData(): CalcHandoff {
     if (!result) throw new Error('No result');
     const base = buildHandoff(fields, result);
     if (sheetResult) {
       base.sheetLayoutUsed = true;
-      base.sheetParentW = sheetW;
-      base.sheetParentH = sheetH;
-      base.sheetDieW = dieW;
-      base.sheetDieH = dieH;
+      const layout=sheetInMm();
+      base.sheetUnit = 'mm';
+      base.sheetParentW = String(layout.sheetW);
+      base.sheetParentH = String(layout.sheetH);
+      base.sheetDieW = String(layout.dieW);
+      base.sheetDieH = String(layout.dieH);
       base.bestUps = sheetResult.bestUps;
       base.bestOrientation = sheetResult.bestOrientation;
       base.utilization = sheetResult.utilization;
@@ -192,35 +211,51 @@ export default function BoxSizeCalculator() {
       base.cartonW = cartonW;
       base.cartonH = cartonH;
       base.cartonUnit = cartonUnit;
-      base.numCartons = parseInt(numCartons) || 0;
+      base.numCartons = Number(numCartons);
       base.cbmPerCarton = cbmResult.cbmPerCarton;
       base.totalCbm = cbmResult.totalCbm;
     }
     return base;
   };
 
-  const handleCopy = () => {
-    if (!result) return;
-    const handoff = buildHandoffData();
-    const text = ['MTT Packaging Calculator', formatHandoffText(handoff)].join('\n');
-    navigator.clipboard.writeText(text).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    });
+  const planText = result ? formatHandoffText(buildHandoffData()) : '';
+  const currentCopy = copyFeedback?.text === planText ? copyFeedback : null;
+  const handleCopy = async () => {
+    if (!planText) return;
+    const id = ++copyAttempt.current;
+    setCopyFeedback(null);
+    try {
+      await navigator.clipboard.writeText('MTT Packaging Calculator\n' + planText);
+      if (copyAttempt.current !== id) return;
+      setCopyFeedback({ text:planText, manual:false });
+      setTimeout(() => {
+        if (copyAttempt.current === id) setCopyFeedback(null);
+      }, 2000);
+    } catch {
+      if (copyAttempt.current === id) setCopyFeedback({ text:planText, manual:true });
+    }
   };
 
   const handleQuoteCta = () => {
     if (!result) return;
     const handoff = buildHandoffData();
     try {
-      sessionStorage.setItem(CALC_HANDOFF_KEY, JSON.stringify(handoff));
-    } catch {}
-    router.push('/request-a-quote?source=calculator');
+      const nonce=crypto.randomUUID().replaceAll('-','');
+      const raw=JSON.stringify({...handoff,nonce,at:Date.now()});
+      if(!readCalcHandoff(raw,'#calc-'+nonce)){
+        setError('Check your dimensions, quantities and optional layouts before sending this plan.');
+        return;
+      }
+      sessionStorage.setItem(CALC_HANDOFF_KEY, raw);
+      router.push('/request-a-quote?source=calculator#calc-'+nonce);
+    } catch {
+      setError('Your browser could not transfer this plan. Copy the figures below and enter them manually in Request a Quote.');
+    }
   };
 
   // Sheet layout handler
   const handleSheetCalc = () => {
-    const sw = num(sheetW), sh = num(sheetH), dw = num(dieW), dh = num(dieH);
+    const {sheetW:sw,sheetH:sh,dieW:dw,dieH:dh} = sheetInMm();
     const qty = result ? parseInt(getQuantityNumber()) : 0;
     if (!isFinite(sw) || !isFinite(sh) || !isFinite(dw) || !isFinite(dh) || sw <= 0 || sh <= 0 || dw <= 0 || dh <= 0) {
       setSheetError('Please enter valid sheet and dieline dimensions.');
@@ -228,7 +263,7 @@ export default function BoxSizeCalculator() {
       return;
     }
     if (!qty || qty <= 0) {
-      setSheetError('Please enter a quantity above the calculator first.');
+      setSheetError('Choose a quantity in Product Input, then recalculate the box size.');
       setSheetResult(null);
       return;
     }
@@ -240,22 +275,30 @@ export default function BoxSizeCalculator() {
     }
   };
 
+  function changeCartonUnit(next:Unit){
+    if(next===cartonUnit)return;
+    const convert=(key:string,value:string)=>convertMeasurement(measures.current,key,value,cartonUnit,next);
+    setCartonL(convert('cartonL',cartonL));setCartonW(convert('cartonW',cartonW));setCartonH(convert('cartonH',cartonH));
+    setCartonUnit(next);setCbmResult(null);setCbmError(null);setCopyFeedback(null);
+  }
+
   // CBM handler
   const handleCbmCalc = useCallback(() => {
     const cl = num(cartonL), cw = num(cartonW), ch = num(cartonH);
-    const nc = parseInt(numCartons);
+    const nc = Number(numCartons);
     if (!isFinite(cl) || !isFinite(cw) || !isFinite(ch) || cl <= 0 || cw <= 0 || ch <= 0) {
       setCbmError('Please enter valid carton dimensions.');
       setCbmResult(null);
       return;
     }
-    if (!nc || nc <= 0) {
-      setCbmError('Please enter the number of cartons.');
+    if (!Number.isSafeInteger(nc) || nc <= 0) {
+      setCbmError('Enter a positive whole number of cartons.');
       setCbmResult(null);
       return;
     }
-    setCbmError(null);
-    setCbmResult(calculateCbm({ cartonL: cl, cartonW: cw, cartonH: ch, cartonUnit, numCartons: nc }));
+    const volume=calculateCbm({ cartonL: cl, cartonW: cw, cartonH: ch, cartonUnit, numCartons: nc });
+    setCbmError(volume?null:'Check the scale of the master carton and the carton count.');
+    setCbmResult(volume);
   }, [cartonL, cartonW, cartonH, cartonUnit, numCartons]);
 
   function getQuantityNumber(): string {
@@ -265,9 +308,7 @@ export default function BoxSizeCalculator() {
     return match[0].replace(/,/g, '');
   };
 
-  const productDims = result
-    ? `${fmt(result.internal.l - 2 * num(fields.clearance))} × ${fmt(result.internal.w - 2 * num(fields.clearance))} × ${fmt(result.internal.h - 2 * num(fields.clearance))}`
-    : '';
+  const productDims = [fields.length, fields.width, fields.height].map(n=>String(Number(n))).join(' × ');
 
   return (
     <div className="calc-v2-layout">
@@ -302,7 +343,7 @@ export default function BoxSizeCalculator() {
               <span>Product Dimensions ({unit === 'inch' ? 'L × W × H (in)' : `L × W × H (${unit})`})</span>
               <div className="calc-v2-dims">
                 <div className="calc-v2-dim-input">
-                  <input type="number" inputMode="decimal" step="any" min="0.01"
+                  <input type="number" inputMode="decimal" step="any" min="0"
                     aria-label={`Product length (${unit})`} value={fields.length} onChange={set('length')}
                     placeholder={unit === 'mm' ? '123' : unit === 'cm' ? '12.3' : '4.84'}
                     className="calc-v2-input" required aria-required="true" />
@@ -310,7 +351,7 @@ export default function BoxSizeCalculator() {
                 </div>
                 <span className="calc-v2-dim-sep">×</span>
                 <div className="calc-v2-dim-input">
-                  <input type="number" inputMode="decimal" step="any" min="0.01"
+                  <input type="number" inputMode="decimal" step="any" min="0"
                     aria-label={`Product width (${unit})`} value={fields.width} onChange={set('width')}
                     placeholder={unit === 'mm' ? '23' : unit === 'cm' ? '2.3' : '0.91'}
                     className="calc-v2-input" required aria-required="true" />
@@ -318,7 +359,7 @@ export default function BoxSizeCalculator() {
                 </div>
                 <span className="calc-v2-dim-sep">×</span>
                 <div className="calc-v2-dim-input">
-                  <input type="number" inputMode="decimal" step="any" min="0.01"
+                  <input type="number" inputMode="decimal" step="any" min="0"
                     aria-label={`Product height (${unit})`} value={fields.height} onChange={set('height')}
                     placeholder={unit === 'mm' ? '42' : unit === 'cm' ? '4.2' : '1.65'}
                     className="calc-v2-input" required aria-required="true" />
@@ -384,7 +425,7 @@ export default function BoxSizeCalculator() {
                   <span className="calc-v2-hint-icon" title="Enter the specified board thickness. The calculated outside size is a straight-wall estimate; lids, sleeves and folded layers can change it.">?</span>
                 </span>
                 <div className="calc-v2-dim-input">
-                  <input type="number" inputMode="decimal" step="any" min="0.01"
+                  <input type="number" inputMode="decimal" step="any" min="0"
                     value={fields.boardThickness} onChange={set('boardThickness')}
                     placeholder="2" className="calc-v2-input" />
                   <span className="calc-v2-dim-unit">{unit === 'inch' ? 'in' : unit}</span>
@@ -392,7 +433,7 @@ export default function BoxSizeCalculator() {
               </label>
             </div>
 
-            <label className="calc-v2-label">
+            <div className="calc-v2-label" role="group" aria-label="Insert">
               <span>Insert</span>
               <div className="calc-v2-radio-row">
                 {INSERT_OPTIONS.map((opt) => (
@@ -411,7 +452,7 @@ export default function BoxSizeCalculator() {
                   </label>
                 ))}
               </div>
-            </label>
+            </div>
           </div>
         </div>
 
@@ -559,9 +600,16 @@ export default function BoxSizeCalculator() {
             {/* Copy */}
             <div className="calc-v2-result-actions">
               <button type="button" className="calc-v2-copy" onClick={handleCopy}>
-                {copied ? '✓ Copied' : 'Copy Results'}
+                <span aria-live="polite">{currentCopy && !currentCopy.manual ? '✓ Copied' : 'Copy Results'}</span>
               </button>
             </div>
+
+            {currentCopy?.manual && (
+              <label className="calc-v2-manual">
+                <span role="status">Automatic copy is unavailable. Select the text and copy it manually.</span>
+                <textarea readOnly rows={6} onFocus={e => e.target.select()} value={'MTT Packaging Calculator\n' + planText} />
+              </label>
+            )}
 
             {/* Advanced Planning (collapsed) */}
             <details className="calc-v2-advanced">
@@ -577,37 +625,37 @@ export default function BoxSizeCalculator() {
                 {/* A. Sheet Layout */}
                 <div className="calc-v2-adv-section">
                   <h3 className="calc-v2-adv-title">A. Sheet Layout</h3>
-                  <p className="calc-v2-adv-desc">Calculate how many dielines fit per parent sheet</p>
+                  <p className="calc-v2-adv-desc">Compare two rectangular grids. Each uses one orientation. This estimate excludes gripper margins, gutters and production waste. The quote records sheet measurements in mm.</p>
 
                   <div className="calc-v2-grid-2">
-                    <label className="calc-v2-label">
+                    <div className="calc-v2-label" role="group" aria-label="Parent sheet">
                       <span>Parent Sheet W × H ({unit === 'inch' ? 'in' : unit})</span>
                       <div className="calc-v2-dims compact">
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={sheetW} onChange={(e) => {setSheetW(e.target.value); setSheetResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Parent sheet width (${unit})`} value={sheetW} onChange={(e) => {delete measures.current.sheetW;setSheetW(e.target.value); setSheetResult(null); setSheetError(null);}}
                           placeholder={unit === 'mm' ? '720' : unit === 'cm' ? '72' : '28.35'}
                           className="calc-v2-input" />
                         <span className="calc-v2-dim-sep">×</span>
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={sheetH} onChange={(e) => {setSheetH(e.target.value); setSheetResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Parent sheet height (${unit})`} value={sheetH} onChange={(e) => {delete measures.current.sheetH;setSheetH(e.target.value); setSheetResult(null); setSheetError(null);}}
                           placeholder={unit === 'mm' ? '1020' : unit === 'cm' ? '102' : '40.16'}
                           className="calc-v2-input" />
                       </div>
-                    </label>
-                    <label className="calc-v2-label">
+                    </div>
+                    <div className="calc-v2-label" role="group" aria-label="Dieline">
                       <span>Dieline W × H ({unit === 'inch' ? 'in' : unit})</span>
                       <div className="calc-v2-dims compact">
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={dieW} onChange={(e) => {setDieW(e.target.value); setSheetResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Dieline width (${unit})`} value={dieW} onChange={(e) => {delete measures.current.dieW;setDieW(e.target.value); setSheetResult(null); setSheetError(null);}}
                           placeholder={unit === 'mm' ? '280' : unit === 'cm' ? '28' : '11.02'}
                           className="calc-v2-input" />
                         <span className="calc-v2-dim-sep">×</span>
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={dieH} onChange={(e) => {setDieH(e.target.value); setSheetResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Dieline height (${unit})`} value={dieH} onChange={(e) => {delete measures.current.dieH;setDieH(e.target.value); setSheetResult(null); setSheetError(null);}}
                           placeholder={unit === 'mm' ? '190' : unit === 'cm' ? '19' : '7.48'}
                           className="calc-v2-input" />
                       </div>
-                    </label>
+                    </div>
                   </div>
 
                   <button type="button" className="calc-v2-adv-btn" onClick={handleSheetCalc}>
@@ -644,8 +692,8 @@ export default function BoxSizeCalculator() {
                           <b>{fmt(sheetResult.waste)}%</b>
                         </div>
                         <div className="calc-v2-adv-metric">
-                          <span>Sheets Required</span>
-                          <b>{sheetResult.sheetsRequired}</b>
+                          <span>Sheets for this range</span>
+                          <b>{sheetCountLabel(fields.quantity,sheetResult.bestUps)}</b>
                         </div>
                       </div>
                     </div>
@@ -658,26 +706,26 @@ export default function BoxSizeCalculator() {
                   <p className="calc-v2-adv-desc">Calculate cubic metres for freight planning</p>
 
                   <div className="calc-v2-grid-2">
-                    <label className="calc-v2-label">
+                    <div className="calc-v2-label" role="group" aria-label="Master carton">
                       <span>Master Carton L × W × H</span>
                       <div className="calc-v2-dims compact">
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={cartonL} onChange={(e) => {setCartonL(e.target.value); setCbmResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Master carton length (${cartonUnit})`} value={cartonL} onChange={(e) => {delete measures.current.cartonL;setCartonL(e.target.value); setCbmResult(null); setCbmError(null);}}
                           placeholder="60" className="calc-v2-input" />
                         <span className="calc-v2-dim-sep">×</span>
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={cartonW} onChange={(e) => {setCartonW(e.target.value); setCbmResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Master carton width (${cartonUnit})`} value={cartonW} onChange={(e) => {delete measures.current.cartonW;setCartonW(e.target.value); setCbmResult(null); setCbmError(null);}}
                           placeholder="40" className="calc-v2-input" />
                         <span className="calc-v2-dim-sep">×</span>
-                        <input type="number" inputMode="decimal" step="any" min="0.01"
-                          value={cartonH} onChange={(e) => {setCartonH(e.target.value); setCbmResult(null);}}
+                        <input type="number" inputMode="decimal" step="any" min="0"
+                          aria-label={`Master carton height (${cartonUnit})`} value={cartonH} onChange={(e) => {delete measures.current.cartonH;setCartonH(e.target.value); setCbmResult(null); setCbmError(null);}}
                           placeholder="30" className="calc-v2-input" />
                       </div>
-                    </label>
+                    </div>
                     <div className="calc-v2-grid-2" style={{ gap: '12px' }}>
                       <label className="calc-v2-label">
                         <span>Unit</span>
-                        <select value={cartonUnit} onChange={(e) => {setCartonUnit(e.target.value as Unit); setCbmResult(null);}} className="calc-v2-select">
+                        <select value={cartonUnit} onChange={(e) => changeCartonUnit(e.target.value as Unit)} className="calc-v2-select">
                           {UNITS.map((u) => (
                             <option key={u.value} value={u.value}>{u.label}</option>
                           ))}
@@ -686,7 +734,7 @@ export default function BoxSizeCalculator() {
                       <label className="calc-v2-label">
                         <span>Number of Cartons</span>
                         <input type="number" inputMode="numeric" step="1" min="1"
-                          value={numCartons} onChange={(e) => {setNumCartons(e.target.value); setCbmResult(null);}}
+                          value={numCartons} onChange={(e) => {setNumCartons(e.target.value); setCbmResult(null); setCbmError(null);}}
                           placeholder="10" className="calc-v2-input" />
                       </label>
                     </div>
@@ -703,11 +751,11 @@ export default function BoxSizeCalculator() {
                       <div className="calc-v2-metric-grid">
                         <div className="calc-v2-adv-metric">
                           <span>CBM per Carton</span>
-                          <b>{fmt(cbmResult.cbmPerCarton)} m³</b>
+                          <b>{cbmText(cbmResult.cbmPerCarton)} m³</b>
                         </div>
                         <div className="calc-v2-adv-metric">
                           <span>Total CBM</span>
-                          <b>{fmt(cbmResult.totalCbm)} m³</b>
+                          <b>{cbmText(cbmResult.totalCbm)} m³</b>
                         </div>
                       </div>
                     </div>
@@ -765,7 +813,7 @@ export default function BoxSizeCalculator() {
         <div hidden={!result}>
           <CalculatorSpecCapture
             calculatorId="box_size_calculator"
-            specSummary={result ? formatHandoffText(buildHandoffData()) : ''}
+            specSummary={planText}
           />
         </div>
       </div>

@@ -20,6 +20,7 @@ try{
  });
  await page.goto(base+'/tools/gift-box-solution-builder/app.html',{waitUntil:'networkidle0'});
  const tiles=await page.$$('.structure-tile');assert.equal(tiles.length,12);
+ assert.equal(await page.$$eval('main[aria-label] .structure-tile',els=>els.length),12);
  for(const tile of tiles){await tile.evaluate(e=>e.scrollIntoView());await page.waitForFunction(e=>e.querySelector('img')?.naturalWidth>0,{},tile)}
  const initialBytes=await page.evaluate(()=>performance.getEntriesByType('navigation')[0].decodedBodySize+performance.getEntriesByType('resource').filter(e=>/\.js(?:$|\?)/.test(e.name)).reduce((sum,e)=>sum+e.decodedBodySize,0));
  assert(initialBytes<500_000,`Chooser downloaded ${initialBytes} decoded HTML/JavaScript bytes before a structure was selected (budget: 500000)`);
@@ -50,6 +51,7 @@ try{
  assert(await page.$eval('.size-formula',e=>e.textContent.includes('210 × 130 × 60 mm')));
  await page.click('.studio-steps button:nth-child(3)');
  await page.waitForSelector('.design-controls');
+ await page.waitForSelector('.view-tabs[role="group"][aria-label="Preview mode"]',{visible:true});
  await page.click('.add-buttons button');
  await page.waitForSelector('[aria-label="Text content"]');
  await page.$eval('[aria-label="Text content"]',e=>{e.focus();e.select()});

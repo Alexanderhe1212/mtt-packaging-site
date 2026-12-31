@@ -1,13 +1,20 @@
 import { siteUrl } from "../lib/seo";
 
+export const showcaseChapters = [
+  { id: "clip-structures", start: 0, end: 7, label: "First impressions", name: "How the box feels in hand" },
+  { id: "clip-inserts", start: 7, end: 16, label: "Closures & inserts", name: "Rigid structures, closures and fitted inserts" },
+  { id: "clip-sampling", start: 16, end: 25, label: "Sample fit", name: "Checking the actual bottle or jar in a plain sample" },
+  { id: "clip-moq", start: 25, end: 41, label: "Order & freight", name: "Order minimums, material records and freight volume" },
+];
+
 export const mttShowcaseVideoSchema = {
   "@type": "VideoObject",
   "@id": `${siteUrl}/videos/mtt-rigid-box-showcase#video`,
   url: `${siteUrl}/videos/mtt-rigid-box-showcase`,
   mainEntityOfPage: `${siteUrl}/videos/mtt-rigid-box-showcase`,
-  name: "MTT Packaging Official OEM Showcase: Custom Rigid Boxes & White-Dummy Sampling",
+  name: "Custom Rigid Boxes and White-Dummy Sampling | MTT Packaging",
   description:
-    "Factory showcase from MTT Packaging in Changzhou, China: V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, physical white-dummy sampling before tooling, MOQ 1,000 pcs per design and US$2,000 minimum order, and EU PPWR component BOM readiness.",
+    "Illustrative video by MTT Packaging in Changzhou, China. The overview covers V-grooved rigid boxes, magnetic closures, shoulder-neck sets, custom fitted inserts, physical white-dummy sampling before tooling, MOQ 1,000 pcs per design and US$2,000 minimum order, and material specifications to review for each project.",
   thumbnailUrl: [`${siteUrl}/videos/mtt-rigid-showcase-poster.jpg`],
   uploadDate: "2026-12-12T08:00:00+08:00",
   duration: "PT41S",
@@ -18,36 +25,13 @@ export const mttShowcaseVideoSchema = {
   height: 720,
   publisher: { "@id": `${siteUrl}/#organization` },
   inLanguage: ["en", "zh-Hans"],
-  hasPart: [
-    {
-      "@type": "Clip",
-      name: "V-Grooved Rigid Box & Magnetic Closure Structures",
-      startOffset: 0,
-      endOffset: 10,
-      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-structures`,
-    },
-    {
-      "@type": "Clip",
-      name: "Physical White-Dummy Sample Verification",
-      startOffset: 10,
-      endOffset: 22,
-      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-sampling`,
-    },
-    {
-      "@type": "Clip",
-      name: "Custom Fitted Inserts & Interior Protection",
-      startOffset: 22,
-      endOffset: 33,
-      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-inserts`,
-    },
-    {
-      "@type": "Clip",
-      name: "Changzhou OEM Production & Export Packing",
-      startOffset: 33,
-      endOffset: 41,
-      url: `${siteUrl}/videos/mtt-rigid-box-showcase#clip-moq`,
-    },
-  ],
+  hasPart: showcaseChapters.map(({ name, start, end, id }) => ({
+    "@type": "Clip",
+    name,
+    startOffset: start,
+    endOffset: end,
+    url: `${siteUrl}/videos/mtt-rigid-box-showcase#${id}`,
+  })),
 };
 
 export default function MttShowcaseVideo({
@@ -91,7 +75,7 @@ export default function MttShowcaseVideo({
               color: "#d6b470",
             }}
           >
-            {chapterLinks ? "Factory Showcase" : "41-Second Factory Showcase"} · EN / 中文双语字幕
+            Illustrative video · EN / 中文双语字幕
           </p>
           <h2
             id="mtt-showcase-heading"
@@ -104,7 +88,7 @@ export default function MttShowcaseVideo({
               color: "#ffffff",
             }}
           >
-            See how we engineer rigid boxes before cutting a single die.
+            Where should your bottle sit inside the box?
           </h2>
           <p
             style={{
@@ -115,11 +99,8 @@ export default function MttShowcaseVideo({
             }}
           >
             {chapterLinks ? (
-              <>Watch the opening sequence, then compare the blank sample and the fitted insert. Use the chapter links to check what to request for your product.</>
-            ) : <>From V-grooved magnetic closures and shoulder-neck gift sets to
-            physical white-dummy fit testing around your real bottle or jar,
-            direct from our Changzhou factory with MOQ 1,000 pieces per design
-            and US$2,000 minimum product value per order.</>}
+              <>Watch the opening sequence and compare the plain sample with the fitted insert. The video explains the process. Request a separate record for your own sample.</>
+            ) : <>Follow the lid and insert as the box opens. For your own project, ask for a physical sample with the filled bottle. Check the grip, cap clearance and lid movement before you approve the design.</>}
           </p>
           <div
             style={{
@@ -132,16 +113,15 @@ export default function MttShowcaseVideo({
             }}
           >
             {chapterLinks ? (
-              <nav aria-label="Factory video chapters" className="about-chapters">
-                <a href="/videos/mtt-rigid-box-showcase#clip-structures">Box structures</a>
-                <a href="/videos/mtt-rigid-box-showcase#clip-sampling">Plain sample</a>
-                <a href="/videos/mtt-rigid-box-showcase#clip-inserts">Fitted inserts</a>
-                <a href="/videos/mtt-rigid-box-showcase#clip-moq">Export packing</a>
+              <nav aria-label="Rigid box video chapters" className="about-chapters">
+                {showcaseChapters.map(({ id, label }) => (
+                  <a key={id} href={`/videos/mtt-rigid-box-showcase#${id}`}>{label}</a>
+                ))}
               </nav>
             ) : [
               "White-Dummy First",
               "MOQ 1,000 pcs / US$2,000",
-              "EU PPWR BOM Ready",
+              "Ask for a material list",
               "Direct Changzhou OEM",
             ].map((pill) => (
               <span
@@ -211,7 +191,7 @@ export default function MttShowcaseVideo({
             poster="/videos/mtt-rigid-showcase-poster.jpg"
             width={1280}
             height={720}
-            aria-label="MTT Packaging 41-second official custom rigid box factory showcase with English and Chinese subtitles"
+            aria-label="MTT Packaging illustrative rigid box and sampling video with English and Chinese subtitles"
             style={{
               display: "block",
               width: "100%",
@@ -220,8 +200,9 @@ export default function MttShowcaseVideo({
             }}
           >
             <source src="/videos/mtt-rigid-showcase.mp4" type="video/mp4" />
+            <track kind="captions" src="/videos/mtt-rigid-showcase.en.vtt" srcLang="en" label="English" />
             Your browser does not support HTML5 video.{" "}
-            <a href="/videos/mtt-rigid-showcase.mp4">{chapterLinks ? 'Download the MTT factory video' : 'Download the 41-second MTT showcase video'}</a>.
+            <a href="/videos/mtt-rigid-showcase.mp4">Download the MTT Packaging overview</a>.
           </video>
         </div>
       </div>

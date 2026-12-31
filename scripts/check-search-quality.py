@@ -51,12 +51,12 @@ assert not errors
 for path in ['products']:
  html=(root/path/'index.html').read_text()
  assert 'packaging-comparison' in html
- for family in ['custom-rigid-boxes','folding-cartons','corrugated-boxes','custom-paper-bags']:
+ for family in ['custom-rigid-boxes','folding-cartons','corrugated-boxes','custom-paper-bags','custom-metal-tins']:
   assert f'href="/packaging/{family}"' in html,(path,family)
 carton=(root/'packaging/folding-cartons/index.html').read_text()
 assert 'MOQ from 500' not in carton,'Carton minimum contradicts its visible buying guidance'
 assert 'minimum order quantity is 1,000 pieces per design' in carton.lower()
-print('Four-family comparison in EN static HTML; carton MOQ consistency passed')
+print('Five-family comparison in EN static HTML; carton MOQ consistency passed')
 
 # Product discovery maps must cover the catalogue and point to existing URLs.
 import csv

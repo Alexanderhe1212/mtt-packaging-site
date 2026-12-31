@@ -158,9 +158,14 @@ stage_build() {
   step node scripts/check-sample-fit.mjs
   step node --experimental-strip-types scripts/check-ppwr.mjs
   step node --experimental-strip-types scripts/check-insert-cost.mjs
+  step node --experimental-strip-types --test scripts/check-acceptance-math.mjs scripts/check-acceptance-flow.mjs scripts/check-acceptance-selection.mjs scripts/check-acceptance-entries.mjs scripts/check-acceptance-visual.mjs scripts/check-acceptance-redirects.mjs
   step npm run check:types
   step npm run lint
   step npm run check:release
+  step node --test scripts/check-rigid-evidence.mjs scripts/check-decision-guides.mjs \
+    scripts/check-buyer-brief.mjs scripts/check-buyer-guides.mjs scripts/check-purchase-evidence.mjs \
+    scripts/check-rfq-packet.mjs scripts/check-buyer-cost.mjs scripts/check-rfq-catalogue.mjs \
+    scripts/check-responsive-sources.mjs
   step check_sitemap_coverage
 }
 
@@ -200,6 +205,7 @@ stage_browser() {
   step npm run audit:optional-chunks
   step node scripts/check-layout-chunk-resilience.mjs
   step node scripts/check-product-chunk-resilience.mjs
+  step node scripts/check-buying-path-browser.mjs
   step npm run audit:catalogue
   step_retry 2 npm run audit:studio
   stop_qa_server

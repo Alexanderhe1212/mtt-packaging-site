@@ -1,4 +1,5 @@
 export type Industry = {
+  quoteIndustry: keyof typeof import('./buyer-brief').industries;
   slug: string;
   eyebrow: string;
   title: string;
@@ -20,6 +21,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/design/industry-structures/perfume-shoulder.webp", "/design/rigid-structures/magnetic.webp", "/products/mtt-r0101-0.webp", "/products/mtt-r0102-0.webp"],
     guides: [["Perfume discovery set spacing and presentation", "perfume-discovery-set-packaging"], ["Plan book-style magnetic box construction", "book-style-magnetic-box-design"], ["Coordinate perfume boxes and paper bags", "perfume-box-and-bag-packaging"], ["Reed diffuser and room spray inserts", "reed-diffuser-room-spray-gift-box-insert"], ["Approve foil across boxes and bags", "match-gold-foil-perfume-box-paper-bag"]],
+    quoteIndustry: 'perfume',
     slug: 'perfume-fragrance-packaging', eyebrow: 'Perfume & fragrance',
     image: "/design/fragrance-premium.webp", imageAlt: "Concept: ivory fragrance box with deep blue insert for a bottle and three travel sprays",
     seoTitle: 'Custom Perfume Packaging & Fragrance Boxes | OEM Factory',
@@ -40,12 +42,13 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0103-0.webp", "/products/mtt-c0104-0.webp", "/products/mtt-r0112-0.webp", "/products/mtt-r0106-0.webp"],
     guides: [["Plan one box for multiple cosmetic SKUs", "shared-box-multiple-cosmetic-skus"], ["Dropper serum shoulder-neck box fit", "dropper-serum-shoulder-neck-box-fit"], ["Wet-press vs. dry-press molded pulp inserts", "wet-press-vs-dry-press-molded-pulp-inserts-guide"], ["Tamper-evident cosmetic folding cartons", "tamper-evident-folding-carton-seal-tear-strip-guide"], ["Packaging color tolerance & ΔE2000 proofs", "packaging-color-tolerance-delta-e-pantone-proof-guide"], ["Check skincare pump bottle clearance", "cosmetic-pump-bottle-gift-box-clearance"]],
+    quoteIndustry: 'cosmetics',
     slug: 'cosmetics-skincare-packaging', eyebrow: 'Cosmetics & skincare',
     image: "/design/cosmetics-editorial.webp", imageAlt: "Concept: dusty rose skincare presentation box with ivory insert and matching cartons",
     seoTitle: 'Custom Cosmetic Packaging & Skincare Boxes | Fitted Sets',
     seoDescription: 'Custom cosmetic packaging boxes, skincare rigid gift sets, and tamper-evident cartons with fitted inserts. Sample first. MOQ 1,000 pcs (US$2,000 min).',
     title: 'Custom cosmetic packaging and skincare packaging boxes with fitted inserts.',
-    summary: 'MTT manufactures custom cosmetic packaging boxes, skincare rigid gift sets, and tamper-evident folding cartons engineered around measured container dimensions rather than nominal fill volumes. Pair magnetic rigid boxes, drawer boxes, or retail cartons with high-density EVA, smooth wet-press molded pulp, or 350–400 gsm SBS paperboard cradles verified on a physical white-dummy sample before tooling. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, samples, and other fees). We aim to reply within 24 hours.',
+    summary: 'Choose a cosmetic carton or a rigid skincare gift box around the filled product. Compare the highest pump, widest jar and folded insert in the same layout. A physical trial helps locate pressure on a dropper and shows whether the user can reach the jar without moving the bottles.',
     products: ['Serums and droppers', 'Cream jars', 'Biotech skincare kits', 'Makeup & PR sets'],
     structures: [['Magnetic rigid box', 'A strong option for launch kits, influencer mailers and multi-SKU presentations.'], ['Premium folding carton', 'Efficient for individual retail units while supporting foil, embossing and tactile finishes.'], ['Drawer box', 'Creates a controlled reveal for sets, palettes and accessories.'], ['Multi-level presentation kit', 'Separates products, samples and printed information into an intentional sequence.']],
     priorities: [['Mixed product heights', 'Insert levels and lid clearance should be planned from actual containers, not nominal fill volume.'], ['Surface protection', 'Glass, metallic caps and printed components need separation to reduce rubbing in transit.'], ['Range consistency', 'A shared outer format with adapted inserts can help unify several SKUs.']],
@@ -53,13 +56,14 @@ export const industries: Industry[] = [
     faq: [
       ['What is the minimum order quantity for custom cosmetic packaging and skincare boxes?', 'Custom cosmetic packaging orders start at 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees. Share measured container dimensions for a quotation review.'],
       ['How do you customize a skincare packaging box with a brand logo?', 'Brand marks are applied via metallic hot foil stamping, blind debossing, raised embossing or spot UV over anti-scuff matte BOPP or uncoated specialty paper, verified on a physical sample before production.'],
-      ['What insert works best for glass dropper serums and cream jars?', 'High-density EVA foam, smooth wet-press molded pulp or folded 350 to 400 gsm SBS paperboard cradles suspend dropper pipettes and separate glass jars to reduce label scuffing during transit.'],
+      ['What insert works best for glass dropper serums and cream jars?', 'Compare a folded card, pulp or foam seat with the filled set. Support each container by its body. Inspect the dropper, label and rim after removal. Select the material from the trial and intended shipping route.'],
       ['Should I choose a rigid box or folding carton for skincare SKUs?', 'Rigid boxes suit multi-piece gift sets, biotech kits and PR launches where unboxing weight matters. Folding cartons ship flat and suit single retail bottles, jars and refills. Order volume and shipping route determine the better option.'],
     ],
   },
   {
     structureImages: ["/products/mtt-r0413-0.webp", "/products/mtt-r0402-0.webp", "/products/mtt-r0401-0.webp", "/design/industry-structures/jewelry-sleeve.webp"],
     guides: [["Slim letterbox & postal-weight jewellery boxes", "slim-letterbox-postal-weight-jewellery-box-guide"], ["Align logo proofs across box and earring card", "jewelry-box-and-earring-card-logo-alignment"], ["Blind debossed logo tolerances on rigid wraps", "blind-debossed-logo-packaging-boxes"], ["Anti-tarnish jewelry inserts & sulfur-free glue", "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide"], ["Prevent necklace chain tangling", "necklace-packaging-chain-management"], ["Earring card post clearance in gift boxes", "earring-card-post-clearance-gift-box"]],
+    quoteIndustry: 'jewelry',
     slug: 'jewelry-watch-packaging', eyebrow: 'Jewelry & Watches',
     image: "/design/jewelry-editorial.webp", imageAlt: "Concept: burgundy ring and necklace boxes with ivory linings and a matching bag",
     seoTitle: 'Custom Jewelry & Watch Boxes OEM | MOQ 1,000 | MTT',
@@ -80,6 +84,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0603-0.webp", "/products/mtt-r0602-0.webp", "/products/mtt-r0601-0.webp", "/design/rigid-structures/fold-flat.webp"],
     guides: [["Custom gift box freight CBM & EU PPWR benchmark", "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data"], ["Custom influencer PR gift box design", "influencer-pr-gift-box-structure-mailing-guide"], ["12 vs. 24 drawer advent calendar grid guide", "custom-advent-calendar-packaging-drawer-grid-guide"], ["PR kit packing checklist", "pr-kit-packaging-packout-checklist"], ["Christmas drawer gift box pack-out checks", "christmas-drawer-gift-box-packout-review"], ["Greyboard vs. MDF rigid gift box guide", "greyboard-vs-mdf-rigid-gift-box-guide"]],
+    quoteIndustry: 'gift',
     slug: 'gift-set-pr-kit-packaging', eyebrow: 'Gift sets & PR kits',
     image: "/design/giftset-editorial.webp", imageAlt: "Concept: terracotta gift box with fitted notebook and pen insert and a matching ivory bag",
     seoTitle: 'Custom Gift Set & Influencer PR Boxes OEM | MTT',
@@ -100,6 +105,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0702-0.webp", "/products/mtt-r0701-0.webp", "/products/mtt-r1221-0.webp", "/products/mtt-b0102-0.webp"],
     guides: [["Spirits & wine bottle neck-collar & base insert guide", "custom-spirits-bottle-neck-collar-base-insert-fit-guide"], ["Double-bottle hinged wine box design review", "double-door-wine-gift-box-design-review"], ["EU PPWR Article 24 50% empty-space calculation", "eu-ppwr-article-24-empty-space-ratio-rigid-box-calculation"], ["Greyboard vs. MDF rigid gift box guide", "greyboard-vs-mdf-rigid-gift-box-guide"], ["Greyboard thickness guide (1.5 mm to 3 mm)", "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide"], ["Distribution simulation vs. ISTA box screening", "ista-screening-vs-distribution-simulation-gift-box"]],
+    quoteIndustry: 'wine',
     slug: 'wine-spirits-packaging', eyebrow: 'Wine & Spirits',
     image: "/products/mtt-r0702-0.webp", imageAlt: "Custom wine and spirits packaging double-door hinged rigid gift box with fitted bottle cradles",
     seoTitle: 'Wine and Spirits Packaging: Custom Rigid Gift Boxes | MTT',
@@ -120,6 +126,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0204-0.webp", "/products/mtt-r0214-0.webp", "/products/mtt-c0127-0.webp", "/products/mtt-c0105-0.webp"],
     guides: [["Custom tea tins & outer gift box buying guide", "custom-tea-tins-buying-guide"], ["Two tea tins and scoop gift box insert review", "two-tea-tins-scoop-gift-box-insert"], ["Tea gift box drawer analysis", "tea-gift-box-drawer-analysis"], ["Chocolate gift box secondary packaging guide", "chocolate-gift-box-secondary-packaging"], ["Coffee capsule drawer box fit & sampling", "coffee-capsule-drawer-box-fit-sampling"], ["Drip coffee sachet drawer divider fit", "drip-coffee-sachet-drawer-divider-fit"]],
+    quoteIndustry: 'food',
     slug: 'tea-coffee-chocolate-packaging', eyebrow: 'Tea, Coffee & Chocolate',
     image: "/products/mtt-r0204-0.webp", imageAlt: "Custom double-door rigid tea ceremony gift box with fitted tin cavities",
     seoTitle: 'Custom Tea, Coffee & Chocolate Packaging | Tins & Boxes',
@@ -140,6 +147,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0502-0.webp", "/products/mtt-c0102-0.webp", "/products/mtt-r0501-0.webp", "/products/mtt-r1215-0.webp"],
     guides: [["Food packaging small-print & allergen legibility", "food-packaging-small-print-legibility"], ["Chocolate & confection secondary gift box guide", "chocolate-gift-box-secondary-packaging"], ["SBS C1S vs. CCNB vs. kraft folding carton board", "sbs-c1s-vs-ccnb-vs-kraft-folding-carton-board"], ["Custom metal tins tooling & food-grade guide", "custom-metal-tin-packaging-tooling-moq-food-grade-guide"], ["Packaging typography & small-print legibility", "packaging-typography-small-print"], ["Drawer box clearance & ribbon-pull tolerances", "drawer-box-clearance-ribbon-pull"]],
+    quoteIndustry: 'food',
     slug: 'bakery-food-packaging', eyebrow: 'Bakery & Food',
     image: "/products/mtt-r0502-0.webp", imageAlt: "Custom bakery and artisan cookie drawer gift box with compartment dividers",
     seoTitle: 'Custom Bakery & Food Packaging Boxes | Barrier & Gift',
@@ -160,6 +168,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r1218-0.webp", "/products/mtt-r0601-0.webp", "/products/mtt-r0602-0.webp", "/products/mtt-r0603-0.webp"],
     guides: [["Collapsible rigid box CBM & freight guide", "collapsible-fold-flat-rigid-box-cbm-freight-guide"], ["Collapsible rigid box assembly checklist", "collapsible-rigid-box-assembly-checklist"], ["Gift box freight CBM & EU PPWR benchmark", "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data"], ["Blind debossed logo tolerances on rigid wraps", "blind-debossed-logo-packaging-boxes"], ["EVA foam vs. paperboard inserts comparison", "eva-vs-paperboard-inserts"], ["Greyboard thickness guide (1.5 mm to 3 mm)", "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide"]],
+    quoteIndustry: 'corporate',
     slug: 'corporate-gift-packaging', eyebrow: 'Corporate Gifts',
     image: "/products/mtt-r1218-0.webp", imageAlt: "Custom B2B executive corporate gift collapsible magnetic rigid box for notebook and pen set",
     seoTitle: 'Custom Corporate Gift Boxes | Executive & Onboarding Sets',
@@ -168,7 +177,7 @@ export const industries: Industry[] = [
     summary: 'MTT Packaging manufactures custom B2B corporate gift boxes (including executive notebook-and-pen rigid sets, employee onboarding kits, insulated tumbler boxes and annual client appreciation hampers) at our Changzhou factory. Unlike influencer PR mailers built for one-off social reveals, corporate gifting programs prioritize understated brand finishes, multi-item foam-free paperboard dividers, fast fulfillment kitting and predictable export freight CBM. Every structure is verified with your actual items on a physical white-dummy sample before mass production. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).',
     products: ['Executive notebook & pen boxes', 'Employee onboarding kits', 'Client appreciation gift sets', 'Branded tumbler & desk kits'],
     structures: [['Collapsible magnetic corporate box', 'Folds flat to cut international air and sea freight CBM for global HR and client gifting rollouts while assembling into a crisp rigid box in seconds.'], ['Two-piece lift-off executive box', 'Timeless telescoping rigid structure suited to A5 notebooks, leather goods, silk scarves and milestone client awards.'], ['Multi-compartment drawer gift box', 'Organizes pens, USB drives, keychains and welcome cards into structured compartments without plastic trays.'], ['Book-style magnetic onboarding kit', 'Opens flat like a portfolio with an inner lid welcome message and stepped foam-free paperboard cavities for mixed-height merchandise.']],
-    priorities: [['Foam-free multi-item dividers', 'Replace bulky EVA foam with die-cut 350 to 400 gsm paperboard platforms, corrugated dividers or smooth wet-press molded pulp that support heavy tumblers alongside flat notebooks and ship cleaner for corporate ESG targets.'], ['Subtle executive logo branding', 'Corporate buyers often prefer tone-on-tone blind debossing, satin metallic hot foil or tactile linen wraps over loud full-bleed graphics; verify logo crispness on textured wrap stock during physical sampling.'], ['Multi-office fulfillment & CBM control', 'Global onboarding and annual gift programs ship in bulk to regional hubs. Confirm flat-pack vs. rigid set-up carton CBM and corrugated outer shipping protection before locking tooling.']],
+    priorities: [['Foam-free multi-item dividers', 'Compare folded card, a corrugated divider and a shaped pulp tray. Check that a heavy tumbler stays separated from the notebook before choosing the lightest suitable arrangement.'], ['Subtle executive logo branding', 'Corporate buyers often prefer tone-on-tone blind debossing, satin metallic hot foil or tactile linen wraps over loud full-bleed graphics; verify logo crispness on textured wrap stock during physical sampling.'], ['Multi-office fulfillment & CBM control', 'Global onboarding and annual gift programs ship in bulk to regional hubs. Confirm flat-pack vs. rigid set-up carton CBM and corrugated outer shipping protection before locking tooling.']],
     brief: ['Complete list of items with exact L × W × H (mm) and weight (tumbler, notebook, pen, apparel, cards)', 'Branding preference (blind deboss, matte hot foil, Pantone spot color or linen-textured wrap)', 'Insert preference (foam-free folded paperboard dividers, molded pulp or die-cut EVA)', 'Distribution plan (bulk pallet to one office vs. individual courier drop-shipping)', 'Order quantity (1,000+ pcs/design) and destination country'],
     faq: [
       ['What is the minimum order quantity for custom corporate gift boxes?', 'Custom corporate gift box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Physical white-dummy sampling is completed before mass production.'],
@@ -181,6 +190,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0301-0.webp", "/products/mtt-r0303-0.webp", "/products/mtt-r0302-0.webp", "/products/mtt-r1209-0.webp"],
     guides: [["Custom packaging sampling process", "custom-packaging-sampling-process"], ["Food & supplement small-print legibility", "food-packaging-small-print-legibility"], ["Packaging typography & small-print guide", "packaging-typography-small-print"], ["Greyboard thickness guide (1.5 mm to 3 mm)", "greyboard-thickness-1-5mm-vs-2mm-vs-2-5mm-vs-3mm-rigid-box-guide"], ["EVA foam vs. paperboard inserts comparison", "eva-vs-paperboard-inserts"], ["Gift box freight CBM & EU PPWR benchmark", "custom-gift-box-freight-cbm-eu-ppwr-benchmark-data"]],
+    quoteIndustry: 'wellness',
     slug: 'supplement-wellness-packaging', eyebrow: 'Supplement & Wellness',
     image: "/products/mtt-r0301-0.webp", imageAlt: "Custom supplement and wellness rigid gift box for daily nutrition bottles",
     seoTitle: 'Custom Supplement & Wellness Packaging | Bottle & Kit Boxes',
@@ -201,6 +211,7 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0802-0.webp", "/products/mtt-r0801-0.webp", "/products/mtt-r0803-0.webp", "/products/mtt-e0109-0.webp"],
     guides: [["Candle box & heavy glass jar protection", "candle-box-glass-jar-protection"], ["Two candle jars drawer box insert fit", "two-candle-jars-drawer-box-insert-fit"], ["Reed diffuser & room spray gift box insert", "reed-diffuser-room-spray-gift-box-insert"], ["Candle accessory channel packout check", "candle-accessory-channel-packout-check"], ["Shoulder-neck rigid box tolerance & reveal guide", "shoulder-neck-rigid-box-tolerance-reveal-guide"], ["Custom packaging sampling process", "custom-packaging-sampling-process"]],
+    quoteIndustry: 'fragranceHome',
     slug: 'candle-home-fragrance-packaging', eyebrow: 'Candle & Home Fragrance',
     image: "/products/mtt-r0802-0.webp", imageAlt: "Custom shoulder-neck rigid presentation box for heavy amber glass candle jar",
     seoTitle: 'Custom Candle & Home Fragrance Packaging | Jar & Diffuser Boxes',
@@ -221,12 +232,13 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r0902-0.webp", "/products/mtt-r0901-0.webp", "/products/mtt-c0118-0.webp", "/products/mtt-e0118-0.webp"],
     guides: [["Holiday packaging production planning timeline", "holiday-packaging-production-planning"], ["Custom advent calendar drawer grid guide", "custom-advent-calendar-packaging-drawer-grid-guide"], ["Hot foil stamping vs. cold foil guide", "hot-foil-stamping-vs-cold-foil-packaging-guide"], ["Emboss vs. deboss rigid box tooling guide", "emboss-vs-deboss-rigid-box-tooling-paper-guide"], ["Collapsible rigid box CBM & freight guide", "collapsible-fold-flat-rigid-box-cbm-freight-guide"], ["Custom packaging sampling process", "custom-packaging-sampling-process"]],
+    quoteIndustry: 'christmas',
     slug: 'christmas-seasonal-gift-packaging', eyebrow: 'Christmas & Seasonal Gifts',
     image: "/products/mtt-r0901-0.webp", imageAlt: "Custom Christmas magnetic book rigid gift box with festive gold foil stamping",
     seoTitle: 'Custom Christmas & Seasonal Gift Boxes | Advent & Holiday',
     seoDescription: 'Custom Christmas gift boxes, multi-drawer advent calendars, foil-stamped holiday sets & divided ornament mailers. Plan lead times early. MOQ 1,000 pcs.',
     title: 'Custom Christmas and seasonal gift packaging built around holiday launch deadlines.',
-    summary: 'MTT Packaging manufactures custom Christmas rigid gift boxes, multi-drawer advent calendars, festive magnetic book boxes, crash-lock ornament cartons and divided holiday mailers at our Changzhou factory. Seasonal launches carry immovable retail and shipping cut-offs alongside multi-process finishes like metallic hot foil and multi-level embossing—so we align structural white-dummy sign-off, tooling dies and sea-freight booking windows well ahead of Q4 peak congestion. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).',
+    summary: 'Plan a seasonal rigid gift box, drawer calendar or divided mailer from the individual packs and the date the display must be ready. Reserve time for the plain sample, finish proof, assembly trial and the shipping route. Check the last compartment as carefully as the first.',
     products: ['Multi-drawer advent calendar boxes', 'Foil-stamped Christmas gift boxes', 'Holiday ornament divided mailers', 'Festive ribbon-handle paper bags'],
     structures: [['Multi-drawer advent & holiday cabinet', 'Grid of 4, 12 or 24 rigid drawers calibrated for uniform slide tolerance across the entire cabinet matrix.'], ['Foil-stamped magnetic book box', 'Festive crimson, forest green or navy wrap with metallic gold/silver hot foil stamping and embossed crests.'], ['Crash-lock & pillow festive carton', 'Flat-shipping 350–400 gsm folding cartons for ornaments, confectionery stocking stuffers and retail gifting.'], ['Divided ornament DTC mailer', 'E-flute or B-flute roll-end mailer with interlocking cells protecting fragile glass or ceramic ornaments in transit.']],
     priorities: [['Seasonal production & sea-freight lead-time planning', 'Work backward from your retail launch or fulfillment date: allow 7–14 days for physical sampling, 20–35 days for bulk production (longer for 12/24-drawer advent calendars) plus 30–45 days for Q3/Q4 ocean freight and customs clearance.'], ['Hot foil & embossing tolerances on dark festive wraps', 'Deep holiday reds, greens and navies show edge scuffing and foil bridging easily; pair anti-scratch matte lamination with minimum 0.3 mm foil line widths and confirm registration on a decorated proof.'], ['Advent drawer grid cumulative tolerance', 'In a 12- or 24-drawer advent box, even a 0.3 mm sizing drift per cell compounds across rows; verify every drawer slides smoothly with actual SKUs loaded before mass die-cutting.']],
@@ -241,18 +253,19 @@ export const industries: Industry[] = [
   {
     structureImages: ["/products/mtt-r1401-0.webp", "/products/mtt-r1411-0.webp", "/products/mtt-r1402-0.webp", "/products/mtt-r1415-0.webp"],
     guides: [["Micrometer drawer box & setting-standard retention", "micrometer-drawer-box-setting-standard-retention"], ["Six-trial-lens radial case slot spacing", "six-trial-lens-sample-case-slot-spacing"], ["Machinist level folded-saddle mailer clearance", "machinist-level-mailer-vial-clearance"], ["EVA foam vs. paperboard inserts comparison", "eva-vs-paperboard-inserts"], ["Packaging AQL sampling & defect classification", "packaging-aql-sampling-plan-defect-classification-guide"], ["Custom packaging sampling process", "custom-packaging-sampling-process"]],
+    quoteIndustry: 'medical',
     slug: 'medical-precision-instrument-packaging', eyebrow: 'Medical & Precision Instruments',
     image: "/products/mtt-r1401-0.webp", imageAlt: "Custom secondary protective presentation box with fitted insert for medical and precision instruments",
     seoTitle: 'Medical & Precision Instrument Packaging | Custom Insert Boxes',
     seoDescription: 'Secondary protective rigid & corrugated presentation boxes with custom-cut EVA or paperboard inserts for diagnostic & metrology instruments. MOQ 1,000 pcs.',
     title: 'Secondary protective packaging and custom-cut inserts for medical and precision instruments.',
-    summary: 'MTT Packaging manufactures non-sterile secondary protective rigid boxes, instrument drawer cases, cylindrical optical drums and folded-saddle corrugated mailers with custom-cut inserts at our Changzhou factory for diagnostic handhelds, ultrasound probes, optical lenses, digital calipers, micrometers and dial indicators. Paperboard boxes are strictly secondary presentation, storage and transit packaging—not primary sterile barriers—so every cavity depth, cable-bend channel and closure tolerance is verified around your actual cased or cleaned instrument on a physical white-dummy sample before mass production. Minimum order is 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).',
+    summary: 'Plan secondary presentation and transport packaging for instruments, probes and optical parts. Mark the contact points and keep moving parts, leads and connectors clear. This service covers non-sterile secondary packaging. The equipment owner must define any specialist protection, calibration and qualification requirements.',
     products: ['Diagnostic probe & cable rigid cases', 'Metrology caliper & micrometer boxes', 'Optical lens & objective drum boxes', 'Folded-saddle instrument transit mailers'],
     structures: [['Hinged book instrument case', '2.5–3.0 mm dense greyboard shell with multi-depth die-cut EVA or folded paperboard cavities separating probes, cables and manuals.'], ['Precision drawer & setting-standard box', 'Calibrated sliding drawer holding heavy steel micrometers, gauges and reference standards without tip-out or edge impact.'], ['Lift-off lid & radial optical drum', 'Two-piece rigid or cylindrical drum box with keyed radial slots protecting capped microscope objectives and trial lenses.'], ['Folded-saddle corrugated transit mailer', 'B-flute or E-flute roll-end mailer with suspended paperboard cradles absorbing transit shock for field-service tools.']],
     priorities: [['Secondary protective role (non-sterile packaging)', 'MTT Packaging supplies secondary outer presentation, storage and transit boxes with custom-cut inserts. Any sterile-barrier, cleanroom or regulatory primary medical device packaging must be supplied and validated separately by the device manufacturer.'], ['Heavy metal & asymmetric load retention', 'Steel micrometers, calipers and diagnostic handpieces have off-center mass; engineer multi-point EVA foam or reinforced paperboard cradles with finger-lift notches so delicate jaws, glass optics and connector pins never bear impact loads.'], ['Cable-bend radius & accessory separation', 'Ultrasound transducers, ECG leads and probe sensors require dedicated recessed cable wells with generous bend radii and protective lid pads so cords never kink against hinges or latches.']],
     brief: ['Exact instrument CAD drawing or L × W × H (mm), weight, center-of-gravity and delicate contact zones (optics, jaws, pins, screens)', 'Accessory list (cables, setting standards, calibration certificate, batteries, power adapters) and required layout', 'Insert preference (high-density die-cut EVA foam, velvet-laminated EVA, folded paperboard cradle or corrugated saddle)', 'Primary packaging status (confirm whether instrument is pre-pouched or cased inside this secondary outer box)', 'Order quantity (1,000+ pcs/design) and destination country'],
     faq: [
-      ['What is the minimum order quantity for custom medical and precision instrument boxes?', 'Custom secondary instrument box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Every order starts with a physical white-dummy sample tested with your actual instrument or dimensional model before mass production.'],
+      ['What is the minimum order quantity for custom medical and precision instrument boxes?', 'Custom secondary instrument box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Use a physical white dummy to check the fit with your instrument or an agreed dimensional model before you approve production.'],
       ['Are MTT Packaging boxes sterile-barrier or primary medical-device packaging?', 'No. MTT Packaging manufactures non-sterile secondary protective rigid boxes, corrugated mailers and custom-cut inserts for retail presentation, distributor demo kits, benchtop storage and transit. Sterile-barrier pouches, trays or regulatory primary medical packaging must be validated and supplied separately by the device manufacturer.'],
       ['Which insert material works best for heavy metrology gauges or delicate optical lenses?', 'High-density die-cut EVA foam (optionally laminated with smooth paper or fabric) provides repeatable shock absorption and zero-play retention for heavy steel micrometers, calipers and glass optics. For mono-material or lower-weight tools, multi-layer folded paperboard or corrugated-saddle cradles provide clean, foam-free protection.'],
       ['How do you protect instrument cables and calibration certificates inside the same case?', 'Engineer a two-level or side-well cavity that isolates coiled leads below or beside the instrument body with a generous bend radius, and add a recessed lid pocket or flat upper tray for calibration sheets and user manuals.'],

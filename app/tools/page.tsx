@@ -59,6 +59,7 @@ export default function ToolsPage() {
       </header>
 
       <section className="tools-grid-section">
+        <h2 className="mtt-sr-only">Tools for planning a packaging project</h2>
         <div className="tools-grid">
           {tools.map((tool) => (
             <div key={tool.title} className={`tool-card${tool.status === 'Coming Soon' ? ' tool-card-disabled' : ''}`}>

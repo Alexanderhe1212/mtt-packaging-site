@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from guide_registry import guide_paths
 
 ROOT = Path(__file__).resolve().parent.parent
 BANNED_RE = re.compile(
@@ -31,9 +32,7 @@ def load_json(path: Path):
 
 def collect_guide_json_paths() -> list[Path]:
     """Discover all guide JSON files imported by lib/articles.ts."""
-    articles_ts = (ROOT / "lib/articles.ts").read_text(encoding="utf-8")
-    imports = re.findall(r"from\s+['\"]\.\/([^'\"]+\.json)['\"]", articles_ts)
-    return [ROOT / "lib" / name for name in imports if name != "buyer-article-updates.json"]
+    return guide_paths(ROOT)
 
 
 def collect_products() -> list[dict]:
@@ -97,10 +96,10 @@ def check_guides() -> tuple[set[str], int]:
     for slug in merged:
         assert slug in owned, f"{slug}: missing from lib/knowledge-taxonomy.ts"
 
-    check_cq_src = (ROOT / "scripts/check-content-quality.py").read_text(encoding="utf-8")
-    for path in collect_guide_json_paths():
-        rel = f"lib/{path.name}"
-        assert rel in check_cq_src, f"{rel}: not registered in scripts/check-content-quality.py"
+    # check-content-quality.py imports this same registry and verifies the exported sitemap.
+    # Include the original articles in the coverage and review checks as well.
+    registered = set(merged) | set(updates)
+    assert registered == set(owned), ("Guide registry and live taxonomy differ", registered ^ set(owned))
 
     reviews: dict[str, dict] = {}
     for rev_path in sorted((ROOT / "docs/research").glob("content-quality-review-*.json")):
@@ -110,7 +109,7 @@ def check_guides() -> tuple[set[str], int]:
                 if isinstance(rec, dict) and "slug" in rec and "score" in rec:
                     reviews[rec["slug"]] = rec
 
-    for slug in merged:
+    for slug in registered:
         assert slug in reviews, f"{slug}: missing editorial review record in docs/research/"
         rec = reviews[slug]
         assert rec["total"] == sum(rec["score"].values()) and rec["total"] >= 85, (
@@ -118,7 +117,7 @@ def check_guides() -> tuple[set[str], int]:
         )
         assert not rec.get("unresolvedFactualIssues"), f"{slug}: unresolvedFactualIssues not empty"
 
-    return set(merged), len(merged)
+    return registered, len(merged)
 
 
 def check_products() -> int:
@@ -179,9 +178,9 @@ def run_npm_pipeline() -> None:
 
 def main() -> int:
     """Execute pre-flight validations."""
-    _, guide_count = check_guides()
+    covered, guide_count = check_guides()
     product_count = check_products()
-    print(f"[OK] Python pre-flight passed: {guide_count} guide JSON entries and {product_count} products verified.")
+    print(f"[OK] Python pre-flight passed: {guide_count} guide JSON entries, {len(covered)} total review records and {product_count} products verified.")
     run_npm_pipeline()
     return 0
 

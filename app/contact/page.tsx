@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: contactTitle,
     description: contactDescription,
     url: "/contact",
-    images: [{ url: "/design/development-worktable.webp", width: 1200, height: 900, alt: "MTT Packaging contact and packaging development worktable" }],
+    images: [{ url: "/design/development-worktable.webp", width: 1440, height: 1080, alt: "Concept view of boxes and paper swatches on a packaging worktable" }],
   },
   twitter: {
     card: "summary_large_image",

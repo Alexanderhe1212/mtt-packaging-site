@@ -19,7 +19,7 @@ const guides = {
  },
  perfume: {
   title: 'Plan the bottle, insert and box together.',
-  choices: [['Single bottle', 'Share the bottle with its cap fitted, its weight and the widest points. Nominal capacity such as 50 ml does not define the required cavity.'], ['Discovery set', 'Confirm vial count, spacing and removal access. Compare a paperboard tray with a shaped insert through a physical sample.'], ['Gift or launch set', 'Include every item and its packing orientation. Review lid clearance and contact points before approving artwork.']],
+  choices: [['Single bottle', 'Share the bottle with its cap fitted, its weight and the widest points. Bottles with the same fill volume can have different shoulders and closures.'], ['Discovery set', 'Confirm vial count, spacing and removal access. Compare a paperboard tray with a shaped insert through a physical sample.'], ['Gift or launch set', 'Include every item and its packing orientation. Review lid clearance and contact points before approving artwork.']],
   checks: 'Check bottle movement, cap clearance, removal force and scuffing on the actual decorated bottle. Agree shipping tests for the intended distribution route.',
   links: [['/insights/perfume-box-insert-design', 'Perfume insert planning'], ['/packaging/custom-inserts', 'Compare insert materials']]
  },

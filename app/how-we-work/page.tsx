@@ -165,13 +165,13 @@ export default function ProcessPage() {
         <p>Custom orders start at 1,000 pieces per design and US$2,000 in product value per order. Freight, samples and other fees are separate. For a quote, share the dimensions and packed weight of each item, quantity per design, destination and target date. Ask what the sample and any tooling include, their charges and approval timing before proceeding. <a className="ed-text-link" href="/insights/custom-packaging-sampling-process">Read the sampling process guide</a> or <a className="ed-text-link" href="/request-a-quote">send your project brief</a>.</p>
         <p>For the acceptance details, review our <a className="ed-text-link" href="/samples">white-dummy &amp; printed sampling service</a>, read our <a className="ed-text-link" href="/terms">commercial B2B sales &amp; order terms</a>, inspect our <a className="ed-text-link" href="/quality-control">packaging quality-control stages</a>, browse common buyer answers in our <a className="ed-text-link" href="/faq">B2B packaging FAQ</a>, compare <a className="ed-text-link" href="/packaging/double-door-rigid-boxes">double-door rigid box tolerances</a>, or reach our Changzhou team via our <a className="ed-text-link" href="/contact">contact page</a>. Freight and production timing remain tied to the confirmed specification; an early estimate should be revisited when the packed configuration changes.</p>
       </section>
-      <aside className="page-cta">
+      <aside className="page-cta" aria-label="Planning resources">
         <p>Planning resources</p>
         <h2>Resolve production details before the next physical sample.</h2>
         <a className="button" href="/insights/packaging-design-to-production-china">Design-to-Production Guide →</a>{' '}
         <a className="button" href="/insights/reduce-packaging-sampling-rounds">Sampling Checklist →</a>
       </aside>
-      <aside className="page-cta">
+      <aside className="page-cta" aria-label="Discuss your project">
         <p>Ready to define the brief?</p>
         <h2>Send Hugo your product size and expected quantity.</h2>
         <a className="button" href="https://wa.me/8617207110964?text=Hi%20Hugo!%20I%27d%20like%20to%20discuss%20a%20custom%20packaging%20project." target="_blank" rel="noreferrer">

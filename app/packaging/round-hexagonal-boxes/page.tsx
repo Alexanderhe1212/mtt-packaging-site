@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r0109-0.webp",
-        width: 900,
-        height: 900,
+        width: 500,
+        height: 500,
         alt: "Custom round cylinder and hexagonal rigid presentation boxes",
       },
     ],
@@ -120,10 +120,9 @@ export default function RoundHexagonalBoxesPage() {
             MTT Packaging manufactures custom spiral-wound round cylinder boxes
             and six-sided mitered-wall hexagonal rigid boxes at our Changzhou
             factory for scented candles, perfume flacons, diffuser duos,
-            confectionery, optical lenses and boutique keepsakes. Every diameter
-            clearance, rolled or flat rim, radial insert and curved-label
-            alignment is verified on a physical white-dummy sample before mass
-            production. Minimum order is 1,000 pieces per design and US$2,000
+            confectionery, optical lenses and boutique keepsakes. Check diameter
+            clearance, rim height and insert fit on a physical white dummy.
+            Use a wrap proof to review the label alignment on the curve. Minimum order is 1,000 pieces per design and US$2,000
             product value per order (excluding freight, sampling and third-party
             fees).
           </p>
@@ -405,8 +404,8 @@ export default function RoundHexagonalBoxesPage() {
             All quotes are calculated from confirmed physical dimensions, board caliper, finish count, and destination carton CBM. Incomplete briefs receive an engineering follow-up checklist rather than blind placeholder pricing.
           </p>
         </div>
-        <div style={{ overflowX: "auto", marginTop: "16px" }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
+        <div role="region" tabIndex={0} aria-label="Round and hexagonal box order terms table" style={{ overflowX: "auto", marginTop: "16px" }}>
+          <table aria-labelledby="round-hex-commercial-terms" style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
             <thead>
               <tr style={{ borderBottom: "2px solid currentColor", textAlign: "left" }}>
                 <th style={{ padding: "10px 12px" }}>Specification</th>

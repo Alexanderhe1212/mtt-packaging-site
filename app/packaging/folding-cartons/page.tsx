@@ -75,7 +75,7 @@ export default function FoldingCartonsPage() {
             <li><strong>Standard retail paperboard:</strong> 300 to 400 gsm SBS or FBB (0.35 to 0.55 mm caliper) for cosmetics, serums, fragrance cartons and retail sleeves.</li>
             <li><strong>High-caliper laminated FBB:</strong> 600 to 800 gsm duplex-laminated folding boxboard (0.85 to 1.15 mm caliper) for heavier bottles and rigid-feel flat-pack cartons.</li>
             <li><strong>Rigid box greyboard reference:</strong> 1,000 to 1,500 gsm greyboard (1.5 to 2.4 mm caliper) wrapped in 120 to 157 gsm art or specialty paper.</li>
-            <li><strong>Structural die-cut tolerance:</strong> +/-0.5 mm cut-to-crease registration verified on a physical white-dummy first before bulk cutting dies.</li>
+            <li><strong>Cut-to-crease registration:</strong> Mark the critical panel on the drawing and agree a project tolerance. Measure the sample at the crease, then repeat the check on a production sheet.</li>
             <li><strong>Locked commercial terms:</strong> MOQ 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees).</li>
           </ul>
           <div
@@ -140,7 +140,7 @@ export default function FoldingCartonsPage() {
         </div>
       </section>
 
-      <section className="catalogue-shell" aria-label="Sleeve and tray planning"><h2>Need a sliding paperboard pack?</h2><p>Compare coffee-pouch, jewelry-pouch and tea-tin layouts before choosing the tray support or finish.</p><p><a className="button" href="/packaging/paperboard-sleeve-tray-boxes">Plan a sleeve and tray box →</a></p><a href="/insights/paperboard-sleeve-tray-fit">Check loaded fit before sample approval →</a></section>
+      <section className="catalogue-shell" aria-label="Sleeve and tray planning"><h2>Need a sliding paperboard pack?</h2><p>Compare coffee-pouch, jewelry-pouch and tea-tin layouts before choosing the tray support or finish.</p><p><a className="button" href="/packaging/paperboard-sleeve-tray-boxes">Plan a sleeve and tray box →</a></p><a className="ed-text-link fit-planning-link" href="/insights/paperboard-sleeve-tray-fit">Check loaded fit before sample approval →</a></section>
       <section className="industry-section">
         <div>
           <p className="section-kicker">Capabilities</p>

@@ -1,3 +1,4 @@
+import DiagramZoom from '../../../components/DiagramZoom';
 import './freight-calculator.css';
 import type { Metadata } from 'next';
 import { SiteFooter, SiteNav } from '../../../components/SiteNav';
@@ -139,45 +140,47 @@ export default function FreightCbmCalculatorPage() {
 
       <section className="fcalc-formulas-section">
         <figure style={{ margin: '0 0 2rem', padding: '1.25rem', border: '1px solid #d9d6cf', borderRadius: '8px', background: '#faf9f6' }}>
-          <svg
-            viewBox="0 0 760 220"
-            role="img"
-            aria-label="Diagram comparing FEFCO 0201 export master carton packout for assembled rigid boxes versus collapsible flat-pack rigid boxes"
-            style={{ width: '100%', height: 'auto', display: 'block' }}
-          >
-            <rect x="0" y="0" width="760" height="220" fill="#faf9f6" />
-            <text x="24" y="30" fontSize="15" fontWeight="700" fill="#172019">
-              FEFCO 0201 Export Carton Packout: Assembled Rigid vs. Collapsible Flat-Pack
-            </text>
-            <rect x="24" y="52" width="330" height="128" rx="6" fill="#ffffff" stroke="#c8c2b4" />
-            <text x="40" y="76" fontSize="13" fontWeight="700" fill="#172019">
-              Assembled Set-Up Rigid Box (Full Height)
-            </text>
-            <rect x="44" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
-            <rect x="118" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
-            <rect x="192" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
-            <text x="44" y="162" fontSize="12" fill="#44403c">
-              Ships air inside cavity · Higher CBM &amp; volumetric kg
-            </text>
-            <rect x="386" y="52" width="350" height="128" rx="6" fill="#ffffff" stroke="#2d5a3c" />
-            <text x="402" y="76" fontSize="13" fontWeight="700" fill="#1f472c">
-              Collapsible Fold-Flat Rigid Box (~18 mm flat)
-            </text>
-            <rect x="406" y="92" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="406" y="106" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="406" y="120" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="406" y="134" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="530" y="92" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="530" y="106" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="530" y="120" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <rect x="530" y="134" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
-            <text x="406" y="162" fontSize="12" fill="#1f472c">
-              Eliminates hollow cavity · Cuts export CBM up to 65% to 80%
-            </text>
-            <text x="24" y="204" fontSize="11" fill="#57534e">
-              Reference: FEFCO 0201 regular slotted export carton (max 600 × 400 × 400 mm, 20 kg ergonomic limit) · Verify final packout on physical sample.
-            </text>
-          </svg>
+          <DiagramZoom label="Export carton comparison">
+            <svg
+              viewBox="0 0 760 220"
+              role="img"
+              aria-label="Diagram comparing FEFCO 0201 export master carton packout for assembled rigid boxes versus collapsible flat-pack rigid boxes"
+              style={{ width: '100%', height: 'auto', display: 'block' }}
+            >
+              <rect x="0" y="0" width="760" height="220" fill="#faf9f6" />
+              <text x="24" y="30" fontSize="15" fontWeight="700" fill="#172019">
+                FEFCO 0201 Export Carton Packout: Assembled Rigid vs. Collapsible Flat-Pack
+              </text>
+              <rect x="24" y="52" width="330" height="128" rx="6" fill="#ffffff" stroke="#c8c2b4" />
+              <text x="40" y="76" fontSize="13" fontWeight="700" fill="#172019">
+                Assembled Set-Up Rigid Box (Full Height)
+              </text>
+              <rect x="44" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
+              <rect x="118" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
+              <rect x="192" y="92" width="66" height="48" fill="#e9e3d5" stroke="#5c5346" />
+              <text x="44" y="162" fontSize="12" fill="#44403c">
+                Ships air inside cavity · Higher CBM &amp; volumetric kg
+              </text>
+              <rect x="386" y="52" width="350" height="128" rx="6" fill="#ffffff" stroke="#2d5a3c" />
+              <text x="402" y="76" fontSize="13" fontWeight="700" fill="#1f472c">
+                Collapsible Fold-Flat Rigid Box (~18 mm flat)
+              </text>
+              <rect x="406" y="92" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="406" y="106" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="406" y="120" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="406" y="134" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="530" y="92" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="530" y="106" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="530" y="120" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <rect x="530" y="134" width="110" height="11" fill="#d8eadf" stroke="#2d5a3c" />
+              <text x="406" y="162" fontSize="12" fill="#1f472c">
+                Eliminates hollow cavity · Cuts export CBM up to 65% to 80%
+              </text>
+              <text x="24" y="204" fontSize="11" fill="#57534e">
+                Reference: FEFCO 0201 regular slotted export carton (max 600 × 400 × 400 mm, 20 kg ergonomic limit) · Verify final packout on physical sample.
+              </text>
+            </svg>
+          </DiagramZoom>
           <figcaption style={{ fontSize: '0.85rem', color: '#44403c', marginTop: '0.6rem' }}>
             Schematic comparison of{' '}
             <a href="https://www.fefco.org/technical-information/fefco-code" target="_blank" rel="noopener noreferrer">

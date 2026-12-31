@@ -1,3 +1,4 @@
+import {StationChecks} from '../../../components/SampleSteps';
 import type { Metadata } from 'next';
 import { SiteFooter, SiteNav } from '../../../components/SiteNav';
 import { breadcrumb, organization, siteUrl } from '../../../lib/seo';
@@ -29,11 +30,11 @@ const faqs: Array<[string, string]> = [
   ],
   [
     'Can buyers approve a physical white-dummy sample before mass production tooling?',
-    'Yes. Every custom box structure and fitted insert is verified on a physical white-dummy sample with your real product dimensions and weight before cutting production dies or running bulk printing.',
+    'Yes. Review the plain structure and insert with the filled product. Record observations on support, removal and closure. Approve the physical sample and relevant artwork before mass production.',
   ],
   [
     'Does MTT Packaging support third-party pre-shipment inspection before balance payment?',
-    'Yes. Buyers may schedule third-party ISO 2859-1 AQL pre-shipment inspection at our Changzhou facility prior to final balance clearance and export dispatch under EXW, FOB Shanghai, CIF, or DDP terms.',
+    'Agree on the inspector, scope, sampling method and written release conditions before placing the order. Confirm any timing requirements for the balance and dispatch in the sales terms.',
   ],
 ];
 
@@ -84,15 +85,16 @@ export default function ChangzhouFactoryPage() {
           </p>
         </div>
       </header>
+      <StationChecks/>
 
       <section className="section-block" style={{ maxWidth: 980, margin: '0 auto', padding: '32px 24px' }}>
         <h2>Four-Stage Changzhou OEM Production &amp; Quality Workflow</h2>
         <p>
-          Overseas packaging buyers need verifiable process milestones rather than unverified marketing claims. Our Changzhou team structures every custom run around four documented approval gates:
+          Use the same sample number on the drawing, physical proof and inspection request. This table lists the records to request from the Changzhou team for your project.
         </p>
-        <div style={{ overflowX: 'auto', marginTop: 16 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: 'auto', marginTop: 16 }}>
           <table className="comparison-table">
-            <caption>MTT Packaging Changzhou OEM Milestones from Brief to Export</caption>
+            <caption id="buying-table-caption">MTT Packaging Changzhou OEM Milestones from Brief to Export</caption>
             <thead>
               <tr>
                 <th scope="col">Stage</th>
@@ -105,14 +107,14 @@ export default function ChangzhouFactoryPage() {
               <tr>
                 <th scope="row">1. Engineering brief</th>
                 <td>Product L x W x H, weight, structure, quantity, destination</td>
-                <td>Board caliper recommendation, insert family, EXW/FOB/DDP quote</td>
+                <td>Proposed board and insert with an agreed pricing and delivery basis</td>
                 <td>Confirm target unit price, tooling list &amp; MOQ</td>
               </tr>
               <tr>
                 <th scope="row">2. Physical White Dummy</th>
                 <td>Actual product or exact dimensional tolerance sheet</td>
                 <td>Unprinted physical box + fitted insert sample</td>
-                <td>Verify cavity retention, lid friction &amp; drop clearance</td>
+                <td>Review retention, lid movement and removal with the loaded tray</td>
               </tr>
               <tr>
                 <th scope="row">3. Pre-Production Proof</th>
@@ -124,7 +126,7 @@ export default function ChangzhouFactoryPage() {
                 <th scope="row">4. Bulk &amp; Export Dispatch</th>
                 <td>Approved sample + shipping mark &amp; Incoterm 2020</td>
                 <td>Production run, 5-ply export cartons, packing list &amp; CI</td>
-                <td>Optional third-party ISO 2859-1 AQL inspection before balance</td>
+                <td>Third-party inspection and release terms as agreed for the order</td>
               </tr>
             </tbody>
           </table>
@@ -132,14 +134,14 @@ export default function ChangzhouFactoryPage() {
 
         <h2 style={{ marginTop: 36 }}>Core Packaging Families Produced in Changzhou</h2>
         <ul>
-          <li><a href="/packaging/custom-rigid-boxes">Custom Rigid Gift Boxes</a> (1,000 to 1,800 gsm V-grooved greyboard: magnetic book, collapsible fold-flat, shoulder-neck, double-door, lift-off lid, and drawer structures).</li>
-          <li><a href="/packaging/folding-cartons">Folding Cartons</a> (300 to 400 gsm C1S SBS ivory board and uncoated kraft: straight-tuck, reverse-tuck, crash-lock auto-bottom, and tamper-evident cartons).</li>
+          <li><a href="/packaging/custom-rigid-boxes">Custom Rigid Gift Boxes</a> with a lift-off, shoulder, hinged, drawer, paired-door or folding construction. Compare board thickness and stiffness using the intended load.</li>
+          <li><a href="/packaging/folding-cartons">Folding Cartons</a> with different closure options and selected card stock. Check creasing and lock engagement on the folded sample.</li>
           <li><a href="/packaging/corrugated-boxes">Corrugated Mailer Boxes</a> (E-flute and B-flute litho-laminated or direct flexo mailers and 5-ply export master cartons).</li>
           <li><a href="/packaging/custom-paper-bags">Custom Paper Bags</a> &amp; <a href="/packaging/custom-inserts">Fitted Inserts</a> (folded paperboard, closed-cell EVA foam, and molded pulp trays).</li>
         </ul>
 
         <p style={{ marginTop: 18 }}>
-          Overseas buyers may also schedule a live Changzhou workshop video walkthrough and unprinted white-dummy sample inspection call via <a href="https://wa.me/8617207110964">WhatsApp (+86 17207110964)</a> before cutting production dies. Plan your specification before sending an inquiry with our free <a href="/tools/box-size-calculator">box size calculator</a>, <a href="/tools/paper-gsm-thickness-converter">paper GSM to mm converter</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost &amp; tooling estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Review our <a href="/samples">sampling workflow</a>, <a href="/terms">sales terms</a>, <a href="/about">company overview</a>, or <a href="/insights/direct-rigid-box-factory-vs-packaging-broker-china">factory vs. broker audit checklist</a>.
+          Ask about a workshop or sample review call via <a href="https://wa.me/8617207110964">WhatsApp (+86 17207110964)</a> before cutting production dies. Plan your specification before sending an inquiry with our free <a href="/tools/box-size-calculator">box size calculator</a>, <a href="/tools/paper-gsm-thickness-converter">paper GSM to mm converter</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost &amp; tooling estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>. Review our <a href="/samples">sampling workflow</a>, <a href="/terms">sales terms</a>, <a href="/about">company overview</a>, or <a href="/insights/direct-rigid-box-factory-vs-packaging-broker-china">factory vs. broker audit checklist</a>.
         </p>
 
         <h2 style={{ marginTop: 36 }}>Frequently Asked Questions</h2>
@@ -158,7 +160,7 @@ export default function ChangzhouFactoryPage() {
         <h2>Start Your Custom Packaging Brief</h2>
         <p>Share your product dimensions, target structure, quantity (MOQ 1,000 pcs/design; US$2,000 min order), and delivery country for a factory review.</p>
         <div className="tools-cta-row">
-          <a className="button inverse" href="/request-a-quote">Request a Factory Quote →</a>
+          <a className="button inverse" href="/request-a-quote?via=factory" rel="nofollow">Request a Factory Quote →</a>
           <a className="button" href="/contact">Contact Changzhou Team</a>
         </div>
       </aside>

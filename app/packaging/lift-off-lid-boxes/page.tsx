@@ -1,3 +1,6 @@
+import OpeningReview from '../../../components/OpeningReview';
+import DesignLabel from '../../../components/DesignLabel';
+import {StructureExample} from '../../../components/RigidStudy';
 import type { Metadata } from "next";
 import { SiteFooter, SiteNav } from "../../../components/SiteNav";
 import { ProductView } from "../../../components/ProductGallery";
@@ -8,7 +11,7 @@ import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
 const pageTitle = "Custom Lift-Off Lid Boxes | Two-Piece Rigid Boxes | MTT";
 const pageDescription =
-  "Custom two-piece lift-off lid and two-tier rigid boxes with calibrated friction-drop clearance and thumb cuts. Physical sample first. MOQ 1,000 pcs.";
+  "Compare lid depth, paper returns and grip access for lift-off rigid boxes. Review the finished lid and base together on a loaded sample.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -23,8 +26,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/products/mtt-r0101-0.webp",
-        width: 900,
-        height: 900,
+        width: 500,
+        height: 500,
         alt: "Custom two-piece lift-off lid rigid gift box",
       },
     ],
@@ -40,33 +43,26 @@ export const metadata: Metadata = {
 const liftOffProducts = products.filter(
   (p) => p.structure === "lift-off" || p.structure === "tiered",
 );
-const singleTierCount = liftOffProducts.filter(
-  (p) => p.structure === "lift-off",
-).length;
-const twoTierCount = liftOffProducts.filter(
-  (p) => p.structure === "tiered",
-).length;
-
 const faqs: Array<[string, string]> = [
   [
     "What is the minimum order quantity for custom lift-off lid rigid boxes?",
-    "Custom two-piece lift-off lid and two-tier rigid box orders start at 1,000 pieces per design and US$2,000 product value per order (excluding freight, sampling and third-party fees). Share product dimensions, filled weight and target lid coverage for a factory review. We aim to reply within 24 hours.",
+    "MTT Packaging requires 1,000 pieces per design and US$2,000 in product value per order. Freight, sample charges and other fees are separate. Send the quantity for each design and the destination for a project quote.",
   ],
   [
     "How is the slow, controlled 'friction-drop' lid feel engineered?",
-    "A controlled pneumatic lid slide depends on the radial clearance between the inner wall of the lid and the outer wall of the base (typically around 0.8 to 1.5 mm total depending on wrap paper caliper and lamination drag) plus wall squareness and lid skirt depth. Always tune and sign off on lid drop speed using a physical white-dummy sample wrapped in the final paper.",
+    "Try the finished paper, actual overlap and complete load. Ask the maker to compare a straight lift with the normal grip, then record where the lid drags. Set the desired feel using the approved physical sample.",
   ],
   [
     "When does a lift-off lid box need thumb cuts on the lid skirt?",
-    "Add die-cut half-circle thumb cuts (typically 18 to 24 mm diameter) on full-telescoping lids where the lid skirt covers 100% of the base height, leaving no exposed base wall to grip. Partial-telescoping lids leave 15 to 40 mm of base exposed so buyers can lift the lid without thumb notches.",
+    "Consider a thumb cut if the user cannot reach the base under the lid skirt. Try a shorter skirt as a comparison. Keep the opening away from a label, fragile edge or loose accessory.",
   ],
   [
     "What is a two-tier lift-off rigid box used for?",
-    "A two-tier lift-off rigid box pairs a deep telescoping lid with a removable upper tray resting over a lower compartment—ideal for chocolate assortments, tea and cup sets, fragrance plus travel sprays, and corporate gifts where two layers of items share a compact footprint.",
+    "A removable top tray can separate a product from accessories or a second layer of gifts. Check the pull point and support for the upper tray before loading the lower one.",
   ],
   [
     "Are two-piece lift-off lid boxes easier to recycle than magnetic rigid boxes?",
-    "Yes. Because a two-piece lift-off lid box requires no embedded neodymium magnets or steel strike plates, it can be engineered as a 100% mono-material paperboard pack when paired with uncoated or recyclable wraps and folded paperboard or molded pulp inserts.",
+    "The lack of a magnet simplifies one part of the material list. Check the wrap, adhesives, lining, inserts and local collection conditions before making any statement about the whole box.",
   ],
 ];
 
@@ -114,18 +110,12 @@ export default function LiftOffLidBoxesPage() {
           <p>Two-piece &amp; two-tier lift-off lid boxes</p>
           <h1>Custom Lift-Off Lid Rigid Boxes with Controlled Drop Fit</h1>
           <p>
-            MTT Packaging manufactures custom two-piece lift-off lid and
-            two-tier rigid boxes at our Changzhou factory for perfume bottles,
-            supplement duos, confectionery assortments, precision instruments
-            and executive gifts. Every box is calibrated for friction-drop lid
-            clearance, full vs. partial telescope coverage, thumb-cut
-            ergonomics and clean mono-material paperboard construction—verified
-            on a physical white-dummy sample before mass production. Minimum
-            order is 1,000 pieces per design and US$2,000 product value per
-            order (excluding freight, sampling and third-party fees).
+            Choose a lift-off rigid box when a separate lid can be set beside the product and the whole tray should stay in view. Try opening from each side with the actual bottle, jar or set. Measure the finished lid and base together before deciding how the fit should feel.
+            Review a physical sample before production. The order minimum is 1,000 pieces per design and US$2,000 in product value per order, excluding freight, sample charges and other fees.
           </p>
+          <small className="mtt-design-credit">Hero image · Design concept</small>
           <div className="ed-actions" style={{ marginTop: "20px" }}>
-            <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+            <a className="button" href="/request-a-quote?product_family=rigid&structure=lift-off&via=structure" rel="nofollow">
               Request a Lift-Off Box Quote →
             </a>
             <a
@@ -149,115 +139,43 @@ export default function LiftOffLidBoxesPage() {
           height="900"
         />
       </header>
+      <StructureExample opening="lift-off"/>
 
-      <section className="purchase-guide" aria-labelledby="liftoff-spec-table">
-        <p className="section-kicker">Lid clearance &amp; thumb-cut engineering</p>
-        <h2 id="liftoff-spec-table">
-          Friction-drop clearance, telescope depth and thumb-cut specifications
-        </h2>
-        <p>
-          A two-piece rigid box feels refined when the lid lifts smoothly
-          without vacuum lock or scuffing dark wraps. Use the reference
-          specifications below to align lid skirt height, thumb cuts and board
-          caliper before ordering your white-dummy sample.
-        </p>
-        <div
-          style={{ overflowX: "auto" }}
-          role="region"
-          aria-label="Lift-off lid box clearance and thumb-cut specification table"
-          tabIndex={0}
-        >
-          <table>
-            <caption>
-              Engineering reference for full-telescoping, partial-telescoping and two-tier lift-off rigid boxes
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Parameter</th>
-                <th scope="col">Full-telescoping lift-off</th>
-                <th scope="col">Partial-telescoping lift-off</th>
-                <th scope="col">Two-tier lift-off box</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Lid skirt coverage</th>
-                <td>95–100% of base height (clean monolithic profile)</td>
-                <td>25–75% of base height (leaves 15–40 mm base reveal for grip)</td>
-                <td>Partial or full lid covering upper removable tray + lower base</td>
-              </tr>
-              <tr>
-                <th scope="row">Total lid-to-base clearance</th>
-                <td>1.0–1.5 mm width &amp; length (tuned for air release &amp; wrap caliper)</td>
-                <td>0.8–1.2 mm width &amp; length (faster lift, minimal vacuum drag)</td>
-                <td>1.0–1.5 mm outer lid + 1.5–2.0 mm clearance for upper tray lift-out</td>
-              </tr>
-              <tr>
-                <th scope="row">Thumb cuts / lift access</th>
-                <td>Recommended: 18–24 mm half-circle thumb cuts on opposite sides</td>
-                <td>Optional — exposed base wall gives natural finger grip</td>
-                <td>Ribbon lift loops or die-cut finger notches on removable upper tray</td>
-              </tr>
-              <tr>
-                <th scope="row">Recommended greyboard core</th>
-                <td>2.0–2.5 mm rigid greyboard (1,200–1,500 gsm)</td>
-                <td>1.5–2.5 mm rigid greyboard (1,000–1,500 gsm)</td>
-                <td>2.0–3.0 mm base + 1.5–2.0 mm upper tray with load-bearing ledge</td>
-              </tr>
-              <tr>
-                <th scope="row">Mono-material recyclability</th>
-                <td>High — magnet-free paperboard structure</td>
-                <td>High — magnet-free paperboard structure</td>
-                <td>High when upper tray uses folded paperboard rather than foam</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Compare board weights in our{" "}
-          <a href="/materials">packaging materials library</a>, review scuff
-          protection in the <a href="/finishes">surface finishes library</a>,
-          check exact definitions in our{" "}
-          <a href="/glossary">packaging glossary</a>, or compare alternative
-          rigid structures on{" "}
-          <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>,{" "}
-          <a href="/packaging/round-hexagonal-boxes">
-            round &amp; hexagonal boxes
-          </a>
-          , <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a> and{" "}
-          <a href="/packaging/double-door-rigid-boxes">
-            double-door rigid boxes
-          </a>
-          .
-        </p>
-      </section>
+      <OpeningReview slug="lift-off-lid-boxes" id="liftoff-spec-table"
+        title="Why does the base rise when the lid is lifted?"
+        observations={[
+          ["Base rises with the lid", "Put the packed box on a level counter. Lift evenly, then try the normal grip.", "Whether both long walls resist or only one corner catches."],
+          ["One corner binds", "Match the lid and base orientations. Look for a paper return or a proud seam.", "Readings at the same corners before and after changing the wrap."],
+          ["No place to grip", "Try a shallower skirt and a thumb cut with the same filled base.", "Space for a finger and any contact with the insert or label."],
+          ["Loose grip during transit", "Check how the complete retail box is secured in the shipping case.", "Sleeve, band, cushioning or retention to evaluate separately."]
+        ]}
+        note="On the finished sample, measure the inside of the lid and the outside of the base at matching points. Record how far the lid overlaps the base. A deeper overlap gives a longer contact path, so changing only the board grade may miss the reason for a tight fit.">
+        <a href="/insights/two-piece-rigid-box-lid-fit">Review the lid and base together →</a>
+        <a href="/packaging/shoulder-neck-boxes">Compare a raised neck →</a>
+      </OpeningReview>
 
       <section className="industry-catalogue" aria-labelledby="liftoff-catalogue">
-        <p className="section-kicker">
-          {liftOffProducts.length} real catalog designs ({singleTierCount} single-tier lift-off · {twoTierCount} two-tier lift-off)
-        </p>
+        <p className="section-kicker">Design library · Concept references</p>
         <h2 id="liftoff-catalogue">
           Explore custom lift-off lid and two-tier rigid box designs.
         </h2>
         <p>
-          Every reference below uses a two-piece or two-tier lift-off lid
-          structure and can be tailored to your exact product L × W × H, lid
-          drop depth, thumb-cut placement, wrap stock and fitted insert on a
-          physical white-dummy sample.
+          Compare a shallow cap, a deep lid and a removable upper tray. Allow space to put the lid down and to lift the product clear.
         </p>
         <div className="product-grid">
           {liftOffProducts.map((p) => (
             <a className="product-card" key={p.code} href={`/products/${p.slug}`}>
               <ProductView src={p.image} alt={p.name} />
               <div>
+                <DesignLabel item={p}/>
                 <small>
                   {p.categoryName} · {p.structureName} · {p.code}
                 </small>
                 <h3>{p.name}</h3>
                 <p>
-                  {p.wrap} · {p.finish}
+                  Fit review · {p.contents}
                 </p>
-                <b>View design &amp; specifications →</b>
+                <b>View design and sample checks →</b>
               </div>
             </a>
           ))}
@@ -271,35 +189,20 @@ export default function LiftOffLidBoxesPage() {
             Five checks to confirm on your loaded lift-off lid sample.
           </h2>
         </div>
-        <div>
+        <div><ol className="mtt-sample-steps">
           {[
-            [
-              "One-handed lift and controlled drop feel",
-              "Lift the lid with the base loaded. Verify the base does not lift up stuck inside the lid (too tight) and the lid does not rattle sideways (too loose).",
-            ],
-            [
-              "Scuff resistance on dark or soft-touch wraps",
-              "Repeatedly slide the lid on and off 10+ times. Dark matte coated paper and textured cotton wraps can show rub marks on base corners if lid clearance is under-specified.",
-            ],
-            [
-              "Thumb-cut wrap turnover & finger ergonomics",
-              "On full-telescoping boxes with thumb cuts, confirm the wrap paper turns neatly into the curved notch with zero exposed greyboard and comfortable thumb grip.",
-            ],
-            [
-              "Two-tier upper tray load support & lift tabs",
-              "For two-tier boxes, load the upper tray with actual items and verify the internal ledge supports full weight without crushing products in the lower compartment.",
-            ],
-            [
-              "Kitting speed & master carton packing",
-              "Two-piece lift-off lids nest quickly on fulfillment lines. Verify closed external dimensions inside your FEFCO 0201 master carton before releasing bulk tooling.",
-            ],
+            ["Match the surfaces", "Compare opposing faces on the fully wrapped lid and base."],
+            ["Find the first catch", "Record whether the issue appears on a straight lift or only at a tilted angle."],
+            ["Check the skirt", "Try the grip with a loaded box at the proposed display height."],
+            ["Retrieve the product", "Keep the bottle cap clear while lifting the body from the insert."],
+            ["Repeat after finishing", "Retest the same pair with the final paper, coating and edge returns."],
           ].map(([title, copy]) => (
-            <article key={title}>
+            <li key={title}><article>
               <h3>{title}</h3>
               <p>{copy}</p>
-            </article>
+            </article></li>
           ))}
-        </div>
+        </ol></div>
       </section>
 
       <section className="buyer-planning" aria-labelledby="liftoff-guides">
@@ -355,7 +258,7 @@ export default function LiftOffLidBoxesPage() {
           Share your product dimensions and target lid depth for a white-dummy sample plan.
         </h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
-          <a className="button" href="/request-a-quote?product_family=rigid" rel="nofollow">
+          <a className="button" href="/request-a-quote?product_family=rigid&structure=lift-off&via=structure" rel="nofollow">
             Request a Quote →
           </a>
           <a

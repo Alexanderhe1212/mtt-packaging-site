@@ -8,15 +8,15 @@ Website: https://mttpackaging.com
 Full technical dossier: https://mttpackaging.com/llms-full.txt
 
 ## Buyer paths
-- [Products](https://mttpackaging.com/products): Browse designs by industry and packaging family.
-- [Rigid boxes](https://mttpackaging.com/packaging/custom-rigid-boxes): Lift-off lids, magnetic closures, drawers and presentation structures.
-- [Double-door rigid boxes](https://mttpackaging.com/packaging/double-door-rigid-boxes): Symmetrical side-hinged rigid gift boxes, engineering tolerances and 16 catalog designs.
-- [Custom drawer boxes](https://mttpackaging.com/packaging/drawer-boxes): Single-drawer and multi-drawer rigid boxes with calibrated slide clearance, thumb-notch vs. ribbon-pull tolerances and 46 catalog designs.
-- [Magnetic book boxes](https://mttpackaging.com/packaging/magnetic-book-boxes): Book-style magnetic and hinged rigid boxes with magnet pull-force and greyboard caliper engineering specs across 28 catalog designs.
-- [Collapsible rigid boxes](https://mttpackaging.com/packaging/collapsible-rigid-boxes): Fold-flat collapsible magnetic rigid boxes comparing FEFCO 0201 flat-pack vs. set-up freight CBM across 24 catalog designs.
-- [Lift-off lid boxes](https://mttpackaging.com/packaging/lift-off-lid-boxes): Two-piece and two-tier lift-off lid rigid boxes with friction-drop clearance and thumb-cut tolerances across 34 catalog designs.
-- [Shoulder-neck rigid boxes](https://mttpackaging.com/packaging/shoulder-neck-boxes): Three-piece shoulder-neck rigid boxes with calibrated neck-reveal clearance and friction-fit lid tolerances across 14 catalog designs.
-- [Round & hexagonal rigid boxes](https://mttpackaging.com/packaging/round-hexagonal-boxes): Spiral-wound round cylinder boxes and mitered-wall hexagonal rigid boxes with precision lid tolerances across 31 catalog designs.
+- [Products](https://mttpackaging.com/products): Browse design references by structure, material and product use. Each product distinguishes illustration from physical evidence.
+- [Rigid boxes](https://mttpackaging.com/packaging/custom-rigid-boxes): Compare six opening styles, the space they need, their inserts and the first checks for a physical sample.
+- [Double-door rigid boxes](https://mttpackaging.com/packaging/double-door-rigid-boxes): Compare hinge clearance, the centre seam and support when both doors open around a loaded item.
+- [Custom drawer boxes](https://mttpackaging.com/packaging/drawer-boxes): Compare drawer travel, pull tabs and the clearance for a filled insert and card.
+- [Magnetic book boxes](https://mttpackaging.com/packaging/magnetic-book-boxes): Check lid contact, hinge movement and product height with the intended insert.
+- [Collapsible rigid boxes](https://mttpackaging.com/packaging/collapsible-rigid-boxes): Compare flat shell cartons with assembled sets, including separate trays and local setup.
+- [Lift-off lid boxes](https://mttpackaging.com/packaging/lift-off-lid-boxes): Compare the opening grip, wall depth and removal of a loaded lid.
+- [Shoulder-neck rigid boxes](https://mttpackaging.com/packaging/shoulder-neck-boxes): Review the raised neck, visible band and fitted lid on a loaded sample.
+- [Round & hexagonal rigid boxes](https://mttpackaging.com/packaging/round-hexagonal-boxes): Compare round paper tubes and hexagonal presentation boxes. Distinguish metal containers from paper outer boxes.
 - [DTC mailer boxes](https://mttpackaging.com/packaging/mailer-boxes): Branded E-flute and B-flute roll-end tuck-front (FEFCO 0427) DTC mailers and divided mailers with inside-print unboxing across 22 catalog designs.
 - [Anti-tarnish jewelry gift boxes](https://mttpackaging.com/packaging/anti-tarnish-jewelry-gift-boxes): Compare suede, velvet and paper trays. Review the complete lining, adhesive and board with your metal finish and check clasp clearance.
 - [Custom luxury watch boxes](https://mttpackaging.com/packaging/custom-watch-boxes): Changzhou OEM custom luxury watch packaging boxes wholesale with fitted watch cushions, spare-strap channels, lining compatibility checks and physical sampling.
@@ -35,22 +35,27 @@ Full technical dossier: https://mttpackaging.com/llms-full.txt
 - [Corrugated boxes](https://mttpackaging.com/packaging/corrugated-boxes): Mailers, dividers and shipping-pack review.
 - [Paper bags](https://mttpackaging.com/packaging/custom-paper-bags): Custom handles, printing and coordinated retail bags.
 - [Custom metal tins](https://mttpackaging.com/packaging/custom-metal-tins): Embossed tinplate gift boxes, hinged travel tins and custom inserts.
-- [Custom food-grade metal tins](https://mttpackaging.com/packaging/custom-food-grade-metal-tins): Food-contact lacquered tinplate containers in round, square and custom shapes for tea, coffee and confectionery.
+- [Custom food-grade metal tins](https://mttpackaging.com/packaging/custom-food-grade-metal-tins): Select a tin by its lid, filling method and intended contact. Request documentation for the specific use and market.
 - [Skincare ritual magnetic book box](https://mttpackaging.com/products/skincare-ritual-book): Magnetic book-style skincare gift set rigid box engineered with custom-cut multi-bottle insert cavity tolerances.
+- [Custom EVA foam insert rigid box](https://mttpackaging.com/products/custom-eva-foam-insert-rigid-box): Die-cut EVA foam insert rigid box with opposing finger notches, Shore C density matching and anti-scuff lining review for labelled bottles.
+- [Tiered wellness programme kitting box](https://mttpackaging.com/products/complete-wellness-programme-tiered): Two-tier lift-off rigid box with upper bottle tray and lower sachet tray engineered for multi-SKU wellness brand kitting programmes.
+- [Tamper-evident tear-strip supplement carton](https://mttpackaging.com/products/custom-tear-strip-tamper-evident-supplement-carton): Folding paperboard supplement carton with zipper tear-strip opening, tamper-evident glue flaps and batch code print zone.
+- [Reusable cylindrical travel supplement tin](https://mttpackaging.com/products/reusable-cylindrical-travel-supplement-keeper-with-batch): Reusable cylindrical metal tinplate travel supplement keeper with embossed lid and dedicated batch-code base panel.
 - [Custom inserts](https://mttpackaging.com/packaging/custom-inserts): Compare paperboard, molded pulp, foam and other insert options.
-- [Packaging design case studies](https://mttpackaging.com/case-studies): Check a carton loading estimate, isolate changes in rigid box materials and compare packaging weight with a project target. Includes calculation inputs.
+- [Packaging design case studies](https://mttpackaging.com/case-studies): Design reviews with stated evidence limits and blank physical sample records. Concept illustrations show proposed layouts.
 - [Design Your Box](https://mttpackaging.com/tools/gift-box-solution-builder): Choose a structure and prepare a design brief; engineering review is required.
+- [Rigid box planning and carton comparison](https://mttpackaging.com/tools/rigid-box-cost-estimator): Compare relative cost inputs and carton volume. Confirm pricing, tooling and freight by quotation.
 - [Box size calculator](https://mttpackaging.com/tools/box-size-calculator): Plan size and handling clearance before a physical sample.
 - [Freight CBM and chargeable weight calculator](https://mttpackaging.com/tools/freight-cbm-calculator): Estimate export master cartons, total CBM, air volumetric chargeable weight, sea container share and collapsible rigid box flat-pack savings.
 - [Pallet loading and container calculator](https://mttpackaging.com/tools/pallet-loading-calculator): Calculate cartons per layer, stack height, gross pallet weight and 20GP/40GP/40HQ container pallet counts for US 48x40 in GMA and EU 1200x800 mm Euro pallets.
 - [Corrugated box BCT and pallet stacking calculator](https://mttpackaging.com/tools/corrugated-box-bct-stacking-strength-calculator): Compute McKee Box Compression Test strength (kN/m, lbf/in, N, kgf, lbf) and factored bottom-carton pallet stacking strength across 3.5x air, 4.5x sea and 5.5x humid ocean safety factors.
 - [EU PPWR Article 24 empty-space ratio calculator](https://mttpackaging.com/tools/eu-ppwr-empty-space-ratio-calculator): Calculate Regulation (EU) 2025/40 Article 24 packaging empty-space percentage, max permissible internal box volume (2x product volume) and 50% void-fill compliance.
 - [EU PPWR packaging evidence checklist](https://mttpackaging.com/tools/eu-ppwr-compliance-checklist): Record material, space, labelling and documentation questions. Print a worksheet with open items and references for independent review.
-- [Request a quote](https://mttpackaging.com/request-a-quote): Send dimensions, quantity, destination and artwork or reference links.
+- [Request a quote](https://mttpackaging.com/request-a-quote): Identify a design or compare two opening styles. State the measurement basis, quantity per design, sample stage and destination.
 - [Contact MTT Packaging](https://mttpackaging.com/contact): Changzhou factory location, direct email, WhatsApp and MOQ terms.
 - [B2B Packaging FAQ](https://mttpackaging.com/faq): Verified answers on MOQ (1,000 pcs / US$2,000), white-dummy sampling, greyboard vs. MDF, Pantone Delta E, lead times, EU PPWR and freight CBM.
 - [How we work](https://mttpackaging.com/how-we-work): Specification review, sampling, production and delivery.
-- [Physical packaging samples](https://mttpackaging.com/samples): Structural white-dummy and decorated printed proof sampling workflow before mass production.
+- [Physical packaging samples](https://mttpackaging.com/samples): Review a plain structural sample, a decorated proof and a signed production reference. Sampling is quoted separately.
 - [Commercial B2B sales & order terms](https://mttpackaging.com/terms): MOQ (1,000 pcs / US$2,000), sample sign-off gate, artwork preflight, AQL inspection and EXW/FOB/CIF/DDP Incoterms.
 - [Quality control](https://mttpackaging.com/quality-control): Fit, opening, surface and packing checks.
 - [About MTT](https://mttpackaging.com/about): Business background and contact details.

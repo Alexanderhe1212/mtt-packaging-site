@@ -1,4 +1,5 @@
-import cockpitProducts from './products-cockpit.json';
+import {catalogueFilters,catalogueCategory} from './catalogue-filters';
+// Keep batch imports in catalogue order for offline buyer lists and image checks.
 import records from './products.json';
 import expanded from './products-expanded.json';
 import concepts from './products-november-17.json';
@@ -9,7 +10,8 @@ import november28 from './products-november-28.json';
 import november29 from './products-november-29.json';
 import november30 from './products-november-30.json';
 import december01 from './products-december-01.json';
-export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean;structureModel?:boolean};
+import cockpitProducts from './products-cockpit.json';
+export type PackagingProduct=typeof records[number] & {conceptSingleView?:boolean;structureModel?:boolean;structureDrawing?:boolean};
 export const products: PackagingProduct[]=[...records,...expanded,...concepts,...november18,...november26,...november27,...november28,...november29,...november30,...december01,...(cockpitProducts as unknown as PackagingProduct[])];
 // Real git last-modified date per product data source (deterministic across shallow CI clones).
 const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
@@ -23,7 +25,7 @@ const PRODUCT_BATCH_DATES: Array<[readonly { slug: string }[], string]> = [
   [november29, '2026-12-05'],
   [november30, '2026-12-05'],
   [december01, '2026-12-01'],
-  [cockpitProducts, '2026-12-26'],
+  [cockpitProducts, '2026-12-30'],
 ];
 export const productLastModifiedBySlug: Record<string, string> = {
   ...Object.fromEntries(
@@ -31,12 +33,14 @@ export const productLastModifiedBySlug: Record<string, string> = {
   ),
   'custom-perfume-bottle-ribbon-bag': '2026-12-21',
   'hinged-lid-drawer-two-tier-gift-box': '2026-12-21',
-  'double-door-upright-frame-gift-box': '2026-12-13',
+  'double-door-upright-frame-gift-box': '2026-12-30',
   'perfume-bottle-travel-spray-book-box': '2026-12-22',
-  'skincare-ritual-book': '2026-12-22',
+  'executive-gift-collapsible-magnetic-rigid-box': '2026-12-30',
+  'five-watch-collector-rigid-case-velour-cushions': '2026-12-30',
+  'skincare-ritual-book': '2026-12-30',
   'tea-tin-pairing-lift-off': '2026-12-07',
-  'face-cream-presentation-shoulder': '2026-12-22',
-  'signature-perfume-lift-off': '2026-12-08',
+  'face-cream-presentation-shoulder': '2026-12-30',
+  'signature-perfume-lift-off': '2026-12-30',
   'facial-oil-and-stone-book': '2026-12-22',
   'roaster-reserve-tin-shoulder': '2026-12-08',
   'perfume-discovery-library-double-door': '2026-12-22',
@@ -50,7 +54,7 @@ export const productLastModifiedBySlug: Record<string, string> = {
   'twin-wine-double-door-gift-box': '2026-12-10',
   'two-tea-tins-scoop-book-gift-box': '2026-12-10',
   'skincare-pump-refill-pouch-book-box': '2026-12-10',
-  'four-vial-perfume-discovery-drawer-card-pocket': '2026-12-11',
+  'four-vial-perfume-discovery-drawer-card-pocket': '2026-12-30',
   'perfume-and-refill-lift-off': '2026-12-11',
   'pendant-presentation-drawer': '2026-12-11',
   'beauty-ampoule-collection-stacked-drawers': '2026-12-11',
@@ -102,14 +106,12 @@ export const productLastModifiedBySlug: Record<string, string> = {
 };
 export const conceptNoticeCodes = new Set([...concepts, ...november18, ...november26, ...november27, ...november28, ...november29, ...november30, ...december01, ...cockpitProducts].map(p => p.code));
 export const productBySlug=(slug:string)=>products.find(p=>p.slug===slug);
-export const categories=[...new Map(products.map(p=>[p.category,{id:p.category,en:p.categoryName,zh:p.categoryZh}])).values()];
-export const structures=[...new Map(products.map(p=>[p.structure,{id:p.structure,en:p.structure==='stacked-drawers'?'Multi-drawer box':p.structure==='tuck'?'Tuck-end carton':p.structure==='mailer'?'Roll-end mailer':p.structureName,zh:p.structure==='stacked-drawers'?'多抽屉盒':p.structure==='tuck'?'插口卡纸盒':p.structure==='mailer'?'飞机盒':p.structureZh}])).values()];
-
-export const wrappingPapers=[...new Map(products.map(p=>[p.wrap,{id:p.wrap,en:p.wrap,zh:p.wrapZh}])).values()];
+export {catalogueCategory};
+export const {categories,structures,wrappingPapers}=catalogueFilters(products);
 
 // Keep recommendations in the same application, prioritising different openings.
 export function relatedProducts(product: PackagingProduct) {
-  return products.filter(p=>p.category===product.category && p.code!==product.code)
+  return products.filter(p=>(product.family==='metal'?p.family==='metal':catalogueCategory(p.category)===catalogueCategory(product.category) && p.family!=='metal') && p.code!==product.code)
     .sort((a,b)=>Number(b.structure!==product.structure)-Number(a.structure!==product.structure)
       || Number(b.wrap===product.wrap)-Number(a.wrap===product.wrap)).slice(0,3);
 }

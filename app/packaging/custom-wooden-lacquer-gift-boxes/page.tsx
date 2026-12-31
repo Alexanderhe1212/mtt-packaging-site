@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/custom-wooden-lacquer-gift-boxes",
-    images: [{ url: "/products/mtt-r1307-0.webp", width: 900, height: 900, alt: "Custom double-door luxury presentation gift box with custom logo branding" }],
+    images: [{ url: "/products/mtt-r1307-0.webp", width: 500, height: 500, alt: "Custom double-door luxury presentation gift box with custom logo branding" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function CustomWoodenLacquerGiftBoxesPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Lacquered MDF vs. Heavy Rigid Greyboard Comparison</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>Collector &amp; Double-Door Gift Box Core Material Trade-Offs</caption>
+            <caption id="buying-table-caption">Collector &amp; Double-Door Gift Box Core Material Trade-Offs</caption>
             <thead>
               <tr>
                 <th scope="col">Core Construction</th>

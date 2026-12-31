@@ -1,5 +1,6 @@
 'use client';
 
+import DiagramZoom from './DiagramZoom';
 import { useMemo, useState } from 'react';
 import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
 import CalculatorSpecCapture, { ResultAwareCta } from './CalculatorSpecCapture';
@@ -640,37 +641,39 @@ export default function CorrugatedBctCalculator() {
               </div>
 
               <figure className="bct-svg-card">
-                <svg
-                  viewBox="0 0 640 124"
-                  role="img"
-                  aria-label="Bar chart comparing McKee box compression capacity against required bottom-carton stacking strength"
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
-                >
-                  <text x="12" y="24" fontSize="12.5" fontWeight="700" fill="#172019">
-                    McKee BCT Capacity ({fmt(result.bctKgf, 1)} kgf / {fmt(result.bctN, 0)} N)
-                  </text>
-                  <rect x="12" y="32" width="616" height="18" rx="9" fill="#ece8dc" />
-                  <rect
-                    x="12"
-                    y="32"
-                    width={Math.max(8, (616 * capacityBarPct) / 100)}
-                    height="18"
-                    rx="9"
-                    fill="#253c2e"
-                  />
-                  <text x="12" y="76" fontSize="12.5" fontWeight="700" fill="#172019">
-                    Required Bottom-Layer BCT ({fmt(result.reqKgf, 1)} kgf / {fmt(result.reqN, 0)} N at {safetyOption.factor}x)
-                  </text>
-                  <rect x="12" y="84" width="616" height="18" rx="9" fill="#ece8dc" />
-                  <rect
-                    x="12"
-                    y="84"
-                    width={Math.max(8, (616 * demandBarPct) / 100)}
-                    height="18"
-                    rx="9"
-                    fill={result.isSafe ? '#5a7d66' : '#9e3b2b'}
-                  />
-                </svg>
+                <DiagramZoom label="Compression strength chart" compact>
+                  <svg
+                    viewBox="0 0 640 124"
+                    role="img"
+                    aria-label="Bar chart comparing McKee box compression capacity against required bottom-carton stacking strength"
+                    style={{ width: '100%', height: 'auto', display: 'block' }}
+                  >
+                    <text x="12" y="24" fontSize="12.5" fontWeight="700" fill="#172019">
+                      McKee BCT Capacity ({fmt(result.bctKgf, 1)} kgf / {fmt(result.bctN, 0)} N)
+                    </text>
+                    <rect x="12" y="32" width="616" height="18" rx="9" fill="#ece8dc" />
+                    <rect
+                      x="12"
+                      y="32"
+                      width={Math.max(8, (616 * capacityBarPct) / 100)}
+                      height="18"
+                      rx="9"
+                      fill="#253c2e"
+                    />
+                    <text x="12" y="76" fontSize="12.5" fontWeight="700" fill="#172019">
+                      Required Bottom-Layer BCT ({fmt(result.reqKgf, 1)} kgf / {fmt(result.reqN, 0)} N at {safetyOption.factor}x)
+                    </text>
+                    <rect x="12" y="84" width="616" height="18" rx="9" fill="#ece8dc" />
+                    <rect
+                      x="12"
+                      y="84"
+                      width={Math.max(8, (616 * demandBarPct) / 100)}
+                      height="18"
+                      rx="9"
+                      fill={result.isSafe ? '#5a7d66' : '#9e3b2b'}
+                    />
+                  </svg>
+                </DiagramZoom>
               </figure>
             </div>
 

@@ -1,3 +1,4 @@
+import {ReviewShelf} from '../../components/RigidStudy';
 import type { Metadata } from 'next';
 import { SiteNav, SiteFooter } from '../../components/SiteNav';
 import { articles } from '../../lib/articles';
@@ -129,9 +130,11 @@ export default function CaseStudiesPage() {
       <nav aria-label="Go to a study">
         <a href="#oem-engineering-outcomes">Quotation reviews</a>
         <a href="#case-studies-overview">Structural checks</a>
+        <a href="#structure-reviews">Six review plans</a>
         <a href="#design-reviews">Design library</a>
       </nav>
     </header>
+    <ReviewShelf/>
     <QuotationReviews />
     <section className={styles.selector} aria-labelledby="case-studies-overview">
       <h2 id="case-studies-overview">Which part of the pack is in question?</h2>

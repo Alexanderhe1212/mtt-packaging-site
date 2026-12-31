@@ -2,23 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { FIT_KEY, readFit } from '../lib/sample-fit';
-import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
-
-/**
- * Maps calculator quantity strings to the quote form's <select> option values.
- *
- * Calculator format:  "1,000–2,999 pcs"
- * Quote form option:  "1000-2999"
- */
-function mapQuantityToQuoteOption(calcQty: string): string {
-  const q = calcQty.toLowerCase();
-  if (q.startsWith('500') || q.startsWith('below')) return ''; // Old drafts must not silently become larger orders.
-  if (q.startsWith('1,000') || q.startsWith('1000')) return '1,000-2,999';
-  if (q.startsWith('3,000') || q.startsWith('3000')) return '3,000-4,999';
-  if (q.startsWith('5,000') || q.startsWith('5000')) return '5,000-9,999';
-  if (q.startsWith('10,000') || q.startsWith('10000')) return '10,000+';
-  return '';
-}
+import { CALC_HANDOFF_KEY, calculatorQuantity, isCalculatorRoute, readCalcHandoff, type CalcHandoff } from '../lib/box-calculator';
 
 /**
  * Maps calculator packaging type keys to the quote form's <select> option values.
@@ -75,18 +59,18 @@ export default function CalcPreFill() {
       } catch { report(unavailable); }
       return;
     }
-    if (source !== 'calculator') return;
+    if (!isCalculatorRoute(location.search)) return;
     let data: CalcHandoff | null = null;
-
     try {
-      const raw = sessionStorage.getItem(CALC_HANDOFF_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as CalcHandoff;
-        if (parsed.internalL && parsed.unit) data = parsed;
+      data=readCalcHandoff(sessionStorage.getItem(CALC_HANDOFF_KEY),location.hash);
+    } catch { /* A manual brief still works when storage is blocked. */ }
+    if(!data){
+      if(note.current){
+        note.current.hidden=false;
+        note.current.textContent='No matching calculator plan is available in this tab. Recalculate or enter the measurements manually.';
       }
-    } catch {}
-
-    if (!data) return;
+      return;
+    }
 
     const productSize = `${data.productLength} × ${data.productWidth} × ${data.productHeight} ${data.unit}`;
     const internalSize = `${data.internalL} × ${data.internalW} × ${data.internalH} ${data.unit}`;
@@ -112,7 +96,7 @@ export default function CalcPreFill() {
       if (mapped) setField('packagingType', mapped);
     }
     if (data.quantity) {
-      const mapped = mapQuantityToQuoteOption(data.quantity);
+      const mapped = calculatorQuantity(data.quantity);
       if (mapped) setField('quantity', mapped);
     }
     setField('productDimensions', productSize);

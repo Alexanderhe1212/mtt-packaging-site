@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/custom-candle-gift-boxes",
-    images: [{ url: "/products/mtt-r1222.webp", width: 900, height: 900, alt: "Custom luxury candle and reed diffuser rigid gift box with fitted jar cavities" }],
+    images: [{ url: "/products/mtt-r1222.webp", width: 720, height: 720, alt: "Custom luxury candle and reed diffuser rigid gift box with fitted jar cavities" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function CustomCandleGiftBoxesPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Candle &amp; Diffuser Box Engineering Matrix</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>Filled Glass Candle &amp; Diffuser Packaging Comparison</caption>
+            <caption id="buying-table-caption">Filled Glass Candle &amp; Diffuser Packaging Comparison</caption>
             <thead>
               <tr>
                 <th scope="col">Product &amp; Weight</th>

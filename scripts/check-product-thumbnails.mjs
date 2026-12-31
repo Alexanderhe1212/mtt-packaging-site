@@ -30,6 +30,7 @@ for(const p of products){
     totalViews++;
   }
   assert(/fetchpriority="high"/i.test(html),p.slug);
+  if(p.structureDrawing)assert(html.includes('Structure drawing')&&html.includes('data-visual-kind="drawing"'),p.slug);
   if(p.structureModel)assert(html.includes('3D structure illustration'),p.slug);
 }
 assert(thumbnailBytes<originalBytes);
@@ -68,6 +69,6 @@ for(const locale of ['']){
  const html=await fs.readFile(`dist/client/${locale}products.html`,'utf8');
  const grid=html.split('class="product-grid"')[1].split('class="catalogue-empty"')[0];
  const cards=[...grid.matchAll(/<span class="product-view"><img\b[^>]*>/g)].map(m=>m[0]);
- assert(cards.length >= 283,`${locale}catalogue image count`);
+ assert.equal(cards.length, products.length,`${locale}catalogue image count`);
  assert(cards.every(img=>/width="500"/.test(img)&&/height="500"/.test(img)),`${locale}all catalogue cards have image dimensions`);
 }

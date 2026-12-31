@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/design/development-worktable.webp",
-        width: 1200,
-        height: 900,
-        alt: "MTT Packaging engineering worktable with rigid box samples, calipers and board swatches",
+        width: 1440,
+        height: 1080,
+        alt: "Concept view of boxes and paper swatches on a packaging worktable",
       },
     ],
   },
@@ -522,7 +522,7 @@ export default function GlossaryPage() {
         <img
           src="/design/development-worktable.webp"
           fetchPriority="high"
-          alt="MTT Packaging engineering worktable with rigid box samples, calipers and board swatches"
+          alt="Concept view of boxes and paper swatches on a packaging worktable"
           width="1200"
           height="900"
         />
@@ -583,7 +583,7 @@ export default function GlossaryPage() {
             <dl
               style={{
                 display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(290px, 1fr))",
+                gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 290px), 1fr))",
                 gap: "24px",
                 marginTop: "18px",
               }}
@@ -599,18 +599,6 @@ export default function GlossaryPage() {
                     background: "#fff",
                   }}
                 >
-                  <small
-                    style={{
-                      display: "block",
-                      fontSize: "11px",
-                      letterSpacing: "0.08em",
-                      textTransform: "uppercase",
-                      color: "#5f6961",
-                      marginBottom: "6px",
-                    }}
-                  >
-                    {item.category}
-                  </small>
                   <dt
                     style={{
                       fontSize: "18px",
@@ -619,6 +607,18 @@ export default function GlossaryPage() {
                       marginBottom: "8px",
                     }}
                   >
+                    <small
+                      style={{
+                        display: "block",
+                        fontSize: "11px",
+                        letterSpacing: "0.08em",
+                        textTransform: "uppercase",
+                        color: "#5f6961",
+                        marginBottom: "6px",
+                      }}
+                    >
+                      {item.category}
+                    </small>
                     {item.term}
                   </dt>
                   <dd style={{ margin: 0, fontSize: "14px", lineHeight: 1.65, color: "#344037" }}>

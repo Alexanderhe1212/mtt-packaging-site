@@ -6,17 +6,19 @@ export default function ProductSpecificationBrief({p, zh=false}: {p:PackagingPro
   const rows: Array<[[string,string],[string,string]]> = [
     [
       ['Dimensions (mm)', '尺寸（mm）'],
-      p.family==='bag'
+      p.family==='metal'
+        ? ['Closed tin size including lid, usable internal space, fill weight and how the contents are packed.', '含盖罐体外尺寸、可用内部尺寸、装量和内装方式。']
+        : p.family==='bag'
         ? [`Bag W × G × H for ${p.contents} plus removal clearance.`, `提供 ${p.contentsZh} 对应的袋宽×侧褶×袋高及取放空间。`]
         : [`Max product L × W × H (or Ø × H) for ${p.contents}, caps included.`, `提供 ${p.contentsZh} 含盖最大长×宽×高（或直径×总高）。`],
     ],
     [
       ['Material & Finish', '材料与工艺'],
-      [`${p.board} / ${p.wrap}; ${p.finish}. Supply vector artwork with finish layers.`, `${p.boardZh} / ${p.wrapZh}；${p.finishZh}。提供矢量图稿并分图层标注工艺。`],
+      [`Mark your preferred material and finish on the ${p.code} sample brief. Supply vector artwork with separate finish layers.`, `请在 ${p.code} 打样单标明材料与表面要求，提供矢量图稿并分图层标注工艺。`],
     ],
     [
       ['Order Scope', '订单范围'],
-      ['Quantity per design (MOQ 1,000 pcs / US$2,000), destination and target delivery date.', '每款数量（起订 1,000 件 / US$2,000）、目的国及期望交期。'],
+      ['Quantity per design, destination and delivery date. Minimum 1,000 pieces per design and US$2,000 in product value per order, excluding shipping, samples and other fees.', '每款数量（每款 1,000 件起，每单产品货值满 2,000 美元，不含运费、样品及其他费用）、目的国及期望交期。'],
     ],
   ];
   return <section className="product-specification-brief">

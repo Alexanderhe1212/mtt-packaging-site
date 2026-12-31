@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/double-bottle-wine-gift-boxes",
-    images: [{ url: "/products/mtt-r1307-0.webp", width: 900, height: 900, alt: "Custom double-bottle hinged rigid wine gift box with twin fitted bottle cavities" }],
+    images: [{ url: "/products/mtt-r1307-0.webp", width: 500, height: 500, alt: "Custom double-bottle hinged rigid wine gift box with twin fitted bottle cavities" }],
   },
 };
 
@@ -101,9 +101,9 @@ export default function DoubleBottleWineGiftBoxesPage() {
 
       <section className="purchase-guide" style={{ maxWidth: 1080, margin: "0 auto", padding: "32px 24px" }}>
         <h2>Double-Bottle Wine Box Engineering Matrix</h2>
-        <div style={{ overflowX: "auto", marginTop: 14 }}>
+        <div role="region" tabIndex={0} aria-labelledby="buying-table-caption" style={{ overflowX: "auto", marginTop: 14 }}>
           <table className="comparison-table">
-            <caption>Double-Bottle 750 ml Wine Rigid Box Structural Comparison</caption>
+            <caption id="buying-table-caption">Double-Bottle 750 ml Wine Rigid Box Structural Comparison</caption>
             <thead>
               <tr>
                 <th scope="col">Box Structure</th>

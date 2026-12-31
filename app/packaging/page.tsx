@@ -6,6 +6,8 @@ import { breadcrumb, organization, siteUrl } from "../../lib/seo";
 import { solutions } from "../../lib/solutions";
 import PackagingCustomization from "../../components/PackagingCustomization";
 
+import styles from "./overview.module.css";
+
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
@@ -21,6 +23,70 @@ export const metadata: Metadata = {
     images: ["/design/hero-editorial.webp"],
   },
 };
+
+const directory = [
+  {
+    label: "Choose a rigid box", hint: "Opening styles and storage",
+    links: [
+      ["/packaging/magnetic-book-boxes", "Magnetic book boxes"],
+      ["/packaging/lift-off-lid-boxes", "Lift-off lid boxes"],
+      ["/packaging/drawer-boxes", "Drawer boxes"],
+      ["/packaging/double-door-rigid-boxes", "Double-door boxes"],
+      ["/packaging/shoulder-neck-boxes", "Shoulder-neck boxes"],
+      ["/packaging/collapsible-rigid-boxes", "Fold-flat rigid boxes"],
+    ],
+  },
+  {
+    label: "Plan a gift set", hint: "Jewellery, wine, candles and more",
+    links: [
+      ["/packaging/anti-tarnish-jewelry-gift-boxes", "Jewellery & tarnish control"],
+      ["/packaging/custom-watch-boxes", "Watch boxes"],
+      ["/packaging/double-bottle-wine-gift-boxes", "Two-bottle wine sets"],
+      ["/packaging/custom-chocolate-confectionery-boxes", "Chocolate & confectionery"],
+      ["/packaging/custom-candle-gift-boxes", "Candle & diffuser boxes"],
+      ["/packaging/custom-advent-calendar-boxes", "Advent calendars"],
+    ],
+  },
+  {
+    label: "Explore other formats", hint: "Tins, wooden cases, mailers and inserts",
+    links: [
+      ["/packaging/round-hexagonal-boxes", "Round & hexagonal boxes"],
+      ["/packaging/mailer-boxes", "Mailer boxes"],
+      ["/packaging/custom-food-grade-metal-tins", "Tins for food packaging"],
+      ["/packaging/eco-friendly-packaging-inserts", "Fibre inserts"],
+      ["/packaging/custom-wooden-lacquer-gift-boxes", "Lacquered wooden boxes"],
+    ],
+  },
+  {
+    label: "Find your industry", hint: "Product and handling requirements",
+    links: [
+      ["/industries/candle-home-fragrance-packaging", "Home fragrance"],
+      ["/industries/christmas-seasonal-gift-packaging", "Christmas & seasonal gifts"],
+      ["/industries/medical-precision-instrument-packaging", "Medical & precision instruments"],
+      ["/industries/supplement-wellness-packaging", "Supplements & wellness"],
+      ["/industries/bakery-food-packaging", "Bakery & food"],
+      ["/industries/corporate-gift-packaging", "Corporate gifts"],
+    ],
+  },
+  {
+    label: "Size and finish the pack", hint: "Calculators, materials and print",
+    links: [
+      ["/tools/box-size-calculator", "Box dimensions & volume"],
+      ["/materials", "Material options & paper weight"],
+      ["/finishes", "Print finishes"],
+      ["/tools/eu-ppwr-compliance-checklist", "EU packaging checklist"],
+      ["/glossary", "Packaging terms A–Z"],
+    ],
+  },
+  {
+    label: "Arrange a sample", hint: "Factory, prototypes and order terms",
+    links: [
+      ["/samples", "Plain & printed samples"],
+      ["/about/changzhou-rigid-box-factory", "Changzhou factory"],
+      ["/terms", "Order terms"],
+    ],
+  },
+] as const;
 
 const faqs = [
   ["What types of custom packaging do you offer?", "MTT Packaging coordinates production of custom rigid boxes (magnetic, lift-off lid, drawer, shoulder-neck), premium folding cartons, bespoke paper bags and precision inserts in paper, molded pulp, EVA and fabric-covered materials."],
@@ -62,39 +128,67 @@ export default function PackagingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <SiteNav />
 
-      <header className="page-hero">
-        <div>
-          <p>Custom Packaging</p>
-          <h1>Custom Packaging for Premium Brands</h1>
-          <p>
-            Rigid boxes, folding cartons, paper bags and precision inserts
-            developed around your product dimensions, brand presentation and
-            distribution needs. MOQ from 1,000 pcs. Sampling before production.
-          </p>
-          <div className="ed-actions"><a className="button" href="/products">Browse packaging designs →</a><a className="button" href="/request-a-quote">Discuss your packaging →</a></div>
-          <p style={{ marginTop: "14px", fontSize: "13px" }}>
-            Planning dimensions or sets? Try the <a href="/tools/box-size-calculator">box size &amp; CBM calculator</a> or <a href="/tools/eu-ppwr-compliance-checklist">EU PPWR compliance self-check</a>, compare <a href="/materials">materials &amp; GSM converter</a>, <a href="/finishes">surface finishes</a> or our <a href="/glossary">packaging glossary (A–Z)</a>, review <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/collapsible-rigid-boxes">collapsible rigid boxes</a>, <a href="/packaging/lift-off-lid-boxes">lift-off lid boxes</a>, <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a>, <a href="/packaging/mailer-boxes">DTC mailer boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, <a href="/packaging/drawer-boxes">custom drawer boxes</a>, <a href="/packaging/anti-tarnish-jewelry-gift-boxes">anti-tarnish jewelry gift boxes</a>, <a href="/packaging/custom-watch-boxes">custom luxury watch boxes</a>, <a href="/packaging/double-bottle-wine-gift-boxes">double-bottle wine gift boxes</a>, <a href="/packaging/custom-food-grade-metal-tins">food-grade metal tins</a>, <a href="/packaging/eco-friendly-packaging-inserts">eco-friendly fiber inserts</a>, <a href="/packaging/custom-chocolate-confectionery-boxes">luxury chocolate gift boxes</a>, <a href="/packaging/custom-candle-gift-boxes">candle &amp; diffuser rigid boxes</a>, <a href="/packaging/custom-advent-calendar-boxes">24-day advent calendar boxes</a> and <a href="/packaging/custom-wooden-lacquer-gift-boxes">double-door lacquer gift boxes</a>, explore <a href="/industries/candle-home-fragrance-packaging">candle &amp; home fragrance</a>, <a href="/industries/christmas-seasonal-gift-packaging">Christmas &amp; seasonal gifts</a>, <a href="/industries/medical-precision-instrument-packaging">medical &amp; precision instruments</a>, <a href="/industries/supplement-wellness-packaging">supplement &amp; wellness</a>, <a href="/industries/bakery-food-packaging">bakery &amp; food</a> and <a href="/industries/corporate-gift-packaging">corporate gift boxes</a>, or check our <a href="/about/changzhou-rigid-box-factory">Changzhou rigid box OEM factory</a>, <a href="/samples">white-dummy sampling service</a> and <a href="/terms">sales &amp; order terms</a>.
-          </p>
+      <header className={styles.hero} data-format-overview="">
+        <div className={styles.title}>
+          <p className="section-kicker">MTT Packaging · Changzhou, China</p>
+          <h1>Custom packaging for premium brands</h1>
         </div>
-        <img
-          src="/design/hero-editorial.webp" srcSet="/design/hero-editorial-480.webp 480w, /design/hero-editorial-800.webp 800w, /design/hero-editorial.webp 1440w" sizes="(max-width: 850px) 91vw, 46vw"
-          alt="Concept: forest green rigid packaging with a lifted lid"
-          width="1800"
-          height="1200"
-          style={{ objectPosition: 'center 40%' }}
-        />
+        <figure className={styles.image}>
+          <img
+            src="/design/hero-editorial.webp"
+            srcSet="/design/hero-editorial-480.webp 480w, /design/hero-editorial-800.webp 800w, /design/hero-editorial.webp 1440w"
+            sizes="(max-width: 820px) 89vw, (max-width: 1420px) 45vw, 660px"
+            alt="Forest green lift-off box with a perfume bottle, two travel sprays and an insert"
+            width={1800}
+            height={1200}
+            fetchPriority="high"
+          />
+          <figcaption>Design concept · Lift-off lid</figcaption>
+        </figure>
+        <div className={styles.intro}>
+          <p>Choose how the box opens, then check the fit around your product. Compare rigid boxes, folding cartons, paper bags and fitted inserts.</p>
+          <div className={styles.actions}>
+            <a className={styles.primary} href="/packaging/custom-rigid-boxes#compare-rigid">
+              Compare 6 rigid box styles <span aria-hidden="true">→</span>
+            </a>
+            <a href="/request-a-quote">Request a quote</a>
+          </div>
+          <p className={styles.minimum}>
+            <strong>1,000 pieces per design</strong> and US$2,000 in product value per order. Freight, samples and other fees are separate.
+          </p>
+          <div className={styles.shortcuts}>
+            <a href="/products">Browse all designs</a>
+            <a href="#packaging-directory">Find a guide <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
       </header>
+
+      <nav id="packaging-directory" className={styles.directory} aria-labelledby="guide-heading" tabIndex={-1}>
+        <h2 id="guide-heading">What are you planning?</h2>
+        <div className={styles.routes}>
+          {directory.map(({ label, hint, links }) => (
+            <details key={label}>
+              <summary><strong>{label}</strong><span>{hint}</span></summary>
+              <ul>
+                {links.map(([href, name]) => (
+                  <li key={href}><a className={styles.path} href={href}>{name}<span aria-hidden="true">→</span></a></li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </div>
+      </nav>
 
       {/* Product families - link to dedicated pages */}
       <section className="solutions">
         <div className="section-head">
           <div>
             <p className="section-kicker">Packaging types</p>
-            <h2>Four packaging families</h2>
+            <h2>Choose the main pack and insert</h2>
           </div>
           <p>
-            Product dimensions, quantity and target presentation determine the
-            practical route.
+            The illustrations below show design concepts. For a parcel shipment,
+            check the <a href="/packaging/corrugated-boxes">corrugated outer</a> separately.
           </p>
         </div>
         <div className="solution-grid">
@@ -135,11 +229,11 @@ export default function PackagingPage() {
             <h2 id="oem-workflow-heading">Design, testing, kitting &amp; export shipping in one workflow</h2>
           </div>
           <p>
-            <strong>Short answer:</strong> MTT Packaging coordinates structural dieline design, physical white-dummy sampling, transit screening, protective insert kitting, and export-carton shipping from our Changzhou, China factory starting at 1,000 pieces per design (US$2,000 minimum product value per order). Confirm dimensions, board caliper, and loaded closure fit on a physical sample before mass tooling.
+            MTT Packaging develops the dieline and plain sample in Changzhou. Before tooling, check dimensions, board thickness and the loaded closure. Agree any transit tests, insert assembly and export packing in your brief.
           </p>
         </div>
-        <div style={{ overflowX: "auto", marginTop: "18px" }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
+        <div role="region" tabIndex={0} aria-label="Development, kitting and export steps table" style={{ overflowX: "auto", marginTop: "18px" }}>
+          <table aria-labelledby="oem-workflow-heading" style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", lineHeight: 1.55 }}>
             <thead>
               <tr style={{ borderBottom: "2px solid currentColor", textAlign: "left" }}>
                 <th style={{ padding: "10px 12px" }}>Packaging Route</th>
@@ -251,37 +345,33 @@ export default function PackagingPage() {
       <section className="decision">
         <div>
           <p className="section-kicker light">Rigid box structures</p>
-          <h2>
-            Six structures.
-            <br />
-            <i>Different jobs.</i>
-          </h2>
+          <h2>How should the box open?</h2>
           <p>
-            Structure should follow product weight, opening sequence, budget,
-            storage and distribution.
+            These six models show how each box opens. Test the closure and insert with your actual product before approval.
           </p>
         </div>
-        <div className="decision-grid">
+        <div className={`decision-grid ${styles.models}`}>
           {[
-            ["Magnetic book style", "Launch kits and premium sets.", "/design/magnetic-editorial.webp", "/packaging/magnetic-book-boxes", "Explore custom magnetic book boxes"],
-            ["Lid & base", "A clean lift-off reveal.", "/design/hero-editorial.webp", "/packaging/lift-off-lid-boxes", "Explore custom lift-off lid boxes"],
-            ["Drawer box", "A deliberate sliding reveal with calibrated friction fit.", "/design/customization/ribbon-drawer.webp", "/packaging/drawer-boxes", "Explore custom drawer boxes"],
-            ["Shoulder-neck", "Precise fit and layered color.", "/design/shoulder-editorial.webp", "/packaging/shoulder-neck-boxes", "Explore shoulder-neck boxes"],
-            ["Fold-flat rigid", "Reduced storage volume when suitable.", "/design/fold-flat-editorial.webp", "/packaging/collapsible-rigid-boxes", "Explore collapsible rigid boxes"],
-            ["Custom interior", "Retention, protection and reveal.", "/design/insert-editorial.webp", "/packaging/custom-inserts", "Compare custom inserts"],
-          ].map(([t, c, img, href, label], i) => (
-            <article key={t}>
+            ["Magnetic book box", "Allow room behind the hinge. Check that the magnets meet with the product inside.", "book", "magnetic-book"],
+            ["Lift-off lid", "For a bottle set, check that lifting the lid leaves the base and bottles on the table.", "tianlide", "lift-off-lid"],
+            ["Drawer box", "Check the pull tab and make sure the tray opens without dragging on the sleeve.", "drawer", "drawer"],
+            ["Shoulder-neck box", "Agree the visible band height and check for rubbing after the wrap is applied.", "shoulder", "shoulder-neck"],
+            ["Fold-flat box", "Compare the shipping volume with the time your team needs to assemble each box.", "foldable_flip", "collapsible-rigid"],
+            ["Double-door box", "Load the pack and close both doors. Check the centre gap and clearance around the support frame.", "double_door", "double-door-rigid"],
+          ].map(([t, c, model, slug], i) => (
+            <article key={model}>
               <img
-                src={img as string}
-                alt={`${t} custom packaging`}
-                width="700"
-                height="700"
+                className={styles.model}
+                src={`/images/studio-structures/${model}.webp`}
+                alt={`Illustrated opening of a ${t.toLowerCase()}`}
+                width={720}
+                height={500}
                 loading="lazy"
               />
               <b>0{i + 1}</b>
               <h3>{t}</h3>
               <p>{c}</p>
-              <a href={href}>{label} →</a>
+              <a href={`/packaging/${slug}-boxes`}>View {t.toLowerCase()} details →</a>
             </article>
           ))}
         </div>
@@ -304,7 +394,7 @@ export default function PackagingPage() {
               <summary style={{ cursor: "pointer", listStyle: "none", font: "600 19px/1 Arial,Helvetica,sans-serif", display: "flex", justifyContent: "space-between" }}>
                 {q}<span style={{ fontSize: "24px" }}>+</span>
               </summary>
-              <p style={{ maxWidth: "650px", lineHeight: 1.7, color: "#667168", fontSize: "14px", marginTop: "12px" }}>{a}</p>
+              <p style={{ maxWidth: "650px", lineHeight: 1.7, color: "#4e5c51", fontSize: "15px", marginTop: "12px" }}>{a}</p>
             </details>
           ))}
         </div>

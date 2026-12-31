@@ -20,8 +20,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/design/craft-gallery/foil.webp",
-        width: 900,
-        height: 900,
+        width: 800,
+        height: 600,
         alt: "Custom hot foil stamping, blind debossing and surface finishes on rigid packaging",
       },
     ],

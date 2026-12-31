@@ -6,10 +6,11 @@
     "node": ">=22.19.0"
   },
   "scripts": {
+    "predev": "node scripts/prepare-catalogue-index.mjs",
     "dev": "vinext dev",
     "ci:local": "bash scripts/ci-local.sh",
     "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true",
-    "build": "npm run build:studio && npm run check:locales && node scripts/prepare-product-thumbnails.mjs && vinext build && node scripts/prepare-static.mjs",
+    "build": "npm run build:studio && npm run check:locales && node scripts/prepare-product-thumbnails.mjs && node scripts/prepare-catalogue-index.mjs && node --experimental-strip-types scripts/prepare-design-index.mjs && vinext build && node scripts/prepare-static.mjs",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "gsc": "node scripts/gsc-report.mjs",

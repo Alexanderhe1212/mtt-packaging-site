@@ -17,6 +17,30 @@ type Brief = {
   check: string;
 };
 const briefs: Record<string, Brief> = {
+  'MTT-R0101': {
+    title:'Measure the perfume bottle with its cap fitted',
+    instructions:'Give the maximum length, depth and height of the bottle as packed. Add any pouch in the notes on the next page.',
+    parts:[['Capped bottle','rect']],mass:'Filled bottle',
+    check:'Check bottle lift without pulling on the cap and whether the base follows the lid.',
+  },
+  'MTT-R1302': {
+    title:'Measure one vial and the folded card',
+    instructions:'Use the largest of the four capped vials. Record the folded card as length, width and total thickness. If sizes differ, add each vial on the next page.',
+    parts:[['Largest vial','round'],['Folded card','rect']], mass:'All four filled vials and card',
+    check:'Check four seats, the two middle vials, card pocket, ribbon and loaded drawer travel.',
+  },
+  'MTT-R1307': {
+    title:'Measure the upright display item',
+    instructions:'Use its standing orientation. Include protruding feet or caps. Note support points or an offset centre of gravity on the next page.',
+    parts:[['Display item','rect']], mass:'Complete display item',
+    check:'Check base support, centre gap at top, middle and bottom and independent movement of both doors.',
+  },
+  'MTT-R1218': {
+    title:'Measure the closed notebook and the pen',
+    instructions:'Include the pen clip in the maximum width and the notebook cover at the spine. Give the length of the pen in its stored position.',
+    parts:[['Notebook','rect'],['Pen with clip','round']],mass:'Notebook and pen together',
+    check:'Confirm the pen clip and spine clear the lid. Compare flat-shell and assembled pack-out with the insert.',
+  },
   'MTT-R1208': {
     title: 'Measure the largest finished chocolate',
     instructions: 'Include the topping and any cup or wrapper. For mixed shapes, add the other profiles and any direct food contact on the next page.',
@@ -80,7 +104,7 @@ function labelsFor(code: string): string[] | undefined {
   const brief = productBrief(code);
   if (!brief) return;
   const fields = brief.parts.flatMap(([name, shape]) => {
-    const axes = shape === 'round' ? ['diameter','height'] : ['length','width',name === 'Stone' ? 'thickness' : 'height'];
+    const axes = shape === 'round' ? ['diameter',name==='Pen with clip'?'length':'height'] : ['length','width',name === 'Stone' || name==='Folded card' ? 'thickness' : 'height'];
     return axes.map(axis => name + ' ' + axis + ' (mm)');
   });
   return [...fields, brief.mass + ' (g)'];

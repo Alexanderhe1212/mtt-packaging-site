@@ -1,5 +1,6 @@
 'use client';
 
+import DiagramZoom from './DiagramZoom';
 import { useMemo, useState } from 'react';
 import { CALC_HANDOFF_KEY, type CalcHandoff } from '../lib/box-calculator';
 import CalculatorSpecCapture, { ResultAwareCta } from './CalculatorSpecCapture';
@@ -668,29 +669,31 @@ export default function EuPpwrEmptySpaceCalculator() {
               </div>
 
               <figure className="ppwr-svg-card">
-                <svg
-                  viewBox="0 0 640 94"
-                  role="img"
-                  aria-label="Horizontal stacked bar comparing net product volume share and empty space ratio against the 50 percent EU PPWR ceiling"
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
-                >
-                  <text x="12" y="22" fontSize="12.5" fontWeight="700" fill="#172019">
-                    Product Fill ({fmt(productSharePct, 1)}%) vs. Empty Space + Void Fill ({fmt(emptySharePct, 1)}%)
-                  </text>
-                  <rect x="12" y="32" width="616" height="24" rx="6" fill="#ece8dc" />
-                  <rect
-                    x="12"
-                    y="32"
-                    width={Math.max(4, (616 * productSharePct) / 100)}
-                    height="24"
-                    rx="6"
-                    fill="#253c2e"
-                  />
-                  <line x1="320" y1="26" x2="320" y2="64" stroke="#9e3b2b" strokeWidth="2.5" strokeDasharray="4 3" />
-                  <text x="320" y="80" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#9e3b2b">
-                    50% Art. 24 Ceiling (Min 50% Product Fill)
-                  </text>
-                </svg>
+                <DiagramZoom label="Empty space chart" compact>
+                  <svg
+                    viewBox="0 0 640 94"
+                    role="img"
+                    aria-label="Horizontal stacked bar comparing net product volume share and empty space ratio against the 50 percent EU PPWR ceiling"
+                    style={{ width: '100%', height: 'auto', display: 'block' }}
+                  >
+                    <text x="12" y="22" fontSize="12.5" fontWeight="700" fill="#172019">
+                      Product Fill ({fmt(productSharePct, 1)}%) vs. Empty Space + Void Fill ({fmt(emptySharePct, 1)}%)
+                    </text>
+                    <rect x="12" y="32" width="616" height="24" rx="6" fill="#ece8dc" />
+                    <rect
+                      x="12"
+                      y="32"
+                      width={Math.max(4, (616 * productSharePct) / 100)}
+                      height="24"
+                      rx="6"
+                      fill="#253c2e"
+                    />
+                    <line x1="320" y1="26" x2="320" y2="64" stroke="#9e3b2b" strokeWidth="2.5" strokeDasharray="4 3" />
+                    <text x="320" y="80" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#9e3b2b">
+                      50% Art. 24 Ceiling (Min 50% Product Fill)
+                    </text>
+                  </svg>
+                </DiagramZoom>
               </figure>
             </div>
 

@@ -79,6 +79,7 @@ export default function IndustriesPage() {
         </div>
       </header>
       <section className="industries-grid-section">
+        <h2 className="mtt-sr-only">Find packaging by industry</h2>
         <div className="industry-grid">
           {industries.map((item) => (
             <a href={`/industries/${item.slug}`} key={item.slug}>

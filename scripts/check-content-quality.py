@@ -192,11 +192,12 @@ reviews+=json.loads(Path('docs/research/content-quality-review-2026-11-08-book-s
 # review ledger in docs/research/ is included even if nobody registered it above, so a
 # new guide or a new dated ledger file can never be silently skipped.
 _this_source=Path(__file__).read_text()
-for _name in re.findall(r"from\s+['\"]\./([^'\"]+\.json)['\"]",Path('lib/articles.ts').read_text()):
- if f'lib/{_name}' in _this_source:continue
- _data=json.loads(Path('lib',_name).read_text())
- for _guide in (_data.values() if isinstance(_data,dict) and 'slug' not in _data else _data if isinstance(_data,list) else [_data]):
-  updates[_guide['slug']]=_guide
+from guide_registry import guide_paths
+for _file in guide_paths(Path('.')):
+ _data=json.loads(_file.read_text())
+ for _guide in (_data if isinstance(_data,list) else [_data]):
+  if _guide['slug'] not in updates:
+   updates[_guide['slug']]=_guide
 for _ledger in sorted(Path('docs/research').glob('content-quality-review-*.json')):
  if str(_ledger) in _this_source:continue
  _rows=json.loads(_ledger.read_text())

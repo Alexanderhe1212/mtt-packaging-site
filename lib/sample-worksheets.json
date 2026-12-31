@@ -1,0 +1,342 @@
+{
+  "upright-double-door-box-support-frame-design": {
+    "title": "Door clearance",
+    "question": "How can I check door clearance with the product loaded?",
+    "answer": "Stand the loaded sample on a level surface. Open the left door first, then repeat from closed with the right door first. Watch the highest point of the product as well as its base. A mark on just one door can point to a shifted support.",
+    "href": "/products/double-door-upright-frame-gift-box",
+    "action": "Inspect the upright frame design",
+    "table": [
+      [
+        "Empty frame",
+        "Look down along each door edge. Mark the path on a separate drawing.",
+        "Where the cut edge comes closest to the frame"
+      ],
+      [
+        "Loaded frame",
+        "Repeat with the actual item seated. Watch for contact at the cap and the foot.",
+        "Door, contact point and opening direction"
+      ],
+      [
+        "Removal",
+        "Lift the item with both doors fully open. Replace it and close without pushing.",
+        "Grip point and any movement at the base"
+      ]
+    ],
+    "output": "Keep the same camera position for the empty and loaded views. Recheck both doors after changing the frame."
+  },
+  "double-door-gift-box-sample-approval-checklist": {
+    "title": "Sample release",
+    "question": "What should I approve on a double-door box sample?",
+    "answer": "Record the unassisted closure, alignment under load and removal sequence on the same physical sample. Sign the structure and the decorated finish separately. A change to the hinge or wrap can change how the two doors meet.",
+    "href": "/packaging/double-door-rigid-boxes",
+    "action": "Review double-door options",
+    "table": [
+      [
+        "Meeting line",
+        "Close both doors in the agreed order. Read the seam at the top, centre and foot.",
+        "Readings in mm plus the agreed limit from the drawing"
+      ],
+      [
+        "Hinge and support",
+        "Open to the agreed display position. Check that the tray stays seated and hinges clear the wrap.",
+        "Any pull, twist or lift with a photo reference"
+      ],
+      [
+        "Packed finish",
+        "Inspect the closed corners and product under the agreed light after removal.",
+        "Wrap code, visible marks and decision owner"
+      ],
+      [
+        "Release",
+        "Compare the current specification with the sample. Log each unresolved item.",
+        "Approve, revise or hold for each item"
+      ]
+    ],
+    "output": "Attach the signed drawing and the sample revision. A photograph alone cannot release the hinges for production."
+  },
+  "measure-packaging-internal-external-dimensions": {
+    "title": "Measurement basis",
+    "question": "Which dimensions do I send if I only have the product?",
+    "answer": "Send the largest outside dimensions of the finished product in its packing position. Include its cap, pump, folded strap and any protective sleeve. Name the unit, weight and orientation. Mark the box dimensions as undecided until the insert and clearance are agreed.",
+    "href": "/tools/box-size-calculator",
+    "action": "Estimate an internal box size",
+    "table": [
+      [
+        "Packed item",
+        "Measure at the widest fixed or projecting points. Photograph the orientation.",
+        "Maximum length, width and height with units"
+      ],
+      [
+        "Insert cavity",
+        "Measure where the item actually seats, including the depth below the lip.",
+        "Usable space and grip access, measured separately"
+      ],
+      [
+        "Closed box",
+        "Measure the outside across the wrap and lid without squeezing.",
+        "Finished outside size and the feature that sets each maximum"
+      ]
+    ],
+    "output": "Keep each measurement on its own line. External carton sizes belong on a separate shipping record."
+  },
+  "best-eco-friendly-alternatives-to-eva-foam-inserts-rigid-boxes": {
+    "title": "Insert comparison",
+    "question": "Which insert can replace EVA for my glass bottle?",
+    "answer": "Start with a folded paper cradle for a simple profile or a molded fibre tray for a contoured bottle. Compare each with your current insert using the same filled bottle, shipping case and acceptance limits. Record any movement or marks before making a material claim.",
+    "href": "/packaging/custom-inserts",
+    "action": "Compare insert construction options",
+    "table": [
+      [
+        "Retention",
+        "Use the same filled bottle and closure in both candidates. Seat it without loading the pump.",
+        "Body contact, gaps and pressure on the cap"
+      ],
+      [
+        "Removal",
+        "Lift from the intended grip. Check the label and exposed edges in side light.",
+        "Scuff location, snag or displaced lining"
+      ],
+      [
+        "Distribution",
+        "Agree on the packed route and test method with the responsible team.",
+        "Pack version, test reference and observed damage"
+      ],
+      [
+        "Material claim",
+        "List each liner, adhesive, coating and attachment. Confirm the intended market.",
+        "Claim wording, supporting document and exclusions"
+      ]
+    ],
+    "output": "A fit sample cannot establish transport protection or local recyclability."
+  },
+  "best-luxury-perfume-rigid-box-structures-1000-moq-guide": {
+    "title": "Perfume bottle brief",
+    "question": "Can I quote a perfume box using only the bottle capacity?",
+    "answer": "Capacity alone cannot locate the bottle in a tray. Send a dimensioned drawing of the capped bottle, filled weight and photos from the front and side. Flag the widest part, the pump or ornament that must stay free, and how the user should lift the bottle.",
+    "href": "/products/signature-perfume-lift-off",
+    "action": "Review the single-bottle lift-off design",
+    "table": [
+      [
+        "Outline",
+        "Measure a finished bottle across its widest shoulder and base.",
+        "Largest section, orientation and drawing revision"
+      ],
+      [
+        "Closure",
+        "Fit the intended cap and any decorative collar. Identify surfaces that cannot bear load.",
+        "Full height, cap projection and protected area"
+      ],
+      [
+        "Handling",
+        "Lift at the intended grip and inspect the label against the cut edge.",
+        "Filled mass, grip location and label clearance"
+      ],
+      [
+        "Quote scope",
+        "Identify what changes across the fragrances, including caps and insert artwork.",
+        "Quantity per design and shared components"
+      ]
+    ],
+    "output": "A new cap can change the tray and the closed height even when the fill volume stays the same."
+  },
+  "perfume-discovery-set-packout-scent-identification": {
+    "title": "Scent mapping",
+    "question": "How can I keep four scent cards matched to the right vials?",
+    "answer": "Match each vial, card and cavity with a short code. Pick a fixed viewing direction, then ask a second person to replace one vial without help. The code should still be readable once the vial is seated and the card is back in its pocket.",
+    "href": "/products/four-vial-perfume-discovery-drawer-card-pocket",
+    "action": "See the four-vial drawer layout",
+    "table": [
+      [
+        "Orientation",
+        "Place the pull tab towards the packer. Read from the agreed side.",
+        "Anchor feature and packing direction"
+      ],
+      [
+        "Slot map",
+        "Copy each vial ID and the matching card ID from artwork to the packing sheet.",
+        "Position and both IDs, one row per scent"
+      ],
+      [
+        "Blind swap",
+        "Remove the second vial, shuffle the cards and repeat the match without verbal hints.",
+        "Wrong match, hidden ID or difficult grip"
+      ],
+      [
+        "Reset",
+        "Replace the cards and close the drawer. Open again using the pull tab.",
+        "Shifted vials or trapped cards"
+      ]
+    ],
+    "output": "Keep a copy of the approved slot map with the packing instructions. Repeat the check after artwork changes."
+  },
+  "blind-debossed-logo-packaging-boxes": {
+    "title": "Blind deboss proof",
+    "question": "How does blind debossing look on two different wrap papers?",
+    "answer": "A textured sheet can hide a fine stroke that reads clearly on a smoother wrap. Press the same artwork at finished size on both proposed paper and board combinations. Compare the letters in diffuse light, then under the same low side light.",
+    "href": "/finishes",
+    "action": "Explore paper and finishing choices",
+    "table": [
+      [
+        "Control pair",
+        "Use one logo file and record the board, backing and paper for each impression.",
+        "File revision, paper code and tool ID"
+      ],
+      [
+        "Side light",
+        "Keep the camera and light position fixed. Check the inner shapes of letters.",
+        "Closed counters, weak strokes or a visible edge"
+      ],
+      [
+        "Normal viewing",
+        "Return to the intended shelf light. Check the reverse and fold areas.",
+        "Visibility, cracking and reverse marks"
+      ]
+    ],
+    "output": "Select a signed physical impression as the reference. A screen mock-up cannot specify press depth."
+  },
+  "magnetic-gift-box-lid-not-closing-sample-checks": {
+    "title": "Loaded lid check",
+    "question": "Why does my magnetic lid close empty but not when packed?",
+    "answer": "Compare the shell on its own, the shell with the empty insert, and the complete packed box. The first step that changes the gap tells you where to investigate. Mark the highest contact before changing the magnet or forcing the lid down.",
+    "href": "/products/skincare-ritual-book",
+    "action": "Check the skincare book box layout",
+    "table": [
+      [
+        "Shell only",
+        "Close without pressure on a flat surface and look along the front edge.",
+        "Gap position and any twist at the hinge"
+      ],
+      [
+        "Empty insert",
+        "Seat the tray without the product. Repeat from the same angle.",
+        "New lift at the rim or adhesive joint"
+      ],
+      [
+        "Complete pack",
+        "Add the tallest item first, then the remaining pieces and leaflet.",
+        "First point that changes closure and the item responsible"
+      ],
+      [
+        "Recheck",
+        "Change just one component and repeat the sequence.",
+        "Revision and result under the same conditions"
+      ]
+    ],
+    "output": "Hold approval if closing pressure transfers to a pump, glass edge or fragile decoration."
+  },
+  "face-cream-jar-shoulder-neck-box-fit-checklist": {
+    "title": "Shoulder reveal",
+    "question": "How do I check a shoulder box reveal with a jar fitted?",
+    "answer": "Seat the capped jar, close the lid without pressure and compare the visible shoulder band on all sides. Repeat with an empty box and with the insert alone. If the band changes only under load, check the jar height and where it sits in the tray.",
+    "href": "/products/face-cream-presentation-shoulder",
+    "action": "Review a shoulder box for a jar",
+    "table": [
+      [
+        "Empty shell",
+        "Set the box level. Measure the band at the centre of each face from the same reference edge.",
+        "Front, right, back and left readings in mm"
+      ],
+      [
+        "Tray fitted",
+        "Install the proposed insert. Check that its top edge sits below the intended landing surface.",
+        "Tray height and change in band width"
+      ],
+      [
+        "Jar fitted",
+        "Seat the jar with cap and seal. Close, lift the lid and remove the jar by its body.",
+        "Contact point, grip clearance and any tray lift"
+      ]
+    ],
+    "output": "Compare readings against the agreed drawing. Do not derive a production tolerance from the photograph."
+  },
+  "collapsible-fold-flat-rigid-box-cbm-freight-guide": {
+    "title": "Carton volume",
+    "question": "Does flat packing still save space with an insert included?",
+    "answer": "It depends on the cartons used for loose inserts. Compare the same number of finished sets. Add every insert carton to the flat shells before comparing them with the assembled shipment. Then price assembly time, pallet space and route charges separately.",
+    "href": "/products/executive-gift-collapsible-magnetic-rigid-box",
+    "action": "Review the fold-flat gift set",
+    "table": [
+      [
+        "Assembled sets",
+        "Count cartons of finished packs including inserts. Measure each closed carton outside.",
+        "Cartons, sets per carton and dimensions with units"
+      ],
+      [
+        "Flat shells",
+        "Count closed cartons of flat boxes for the same order, including the part-filled carton.",
+        "Shells per carton and outside dimensions"
+      ],
+      [
+        "Insert cartons",
+        "Count every separate tray carton. Include loose parts that ship separately.",
+        "Tray units and separate carton volumes"
+      ],
+      [
+        "Handling",
+        "Time setup, insert fitting and rework at the receiving site.",
+        "Labour basis and exclusions from the freight comparison"
+      ]
+    ],
+    "output": "If a shipment uses several carton sizes, sum the volume of each size before comparing routes."
+  },
+  "anti-tarnish-jewelry-packaging-velvet-suede-glue-guide": {
+    "title": "Jewelry lining review",
+    "question": "Which lining and adhesive checks should I request for plated jewelry?",
+    "answer": "Give the supplier the base metal, plating, surface finish and expected storage conditions. Ask for the precise lining, backing, adhesive and board used together. Agree on a comparison with your quality team before making any statement about tarnish resistance.",
+    "href": "/products/engagement-ring-keepsake-lift-off",
+    "action": "Review a ring-box insert design",
+    "table": [
+      [
+        "Surface",
+        "Identify the metal and coating, including any protective finish.",
+        "Piece reference, plating details and intended wear surface"
+      ],
+      [
+        "Components",
+        "Match the contact fabric to its backing, adhesive and support.",
+        "Supplier codes, lots and any substitutions"
+      ],
+      [
+        "Closed pack",
+        "Ask the responsible laboratory to define suitable controls and conditions.",
+        "Method, environment, exposure time and acceptance criteria"
+      ],
+      [
+        "Handling",
+        "Check contact areas after inserting and removing the piece.",
+        "Abrasion, colour transfer or unexplained change"
+      ]
+    ],
+    "output": "Keep abrasion and colour change as separate observations. A test on silver cannot be assumed to cover every plating."
+  },
+  "packaging-reorder-specification-change-control": {
+    "title": "Reorder change record",
+    "question": "What must be rechecked if the bottle cap changes before a reorder?",
+    "answer": "Check the new capped height, widest point and contact surfaces against the last approved item. Recheck tray seating, lid clearance and pack-out. Issue a revised drawing and record which checks must be repeated before treating the order as a repeat.",
+    "href": "/samples",
+    "action": "Choose the right sample stage",
+    "table": [
+      [
+        "Version",
+        "Lay out the approved and proposed caps beside their matching bottle drawings.",
+        "Old and new revision IDs plus date"
+      ],
+      [
+        "Difference",
+        "Measure the loaded height, overhang and any shift in the grip point.",
+        "Previous value, new value, unit and change"
+      ],
+      [
+        "Impact",
+        "Check the insert, lid, print position and shipping arrangement.",
+        "Affected components and retest decision owner"
+      ],
+      [
+        "Approval",
+        "Keep superseded parts separate and match the revised sample to the order.",
+        "Release decision, approver and effective order"
+      ]
+    ],
+    "output": "A reordered item stays on hold until affected checks have owners and a documented decision."
+  }
+}
