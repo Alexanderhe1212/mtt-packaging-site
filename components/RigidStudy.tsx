@@ -85,9 +85,13 @@ export function ReviewShelf({home=false}:{home?:boolean}){
     </div>
     <div className="mtt-shelf-rail">{ids.map(id=>{
       const item=studies.find(s=>s.id===id)!;
-      return <a href={productPath(item)+'#sample-review'} key={item.id}>
-        <img loading="lazy" decoding="async" width="320" height="320" src={`/products/cards/${item.code.toLowerCase()}-0.webp`} alt={item.product+' concept'}/>
-        <span>Concept · {item.code}</span><strong>{item.question}</strong><span className="mtt-shelf-open">Check the {item.title.toLowerCase()} →</span>
+      return <a className="mtt-shelf-card" href={productPath(item)+'#sample-review'} key={item.id}>
+        <div className="mtt-shelf-media"><img loading="lazy" decoding="async" width="320" height="320" src={`/products/cards/${item.code.toLowerCase()}-0.webp`} alt={item.product+' concept'}/></div>
+        <div className="mtt-shelf-body">
+          <span className="mtt-shelf-badge">Concept · {item.code}</span>
+          <strong>{item.question}</strong>
+          <span className="mtt-shelf-open">Check the {item.title.toLowerCase()} →</span>
+        </div>
       </a>;
     })}</div>
     <div className="mtt-action-row">

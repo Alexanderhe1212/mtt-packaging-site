@@ -1092,19 +1092,10 @@ body.mtt-editorial {
 .contact-ribbon .ed-topbar a {display:inline-flex;align-items:center;min-height:34px;gap:.3em;white-space:nowrap}
 .contact-ribbon .ed-topbar button {min-height:29px}
 .contact-ribbon .ed-topbar p {font-size:12px}
-.contact-entry {min-width:112px}
+.contact-entry {min-width:0}
 .contact-ribbon :focus-visible {outline:2px solid #ffe198;outline-offset:2px}
 .contact-ribbon :is(.hugo-panel,.chatbot-widget) :focus-visible {outline-color:#20549f}
-body:not(:has(.studio-page)) .contact-ribbon .hugo-widget {position:static;width:auto;max-width:none;display:block}
-body:not(:has(.studio-page)) .contact-ribbon .hugo-panel {
-  position:fixed;top:52px;bottom:auto;right:max(12px,4.5vw);color:#18251d;
-  max-height:calc(100dvh - var(--hugo-bottom,20px) - 64px);z-index:98}
-body:not(:has(.studio-page)) .contact-entry .hugo-launcher {
-  display:inline-flex;justify-content:center;padding:5px 12px;min-height:34px;height:auto;width:auto;
-  border:1px solid #dfc58d;border-radius:6px;background:transparent;color:#fff;font-size:13px;white-space:nowrap}
-body:not(:has(.studio-page)) .contact-entry .hugo-launcher:is(:hover,[aria-expanded=true]) {color:#172019;background:#f3e4c6}
-body:not(:has(.studio-page)) .contact-entry .hugo-avatar {display:none}
-body:not(:has(.studio-page)) .contact-entry .hugo-launcher>span:last-child {display:inline}
+/* Keep HugoContactWidget persistently floating at bottom-right across all pages */
 body:has(.studio-page) .contact-ribbon {display:contents}
 body:has(.studio-page) .contact-ribbon :is(.ed-topbar) {display:none}
 body:has(.studio-page) .contact-entry {min-width:0}

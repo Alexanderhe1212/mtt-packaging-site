@@ -555,7 +555,8 @@ body{font-size:var(--type-body);line-height:1.55}.hero h1{font-size:var(--type-d
 
 /* Shared Hugo contact launcher; legacy project check remains available inside. */
 body:has(.hugo-widget),body:has(.chatbot-open){padding-bottom:80px}
-.hugo-widget{position:fixed;right:24px;bottom:max(var(--hugo-bottom,20px),env(safe-area-inset-bottom));z-index:150;display:flex;flex-direction:column;align-items:flex-end;gap:12px;max-width:calc(100vw - 24px)}
+.hugo-widget{position:fixed;right:24px;bottom:max(var(--hugo-bottom,20px),env(safe-area-inset-bottom));z-index:150;display:flex;flex-direction:column;align-items:flex-end;gap:12px;max-width:calc(100vw - 24px);pointer-events:none}
+.hugo-launcher,.hugo-panel,.hugo-quick-rail{pointer-events:auto}
 .hugo-launcher{display:flex;align-items:center;gap:10px;border:1px solid #b89a6160;border-radius:999px;background:var(--green);color:#fff;padding:8px 18px 8px 8px;font:700 13px Arial;cursor:pointer;box-shadow:0 6px 24px #10201630}
 .hugo-avatar{position:relative;display:grid;place-items:center;width:36px;height:36px}.hugo-avatar i{position:absolute;right:0;bottom:0;width:7px;height:7px;background:#b89a61;border:1px solid var(--green);border-radius:50%}
 .hugo-panel{position:relative;width:320px;max-width:calc(100vw - 24px);max-height:calc(100dvh - var(--hugo-bottom,20px) - 86px);overflow:auto;overscroll-behavior:contain;background:#faf8f2;border:1px solid #b89a6160;border-radius:18px;color:var(--ink);box-shadow:0 16px 60px #10201633;text-align:left}
