@@ -224,6 +224,20 @@ export default function PalletLoadingCalculatorPage() {
             </p>
             <span>Use Calculator →</span>
           </a>
+          <a href="/packaging/lift-off-lid-boxes" className="fcalc-related-card">
+            <h3>Lift-Off Lid Rigid Boxes</h3>
+            <p>
+              Factory-direct rigid boxes with confirmed 5-ply export master cartons and ISPM-15 palletization.
+            </p>
+            <span>Explore Lift-Off Boxes →</span>
+          </a>
+          <a href="/products/gourmet-pantry-gift-double-door" className="fcalc-related-card">
+            <h3>Double-Door Presentation Boxes</h3>
+            <p>
+              Flagship heavy-duty rigid presentation boxes engineered for sea-freight pallet stacking.
+            </p>
+            <span>View Double-Door Box →</span>
+          </a>
         </div>
       </section>
 

@@ -211,6 +211,12 @@ export default function EuPpwrComplianceChecklistPage() {
           <a href="/insights/food-contact-bakery-chocolate-gift-box-grease-barrier-fda-eu-guide" className="fcalc-related-card">
             <h3>Food-contact layers</h3><p>Separate wrappers and liners from the presentation box.</p><span>Review the contact map →</span>
           </a>
+          <a href="/packaging/lift-off-lid-boxes" className="fcalc-related-card">
+            <h3>Lift-Off Lid Rigid Boxes</h3><p>Review mono-material paperboard inserts, caliper options and EU export specs.</p><span>Explore lift-off boxes →</span>
+          </a>
+          <a href="/packaging/magnetic-book-boxes" className="fcalc-related-card">
+            <h3>Magnetic Book &amp; Collapsible Boxes</h3><p>Compare flat-pack magnetic structures engineered to reduce transit empty space.</p><span>Explore magnetic boxes →</span>
+          </a>
         </div>
       </section>
       <aside className="page-cta">
