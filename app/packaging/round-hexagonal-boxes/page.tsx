@@ -6,9 +6,9 @@ import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies
 import { products } from "../../../lib/products";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
-const pageTitle = "Custom Round & Hexagonal Rigid Boxes | Cylinders | MTT";
+const pageTitle = "Custom Round & Hexagonal Rigid Boxes (MOQ 1,000) | MTT";
 const pageDescription =
-  "Custom spiral-wound round cylinder boxes and mitered-wall hexagonal rigid boxes with precision lid tolerances. Physical sample first. MOQ 1,000 pcs.";
+  "Custom round cylinder & hexagonal rigid boxes from Changzhou with rolled/flush necks and precision lid tolerances. Physical sample first, EXW/FOB/DDP.";
 
 export const metadata: Metadata = {
   title: pageTitle,

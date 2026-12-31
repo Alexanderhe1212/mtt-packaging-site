@@ -9,9 +9,9 @@ import RelatedPackagingStudies from "../../../components/RelatedPackagingStudies
 import { products } from "../../../lib/products";
 import { breadcrumb, organization, siteUrl } from "../../../lib/seo";
 
-const pageTitle = "Double-Door Rigid Gift Box Manufacturer | Custom OEM | MTT";
+const pageTitle = "Double-Door Rigid Gift Boxes: OEM Factory (MOQ 1,000) | MTT";
 const pageDescription =
-  "Compare double doors, a hinged lid and a lift-off lid for a presentation box. Review frame stability, seam alignment and the loaded opening path.";
+  "Custom double-door bi-fold rigid gift boxes from Changzhou (1500 gsm board, +/- 0.4 mm center seam, hidden magnets). Physical sample first, EXW/FOB/DDP.";
 
 export const metadata: Metadata = {
   title: pageTitle,
