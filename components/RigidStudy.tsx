@@ -76,7 +76,7 @@ export function IndustryPair({slug,quoteIndustry:industry}:Pick<Industry,'slug'|
   </section>;
 }
 export function ReviewShelf({home=false}:{home?:boolean}){
-  const ids=home?['double-door','drawer','lift-off']:['double-door','drawer','lift-off','book','shoulder','fold-flat'];
+  const ids:RigidOpening[]=home?['double-door','drawer','lift-off']:['double-door','drawer','lift-off','book','shoulder','fold-flat'];
   return <section id="structure-reviews" className="mtt-panel mtt-shelf" aria-labelledby="shelf-title">
     <div className="mtt-section-intro">
       <div><p className="mtt-overline">{home?'Before you order':'Design reviews'}</p>
@@ -85,13 +85,26 @@ export function ReviewShelf({home=false}:{home?:boolean}){
     </div>
     <div className="mtt-shelf-rail">{ids.map(id=>{
       const item=studies.find(s=>s.id===id)!;
+      const imgBase=`/design/review-shelf/${item.id}`;
       return <a className="mtt-shelf-card" href={productPath(item)+'#sample-review'} key={item.id}>
-        <div className="mtt-shelf-media"><img loading="lazy" decoding="async" width="320" height="320" src={`/products/cards/${item.code.toLowerCase()}-0.webp`} alt={item.product+' concept'}/></div>
-        <div className="mtt-shelf-body">
-          <span className="mtt-shelf-badge">Concept · {item.code}</span>
-          <strong>{item.question}</strong>
-          <span className="mtt-shelf-open">Check the {item.title.toLowerCase()} →</span>
-        </div>
+        <span className="mtt-shelf-media">
+          <img
+            loading="lazy"
+            decoding="async"
+            width="1200"
+            height="900"
+            src={`${imgBase}.webp`}
+            srcSet={`${imgBase}-480.webp 480w, ${imgBase}-800.webp 800w, ${imgBase}.webp 1200w`}
+            sizes="(max-width: 620px) calc(100vw - 48px), (max-width: 1000px) 45vw, 30vw"
+            alt={`${item.title} rigid box concept — ${item.product.toLowerCase()}`}
+          />
+        </span>
+        <span className="mtt-shelf-body">
+          <span className="mtt-shelf-badge">{item.title} · {item.code}</span>
+          <strong className="mtt-shelf-question">{item.question}</strong>
+          <span className="mtt-shelf-risk">{item.risk}</span>
+          <span className="mtt-shelf-open">Check the {item.title.toLowerCase()} <span aria-hidden="true">→</span></span>
+        </span>
       </a>;
     })}</div>
     <div className="mtt-action-row">
