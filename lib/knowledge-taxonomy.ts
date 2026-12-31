@@ -303,7 +303,12 @@ export const knowledgeTopics = [
       "pantone-metallic-ink-vs-hot-foil-stamping-packaging-legibility",
       "sbs-c1s-vs-fbb-gc1-folding-carton-stiffness-taber-chart",
       "soy-ink-vs-uv-curable-ink-low-migration-food-packaging",
-      "die-cut-window-patching-pet-vs-cellulose-acetate-film"
+      "die-cut-window-patching-pet-vs-cellulose-acetate-film",
+      "eco-friendly-alternatives-to-foam-packaging-inserts-engineering",
+      "anti-tarnish-jewelry-box-suede-lining-sulfur-free-testing",
+      "five-watch-case-cushion-sizing-compartment-layout-guide",
+      "double-door-rigid-gift-box-structure-drawer-engineering",
+      "offset-vs-flexo-vs-gravure-gmi-color-matching-packaging-guide"
     ]
   },
   {
@@ -340,7 +345,10 @@ export const knowledgeTopics = [
       "sedex-smeta-packaging-supplier-audit-guide",
       "master-carton-palletization-40hq-container-overhang-prevention",
       "silica-gel-desiccant-dosage-sea-freight-paper-packaging-mold",
-      "multi-sku-shared-dieline-gang-run-printing-cost-optimization"
+      "multi-sku-shared-dieline-gang-run-printing-cost-optimization",
+      "custom-round-and-shaped-metal-tin-boxes-food-manufacturing",
+      "paper-bag-gsm-thickness-moq-import-specification-guide",
+      "box-dimensions-l-x-w-x-h-internal-vs-external-measurement"
     ]
   }
 ];
