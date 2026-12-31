@@ -284,7 +284,7 @@ export default function DoubleDoorRigidBoxesPage() {
               </tr>
               <tr>
                 <td style={{ padding: "10px 12px" }}><strong>Related Structures &amp; Tools</strong></td>
-                <td style={{ padding: "10px 12px" }}>Compare <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a>, <a href="/packaging/drawer-boxes">custom drawer boxes</a>, or check <a href="/tools/rigid-box-cost-estimator">rigid box cost estimator</a> and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</td>
+                <td style={{ padding: "10px 12px" }}>Compare <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/round-hexagonal-boxes">round &amp; hexagonal boxes</a>, <a href="/packaging/drawer-boxes">custom drawer boxes</a>, view our <a href="/products/gourmet-pantry-gift-double-door">gourmet pantry double-door gift box</a>, or check <a href="/tools/gift-box-solution-builder">gift box solution builder</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</td>
               </tr>
             </tbody>
           </table>

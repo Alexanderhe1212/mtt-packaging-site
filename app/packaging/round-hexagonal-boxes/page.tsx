@@ -427,7 +427,7 @@ export default function RoundHexagonalBoxesPage() {
               </tr>
               <tr>
                 <td style={{ padding: "10px 12px" }}><strong>Related Structures &amp; Tools</strong></td>
-                <td style={{ padding: "10px 12px" }}>Compare <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, or run our <a href="/tools/rigid-box-cost-estimator">rigid box cost estimator</a> and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</td>
+                <td style={{ padding: "10px 12px" }}>Compare <a href="/packaging/magnetic-book-boxes">magnetic book boxes</a>, <a href="/packaging/double-door-rigid-boxes">double-door rigid boxes</a>, <a href="/packaging/shoulder-neck-boxes">shoulder-neck boxes</a>, explore our <a href="/products/charm-bracelet-round-gift-round">charm bracelet round rigid gift box</a>, or run our <a href="/tools/gift-box-solution-builder">gift box solution builder</a>, <a href="/tools/rigid-box-cost-estimator">rigid box cost estimator</a>, and <a href="/tools/freight-cbm-calculator">freight CBM calculator</a>.</td>
               </tr>
             </tbody>
           </table>
