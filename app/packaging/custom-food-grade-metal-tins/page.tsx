@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: "/packaging/custom-food-grade-metal-tins",
-    images: [{ url: "/products/mtt-c3001-0.webp", width: 960, height: 960, alt: "Structure drawing of a hexagonal tin with an inner plug and an outer lid" }],
+    images: [{ url: "/products/mtt-c3001-0.webp", width: 1000, height: 1000, alt: "Structure drawing of a hexagonal tin with an inner plug and an outer lid" }],
   },
 };
 
@@ -95,7 +95,7 @@ export default function CustomFoodGradeMetalTinsPage() {
           </div>
         </div>
         <figure style={{ margin: 0 }}>
-          <img src="/products/mtt-c3001-0.webp" fetchPriority="high" alt="Structure drawing of a hexagonal tin with an inner plug and an outer lid" width="960" height="960" />
+          <img src="/products/mtt-c3001-0.webp" fetchPriority="high" alt="Structure drawing of a hexagonal tin with an inner plug and an outer lid" width="1000" height="1000" />
           <figcaption>Structure drawing · Double-lid concept. Contact suitability needs a separate review.</figcaption>
         </figure>
       </header>
