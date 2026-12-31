@@ -276,7 +276,9 @@ test('gallery, dialog and thumbnails keep the same assets, view and evidence lab
    }
    if(choices.length)choices[0].props.onClick()
  }
- assert.equal(selected,1483)
+ const expectedTotal=products.reduce((n,p)=>n+(p.conceptSingleView?1:p.structure==='fold-flat'?6:5),0)
+ assert.equal(selected,expectedTotal)
+ assert.ok(selected>=1539)
  console.log({gallerySelections:selected})
 })
 
